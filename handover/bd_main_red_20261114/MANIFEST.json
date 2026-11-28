@@ -12,13 +12,18 @@
   },
   {
    "path": "HANDOVER.md",
-   "bytes": 16462,
-   "sha256": "f9723d9e5e7133d4ba3086d50a96878159bd3f2d9d1661a4c7e436f08e26d80b"
+   "bytes": 16523,
+   "sha256": "ec6d17c67b4c81b98817f8951c7133c3fb11f1d6e51f27eb4f2714d752a3b72b"
   },
   {
    "path": "LEDGER_20261115.md",
    "bytes": 7492,
    "sha256": "8d9cd087d6ab47888f00c709422dad53bb97c4e1d9f69bcd4888fc152f6620a7"
+  },
+  {
+   "path": "LEDGER_20261128.md",
+   "bytes": 5870,
+   "sha256": "34320162a06fe34cb087ce9ca3fc1ca6d71a0fb0744441b9c939545514299a8d"
   },
   {
    "path": "census/launchers_20261109.json",
@@ -87,13 +92,18 @@
   },
   {
    "path": "handover.json",
-   "bytes": 10298,
-   "sha256": "2e37c3e3220e768a5a399fd1788032b31cd336f97e4bcb85004f03fceabdd760"
+   "bytes": 10323,
+   "sha256": "34f24c164c59d078845be99e9b492d5bc1a837eff427f4e0894676685dd495fc"
   },
   {
    "path": "ledger_20261115.json",
    "bytes": 13549,
    "sha256": "7c978c5a739215c1bf0528dd1145c7946ad06980607de3c1b07bff89abc9237f"
+  },
+  {
+   "path": "ledger_20261128.json",
+   "bytes": 16051,
+   "sha256": "11736636d29062b6656cd9cbe97b9dfb26c3ed82b04086a64aea7bb995cb42cb"
   },
   {
    "path": "tools/diff15.py",
