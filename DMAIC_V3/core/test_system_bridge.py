@@ -73,7 +73,7 @@ class MCPControlPoint:
         self.mcp_dir.mkdir(exist_ok=True)
         self.log_file = self.mcp_dir / 'monitor.log'
 
-    def log_point(self, point_name: str, status: str = 'enter', metadata: Dict = None):
+    def log_point(self, point_name: str, status: str = 'enter', metadata: Dict | None = None):
         log_entry = {
             'timestamp': time.time(),
             'iso_timestamp': datetime.now().isoformat(),
@@ -118,7 +118,7 @@ class TestSystemBridge:
         self.version_file.write_text(new_version + '\n')
         self.mcp.log_point('version_updated', 'complete', {'version': new_version})
 
-    def log_action(self, action_type: str, description: str, metadata: Dict = None):
+    def log_action(self, action_type: str, description: str, metadata: Dict | None = None):
         actions = []
         if self.actions_file.exists():
             try:
@@ -159,8 +159,8 @@ class TestSystemBridge:
         return test_env
 
     def run_test(self, test_name: str, command: List[str],
-                 expected_artifacts: List[str] = None,
-                 cwd: Path = None, timeout: int = 300) -> TestExecutionResult:
+                 expected_artifacts: List[str] | None = None,
+                 cwd: Path | None = None, timeout: int = 300) -> TestExecutionResult:
         self.mcp.log_point(f'run_test_{test_name}', 'enter', {'command': ' '.join(command)})
 
         start_time = time.time()
@@ -231,7 +231,7 @@ class TestSystemBridge:
 
             return test_result
 
-    def run_pytest_suite(self, test_path: str = None, markers: str = None) -> TestExecutionResult:
+    def run_pytest_suite(self, test_path: str | None = None, markers: str | None = None) -> TestExecutionResult:
         self.mcp.log_point('run_pytest_suite', 'enter')
 
         command = [sys.executable, '-m', 'pytest']
@@ -358,25 +358,24 @@ class TestSystemBridge:
 
         return metrics
 
-    def save_deployment_report(self, output_path: Path = None):
-        if not self.deployment_metrics:
-            self.generate_deployment_metrics()
+    def save_deployment_report(self, output_path: Path | None = None):
+        metrics = self.deployment_metrics or self.generate_deployment_metrics()
 
         if output_path is None:
             output_path = self.output_root / 'deployment_report.json'
 
         report = {
             'deployment_metrics': {
-                'version': self.deployment_metrics.version,
-                'timestamp': self.deployment_metrics.timestamp,
-                'tests_total': self.deployment_metrics.tests_total,
-                'tests_passed': self.deployment_metrics.tests_passed,
-                'tests_failed': self.deployment_metrics.tests_failed,
-                'execution_time_seconds': self.deployment_metrics.execution_time_seconds,
-                'runtime_errors': self.deployment_metrics.runtime_errors,
-                'static_analysis_passed': self.deployment_metrics.static_analysis_passed,
+                'version': metrics.version,
+                'timestamp': metrics.timestamp,
+                'tests_total': metrics.tests_total,
+                'tests_passed': metrics.tests_passed,
+                'tests_failed': metrics.tests_failed,
+                'execution_time_seconds': metrics.execution_time_seconds,
+                'runtime_errors': metrics.runtime_errors,
+                'static_analysis_passed': metrics.static_analysis_passed,
                 'static_analysis_evidence': getattr(self, 'static_analysis_evidence', None),
-                'deployment_ready': self.deployment_metrics.deployment_ready
+                'deployment_ready': metrics.deployment_ready
             },
             'test_results': {
                 name: {
@@ -395,7 +394,7 @@ class TestSystemBridge:
         output_path.write_text(json.dumps(report, indent=2))
 
         self.log_action('deployment_report_saved', f'Saved to {output_path}', {
-            'deployment_ready': self.deployment_metrics.deployment_ready
+            'deployment_ready': metrics.deployment_ready
         })
 
         self.mcp.log_point('save_deployment_report', 'complete', {
