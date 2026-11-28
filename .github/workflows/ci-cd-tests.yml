@@ -789,7 +789,23 @@ jobs:
             echo "::error::Bandit scan failed or produced an invalid report."
             exit 2
           fi
-          exit "$bandit_status"
+          # The scan above stays repository-wide and its raw report is kept.
+          # Blocking follows the governed policy in .github/security/security.toml
+          # (watch rules everywhere; medium+/medium+ otherwise; B101 waived in
+          # tests only) instead of Bandit's any-finding exit status (#1738).
+          set +e
+          python scripts/ci/bandit_policy_gate.py bandit-report.json \
+            --policy .github/security/security.toml \
+            --out bandit-policy-decision.json
+          gate_status=$?
+          set -e
+          echo "policy_gate_exit=$gate_status" >> "$GITHUB_OUTPUT"
+          if [[ "$gate_status" -gt 1 ]]; then
+            echo "scan_error=true" >> "$GITHUB_OUTPUT"
+            echo "::error::Bandit policy gate could not read the report or policy."
+            exit 2
+          fi
+          exit "$gate_status"
 
       - name: Run Safety Check
         id: safety
@@ -860,6 +876,7 @@ jobs:
           name: security-reports
           path: |
             bandit-report.json
+            bandit-policy-decision.json
             safety-report.json
             safety-stderr.log
             security-red-root-delta.json
