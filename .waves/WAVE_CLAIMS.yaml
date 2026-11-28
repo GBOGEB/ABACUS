@@ -112,3 +112,31 @@ participates:
     role: executor   # workflow/script; elevated
   - key: QPS:W329
     role: receiver   # receipt/return; elevated
+  - key: QPS:W041
+    role: receiver   # receipt/return; elevated
+  - key: QPS:W043
+    role: receiver   # receipt/return; elevated
+  - key: QPS:W052
+    role: receiver   # receipt/return; elevated
+  - key: QPS:W053
+    role: receiver   # receipt/return; elevated
+  - key: QPS:W056
+    role: receiver   # receipt/return; elevated
+  - key: QPS:W059
+    role: receiver   # receipt/return; elevated
+  - key: QPS:W072
+    role: receiver   # receipt/return; elevated
+  - key: QPS:W090
+    role: reviewer   # request/review; elevated
+  - key: QPS:W098
+    role: executor   # workflow/script; elevated
+  - key: QPS:W100
+    role: receiver   # receipt/return; elevated
+  - key: QPS:W103
+    role: receiver   # receipt/return; elevated
+  - key: QPS:W106
+    role: receiver   # receipt/return; elevated
+  - key: QPS:W111
+    role: receiver   # receipt/return; elevated
+  - key: QPS:W286
+    role: receiver   # receipt/return; elevated
