@@ -46,11 +46,12 @@ check that every list is well formed and that no branch repeats within a folder.
 
 - W2/W3/W4 20261025 come from the W8 exact-head census of 2026-10-25 (one W4 row
   already gone on GitHub was dropped).
-- W14 classifies the 45 branches the W8 lists did not cover. Every touched file was
-  blob-compared with `main`, and the owner's closing comment was read where one
-  exists. SUPERSEDED: closed as superseded (e.g. the G-family shards by #2665, the
-  Black lanes by #2747 to #2751). EVOLVED: `main` has moved past every differing file.
-  UNLANDED: files that are not on `main`, plus 2 branches with no common ancestor.
+- W14 classifies the 45 branches the W8 lists did not cover. Every touched
+  file was blob-compared with `main`, and the owner's closing comment was read
+  where one exists. SUPERSEDED: closed as superseded (e.g. the G-family shards
+  by #2665, the Black lanes by #2747 to #2751). EVOLVED: `main` has moved past
+  every differing file. UNLANDED: files that are not on `main`, plus 2 branches
+  with no common ancestor.
 
 Every row is archive mode: the head is tagged `archive/<branch>` and read back
 before the branch is removed.
@@ -58,5 +59,5 @@ before the branch is removed.
 `w14/PROPOSED_20261128.queue` names the four lists that need no review. Merging
 this folder executes nothing. Dispatch the queue only after the owner records a
 go in #1860, first as a dry run. A `.queue` file names `.tsv` files in its own
-folder and runs them in order as one job, and the receipt records which list each
-row came from.
+folder and runs them in order as one job, and the receipt records which list
+each row came from.
