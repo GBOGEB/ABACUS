@@ -239,7 +239,7 @@ def get_testing_config() -> DMAICConfig:
 
 
 # Configuration loader
-def load_config(config_file: Path = None, environment: str = "default") -> DMAICConfig:
+def load_config(config_file: Path | None = None, environment: str = "default") -> DMAICConfig:
     """
     Load configuration from file or use defaults
 

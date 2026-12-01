@@ -11,7 +11,7 @@ Handles execution state, checkpoints, and resume capability
 
 import hashlib
 import json  # noqa: E402
-from dataclasses import dataclass  # noqa: E402
+from dataclasses import dataclass, field  # noqa: E402
 from datetime import datetime  # noqa: E402
 from enum import Enum  # noqa: E402
 from pathlib import Path  # noqa: E402
@@ -43,8 +43,8 @@ class PhaseState:
     input_hash: Optional[str] = None
     output_hash: Optional[str] = None
     error_message: Optional[str] = None
-    checkpoint_data: Dict[str, Any] = None
-    metrics: Dict[str, Any] = None
+    checkpoint_data: Dict[str, Any] = field(default_factory=dict)
+    metrics: Dict[str, Any] = field(default_factory=dict)
 
     def __post_init__(self):
         if self.checkpoint_data is None:
@@ -58,10 +58,11 @@ class IterationState:
     """State of a complete iteration"""
 
     iteration_number: int
-    start_time: str
+    # None when the source IterationResult carried no start time.
+    start_time: str | None
     end_time: Optional[str] = None
     status: str = "running"
-    phases: Dict[str, PhaseState] = None
+    phases: Dict[str, PhaseState] = field(default_factory=dict)
 
     def __post_init__(self):
         if self.phases is None:
@@ -332,20 +333,22 @@ class StateManager:
         - Phase completed successfully in current iteration
         - Input hash matches previous execution
         """
-        if not self.is_phase_completed(phase_id):
+        iteration = self.current_iteration
+        if iteration is None or not self.is_phase_completed(phase_id):
             return False
 
-        phase = self.current_iteration.phases[phase_id]
+        phase = iteration.phases[phase_id]
         current_hash = self.compute_hash(input_data) if input_data else None
 
         return phase.input_hash == current_hash
 
     def get_phase_result(self, phase_id: str) -> Optional[Dict[str, Any]]:
         """Get cached result from completed phase"""
-        if not self.is_phase_completed(phase_id):
+        iteration = self.current_iteration
+        if iteration is None or not self.is_phase_completed(phase_id):
             return None
 
-        phase = self.current_iteration.phases[phase_id]
+        phase = iteration.phases[phase_id]
         return {
             "metrics": phase.metrics,
             "checkpoint_data": phase.checkpoint_data,
@@ -371,6 +374,9 @@ class StateManager:
         Args:
             result: IterationResult object containing iteration data
         """
+        # getattr: legacy result objects may lack the timestamp attributes.
+        result_start = getattr(result, "start_time", None)
+        result_end = getattr(result, "end_time", None)
         result_data = {
             "iteration": result.iteration,
             "phases_completed": result.phases_completed,
@@ -379,16 +385,8 @@ class StateManager:
             "total_duration_seconds": result.total_duration_seconds,
             "metrics": {k: v.to_dict() for k, v in (result.metrics or {}).items()},
             "knowledge_packs": [kp.to_dict() for kp in (result.knowledge_packs or [])],
-            "start_time": (
-                result.start_time.isoformat()
-                if getattr(result, "start_time", None)
-                else None
-            ),
-            "end_time": (
-                result.end_time.isoformat()
-                if getattr(result, "end_time", None)
-                else None
-            ),
+            "start_time": result_start.isoformat() if result_start else None,
+            "end_time": result_end.isoformat() if result_end else None,
         }
 
         if not hasattr(self, "iteration_results"):
@@ -399,16 +397,8 @@ class StateManager:
         # Also append a lightweight entry to execution_history for visibility in summaries
         try:
             iter_status = getattr(result, "status", "completed")
-            iter_start = (
-                result.start_time.isoformat()
-                if getattr(result, "start_time", None)
-                else None
-            )
-            iter_end = (
-                result.end_time.isoformat()
-                if getattr(result, "end_time", None)
-                else None
-            )
+            iter_start = result_start.isoformat() if result_start else None
+            iter_end = result_end.isoformat() if result_end else None
             iteration_state = IterationState(
                 iteration_number=result.iteration,
                 start_time=iter_start,
