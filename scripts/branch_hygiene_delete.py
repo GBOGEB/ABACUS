@@ -130,7 +130,9 @@ def load_rows(path: Path) -> tuple[list[tuple[str, str, str]], list[str]]:
         if not name or name.startswith("#"):
             continue
         if "/" in name or "\\" in name or not name.endswith(".tsv"):
-            raise SystemExit(f"queue entry must be a .tsv file name in {path.parent}: {raw!r}")
+            raise SystemExit(
+                f"queue entry must be a .tsv file name in {path.parent}: {raw!r}"
+            )
         if name in seen_lists:
             raise SystemExit(f"queue names {name} twice")
         seen_lists.add(name)

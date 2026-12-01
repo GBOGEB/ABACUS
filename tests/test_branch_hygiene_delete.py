@@ -176,7 +176,9 @@ def test_rate_limit_wait_uses_retry_after_or_reset_header():
 
 
 def test_queue_runs_named_lists_in_order_and_tags_each_row(tmp_path):
-    (tmp_path / "A.tsv").write_text(f"a1\t{SHA}\na2\t{SHA}\tarchive\n", encoding="utf-8")
+    (tmp_path / "A.tsv").write_text(
+        f"a1\t{SHA}\na2\t{SHA}\tarchive\n", encoding="utf-8"
+    )
     (tmp_path / "B.tsv").write_text(f"b1\t{OTHER}\n", encoding="utf-8")
     q = tmp_path / "READY.queue"
     q.write_text("# ready\nA.tsv\n\nB.tsv\n", encoding="utf-8")
