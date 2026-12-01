@@ -1,0 +1,24 @@
+# W4_ARCHIVE_NEVER_LANDED (22 branches, mode archive). W8 exact-head census 2026-10-25 against main 8d27bca8. PREPARED ONLY: ABACUS execution is held for the owner (#1860).
+# Adds executable files (code, tests, workflows) absent from main and has no open PR. Archive keeps the work as tag archive/<branch>; landing any of it is the owner's call.
+# Supersedes every row of the 20261011 lists (history rewrite of 2026-10-13T08:22:26Z changed 352 of their SHAs) and the unpublished W1_DELETE_MERGED_20261024 prepared list.
+bd8k-wave2-mech-b2-20261002	71686006cfd4382d56c0b7f084a3d38253dfb716	archive
+bd8k-wave2-struct-a-20261001	f0a3bc63fe5de398b5d75b09599fc378b65aff5b	archive
+bd8k-wave2r3f-worker4-20261002	8aa8511b60073b2c53dfdd4bbb5c824e0f3ee1d4	archive
+code-purple/mip-method-qualification-v1	4bae2f99eeff8999557b1b36902cbd7b918c72af	archive
+code-purple/p41-l2-tracking-manager-tests-20261019	d72dd866b3807c3b1df6df219dd145167c20d7f7	archive
+code-purple/p41-l4-execution-tracker-tests-20261019	07efd80d1a5b925d360545af055631b074df7f24	archive
+code-purple/p41-l6-floating-join-tests-20261019	564592ae4dd4e6576106b581aef9e36d35def400	archive
+code-purple/w35-disjoint-census-20261018	b96ce392894a19dfb28f670152f06f5ed17cc611	archive
+control/federation-w43-runtime-orchestration	27edad934f17a9a3716711274c1c32d73edb1007	archive
+dow/temporal-pca-i-b-independent-challenge	45959fb3d7303ccdde90a4c95adb03952992d2e3	archive
+federation/w43-orchestration-pulse	8e986230a9a76ea9e62cfed4e0888273551c9274	archive
+fix/code-purple-evidence-trigger-20261012	6840cc3dd61e53c57595274a29b9dd5ded37ffb0	archive
+fix/f1-f3-failure-propagation-20261022	bd3ba56c7fefd4e780cc0a78d1693117d9936acf	archive
+gm14/flake8-ratchet-baseline	ac026cf0a240830de7b06e45e86415ab6cc78944	archive
+gm14/residual-census-20261001	e8d059dc828544e262667236662fbdb84464f793	archive
+mip/dmaic-provenance-idempotency-pressure-20261002	2e944cf3005906aed58f814779bd745cd6d0d543	archive
+mission/gm-i-a-fast-heavy-federation	f608ebc4ecfd4a5801d47405b2ec703aa4e8277c	archive
+qps-v24-exact-metadata-extract	cda52dc70980ed81d8ef5e0701812585dbdf2138	archive
+qps-v24-next-priority-extract	df7fdc6bafa54463710a93ebe2e0b789b763a354	archive
+repair/20261013-postmerge-black-bandit	8ad55977d2b638abc3a7237e1232d8550b97fe9f	archive
+test/p22-phase8-tracker-coverage-20261013	5b866f30f6f04f28fed810d6190e2c8c7f18d38e	archive
