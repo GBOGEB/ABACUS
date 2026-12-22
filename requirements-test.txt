@@ -12,7 +12,7 @@ PyYAML>=6.0.3,<7.0
 # Secure Ariana/DOW JUnit parser: CI unit/coverage matrix uses this file.
 defusedxml>=0.7.1,<0.8.0
 pandas>=1.5.3,<4.0.0
-aiohttp>=3.9.0,<4.0.0
+aiohttp>=3.14.4,<4.0.0
 requests>=2.31.0,<3.0.0
 PyGithub>=2.8.1,<3.0.0
 pypdf>=5.0.0,<7.0.0
