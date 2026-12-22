@@ -14,7 +14,7 @@ markdown>=3.11; python_version >= '3.11'
 # OSV BD-24b: PyPDF2 never released 3.9.0 (last release 3.0.1, project deprecated), so the
 # previous floor made OSV resolution impossible and nothing was scanned. Nothing in the repo
 # imports PyPDF2; PDF reading uses its maintained successor pypdf (tools/qps_binary_bridge.py).
-pypdf>=7.1.0
+pypdf>=7.2.0
 reportlab>=5.0.1
 
 # Image handling (transitive via python-docx / python-pptx / reportlab).
