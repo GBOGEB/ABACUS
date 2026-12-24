@@ -35,7 +35,7 @@ or a global semantic-owner disposition.
 | 3MP | Three Measurement/Improvement Pulses; three source-bound feedback dispositions, including explicitly held outcomes. |
 | G3P | Governed Three-Pulse Wave; one wave containing three pulses. |
 | 3W | Three-Wave Delivery; three delivery packages, not three accepted advances. |
-| GCA-3 | Governed Convergence Advance x3; contiguous locally accepted engineering waves. |
+| GCA-3 | Governed Convergence Advance x3; the bounded three-wave mission defined above, whether its waves are accepted or held. Contiguous acceptance is reported separately as the accepted index N. |
 | G3A | Governed Three-Advance Mission; target three distinct independently qualified accepted checkpoints. |
 | G3A_LOCAL | Proposed reporting label for the ABACUS local G3A verifier's scoped control checkpoints, not a new wire token. |
 | G3A_LEGACY_PULSE_V1 | Proposed reporting label for the historical CODEX three-pulse protocol, not a new wire token or an accepted-checkpoint counter. |
