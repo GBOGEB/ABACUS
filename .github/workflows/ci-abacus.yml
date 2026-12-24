@@ -323,7 +323,8 @@ jobs:
             --max-xfails 0 \
             || census_rc=$?
 
-          # Preserve raw coverage data; omit only source-verified deleted fixture files.
+          # Preserve raw coverage data; omit only source-verified
+          # deleted fixture files.
           python scripts/ci/coverage_temp_source_guard.py \
             --data-file .coverage \
             --root . \

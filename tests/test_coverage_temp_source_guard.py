@@ -1,7 +1,6 @@
 """Negative controls for exact-fixture coverage reporting guard."""
 import importlib.util
 import json
-import tempfile
 from pathlib import Path
 
 import pytest
@@ -90,3 +89,54 @@ def test_checkout_inside_temp_rejected(cohort):
         guard.reconcile(str(database), str(root), str(root.parent),
                         str(receipt), str(root / "coverage.xml"),
                         str(root / "coverage.json"))
+
+
+def cli(monkeypatch, cohort, paths):
+    root, temp, _, database, receipt = cohort
+    data = CoverageData(basename=str(database))
+    data.add_lines({str(path): {1} for path in paths})
+    data.write()
+    monkeypatch.setattr("sys.argv", [
+        "coverage_temp_source_guard.py", "--data-file", str(database),
+        "--root", str(root), "--temp-dir", str(temp),
+        "--receipt", str(receipt), "--xml", str(root / "coverage.xml"),
+        "--coverage-json", str(root / "coverage.json")])
+    return guard.main()
+
+
+def test_cli_passes_and_prints_the_receipt(cohort, monkeypatch, capsys):
+    _, temp, real, _, receipt = cohort
+    gone = temp / "tmp12345" / "localpkg" / "__init__.py"
+    assert cli(monkeypatch, cohort, [real, gone]) == 0
+    printed = json.loads(capsys.readouterr().out.strip().splitlines()[-1])
+    assert printed == json.loads(receipt.read_text())
+    assert printed["status"] == "PASS"
+
+
+def test_cli_holds_on_missing_production_source(cohort, monkeypatch, capsys):
+    _, _, real, _, receipt = cohort
+    real.unlink()
+    assert cli(monkeypatch, cohort, [real]) == 1
+    assert "Coverage source admission HOLD" in capsys.readouterr().err
+    assert json.loads(receipt.read_text())["status"] == "HOLD"
+
+
+def test_root_without_pyproject_is_rejected(cohort):
+    root, _, real, _, _ = cohort
+    (root / "pyproject.toml").unlink()
+    with pytest.raises(ValueError, match="expected repository root"):
+        run(cohort, [real])
+
+
+def test_report_failure_leaves_a_hold_receipt(cohort, monkeypatch):
+    _, _, real, _, receipt = cohort
+
+    def broken(self, **kwargs):
+        raise OSError("disk full")
+
+    monkeypatch.setattr(guard.Coverage, "xml_report", broken)
+    with pytest.raises(OSError, match="disk full"):
+        run(cohort, [real])
+    held = json.loads(receipt.read_text())
+    assert held["status"] == "HOLD"
+    assert held["report_error"] == "disk full"
