@@ -794,7 +794,8 @@ jobs:
             exit 2
           fi
           # The scan above stays repository-wide and its raw report is kept.
-          # Blocking follows the governed policy in .github/security/security.toml
+          # Blocking follows the governed policy
+          # .github/security/security.toml
           # (watch rules everywhere; medium+/medium+ otherwise; B101 waived in
           # tests only) instead of Bandit's any-finding exit status (#1738).
           set +e
@@ -806,7 +807,7 @@ jobs:
           echo "policy_gate_exit=$gate_status" >> "$GITHUB_OUTPUT"
           if [[ "$gate_status" -gt 1 ]]; then
             echo "scan_error=true" >> "$GITHUB_OUTPUT"
-            echo "::error::Bandit policy gate could not read the report or policy."
+            echo "::error::Bandit policy gate: unreadable report or policy."
             exit 2
           fi
           exit "$gate_status"
