@@ -280,7 +280,8 @@ git push origin feature/dow-integration
 ## DOW Integration Pipeline
 
 ### Summary
-Implements complete DOW (Data Orchestration Workflow) integration with DMAIC V3 pipeline.
+Implements complete DOW (Data Orchestration Workflow) integration
+with DMAIC V3 pipeline.
 
 ### Components Added
 - ✅ 4 DOW agents (metadata, hooks, convergence, knowledge)

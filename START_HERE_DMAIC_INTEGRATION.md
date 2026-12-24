@@ -329,7 +329,8 @@ git push origin v1.0.0-dmaic
 **Define-Measure-Analyze-Improve-Control** - Six Sigma methodology for continuous improvement
 
 ### DOW
-**DOW (Data Orchestration Workflow, formerly Devour of Words)** - Core engine for text/code processing with Git roundtrip
+**DOW (Data Orchestration Workflow, formerly Devour of Words)** -
+Core engine for text/code processing with Git roundtrip
 
 ### Sprint System
 Agile development framework with 6 sprints (5 complete, 1 active)
