@@ -59,10 +59,11 @@ def is_test_path(filename: str) -> bool:
 def classify(finding: dict, policy: dict) -> str:
     rule = finding.get("test_id", "")
     in_tests = is_test_path(finding.get("filename", ""))
-    if rule in TEST_ONLY_SKIPS and rule in policy["skips"] and in_tests:
-        return "waived_test_only_skip"
+    # Watch first: a rule promoted to watch blocks even if its skip entry remains.
     if rule in policy["watch"]:
         return "block_watch"
+    if rule in TEST_ONLY_SKIPS and rule in policy["skips"] and in_tests:
+        return "waived_test_only_skip"
     if rule in policy["skips"] and rule not in TEST_ONLY_SKIPS:
         return "waived_policy_skip"
     sev = RANK.get(str(finding.get("issue_severity", "")).upper(), 0)

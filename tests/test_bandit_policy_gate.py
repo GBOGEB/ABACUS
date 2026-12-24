@@ -63,6 +63,23 @@ def test_classify_follows_the_governed_policy(policy, finding, expected):
     assert gate.classify(finding, policy) == expected
 
 
+def test_watch_beats_a_leftover_test_only_skip(policy):
+    policy["watch"] = sorted([*policy["watch"], "B101"])
+    assert "B101" in policy["skips"]
+    assert gate.classify(f("B101", "./tests/test_x.py"), policy) == "block_watch"
+
+
+def test_policy_and_gate_changes_are_bandit_environment_inputs():
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import ci_pr_debt_ratchet as ratchet
+
+    policy_path = ".github/security/security.toml"
+    assert ratchet.config_tools(policy_path) == ("bandit",)
+    assert ratchet.config_tools("scripts/ci/bandit_policy_gate.py") == ("bandit",)
+    workflow = (ROOT / ".github/workflows/ci-cd-tests.yml").read_text(encoding="utf-8")
+    assert workflow.count(f"- '{policy_path}'") == 2
+
+
 def test_test_path_recognition():
     for p in [
         "tests/a.py",

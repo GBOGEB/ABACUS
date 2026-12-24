@@ -17,6 +17,8 @@ on:
       - '**/.bandit'
       - '**/.editorconfig'
       - '**/.gitignore'
+      # Governed policy read by scripts/ci/bandit_policy_gate.py.
+      - '.github/security/security.toml'
       - 'Dockerfile*'
       - 'docker-compose.yml'
       - '.dockerignore'
@@ -37,6 +39,8 @@ on:
       - '**/.bandit'
       - '**/.editorconfig'
       - '**/.gitignore'
+      # Governed policy read by scripts/ci/bandit_policy_gate.py.
+      - '.github/security/security.toml'
       - 'Dockerfile*'
       - 'docker-compose.yml'
       - '.dockerignore'
