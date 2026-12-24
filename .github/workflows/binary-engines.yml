@@ -71,3 +71,25 @@ jobs:
           if ($files -ne 12) {
             throw "the dry run changed the fixture: $files files"
           }
+
+  promotion-windows:
+    name: promotion lock (Windows, py3.14)
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7
+        with:
+          persist-credentials: false
+      # actions/setup-python v7, pinned to the exact commit below
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: "3.14"
+      - name: Install engine dependencies
+        run: python -m pip install -r requirements-binary-engines.txt
+      # The lock uses msvcrt here and fcntl on Linux, so both need a real run.
+      - name: Run the promotion tests (missing deps or skips fail)
+        env:
+          BINARY_ENGINES_REQUIRE_DEPS: "1"
+        run: >-
+          python -X utf8 -m unittest -v
+          tests.binary_engines.test_binary_engines_promotion

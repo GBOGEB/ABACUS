@@ -243,9 +243,13 @@ class Promotion(unittest.TestCase):
         self.tp = _env.engine("thread_promote")
         folder = _env.HOME / "promote_test"
         folder.mkdir(parents=True, exist_ok=True)
-        self.saved = self.tp.MYC, self.tp.GOLD
+        self.saved = self.tp.MYC, self.tp.GOLD, self.tp.REGISTRY
         self.tp.MYC, self.tp.GOLD = folder / "candidates.jsonl", folder / "golden.jsonl"
+        self.tp.REGISTRY = folder / "registry.yaml"
         self.tp.GOLD.unlink(missing_ok=True)
+        self.tp.REGISTRY.write_text(
+            "authorities: [owner]\nrelations: [process_flow, signal]\n", "utf-8"
+        )
         base = {
             "from": {"locator": "a#1"},
             "to": {"locator": "a#2"},
@@ -271,45 +275,82 @@ class Promotion(unittest.TestCase):
         self.tp.MYC.write_text("".join(json.dumps(r) + "\n" for r in rows), "utf-8")
 
     def tearDown(self):
-        self.tp.MYC, self.tp.GOLD = self.saved
+        self.tp.MYC, self.tp.GOLD, self.tp.REGISTRY = self.saved
 
     def _promote(self, *args):
         return _env.run_main("thread_promote", "promote", *args)
 
     def test_refusals(self):
+        dg = ("--digest", "0" * 12)
         cases = {
-            "no authority or evidence": ("a#e1", "--relation", "process_flow"),
+            "no authority or evidence": (
+                ("a#e1", "--relation", "process_flow", *dg),
+                "--authority is required",
+            ),
             "relation still DEFER": (
-                "a#e1",
-                "--authority",
-                "owner",
-                "--evidence",
-                "sheet 0",
+                ("a#e1", "--authority", "owner", "--evidence", "sheet 0", *dg),
+                "relation is DEFER",
             ),
             "geometry without review": (
-                "a#e2",
-                "--authority",
-                "owner",
-                "--evidence",
-                "sheet 0",
-                "--relation",
-                "signal",
+                (
+                    "a#e2",
+                    "--authority",
+                    "owner",
+                    "--evidence",
+                    "sheet 0",
+                    "--relation",
+                    "signal",
+                    *dg,
+                ),
+                "needs --reviewed",
             ),
             "unknown candidate": (
-                "a#e9",
-                "--authority",
-                "owner",
-                "--evidence",
-                "sheet 0",
-                "--relation",
-                "signal",
+                (
+                    "a#e9",
+                    "--authority",
+                    "owner",
+                    "--evidence",
+                    "sheet 0",
+                    "--relation",
+                    "signal",
+                    *dg,
+                ),
+                "no mycelium candidate",
+            ),
+            "authority not in the registry": (
+                (
+                    "a#e1",
+                    "--authority",
+                    "someone",
+                    "--evidence",
+                    "sheet 0",
+                    "--relation",
+                    "signal",
+                    *dg,
+                ),
+                "not in the promotion registry",
+            ),
+            "reviewed a different file version": (
+                (
+                    "a#e1",
+                    "--authority",
+                    "owner",
+                    "--evidence",
+                    "sheet 0",
+                    "--relation",
+                    "signal",
+                    "--digest",
+                    "1" * 12,
+                ),
+                "STALE",
             ),
         }
-        for why, args in cases.items():
+        for why, (args, reason) in cases.items():
             with self.subTest(case=why):
                 code, out = self._promote(*args)
                 self.assertEqual(code, 2, out)
                 self.assertIn("REFUSED", out)
+                self.assertIn(reason, out)
         self.assertFalse(self.tp.GOLD.exists())
 
     def test_accept_once(self):
@@ -321,6 +362,8 @@ class Promotion(unittest.TestCase):
             "sheet 0",
             "--relation",
             "process_flow",
+            "--digest",
+            "0" * 12,
         )
         code, out = self._promote(*args)
         self.assertEqual(code, 0, out)
