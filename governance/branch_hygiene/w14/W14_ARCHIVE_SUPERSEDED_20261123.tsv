@@ -1,0 +1,15 @@
+# ABACUS W14 census 2026-11-23 against main 4390fb9e. Archive mode: each head is tagged archive/<branch> before the branch is removed.
+feature/g-ab-everred-v3	058cf454450a6c550e56d5fcaf9757f6791e644a	archive
+feature/g-ab-handover-v2	e0d2df0d50e2372f34fa922e6cc12fa18086a478	archive
+feature/g-ab-mip-e2a	01d885d8203dea33d1813cac9a86f0eeab3ba512	archive
+feature/g-ab-mip-g3cs	66b00f0238a8c2aaaa3fd9e87122631911a4ae16	archive
+feature/g-ab-misc	2d18e203448b956c48f2721e9b4b467c6604d9bf	archive
+feature/g-ab-qplant	fe05c72340795bf44c033d92be054d73d1367dc2	archive
+feature/g-ab-qplant-collect	fa56c3e2d795ed74a276b02652a0a41f62cdf0e5	archive
+feedback/qps-w41-p03-child-authority-correction	b4f555c4706d7f381708bf16dc94c69027dc5389	archive
+fix/code-purple-sphinx-py312-compat-20261102	df9530c6fe982063b41c45ca6fd5f8005d340f85	archive
+fix/sphinx-py312-313-marker-20261102	9931866b4456f05b57fcd526f64ca846671fb8ba	archive
+handover/chat-close-20260915-final-pointer	318abac41cd62239d100ea9f6b2eadc799ec9ea6	archive
+handover/session-2026-09-15-qps-closeout-pointer	f416ccd15310c49862193a71798d4e8dee65b9a2	archive
+probe/black-bandit-lanes-20261111	6d02880d19458d7b750b2f36ce315d829c05ba61	archive
+u16/combined-ci-check	91cd4987111af52162fcc3b7d230ce1a1ad21dc3	archive
