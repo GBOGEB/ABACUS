@@ -79,6 +79,10 @@ TOOL_ENVIRONMENT_FILES = {
     ".github/workflows/ci-cd-tests.yml": TOOLS,
     # The ratchet runs from the head, so it would admit its own weakening.
     "scripts/ci_pr_debt_ratchet.py": TOOLS,
+    # The Bandit gate script and the policy it reads decide what blocks, so
+    # weakening either must not be admitted by the per-file comparison.
+    "scripts/ci/bandit_policy_gate.py": ("bandit",),
+    ".github/security/security.toml": ("bandit",),
 }
 
 

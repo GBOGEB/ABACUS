@@ -1,8 +1,8 @@
 # Root requirements shim — delegates to DMAIC_V3/requirements.txt
 # This file exists so that generic tooling (Codespaces postCreateCommand,
 # scripts that pip install -r requirements.txt) resolve correctly.
-setuptools>=68.0  # required for pkg_resources on Python 3.12+
-aiohttp>=3.10.0
+setuptools>=84.1.0  # OSV BD-24c floor (4 advisories fixed by 84.1.0); no code imports pkg_resources
+aiohttp>=3.14.4  # OSV BD-24c floor: 43 advisories on 3.10.0, all fixed by 3.14.4
 # Security-preserving XML parser imported by scripts/ci/ariana_dow_evidence.py
 defusedxml>=0.7.1,<1.0
 # OSV BD-24 security floor for a transitive dependency (aiohttp -> yarl -> idna);

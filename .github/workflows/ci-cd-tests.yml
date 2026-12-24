@@ -17,6 +17,8 @@ on:
       - '**/.bandit'
       - '**/.editorconfig'
       - '**/.gitignore'
+      # Governed policy read by scripts/ci/bandit_policy_gate.py.
+      - '.github/security/security.toml'
       - 'Dockerfile*'
       - 'docker-compose.yml'
       - '.dockerignore'
@@ -37,6 +39,8 @@ on:
       - '**/.bandit'
       - '**/.editorconfig'
       - '**/.gitignore'
+      # Governed policy read by scripts/ci/bandit_policy_gate.py.
+      - '.github/security/security.toml'
       - 'Dockerfile*'
       - 'docker-compose.yml'
       - '.dockerignore'
@@ -765,9 +769,13 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           python -m pip install --upgrade "setuptools>=83.0.0"
-          python -m pip install "bandit==1.9.4" safety
+          # Exact-head Safety 3.8.1 found three CVEs in transitive filelock
+          # 3.32.7. The reported affected ranges end at 4.2.0.
+          # Keep Safety enforcement unchanged; pin and verify the scanned
+          # environment instead of suppressing or ignoring findings.
+          python -m pip install "bandit==1.9.4" safety "filelock==4.2.12"
           python -m pip check
-          python -m pip show setuptools nltk
+          python -m pip show setuptools nltk filelock
 
       - name: Run Bandit
         id: bandit
@@ -789,7 +797,24 @@ jobs:
             echo "::error::Bandit scan failed or produced an invalid report."
             exit 2
           fi
-          exit "$bandit_status"
+          # The scan above stays repository-wide and its raw report is kept.
+          # Blocking follows the governed policy
+          # .github/security/security.toml
+          # (watch rules everywhere; medium+/medium+ otherwise; B101 waived in
+          # tests only) instead of Bandit's any-finding exit status (#1738).
+          set +e
+          python scripts/ci/bandit_policy_gate.py bandit-report.json \
+            --policy .github/security/security.toml \
+            --out bandit-policy-decision.json
+          gate_status=$?
+          set -e
+          echo "policy_gate_exit=$gate_status" >> "$GITHUB_OUTPUT"
+          if [[ "$gate_status" -gt 1 ]]; then
+            echo "scan_error=true" >> "$GITHUB_OUTPUT"
+            echo "::error::Bandit policy gate: unreadable report or policy."
+            exit 2
+          fi
+          exit "$gate_status"
 
       - name: Run Safety Check
         id: safety
@@ -860,6 +885,7 @@ jobs:
           name: security-reports
           path: |
             bandit-report.json
+            bandit-policy-decision.json
             safety-report.json
             safety-stderr.log
             security-red-root-delta.json
