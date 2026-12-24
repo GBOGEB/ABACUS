@@ -821,45 +821,17 @@ jobs:
         continue-on-error: true
         shell: bash
         run: |
-          # Keep Safety's failing exit status; retain diagnostics privately.
+          # Qualify the receipt guard before invoking the unchanged scanner.
+          python -m unittest discover -s tests -p test_safety_report_guard.py
+          # Never treat a successful exit with an invalid receipt as clean.
+          # Preserve the original scanner exit and retain diagnostics privately.
           set +e
           safety check --json > safety-report.json 2> safety-stderr.log
           status=$?
           set -e
           echo "Safety exit status: $status" >> "$GITHUB_STEP_SUMMARY"
-          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
-          import json
-          from pathlib import Path
-
-          try:
-              raw = Path("safety-report.json").read_text("utf-8")
-              decoder = json.JSONDecoder()
-              payload = None
-              for index, char in enumerate(raw):
-                  if char != "{":
-                      continue
-                  try:
-                      value, _ = decoder.raw_decode(raw[index:])
-                  except json.JSONDecodeError:
-                      continue
-                  if isinstance(value, dict) and isinstance(
-                      value.get("report_meta"), dict
-                  ):
-                      payload = value
-                      break
-              if payload is None:
-                  raise ValueError("missing Safety metadata")
-          except (OSError, ValueError):
-              print("Safety report parse failed; inspect artifact.")
-          else:
-              meta = payload["report_meta"]
-              found = meta.get("vulnerabilities_found")
-              ignored = meta.get("vulnerabilities_ignored")
-              found = found if type(found) is int else "UNKNOWN"
-              ignored = ignored if type(ignored) is int else "UNKNOWN"
-              print(f"Safety findings: {found}; ignored: {ignored}")
-          PY
-          exit "$status"
+          python scripts/ci/safety_report_guard.py safety-report.json \
+            --scanner-exit "$status" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Census security red-root delta
         if: always()
