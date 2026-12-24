@@ -94,11 +94,13 @@ FULL_DMAIC_COVERAGE_WORKFLOWS = ("main.yml", "dmaic-v3-cd.yml")
 @pytest.mark.parametrize("name", FULL_DMAIC_COVERAGE_WORKFLOWS)
 def test_full_dmaic_coverage_run_names_its_config(name):
     source = (ROOT / ".github" / "workflows" / name).read_text(encoding="utf-8")
+    # Join shell continuation lines, so each command is checked as a whole.
+    commands = re.sub(r"\\\n\s*", " ", source).splitlines()
     runs = [
-        line
-        for line in source.splitlines()
-        if "DMAIC_V3/tests/ " in line and "--cov=" in line
+        command
+        for command in commands
+        if "DMAIC_V3/tests/ " in command and "--cov=" in command
     ]
     assert runs, f"{name}: the full DMAIC coverage run was not found"
-    for line in runs:
-        assert "--cov-config=pyproject.toml" in line
+    for command in runs:
+        assert "--cov-config=pyproject.toml" in command
