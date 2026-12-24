@@ -135,7 +135,7 @@ participates:
   - key: QPS:W103
     role: receiver   # receipt/return; elevated
   - key: QPS:W106
-    role: receiver   # receipt/return; elevated
+    role: consumer   # W106_DOW_RFI_CONTROLS_CONSUMER.yaml; elevated
   - key: QPS:W111
     role: receiver   # receipt/return; elevated
   - key: QPS:W286
