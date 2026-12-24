@@ -34,9 +34,8 @@ def relationships(
     zf: zipfile.ZipFile, source_part: str
 ) -> tuple[dict[str, dict], list[dict]]:
     """``({rId: {"part", "type", "target"}}, issues)`` for one source part. Element names match by local name."""
-    from lxml import (
-        etree,
-    )  # here, so engines that import this module start without lxml
+    # imported here, so engines that import this module start without lxml
+    from lxml import etree
 
     names = set(zf.namelist())
     rp = rels_part(source_part)

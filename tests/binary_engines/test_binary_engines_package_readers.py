@@ -9,7 +9,8 @@ from __future__ import annotations
 import unittest
 import zipfile
 
-from tests.binary_engines import _env, _package_fixtures as fx
+from tests.binary_engines import _env
+from tests.binary_engines import _package_fixtures as fx
 
 
 def _file(name, packages):
