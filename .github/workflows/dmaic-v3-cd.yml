@@ -2,7 +2,7 @@ name: DMAIC V3 Test Suite - Continuous Deployment
 
 on:
   push:
-    branches: [ main ]
+    branches: [main]
     paths:
       - 'DMAIC_V3/**'
       - 'ABACUS-UNIFIED/**'
@@ -12,7 +12,8 @@ on:
 
 env:
   PYTHON_VERSION: '3.14'
-  # DMAIC_V3/ lives at the repository root; every step addresses DMAIC_V3/... from here.
+  # DMAIC_V3/ lives at the repository root;
+  # every step addresses DMAIC_V3/... from here.
   DMAIC_ROOT: '.'
 
 jobs:
@@ -46,14 +47,19 @@ jobs:
         id: test-run
         run: |
           cd ${{ env.DMAIC_ROOT }}
-          pytest --benchmark-disable DMAIC_V3/tests/ -v --cov=DMAIC_V3/core --cov-report=xml --cov-report=term \
-            --junitxml=test-results.xml || echo "TESTS_FAILED=true" >> $GITHUB_ENV
+          pytest --benchmark-disable DMAIC_V3/tests/ -v \
+            --cov=DMAIC_V3/core --cov-config=pyproject.toml \
+            --cov-report=xml --cov-report=term \
+            --junitxml=test-results.xml || \
+            echo "TESTS_FAILED=true" >> $GITHUB_ENV
 
       - name: Check coverage threshold
         id: coverage-check
         run: |
           cd ${{ env.DMAIC_ROOT }}
-          COVERAGE=$(python -c "import xml.etree.ElementTree as ET; tree = ET.parse('coverage.xml'); root = tree.getroot(); print(root.attrib['line-rate'])")
+          COVERAGE=$(python -c "import xml.etree.ElementTree as ET; \
+            tree = ET.parse('coverage.xml'); root = tree.getroot(); \
+            print(root.attrib['line-rate'])")
           COVERAGE_PCT=$(python -c "print(int(float($COVERAGE) * 100))")
           echo "coverage=$COVERAGE_PCT" >> $GITHUB_OUTPUT
           echo "Coverage: $COVERAGE_PCT%"
@@ -68,12 +74,14 @@ jobs:
       - name: Run linting
         run: |
           cd ${{ env.DMAIC_ROOT }}
-          pylint DMAIC_V3/core/ --fail-under=7.0 --output-format=text | tee pylint-report.txt
+          pylint DMAIC_V3/core/ --fail-under=7.0 --output-format=text \
+            | tee pylint-report.txt
 
       - name: Run type checking
         run: |
           cd ${{ env.DMAIC_ROOT }}
-          mypy DMAIC_V3/core/ --ignore-missing-imports --strict --no-error-summary || true
+          mypy DMAIC_V3/core/ --ignore-missing-imports --strict \
+            --no-error-summary || true
 
       - name: Check code complexity
         run: |
@@ -192,4 +200,5 @@ jobs:
       - name: Validate DOW/ARIANA loop
         run: |
           cd ${{ env.DMAIC_ROOT }}
-          pytest DMAIC_V3/tests/test_dow_ariana_integration_runtime_coverage.py -v
+          pytest \
+            DMAIC_V3/tests/test_dow_ariana_integration_runtime_coverage.py -v

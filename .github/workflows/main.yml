@@ -31,12 +31,14 @@ jobs:
       - name: Quick syntax check
         run: |
           echo "🔍 Running quick syntax checks..."
-          python -m py_compile $(find . -name "*.py" -not -path "./.*" -not -path "*/node_modules/*" | head -20) || true
+          python -m py_compile $(find . -name "*.py" -not -path "./.*" \
+            -not -path "*/node_modules/*" | head -20) || true
 
       - name: Basic linting
         run: |
           echo "🔍 Running basic linting..."
-          flake8 . --count --select=E9,F63,F7,F82 --show-source --statistics --exclude=.git,__pycache__,node_modules || true
+          flake8 . --count --select=E9,F63,F7,F82 --show-source \
+            --statistics --exclude=.git,__pycache__,node_modules || true
 
   # Test suite execution
   test:
@@ -66,7 +68,8 @@ jobs:
       - name: Run Python tests
         run: |
           if [ -d "DMAIC_V3/tests" ]; then
-            python -m pytest --benchmark-disable DMAIC_V3/tests/ -v --cov=DMAIC_V3 --cov-report=xml
+            python -m pytest --benchmark-disable DMAIC_V3/tests/ -v \
+              --cov=DMAIC_V3 --cov-config=pyproject.toml --cov-report=xml
           else
             echo "⚠️ No tests directory found, skipping tests"
           fi
@@ -104,12 +107,14 @@ jobs:
       - name: Validate project structure
         run: |
           echo "📁 Validating project structure..."
-          python scripts/recursive_build.py --smoke --index GLOBAL_index.json || true
+          python scripts/recursive_build.py --smoke \
+            --index GLOBAL_index.json || true
 
       - name: Run smoke tests
         run: |
           if [ -f "run_deployment_test_system.py" ]; then
-            python run_deployment_test_system.py --test-suite smoke --skip-static --version ci-${{ github.sha }} || true
+            python run_deployment_test_system.py --test-suite smoke \
+              --skip-static --version ci-${{ github.sha }} || true
           else
             echo "⚠️ Smoke test script not found, skipping"
           fi
@@ -135,7 +140,8 @@ jobs:
 
       - name: Run flake8
         run: |
-          flake8 . --count --max-line-length=120 --statistics --exclude=.git,__pycache__,node_modules || true
+          flake8 . --count --max-line-length=120 --statistics \
+            --exclude=.git,__pycache__,node_modules || true
 
       - name: Run pylint on core modules
         run: |
@@ -176,4 +182,5 @@ jobs:
           echo "- ✅ Tests passed" >> $GITHUB_STEP_SUMMARY
           echo "- ✅ Build successful" >> $GITHUB_STEP_SUMMARY
           echo "- ✅ Code quality checks completed" >> $GITHUB_STEP_SUMMARY
-          echo "- ✅ Deployment ready: ${{ github.ref_name }}" >> $GITHUB_STEP_SUMMARY
+          echo "- ✅ Deployment ready: ${{ github.ref_name }}" \
+            >> $GITHUB_STEP_SUMMARY
