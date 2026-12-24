@@ -28,7 +28,7 @@ jobs:
     runs-on: ubuntu-latest
     env:
       EXPECTED_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
-      CODEX_KIT_REF: 5125d32a1ade68e7ba73111a4ae03c7533c23431  # kit 1.3.5
+      CODEX_KIT_REF: 204f1fd6091c30f50b45fe766ddc896019d4e70e  # kit 1.3.8
     steps:
       - name: Check out exact evaluated SHA
         uses: actions/checkout@v7
