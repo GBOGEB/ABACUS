@@ -135,6 +135,30 @@ class Promotion(unittest.TestCase):
         self.refused("is not in the promotion registry", authority="Someone")
         self.refused("is not in the promotion registry", relation="signal")
 
+    def test_malformed_registry_authorizes_nobody(self):
+        relations = "relations: [process_flow]\n"
+        for text, reason in (
+            ("authorities: Owner A\n" + relations, "must be a list of names"),
+            ("authorities: [1, Owner A]\n" + relations, "must be a list of names"),
+            (relations, "must be a list of names"),
+            ("- Owner A\n", "must hold the lists"),
+            ("authorities: [Owner A\n", "not readable YAML"),
+        ):
+            for name in ("Owner A", "A"):
+                with self.subTest(text=text, name=name):
+                    self.registry.write_text(text, "utf-8")
+                    self.refused(reason, authority=name)
+
+    def test_permissions_of_the_thread_are_kept(self):
+        if os.name != "posix":
+            return  # Windows has no permission bits; a skip would need a governed marker
+        self.assertEqual(self.run_one()[0], 0)
+        self.assertEqual(self.gold.stat().st_mode & 0o777, 0o600)
+        for number, mode in enumerate((0o600, 0o640), 1):
+            self.gold.chmod(mode)
+            self.assertEqual(self.run_one(f"f#e{number}")[0], 0)
+            self.assertEqual(self.gold.stat().st_mode & 0o777, mode)
+
     def test_reviewed_version_must_be_named_and_match(self):
         self.refused("--digest is required", digest=None)
         self.refused("STALE", digest="b" * 12)

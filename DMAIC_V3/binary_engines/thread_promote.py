@@ -22,6 +22,7 @@ import datetime as dt
 import json
 import os
 import re
+import stat
 import sys
 import time
 from pathlib import Path
@@ -33,6 +34,7 @@ EST = ESTATE
 MYC = EST / "deep" / "keb_candidates.jsonl"
 GOLD = EST / "GOLDEN_THREAD.jsonl"
 REGISTRY = EST / "PROMOTION_REGISTRY.yaml"
+_BINARY = getattr(os, "O_BINARY", 0)  # Windows: no newline translation
 REQUIRED = (
     "statement",
     "from",
@@ -46,15 +48,26 @@ REQUIRED = (
 
 
 def registry() -> dict | None:
+    """The owner's lists, None without a registry, or ValueError when it is not two lists of names."""
     if not REGISTRY.exists():
         return None
     import yaml
 
-    data = yaml.safe_load(REGISTRY.read_text("utf-8")) or {}
-    return {
-        k: {str(v).strip() for v in data.get(k) or []}
-        for k in ("authorities", "relations")
-    }
+    try:
+        data = yaml.safe_load(REGISTRY.read_text("utf-8"))
+    except (yaml.YAMLError, UnicodeDecodeError):
+        raise ValueError("it is not readable YAML") from None
+    if not isinstance(data, dict):
+        raise ValueError("it must hold the lists 'authorities' and 'relations'")
+    lists = {}
+    for key in ("authorities", "relations"):
+        names = data.get(key)
+        if not isinstance(names, list) or not all(
+            isinstance(n, str) and n.strip() for n in names
+        ):
+            raise ValueError(f"{key!r} must be a list of names")
+        lists[key] = {n.strip() for n in names}
+    return lists
 
 
 class Busy(Exception):
@@ -145,10 +158,14 @@ def publish(p: Path, line: str) -> None:
     """Old bytes + one record -> temp file -> fsync -> atomic replace. A crash leaves the old file or the new one."""
     tmp = p.with_name(f"{p.name}.tmp.{os.getpid()}")
     old = p.read_bytes() if p.exists() else b""
-    with open(tmp, "wb") as fh:
+    # A replaced file keeps its permissions; a new one is readable by its owner only.
+    mode = stat.S_IMODE(p.stat().st_mode) if p.exists() else 0o600
+    fd = os.open(tmp, os.O_WRONLY | os.O_CREAT | os.O_EXCL | _BINARY, 0o600)
+    with open(fd, "wb") as fh:
         fh.write(old + line.encode("utf-8"))
         fh.flush()
         os.fsync(fh.fileno())
+    os.chmod(tmp, mode)
     os.replace(tmp, p)
     if os.name == "posix":
         fd = os.open(p.parent, os.O_RDONLY)
@@ -212,7 +229,11 @@ def main() -> int:
         problems.append("--authority is required (who accepts this link)")
     if not evidence:
         problems.append("--evidence is required (where the link is written or shown)")
-    reg = registry()
+    try:
+        reg = registry()
+    except ValueError as exc:
+        print(f"REFUSED:\n  {REGISTRY.name} cannot be used: {exc}")
+        return 2
     if reg is None:
         problems.append(
             f"no promotion registry at {REGISTRY}: the authority cannot be verified (HOLD)"

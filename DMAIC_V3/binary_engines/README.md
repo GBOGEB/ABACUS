@@ -236,7 +236,8 @@ Two levels of links, and one rule for moving up:
 --digest <sha256 of the reviewed file> --relation <type>` moves a candidate up.
 It refuses:
 
-- everything, until `PROMOTION_REGISTRY.yaml` exists in `ESTATE_HOME`. Copy
+- everything, until `PROMOTION_REGISTRY.yaml` in `ESTATE_HOME` holds two valid
+  lists. Copy
   `PROMOTION_REGISTRY.example.yaml` and list who may promote and which
   relations exist. Keep that copy private.
 - a missing authority or evidence, or a name that is not in the registry.
