@@ -21,10 +21,13 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from estate_spec import CODE_DIR, CONFIG, CONFIG_IS_EXAMPLE, ESTATE  # noqa: E402
 
 EST = ESTATE
+
+
 # The marker list is private: it comes from the configuration, so this scanner names nothing itself.
 def marker_pattern(markers) -> re.Pattern:
     """Whole-word, case-blind match of the private markers. Markers are literal words, never patterns: each is
-    escaped, and blanks are dropped (an empty alternative would match everywhere). No markers matches nothing."""
+    escaped, and blanks are dropped (an empty alternative would match everywhere). No markers matches nothing.
+    """
     words = [str(w) for w in markers or [] if str(w).strip()]
     if not words:
         return re.compile(r"(?!x)x")

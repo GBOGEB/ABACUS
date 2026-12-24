@@ -17,7 +17,9 @@ from pathlib import Path
 _SHA_RX = re.compile(r"[0-9a-f]{40}|[0-9a-f]{64}")
 _BUNDLE_SIGNATURES = (b"# v2 git bundle\n", b"# v3 git bundle\n")
 _MAX_HEADER_LINES = 100_000
-_MAX_HEADER_BYTES = 1 << 20  # a real header is a few KiB; never scan more than 1 MiB of one
+_MAX_HEADER_BYTES = (
+    1 << 20
+)  # a real header is a few KiB; never scan more than 1 MiB of one
 
 
 def find_repo(start: Path) -> tuple[Path, Path] | None:

@@ -51,9 +51,9 @@ class Pins(unittest.TestCase):
         commit = next(iter(commits))
         for workflow_name in ("mip-coverage-evidence.yml", "ci-abacus.yml"):
             with self.subTest(workflow=workflow_name):
-                text = (
-                    _env.REPO / ".github" / "workflows" / workflow_name
-                ).read_text("utf-8")
+                text = (_env.REPO / ".github" / "workflows" / workflow_name).read_text(
+                    "utf-8"
+                )
                 self.assertIn("pinned_commit=" + commit, text)
                 self.assertIn("requirements-binary-engines.txt", text)
                 self.assertIn("GG_MATH_HOME=", text)

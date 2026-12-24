@@ -110,12 +110,15 @@ class SecondReview(unittest.TestCase):
             "online-only file": (_fake_stat(stat.S_IFREG, 0x400), False),
         }
         for label, (st, expected) in cases.items():
-            with self.subTest(label), unittest.mock.patch.object(
-                inv.os, "lstat", return_value=st
+            with (
+                self.subTest(label),
+                unittest.mock.patch.object(inv.os, "lstat", return_value=st),
             ):
                 self.assertIs(inv._path_is_link("x"), expected)
         with unittest.mock.patch.object(inv.os, "lstat", side_effect=OSError):
-            self.assertTrue(inv._path_is_link("x"), "an unreadable entry is never entered")
+            self.assertTrue(
+                inv._path_is_link("x"), "an unreadable entry is never entered"
+            )
 
     def test_untokenizable_source_holds(self):
         scan = _env.engine("public_safety_scan")
@@ -128,7 +131,9 @@ class SecondReview(unittest.TestCase):
         rx = scan.marker_pattern(["a.b", "(x", "", "  "])
         self.assertTrue(rx.search("see A.B here"))
         self.assertFalse(rx.search("see axb here"), "'.' is literal, not any character")
-        self.assertFalse(rx.search("nothing private"), "blank markers are dropped, not match-all")
+        self.assertFalse(
+            rx.search("nothing private"), "blank markers are dropped, not match-all"
+        )
         self.assertFalse(scan.marker_pattern([]).search("anything"))
 
     def test_bundle_header_is_bounded(self):
@@ -139,12 +144,18 @@ class SecondReview(unittest.TestCase):
             heads.write_bytes(b"# v2 git bundle\n" + refs + b"\nPACK")
             self.assertEqual(len(gr.bundle_heads(heads, limit=2)), 2)
             self.assertEqual(len(gr.bundle_heads(heads)), 5)
-            self.assertEqual(len(gr.bundle_heads(heads, limit=2)), 2, "stops at the limit")
+            self.assertEqual(
+                len(gr.bundle_heads(heads, limit=2)), 2, "stops at the limit"
+            )
             bloated = Path(tmp) / "bloated.bundle"
             # 300 x 4 KB prerequisite lines (~1.2 MB, far under the line cap) before the only head
             prereqs = (b"-" + b"b" * 4000 + b"\n") * 300
-            bloated.write_bytes(b"# v2 git bundle\n" + prereqs + b"a" * 40 + b" refs/heads/x\n\nPACK")
-            self.assertEqual(gr.bundle_heads(bloated), [], "a header past the byte budget is unknown")
+            bloated.write_bytes(
+                b"# v2 git bundle\n" + prereqs + b"a" * 40 + b" refs/heads/x\n\nPACK"
+            )
+            self.assertEqual(
+                gr.bundle_heads(bloated), [], "a header past the byte budget is unknown"
+            )
 
     def test_row_hash_case_does_not_matter(self):
         ts = _env.engine("truth_status")
