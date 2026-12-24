@@ -8,9 +8,9 @@ import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
+import pytest
 from coverage import Coverage
 from coverage.exceptions import NoSource
-import pytest
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
 OMIT = "/tmp/tmp*/localpkg/__init__.py"

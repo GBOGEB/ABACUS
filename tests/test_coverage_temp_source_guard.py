@@ -1,4 +1,5 @@
 """Negative controls for exact-fixture coverage reporting guard."""
+
 import importlib.util
 import json
 from pathlib import Path
@@ -6,7 +7,9 @@ from pathlib import Path
 import pytest
 from coverage import CoverageData
 
-SCRIPT = Path(__file__).resolve().parents[1] / "scripts/ci/coverage_temp_source_guard.py"
+SCRIPT = (
+    Path(__file__).resolve().parents[1] / "scripts/ci/coverage_temp_source_guard.py"
+)
 spec = importlib.util.spec_from_file_location("coverage_temp_source_guard", SCRIPT)
 guard = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(guard)
@@ -29,9 +32,14 @@ def run(cohort, paths):
     data = CoverageData(basename=str(database))
     data.add_lines({str(path): {1} for path in paths})
     data.write()
-    return guard.reconcile(str(database), str(root), str(temp),
-                           str(receipt), str(root / "coverage.xml"),
-                           str(root / "coverage.json"))
+    return guard.reconcile(
+        str(database),
+        str(root),
+        str(temp),
+        str(receipt),
+        str(root / "coverage.xml"),
+        str(root / "coverage.json"),
+    )
 
 
 def test_deleted_known_fixture_preserves_raw_data(cohort):
@@ -54,11 +62,14 @@ def test_missing_production_source_blocks(cohort):
     assert json.loads(receipt.read_text())["status"] == "HOLD"
 
 
-@pytest.mark.parametrize("tail", [
-    ("otherpkg", "__init__.py"),
-    ("deep", "localpkg", "__init__.py"),
-    ("localpkg", "other.py"),
-])
+@pytest.mark.parametrize(
+    "tail",
+    [
+        ("otherpkg", "__init__.py"),
+        ("deep", "localpkg", "__init__.py"),
+        ("localpkg", "other.py"),
+    ],
+)
 def test_unrelated_missing_source_blocks(cohort, tail):
     root, temp, real, database, receipt = cohort
     gone = temp.joinpath("tmp12345", *tail)
@@ -86,9 +97,14 @@ def test_outside_temp_prefix_blocks(cohort):
 def test_checkout_inside_temp_rejected(cohort):
     root, temp, real, database, receipt = cohort
     with pytest.raises(ValueError, match="checkout inside temp"):
-        guard.reconcile(str(database), str(root), str(root.parent),
-                        str(receipt), str(root / "coverage.xml"),
-                        str(root / "coverage.json"))
+        guard.reconcile(
+            str(database),
+            str(root),
+            str(root.parent),
+            str(receipt),
+            str(root / "coverage.xml"),
+            str(root / "coverage.json"),
+        )
 
 
 def cli(monkeypatch, cohort, paths):
@@ -96,11 +112,24 @@ def cli(monkeypatch, cohort, paths):
     data = CoverageData(basename=str(database))
     data.add_lines({str(path): {1} for path in paths})
     data.write()
-    monkeypatch.setattr("sys.argv", [
-        "coverage_temp_source_guard.py", "--data-file", str(database),
-        "--root", str(root), "--temp-dir", str(temp),
-        "--receipt", str(receipt), "--xml", str(root / "coverage.xml"),
-        "--coverage-json", str(root / "coverage.json")])
+    monkeypatch.setattr(
+        "sys.argv",
+        [
+            "coverage_temp_source_guard.py",
+            "--data-file",
+            str(database),
+            "--root",
+            str(root),
+            "--temp-dir",
+            str(temp),
+            "--receipt",
+            str(receipt),
+            "--xml",
+            str(root / "coverage.xml"),
+            "--coverage-json",
+            str(root / "coverage.json"),
+        ],
+    )
     return guard.main()
 
 

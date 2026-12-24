@@ -3,6 +3,7 @@
 Only an exact, absent /tmp/tmp*/localpkg/__init__.py fixture may be omitted
 from coverage *reports*. Raw coverage data and actual source remain unchanged.
 """
+
 import argparse
 import json
 import re
@@ -37,8 +38,9 @@ def qualify_fixture(path: Path, root: Path, temp_root: Path) -> bool:
     )
 
 
-def reconcile(data_file: str, root: str, temp_dir: str, receipt: str,
-              xml: str, coverage_json: str) -> dict:
+def reconcile(
+    data_file: str, root: str, temp_dir: str, receipt: str, xml: str, coverage_json: str
+) -> dict:
     root_path = Path(root).resolve()
     temp_root = Path(temp_dir).resolve()
     if not root_path.is_dir() or not (root_path / "pyproject.toml").is_file():
@@ -100,8 +102,18 @@ def main():
     parser.add_argument("--coverage-json", required=True)
     args = parser.parse_args()
     try:
-        print(json.dumps(reconcile(args.data_file, args.root, args.temp_dir,
-                                   args.receipt, args.xml, args.coverage_json)))
+        print(
+            json.dumps(
+                reconcile(
+                    args.data_file,
+                    args.root,
+                    args.temp_dir,
+                    args.receipt,
+                    args.xml,
+                    args.coverage_json,
+                )
+            )
+        )
         return 0
     except (ValueError, OSError) as exc:
         print("::error::Coverage source admission HOLD: " + str(exc), file=sys.stderr)
