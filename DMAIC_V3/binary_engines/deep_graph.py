@@ -1383,6 +1383,14 @@ def read_drawio(path: Path) -> dict:
     return finish(g)
 
 
+_MM_ID = r"[A-Za-z_]\w*(?:-\w+)*"  # a hyphen only inside the name, so "A-->B" is not read as "A--"
+_MM_SHAPE = re.compile(
+    rf"\b({_MM_ID})\s*(?:"
+    r"[\[({>/\\]+\"[^\"\n]*\"[\])}/\\]+"
+    r"|\[[^\]\n]*\]+|\([^)\n]*\)+|\{[^}\n]*\}+|>[^\]\n]*\])"
+)
+
+
 def read_mermaid(path: Path) -> dict:
     g = new_graph("mermaid", path)
     g["pages"].append({"id": "p1", "w": None, "h": None})
@@ -1394,11 +1402,12 @@ def read_mermaid(path: Path) -> dict:
             re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", htmlmod.unescape(lab))).strip(),
         )
     arrow = r"(-{2,3}>|-\.->|={2,3}>|<-->|-{3}|<-->|--o|--x)"
+    # Edges are read with the node labels removed: words inside a label are never nodes.
+    # The far end is a lookahead, so in "A --> B --> C" it also starts the next edge.
+    bare = _MM_SHAPE.sub(r"\1", s)
     for a, ar, lab, b in re.findall(
-        r"\b([A-Za-z_][\w-]*)[^\s-]*\s*"
-        + arrow
-        + r"\s*(?:\|([^|]*)\|)?\s*([A-Za-z_][\w-]*)",
-        s,
+        rf"\b({_MM_ID})[^\s-]*\s*{arrow}\s*(?:\|([^|]*)\|)?\s*(?=({_MM_ID}))",
+        bare,
     ):
         for n in (a, b):
             if not any(x["id"] == f"p1:{n}" for x in g["nodes"]):
