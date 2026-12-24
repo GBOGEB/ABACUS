@@ -43,6 +43,7 @@ PG = _load_kernel(
 EST = ESTATE
 OUT = EST / "deep"
 LEGEND_RX = re.compile(r"\b(legend|legende|légende|key|symbols?|symbolen)\b", re.I)
+RELS_NS = "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
 NS = {
     "p": "http://schemas.openxmlformats.org/presentationml/2006/main",
     "a": "http://schemas.openxmlformats.org/drawingml/2006/main",
@@ -118,6 +119,7 @@ def resolve_geometric(
         if n["page"] == page
         and n["bbox"]
         and n["kind"] != "group"
+        and n.get("geometry") != "master_inherited_unread"
         and n["bbox"][2] * n["bbox"][3] < 0.4 * area
     ]
     shapes = [n for n in nodes if n["kind"] != "text"]
@@ -1087,7 +1089,12 @@ def read_vsdx(path: Path) -> dict:
             (n for n in names if re.fullmatch(r"visio/pages/page\d+\.xml", n)),
             key=lambda n: int(re.findall(r"\d+", n)[0]),
         )
-        pnames = {}
+        pnames, rel = {}, {}
+        if "visio/pages/_rels/pages.xml.rels" in names:
+            for r in etree.fromstring(zf.read("visio/pages/_rels/pages.xml.rels")):
+                m = re.fullmatch(r"(?:.*/)?page(\d+)\.xml", r.get("Target") or "")
+                if m:
+                    rel[r.get("Id")] = int(m.group(1))
         if "visio/pages/pages.xml" in names:
             for i, pg in enumerate(
                 etree.fromstring(zf.read("visio/pages/pages.xml")).iter(
@@ -1095,12 +1102,14 @@ def read_vsdx(path: Path) -> dict:
                 ),
                 1,
             ):
-                pnames[i] = pg.get("NameU") or pg.get("Name")
+                r = pg.find("v:Rel", NS)
+                k = rel.get(r.get("{%s}id" % RELS_NS)) if r is not None else None
+                pnames[k or i] = pg.get("NameU") or pg.get("Name")
         for pn in pages:
             k = int(re.findall(r"\d+", pn)[0])
             page = f"p{k}"
             root = etree.fromstring(zf.read(pn))
-            ext = [0, 0]
+            ext, rotated = [0, 0], []
 
             def cells(sh):
                 return {c.get("N"): c.get("V") for c in sh.findall("v:Cell", NS)}
@@ -1161,19 +1170,23 @@ def read_vsdx(path: Path) -> dict:
                         "LocPinY", h / 2
                     )
                     ext[0], ext[1] = max(ext[0], x0 + w), max(ext[1], y0 + h)
-                    g["nodes"].append(
-                        {
-                            "id": sid,
-                            "page": page,
-                            "kind": master or sh.get("Type", "Shape"),
-                            "text": text[:300],
-                            "fill": c.get("FillForegnd") or "inherit",
-                            "line": c.get("LineColor") or "inherit",
-                            "dash": "solid",
-                            "bbox": [x0, y0, w, h],
-                            "group": group,
-                        }
-                    )
+                    node = {
+                        "id": sid,
+                        "page": page,
+                        "kind": master or sh.get("Type", "Shape"),
+                        "text": text[:300],
+                        "fill": c.get("FillForegnd") or "inherit",
+                        "line": c.get("LineColor") or "inherit",
+                        "dash": "solid",
+                        "bbox": [x0, y0, w, h],
+                        "group": group,
+                    }
+                    if sh.get("Master") and not ("Width" in c and "Height" in c):
+                        node["geometry"] = "master_inherited_unread"
+                    if f("Angle"):
+                        node["angle"] = f("Angle")
+                        rotated.append(sid)
+                    g["nodes"].append(node)
                     sub = sh.find("v:Shapes", NS)
                     if sub is not None:
                         walk(sub, x0, y0, group or sid)
@@ -1182,15 +1195,35 @@ def read_vsdx(path: Path) -> dict:
             if top is not None:
                 walk(top, 0.0, 0.0, None)
             byid = {e["id"]: e for e in g["edges"] if e["page"] == page}
+            node_ids = {n["id"] for n in g["nodes"] if n["page"] == page}
             for cn in root.iter("{%s}Connect" % NS["v"]):
                 e = byid.get(f"{page}:{cn.get('FromSheet')}")
-                if e is not None:
-                    e["src" if cn.get("FromCell") == "BeginX" else "dst"] = (
-                        f"{page}:{cn.get('ToSheet')}"
+                if e is None:
+                    continue
+                end = {"BeginX": "src", "EndX": "dst"}.get(cn.get("FromCell"))
+                to = f"{page}:{cn.get('ToSheet')}"
+                why = (
+                    "unsupported_cell"
+                    if end is None
+                    else (
+                        "target_is_connector"
+                        if to in byid
+                        else "dangling_target" if to not in node_ids else None
                     )
+                )
+                if why:  # kept as evidence, never as an endpoint
+                    e.setdefault("unbound_connects", []).append(
+                        {"cell": cn.get("FromCell"), "to": to, "why": why}
+                    )
+                    continue
+                e[end], e[end + "_end"] = to, "file"
             for e in byid.values():
                 if e["src"] and e["dst"]:
                     e["how"] = "bound"
+            if rotated:
+                g["notes"].append(
+                    f"{page}: rotation is not applied; shapes {', '.join(rotated)} and their children are placed unrotated."
+                )
             W, H = max(ext[0], 1e-6), max(ext[1], 1e-6)
             g["pages"].append(
                 {"id": page, "name": pnames.get(k), "w": W, "h": H, "y_up": True}
@@ -1418,8 +1451,10 @@ def keb_candidates(g: dict) -> list[dict]:
             and A.get("text")
             and B.get("text")
         ):
+            ends = [e.get("src_end"), e.get("dst_end")]
             if e["direction"] == "backward":
                 A, B = B, A
+                ends.reverse()
             arrow = e["direction"] in ("forward", "backward")
             out.append(
                 {
@@ -1432,8 +1467,16 @@ def keb_candidates(g: dict) -> list[dict]:
                     "drawn": e.get("drawn"),
                     "drawn_direction": e["direction"],
                     "evidence": e.get("evidence"),
-                    "from": {"locator": A["locator"], "eq": A.get("eq_candidates", [])},
-                    "to": {"locator": B["locator"], "eq": B.get("eq_candidates", [])},
+                    "from": {
+                        "locator": A["locator"],
+                        "eq": A.get("eq_candidates", []),
+                        "end": ends[0],
+                    },
+                    "to": {
+                        "locator": B["locator"],
+                        "eq": B.get("eq_candidates", []),
+                        "end": ends[1],
+                    },
                     "label": e.get("label") or None,
                     "source_locator": e["locator"],
                     "source_digest": g["sha256"],

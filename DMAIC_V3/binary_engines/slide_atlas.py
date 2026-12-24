@@ -3,7 +3,7 @@
 Per slide: title, words, shapes, text boxes, pictures, tables, charts, groups, connectors, fonts, font sizes,
 colours (hard-coded vs theme), layout, image reuse, a layout fingerprint and a text fingerprint.
 Across slides:
-  EXACT_COPY  same text, same layout, same colours          -> the same slide pasted into another deck
+  EXACT_COPY  same text, same layout, same colours, same pictures          -> the same slide pasted into another deck
   RESTYLED    same text, different layout or colours         -> look changed, content did not
   EDITED      60-99 % of the wording shared (MinHash + LSH)   -> remade slide: a before / after pair to choose from
   families    connected slides (union-find); the newest deck's version is the tip
@@ -30,6 +30,7 @@ from lxml import etree
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from estate_spec import ESTATE, REAL_ROOTS, ROOTS, inv_dir  # noqa: E402
 from ggmath_bridge import load as _load_kernel  # noqa: E402
+from opc import relationships as _opc_rels  # noqa: E402
 
 EST = ESTATE
 
@@ -65,57 +66,41 @@ def minhash(sh: set[int]) -> tuple[int, ...]:
     return SS.minhash(sh, N_HASH)  # seeded MinHash, identical on every platform
 
 
-def read_deck(path: Path, deck_id: str) -> list[dict]:
+def read_deck(path: Path, deck_id: str, issues: list | None = None) -> list[dict]:
+    """Slides in presentation order. Slides whose relationship does not resolve are appended to ``issues``."""
     out = []
+    issues = [] if issues is None else issues
     with zipfile.ZipFile(path) as zf:
-        names = set(zf.namelist())
         pres = etree.fromstring(zf.read("ppt/presentation.xml"))
         sz = pres.find("p:sldSz", NS)
         W, H = int(sz.get("cx")), int(sz.get("cy"))
         # slide order comes from presentation.xml (sldIdLst -> rels), not from file names
-        prels = {
-            r.get("Id"): r.get("Target")
-            for r in etree.fromstring(zf.read("ppt/_rels/presentation.xml.rels")).iter(
-                RELNS + "Relationship"
-            )
-        }
-        order = [
-            prels[s.get("{%s}id" % NS["r"])]
-            for s in pres.iterfind("p:sldIdLst/p:sldId", NS)
-        ]
+        prels, _ = _opc_rels(zf, "ppt/presentation.xml")
+        order = []
+        for s in pres.iterfind("p:sldIdLst/p:sldId", NS):
+            rid = s.get("{%s}id" % NS["r"])
+            part = (prels.get(rid) or {}).get("part")
+            if part:
+                order.append(part)
+            else:
+                issues.append(
+                    {"id": rid, "target": (prels.get(rid) or {}).get("target")}
+                )
         media = {
             i.filename: f"{i.CRC:08x}-{i.file_size}"
             for i in zf.infolist()
             if i.filename.startswith("ppt/media/")
         }
-        for idx, target in enumerate(order, 1):
-            sn = "ppt/" + target.lstrip("/").replace("../", "")
-            if sn not in names:
-                continue
+        for idx, sn in enumerate(order, 1):
             root = etree.fromstring(zf.read(sn))
-            relp = sn.replace("slides/", "slides/_rels/") + ".rels"
-            rels = (
-                {
-                    r.get("Id"): r.get("Target")
-                    for r in etree.fromstring(zf.read(relp)).iter(
-                        RELNS + "Relationship"
-                    )
-                }
-                if relp in names
-                else {}
-            )
+            srels, _ = _opc_rels(zf, sn)
+            parts = [r["part"] for r in srels.values() if r.get("part")]
             layout = ""
-            lay = next((t for t in rels.values() if "slideLayout" in t), None)
-            if lay:
-                ln = "ppt/slideLayouts/" + lay.split("/")[-1]
-                if ln in names:
-                    c = etree.fromstring(zf.read(ln)).find("p:cSld", NS)
-                    layout = c.get("name", "") if c is not None else ""
-            imgs = sorted(
-                media.get("ppt/media/" + t.split("/")[-1], "")
-                for t in rels.values()
-                if "media/" in t
-            )
+            ln = next((t for t in parts if "slideLayout" in t), None)
+            if ln:
+                c = etree.fromstring(zf.read(ln)).find("p:cSld", NS)
+                layout = c.get("name", "") if c is not None else ""
+            imgs = sorted(media.get(t, "") for t in parts if t.startswith("ppt/media/"))
             out.append(slide_facts(root, W, H, deck_id, idx, layout, imgs))
     return out
 
@@ -265,7 +250,8 @@ def main() -> int:
                 continue
             did = f"{rid}:{name}"
             try:
-                ss = read_deck(root / name, did)
+                unread = []
+                ss = read_deck(root / name, did, unread)
             except Exception as exc:  # a broken deck is a finding, not a crash
                 decks[did] = {
                     "error": f"{type(exc).__name__}: {exc}"[:160],
@@ -275,6 +261,7 @@ def main() -> int:
             decks[did] = {
                 "mtime": r["mtime"],
                 "slides": len(ss),
+                "unread_slides": unread,
                 "epic": r.get("epic_final"),
                 "sha256": r["sha256"],
             }
@@ -299,7 +286,9 @@ def main() -> int:
         if A["text_fp"] == B["text_fp"]:
             kind = (
                 "EXACT_COPY"
-                if A["layout_fp"] == B["layout_fp"] and A["colours"] == B["colours"]
+                if A["layout_fp"] == B["layout_fp"]
+                and A["colours"] == B["colours"]
+                and A["images"] == B["images"]
                 else "RESTYLED"
             )
         elif est >= 0.6:
@@ -341,10 +330,17 @@ def main() -> int:
         )
         versions = (
             collections.OrderedDict()
-        )  # distinct versions = distinct text_fp + layout_fp
+        )  # distinct versions = distinct text, layout, colours and pictures (same identity as EXACT_COPY)
         for i in members:
+            s_ = slides[i]
             versions.setdefault(
-                (slides[i]["text_fp"], slides[i]["layout_fp"]), []
+                (
+                    s_["text_fp"],
+                    s_["layout_fp"],
+                    tuple(s_["colours"]),
+                    tuple(s_["images"]),
+                ),
+                [],
             ).append(i)
         kinds = kind_by_root[rootid]
         families.append(

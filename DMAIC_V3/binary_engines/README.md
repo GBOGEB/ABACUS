@@ -25,7 +25,9 @@ folder outside the repository.
       outline, bullet and number levels, fonts, colours, sizes, text boxes,
       tables, formulas, TOC, connectors as graph edges. Files with no epic by
       name are re-sorted by their text. Stored text samples are scrubbed of
-      secret-shaped strings.
+      secret-shaped strings. XLSX results also give, per sheet, formulas with
+      no stored value and stored error codes, and list sheets that could not
+      be read (`unresolved_sheets`) or were cut at the size cap.
 - **Engine:**  `estate_scaffold.py`
   - **Stages:**  E5
   - **What it does:**  Writes one `TYPE.gg_Engine` folder per type (manifest,
@@ -45,12 +47,19 @@ folder outside the repository.
   - **Stages:**  E4-E5
   - **What it does:**  Reads drawings (PPTX, SVG, VSDX, drawio, Mermaid, SVG
       inside HTML) into one graph format: nodes, edges with direction, legend,
-      styles, QA.
+      styles, QA. A VSDX connector end counts as bound only when the file
+      glues it to an existing shape; other glue records stay on the edge as
+      `unbound_connects`. Rotation is reported, not applied.
 - **Engine:**  `slide_atlas.py`
   - **Stages:**  E4-E6
   - **What it does:**  Compares every slide of every deck: exact copies,
       restyles, remakes (before/after), slide families, style flags. Writes a
-      static compare page.
+      static compare page. An exact copy has the same text, layout, colours
+      and pictures. Slides that cannot be read are listed per deck
+      (`unread_slides`).
+- **Module:**  `opc.py`
+  - **What it does:**  Finds the parts inside Office packages for the XLSX and
+      PPTX readers, and names every relationship it cannot resolve.
 - **Engine:**  `reference_test.py`
   - **Stages:**  E8
   - **What it does:**  Scores the drawing reader: R1 answer key, R2 crosswalk,

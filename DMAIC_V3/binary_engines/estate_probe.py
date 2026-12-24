@@ -22,6 +22,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from estate_inventory import classify_epic  # noqa: E402  one classifier, not two
 from estate_spec import ROOTS, inv_dir  # noqa: E402
+from opc import relationships as _opc_rels  # noqa: E402
 
 CAP = 40_000_000  # bytes read per XML part; larger parts are counted as truncated
 NS_RX = re.compile(r"<(/?)[a-zA-Z0-9]+:")
@@ -213,6 +214,36 @@ def _sheet_entries(workbook_xml: str) -> list[tuple[str, str]]:
     return out
 
 
+_CELL = re.compile(r"<c\b([^>]*?)(?:/>|>(.*?)</c>)", re.S)
+
+
+def _sheet_parts(
+    zf: zipfile.ZipFile, workbook_xml: str
+) -> tuple[list[tuple[str, str]], list[dict]]:
+    """``(sheet name, part)`` in workbook order, resolved through the workbook's relationships (opc.py), plus the
+    sheets that do not resolve to a part in the package (reported, never skipped silently).
+    """
+    if "xl/_rels/workbook.xml.rels" not in set(
+        zf.namelist()
+    ):  # no rels: the old file-name convention
+        return [
+            (n.rsplit("/", 1)[1], n) for n in _parts(zf, r"xl/worksheets/sheet\d+\.xml")
+        ], []
+    rels, _ = _opc_rels(zf, "xl/workbook.xml")
+    out, unresolved = [], []
+    for m in _SHEET_EL.finditer(workbook_xml):
+        a = dict(_ATTR.findall(m.group(1)))
+        rid = a.get("r:id")
+        rel = rels.get(rid) or {}
+        if rel.get("part"):
+            out.append((a.get("name", rid), rel["part"]))
+        else:
+            unresolved.append(
+                {"sheet": a.get("name"), "id": rid, "target": rel.get("target")}
+            )
+    return out, unresolved
+
+
 def probe_xlsx(p: Path) -> dict:
     if p.suffix.lower() == ".csv":
         head = p.read_text("utf-8", "replace")[:200_000].splitlines()
@@ -226,11 +257,37 @@ def probe_xlsx(p: Path) -> dict:
         wb = _read(zf, "xl/workbook.xml")
         sheets = _sheet_entries(wb)
         f_total, dims, cf, dv, merged = 0, {}, 0, 0, 0
-        for sn in _parts(zf, r"xl/worksheets/sheet\d+\.xml"):
+        uncached, errors, per_sheet = 0, collections.Counter(), {}
+        truncated = [
+            n
+            for n in ("xl/workbook.xml", "xl/sharedStrings.xml", "xl/styles.xml")
+            if n in names and zf.getinfo(n).file_size > CAP
+        ]
+        sheet_list, unresolved = _sheet_parts(zf, wb)
+        for sheet_name, sn in sheet_list:
             s = _read(zf, sn)
-            f_total += _count(r"<f[ >]", s)
+            if zf.getinfo(sn).file_size > CAP:
+                truncated.append(sn)
+            n_f = n_unc = 0
+            for attrs, body in _CELL.findall(s):
+                if not body or not re.search(r"<f[ >/]", body):
+                    continue
+                n_f += 1
+                v = re.search(r"<v>([^<]*)</v>", body)
+                if v is None or v.group(1) == "":
+                    n_unc += 1  # never calculated: a reader of values sees None
+                elif re.search(r'\bt="e"', attrs):
+                    errors[v.group(1)] += 1
+            f_total += n_f
+            uncached += n_unc
             d = re.search(r'<dimension ref="([^"]+)"', s)
             dims[sn.rsplit("/", 1)[1]] = d.group(1) if d else "?"
+            per_sheet[sheet_name] = {
+                "part": sn,
+                "formulas": n_f,
+                "formulas_uncached": n_unc,
+                "dimension": d.group(1) if d else "?",
+            }
             cf += _count(r"<conditionalFormatting", s)
             dv += _count(r"<dataValidation ", s)
             merged += _count(r"<mergeCell ", s)
@@ -244,6 +301,14 @@ def probe_xlsx(p: Path) -> dict:
         "hidden": sum(1 for s in sheets if s[1] in ("hidden", "veryHidden")),
         "dimensions": dims,
         "formulas": f_total,
+        "formulas_uncached": uncached,
+        "formula_errors": dict(errors),
+        "full_calc_on_load": bool(
+            re.search(r'<calcPr\b[^>]*fullCalcOnLoad="(?:1|true)"', wb)
+        ),
+        "truncated_parts": truncated,
+        "unresolved_sheets": unresolved,
+        "per_sheet": per_sheet,
         "defined_names": _count(r"<definedName ", wb),
         "external_links": len([n for n in names if n.startswith("xl/externalLinks/")]),
         "charts": len([n for n in names if n.startswith("xl/charts/chart")]),
