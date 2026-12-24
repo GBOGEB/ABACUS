@@ -1,71 +1,16 @@
 {
-  "generated_at": "2026-12-22T14:36:40.245586",
+  "generated_at": "2026-12-24T12:45:11.386294",
   "dashboard_count": 45,
   "dashboards": [
-    {
-      "path": "docs/index.html",
-      "size_bytes": 23694,
-      "name": "index"
-    },
-    {
-      "path": "docs/deep_analysis_dashboard.html",
-      "size_bytes": 24302,
-      "name": "deep_analysis_dashboard"
-    },
-    {
-      "path": "docs/final_status_v4.4.0.html",
-      "size_bytes": 16092,
-      "name": "final_status_v4.4.0"
-    },
-    {
-      "path": "docs/runtime.html",
-      "size_bytes": 4046,
-      "name": "runtime"
-    },
-    {
-      "path": "docs/dmaic-metrics.html",
-      "size_bytes": 19692,
-      "name": "dmaic-metrics"
-    },
-    {
-      "path": "docs/bridge_overview.html",
-      "size_bytes": 13725,
-      "name": "bridge_overview"
-    },
-    {
-      "path": "docs/file_review_tracker.html",
-      "size_bytes": 21888,
-      "name": "file_review_tracker"
-    },
     {
       "path": "docs/handover_book.html",
       "size_bytes": 82026,
       "name": "handover_book"
     },
     {
-      "path": "docs/progress_tracker.html",
-      "size_bytes": 23710,
-      "name": "progress_tracker"
-    },
-    {
-      "path": "docs/repository_structure.html",
-      "size_bytes": 17840,
-      "name": "repository_structure"
-    },
-    {
-      "path": "docs/everred-recovery.html",
-      "size_bytes": 6375,
-      "name": "everred-recovery"
-    },
-    {
-      "path": "docs/dashboard.html",
-      "size_bytes": 7167,
-      "name": "dashboard"
-    },
-    {
-      "path": "docs/FINAL_HANDOVER.html",
-      "size_bytes": 6253,
-      "name": "FINAL_HANDOVER"
+      "path": "docs/index.html",
+      "size_bytes": 23694,
+      "name": "index"
     },
     {
       "path": "docs/metrics.html",
@@ -73,33 +18,68 @@
       "name": "metrics"
     },
     {
+      "path": "docs/bridge_overview.html",
+      "size_bytes": 13725,
+      "name": "bridge_overview"
+    },
+    {
+      "path": "docs/final_status_v4.4.0.html",
+      "size_bytes": 16092,
+      "name": "final_status_v4.4.0"
+    },
+    {
+      "path": "docs/repository_structure.html",
+      "size_bytes": 17840,
+      "name": "repository_structure"
+    },
+    {
+      "path": "docs/runtime.html",
+      "size_bytes": 4046,
+      "name": "runtime"
+    },
+    {
+      "path": "docs/file_review_tracker.html",
+      "size_bytes": 21888,
+      "name": "file_review_tracker"
+    },
+    {
+      "path": "docs/dmaic-metrics.html",
+      "size_bytes": 19692,
+      "name": "dmaic-metrics"
+    },
+    {
+      "path": "docs/FINAL_HANDOVER.html",
+      "size_bytes": 6253,
+      "name": "FINAL_HANDOVER"
+    },
+    {
+      "path": "docs/deep_analysis_dashboard.html",
+      "size_bytes": 24302,
+      "name": "deep_analysis_dashboard"
+    },
+    {
+      "path": "docs/everred-recovery.html",
+      "size_bytes": 6375,
+      "name": "everred-recovery"
+    },
+    {
       "path": "docs/code_purple_execution_graph.html",
       "size_bytes": 26200,
       "name": "code_purple_execution_graph"
     },
     {
-      "path": "docs/cryo_dashboard_v0_3_0/index.html",
-      "size_bytes": 34824,
-      "name": "index"
+      "path": "docs/progress_tracker.html",
+      "size_bytes": 23710,
+      "name": "progress_tracker"
     },
     {
-      "path": "docs/tools/index.html",
-      "size_bytes": 7443,
-      "name": "index"
+      "path": "docs/dashboard.html",
+      "size_bytes": 7167,
+      "name": "dashboard"
     },
     {
-      "path": "docs/code-purple-w1/index.html",
-      "size_bytes": 21388,
-      "name": "index"
-    },
-    {
-      "path": "docs/operator/index.html",
-      "size_bytes": 9456,
-      "name": "index"
-    },
-    {
-      "path": "docs/versions/index.html",
-      "size_bytes": 8200,
+      "path": "docs/dow/index.html",
+      "size_bytes": 7042,
       "name": "index"
     },
     {
@@ -108,39 +88,14 @@
       "name": "review_deck"
     },
     {
-      "path": "docs/dow/index.html",
-      "size_bytes": 7042,
+      "path": "docs/qps_line_s_recovery/index.html",
+      "size_bytes": 11481,
       "name": "index"
     },
     {
-      "path": "docs/ci/CBD_EOSS_N7_ATLAS_20261017.html",
-      "size_bytes": 11670,
-      "name": "CBD_EOSS_N7_ATLAS_20261017"
-    },
-    {
-      "path": "docs/ci/CBD_W2_NATIVE_EVIDENCE_DASHBOARD_20261017.html",
-      "size_bytes": 9150,
-      "name": "CBD_W2_NATIVE_EVIDENCE_DASHBOARD_20261017"
-    },
-    {
-      "path": "docs/ci/CBD_EOSS_REVIEW_ATLAS_20261017.html",
-      "size_bytes": 35952,
-      "name": "CBD_EOSS_REVIEW_ATLAS_20261017"
-    },
-    {
-      "path": "docs/ci/recovery_action_value.html",
-      "size_bytes": 21409,
-      "name": "recovery_action_value"
-    },
-    {
-      "path": "docs/ci/CBD_E2E_GRAPH_ATLAS_INTERACTIVE_20261017.html",
-      "size_bytes": 293222,
-      "name": "CBD_E2E_GRAPH_ATLAS_INTERACTIVE_20261017"
-    },
-    {
-      "path": "docs/ci/CBD_EOSS_N6_REVIEW_ATLAS_20261017.html",
-      "size_bytes": 29590,
-      "name": "CBD_EOSS_N6_REVIEW_ATLAS_20261017"
+      "path": "docs/operator/index.html",
+      "size_bytes": 9456,
+      "name": "index"
     },
     {
       "path": "docs/12-cluster/index.html",
@@ -148,13 +103,43 @@
       "name": "index"
     },
     {
-      "path": "docs/repo-structure/index.html",
-      "size_bytes": 317898,
+      "path": "docs/tools/index.html",
+      "size_bytes": 7443,
       "name": "index"
     },
     {
-      "path": "docs/qps_line_s_recovery/index.html",
-      "size_bytes": 11481,
+      "path": "docs/ci/CBD_W2_NATIVE_EVIDENCE_DASHBOARD_20261017.html",
+      "size_bytes": 9150,
+      "name": "CBD_W2_NATIVE_EVIDENCE_DASHBOARD_20261017"
+    },
+    {
+      "path": "docs/ci/CBD_E2E_GRAPH_ATLAS_INTERACTIVE_20261017.html",
+      "size_bytes": 293222,
+      "name": "CBD_E2E_GRAPH_ATLAS_INTERACTIVE_20261017"
+    },
+    {
+      "path": "docs/ci/CBD_EOSS_REVIEW_ATLAS_20261017.html",
+      "size_bytes": 35952,
+      "name": "CBD_EOSS_REVIEW_ATLAS_20261017"
+    },
+    {
+      "path": "docs/ci/CBD_EOSS_N6_REVIEW_ATLAS_20261017.html",
+      "size_bytes": 29590,
+      "name": "CBD_EOSS_N6_REVIEW_ATLAS_20261017"
+    },
+    {
+      "path": "docs/ci/CBD_EOSS_N7_ATLAS_20261017.html",
+      "size_bytes": 11670,
+      "name": "CBD_EOSS_N7_ATLAS_20261017"
+    },
+    {
+      "path": "docs/ci/recovery_action_value.html",
+      "size_bytes": 21409,
+      "name": "recovery_action_value"
+    },
+    {
+      "path": "docs/code-purple-w1/index.html",
+      "size_bytes": 21388,
       "name": "index"
     },
     {
@@ -163,9 +148,14 @@
       "name": "index"
     },
     {
-      "path": "docs/api/dmaic_metrics_chart.html",
-      "size_bytes": 3209,
-      "name": "dmaic_metrics_chart"
+      "path": "docs/repo-structure/index.html",
+      "size_bytes": 317898,
+      "name": "index"
+    },
+    {
+      "path": "docs/cryo_dashboard_v0_3_0/index.html",
+      "size_bytes": 34824,
+      "name": "index"
     },
     {
       "path": "docs/code-purple-mcl-hub/index.html",
@@ -173,49 +163,19 @@
       "name": "index"
     },
     {
+      "path": "docs/api/dmaic_metrics_chart.html",
+      "size_bytes": 3209,
+      "name": "dmaic_metrics_chart"
+    },
+    {
+      "path": "docs/versions/index.html",
+      "size_bytes": 8200,
+      "name": "index"
+    },
+    {
       "path": "docs/testing/index.html",
       "size_bytes": 5791,
       "name": "index"
-    },
-    {
-      "path": "docs/ci/g3a-control/index.html",
-      "size_bytes": 9389,
-      "name": "index"
-    },
-    {
-      "path": "docs/qplant/phase3_physics_validation/filled_examples.html",
-      "size_bytes": 4395,
-      "name": "filled_examples"
-    },
-    {
-      "path": "docs/qplant/monitoring_dashboard/index.html",
-      "size_bytes": 25225,
-      "name": "index"
-    },
-    {
-      "path": "docs/qplant/canonical_master/MASTER_Input_full.html",
-      "size_bytes": 378526,
-      "name": "MASTER_Input_full"
-    },
-    {
-      "path": "docs/qplant/canonical_master/slices/heat_loads.html",
-      "size_bytes": 10090,
-      "name": "heat_loads"
-    },
-    {
-      "path": "docs/qplant/canonical_master/slices/equations_library.html",
-      "size_bytes": 11488,
-      "name": "equations_library"
-    },
-    {
-      "path": "docs/qplant/canonical_master/slices/operational_scenarios.html",
-      "size_bytes": 10411,
-      "name": "operational_scenarios"
-    },
-    {
-      "path": "docs/qplant/canonical_master/slices/flows_only.html",
-      "size_bytes": 4662,
-      "name": "flows_only"
     },
     {
       "path": "docs/qa/fixtures/themed_bottom_legend.html",
@@ -226,6 +186,46 @@
       "path": "docs/qa/fixtures/naive_bottom_legend.html",
       "size_bytes": 1710,
       "name": "naive_bottom_legend"
+    },
+    {
+      "path": "docs/qplant/phase3_physics_validation/filled_examples.html",
+      "size_bytes": 4395,
+      "name": "filled_examples"
+    },
+    {
+      "path": "docs/qplant/canonical_master/MASTER_Input_full.html",
+      "size_bytes": 378526,
+      "name": "MASTER_Input_full"
+    },
+    {
+      "path": "docs/qplant/monitoring_dashboard/index.html",
+      "size_bytes": 25225,
+      "name": "index"
+    },
+    {
+      "path": "docs/qplant/canonical_master/slices/flows_only.html",
+      "size_bytes": 4662,
+      "name": "flows_only"
+    },
+    {
+      "path": "docs/qplant/canonical_master/slices/heat_loads.html",
+      "size_bytes": 10090,
+      "name": "heat_loads"
+    },
+    {
+      "path": "docs/qplant/canonical_master/slices/operational_scenarios.html",
+      "size_bytes": 10411,
+      "name": "operational_scenarios"
+    },
+    {
+      "path": "docs/qplant/canonical_master/slices/equations_library.html",
+      "size_bytes": 11488,
+      "name": "equations_library"
+    },
+    {
+      "path": "docs/ci/g3a-control/index.html",
+      "size_bytes": 9389,
+      "name": "index"
     }
   ]
 }
