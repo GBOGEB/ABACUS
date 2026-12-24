@@ -211,7 +211,7 @@ GBOGEB_ABACUS:
 
   gloob_mapping:
     god_level:
-      component: "DOW (Day Of Work)"
+      component: "DOW (Data Orchestration Workflow)"
       file: "staging/GBOGEB_ABACUS_DOW_INTEGRATION_BRIDGE.py"
       config: "staging/UNIFIED_GLOB_CONFIG.yaml"
       role: "Single source of truth, coordinates all COGs"

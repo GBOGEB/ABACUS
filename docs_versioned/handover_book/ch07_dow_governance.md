@@ -2,7 +2,7 @@
 
 ## 7.1 What is DOW?
 
-DOW (Design of Work) is the **omnipotent governance layer** that oversees ALL operations in ABACUS.
+DOW (Data Orchestration Workflow) is the **omnipotent governance layer** that oversees ALL operations in ABACUS.
 With 1,327 references found across the codebase, DOW is deeply integrated into every component.
 
 ## 7.2 DOW Architecture
