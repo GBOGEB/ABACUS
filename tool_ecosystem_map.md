@@ -9,7 +9,7 @@
 ```
 ┌─────────────────────────────────────────────────────────────────────────┐
 │                        DOW — GOVERNANCE LAYER                           │
-│                    (Design of Work — OMNIPOTENT)                         │
+│                (Data Orchestration Workflow — OMNIPOTENT)                │
 │                                                                          │
 │  Oversight: Design | Code | HUMAN | MCP | GITHUB | CRYO Knowledge      │
 │                                                                          │

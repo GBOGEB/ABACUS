@@ -522,7 +522,7 @@ This documentation set provides a **complete, honest, and comprehensive** assess
 
 ### DOW Engine & Bridges
 
-**DOW (Data Orchestration Warehouse):**
+**DOW (Data Orchestration Workflow):**
 - Single knowledge execution engine
 - Unifies v031, v032, UNIFIED
 - Single source of truth

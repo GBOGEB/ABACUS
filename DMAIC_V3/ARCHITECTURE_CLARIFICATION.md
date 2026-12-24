@@ -48,13 +48,13 @@ SPRINT 3 (Iterations 1-3) ← RESETS to 1
 
 ---
 
-## 🏗️ THE DOW: Data-Orchestration-Workflow Engine
+## 🏗️ THE DOW: Data Orchestration Workflow Engine
 
 ### Level 5 Self-Learning & Improvement Engine
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
-│                    DOW (Data-Orchestration-Workflow)            │
+│                    DOW (Data Orchestration Workflow)            │
 │                  Level 5 Self-Learning Engine                   │
 └─────────────────────────────────────────────────────────────────┘
                               │

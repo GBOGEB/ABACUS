@@ -187,7 +187,7 @@ jobs:
 
           ## Components
 
-          ### DOW (Deployment Orchestration Workspace)
+          ### DOW (Data Orchestration Workflow)
           - Level 0 Workspace Root Controller
           - Status: not observed by this workflow
 

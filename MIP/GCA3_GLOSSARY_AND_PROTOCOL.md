@@ -31,7 +31,7 @@ or a global semantic-owner disposition.
 
 | Preferred term for new qualified usage | Meaning and accounting unit |
 | --- | --- |
-| 3P* | Existing ABACUS MIP method stages P1/P2/P3; use an explicit method namespace. Not a pulse count. |
+| 3P* | Retired for new text (owner decision, 2026-12-24). In older ABACUS records it means the MIP method stages P1/P2/P3, never a pulse count. Write G3P for three pulses, 3PR or 3PC for method stages. |
 | 3MP | Three Measurement/Improvement Pulses; three source-bound feedback dispositions, including explicitly held outcomes. |
 | G3P | Governed Three-Pulse Wave; one wave containing three pulses. |
 | 3W | Three-Wave Delivery; three delivery packages, not three accepted advances. |

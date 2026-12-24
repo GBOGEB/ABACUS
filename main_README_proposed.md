@@ -2,7 +2,7 @@
 
 **Project:** Multi-Agent DMAIC-Driven Analysis for QPLANT Cryoplant (SCK CEN)  
 **Architecture:** 12-Cluster Parallel Agent Orchestration  
-**Governance:** DOW (Design of Work) — Omnipotent Oversight Layer
+**Governance:** DOW (Data Orchestration Workflow) — Omnipotent Oversight Layer
 
 ---
 
