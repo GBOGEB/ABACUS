@@ -233,12 +233,21 @@ Two levels of links, and one rule for moving up:
   only. Append-only, never regenerated, never written by a reader.
 
 `thread_promote.py promote <locator> --authority <who> --evidence <where>
---relation <type>` moves a candidate up.
-It refuses without an authority and evidence, refuses a relation that is still
-`DEFER` (the authority types it; the
-tool never does), refuses geometry-only evidence unless `--reviewed` (a person
-looked at the drawing), and refuses
-a link that is already accepted for that file version.
+--digest <sha256 of the reviewed file> --relation <type>` moves a candidate up.
+It refuses:
+
+- everything, until `PROMOTION_REGISTRY.yaml` exists in `ESTATE_HOME`. Copy
+  `PROMOTION_REGISTRY.example.yaml` and list who may promote and which
+  relations exist. Keep that copy private.
+- a missing authority or evidence, or a name that is not in the registry.
+- a relation that is still `DEFER` (the authority types it; the tool never does).
+- geometry-only evidence without `--reviewed` (a person looked at the drawing).
+- a file version other than the one named by `--digest`.
+- a link that is already accepted for that file version.
+- a golden thread with a damaged record, which is left unchanged.
+
+Only one promotion writes at a time. The operating system frees the lock when a
+run ends or is killed.
 
 ## The math: gg_MATH kernels, imported at a pinned commit
 
