@@ -663,6 +663,24 @@ class Elevation(unittest.TestCase):
             self.assertEqual(code, 0, out)
             self.assertIn("1 elevated, 0 errors", out)
 
+    def test_cli_summaries_report_scalar_documents_without_traceback(self):
+        # Kit 1.3.7: validate / validate-global must reach their normal report
+        # and exit path for a scalar YAML document (cryoplant#2360 review).
+        cases = (
+            (["validate-global"], "G0_SCHEMA", "0 elevated"),
+            (["validate", "--expected-repo", "GBOGEB/demo"], "C0_SCHEMA", "0 owned"),
+        )
+        for cmd, code_expected, needle in cases:
+            with tempfile.TemporaryDirectory() as tmp:
+                path = Path(tmp) / "scalar.yaml"
+                path.write_text('"not a mapping"\n', encoding="utf-8")
+                out = io.StringIO()
+                with contextlib.redirect_stdout(out):
+                    code = wc.main([*cmd, str(path)])
+                self.assertEqual(code, 1, out.getvalue())
+                self.assertIn(code_expected, out.getvalue())
+                self.assertIn(needle, out.getvalue())
+
 
 class ReviewFindingsKit136(unittest.TestCase):
     """Kit 1.3.6: allocation and reservation findings (CODEX#1273, cryoplant#2297 reviews)."""
@@ -729,6 +747,33 @@ class ReviewFindingsKit136(unittest.TestCase):
         self.assertEqual([(f["code"], f["key"]) for f in found], [("D2_NAME_REUSE", "QPS:W300")])
         names = [r for r in census["reserved"] if r["kind"] == "name" and r["key"] == "QPS:W300"]
         self.assertEqual(len(names), 1, "the second name must not be reserved alongside the first")
+
+    def rename_global(self, reserved, slug, **extra):
+        doc_ = gdoc(gwave(slug=slug, **{"maturity": "DEVELOPING", **extra}))
+        observed = {"QPS:W060": {"ORG/origin"}}
+        _, found, census = wc.rollup(
+            {}, observed, set(), RULES, reserved=reserved, global_doc=doc_
+        )
+        return codes(found), census["reserved"]
+
+    def test_a_developing_title_may_be_renamed_once_while_on_hold(self):
+        """Kit 1.3.8: elevation.maturity_enum allows one rename before HOLD ends."""
+        got, first = self.rename_global(None, "WORKING")
+        self.assertNotIn("D2_NAME_REUSE", got)
+        got, second = self.rename_global(first, "SETTLED_NAME")
+        self.assertNotIn("D2_NAME_REUSE", got)
+        names = [r for r in second if r["kind"] == "name"]
+        self.assertEqual({r["key"] for r in names}, {"QPS:W060"})
+        self.assertEqual(len(names), 2, "both names stay reserved to the key")
+        got, _ = self.rename_global(second, "THIRD_NAME")
+        self.assertIn("D2_NAME_REUSE", got)
+
+    def test_a_settled_or_converged_title_cannot_be_renamed(self):
+        for extra in ({"status": "ACTIVE"}, {"maturity": "CONVERGED"}):
+            with self.subTest(extra=extra):
+                _, first = self.rename_global(None, "WORKING")
+                got, _ = self.rename_global(first, "OTHER_NAME", **extra)
+                self.assertIn("D2_NAME_REUSE", got)
 
 
 class Cli(unittest.TestCase):

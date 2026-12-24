@@ -2,7 +2,7 @@
   "schema_version": "0.1",
   "program": "MIP",
   "kit": "mip-repo-self-index",
-  "kit_version": "1.3.6",
+  "kit_version": "1.3.8",
   "source": "GBOGEB/CODEX",
   "files": [
     {
@@ -23,7 +23,7 @@
     },
     {
       "path": "federation/waves/WAVE_NAMING_RULES.yaml",
-      "sha256": "b164d278369c9da5887c8a7706e16b9882722a4925d1023b9b4e178e4f697ca9"
+      "sha256": "91baec9a215ab35336b7b61503eb78cf85f3542eb783ef1eb31f4f1383f69d94"
     },
     {
       "path": "scripts/mip_debug_diagnostic.py",
@@ -31,7 +31,7 @@
     },
     {
       "path": "scripts/mip_kit_manifest.py",
-      "sha256": "205ec1975bb83540777fe33e77b3a456c81e7ad50de793b8e6dce47108ead941"
+      "sha256": "b685a2bc87fd90454305e06d9bdc02ba3877e35a9d2e62b362c98abb79ed6f05"
     },
     {
       "path": "scripts/mip_repo_self_index.py",
@@ -43,7 +43,7 @@
     },
     {
       "path": "scripts/wave_claims.py",
-      "sha256": "fc4ad40d2c9756bfb48dc48fdfa73fed89029d0f75574366847b60eab316a874"
+      "sha256": "ee47e9eb807784f252520f77aa16053aeed3ffc21ba58c47e4db44efbea0d2cd"
     },
     {
       "path": "tests/test_wave_claims_contract.py",
@@ -51,10 +51,10 @@
     },
     {
       "path": "tests/test_wave_claims_portable.py",
-      "sha256": "5e0b2d0e3c50a978dd6006d42daf220f06a493bc86fb3c11817e43dd2cebbb7b"
+      "sha256": "af9737c77dd0f51ebe3406313d8ecc1f29902bd0ce7ef086534970646eb3c334"
     }
   ],
-  "kit_digest_sha256": "99e0d62976efd2faf56f019a4b005bf5e689b01757cc3bc80afb1ae52cff3ad0",
+  "kit_digest_sha256": "2595a295dbaf097b2bf455565baa1898959033971c94a09684ee46c7ed0a59f8",
   "repo_local_files": [
     "MIP/mip_surface.json"
   ]
