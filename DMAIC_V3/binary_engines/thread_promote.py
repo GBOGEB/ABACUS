@@ -34,7 +34,6 @@ EST = ESTATE
 MYC = EST / "deep" / "keb_candidates.jsonl"
 GOLD = EST / "GOLDEN_THREAD.jsonl"
 REGISTRY = EST / "PROMOTION_REGISTRY.yaml"
-_BINARY = getattr(os, "O_BINARY", 0)  # Windows: no newline translation
 REQUIRED = (
     "statement",
     "from",
@@ -160,8 +159,7 @@ def publish(p: Path, line: str) -> None:
     old = p.read_bytes() if p.exists() else b""
     # A replaced file keeps its permissions; a new one is readable by its owner only.
     mode = stat.S_IMODE(p.stat().st_mode) if p.exists() else 0o600
-    fd = os.open(tmp, os.O_WRONLY | os.O_CREAT | os.O_EXCL | _BINARY, 0o600)
-    with open(fd, "wb") as fh:
+    with open(tmp, "xb", opener=lambda f, flags: os.open(f, flags, 0o600)) as fh:
         fh.write(old + line.encode("utf-8"))
         fh.flush()
         os.fsync(fh.fileno())
