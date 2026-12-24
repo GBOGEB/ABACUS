@@ -66,7 +66,7 @@ jobs:
       - name: Run Python tests
         run: |
           if [ -d "DMAIC_V3/tests" ]; then
-            python -m pytest --benchmark-disable DMAIC_V3/tests/ -v --cov=DMAIC_V3 --cov-report=xml
+            python -m pytest --benchmark-disable DMAIC_V3/tests/ -v --cov=DMAIC_V3 --cov-config=pyproject.toml --cov-report=xml
           else
             echo "⚠️ No tests directory found, skipping tests"
           fi
