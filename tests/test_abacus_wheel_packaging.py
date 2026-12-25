@@ -3,10 +3,10 @@
 from __future__ import annotations
 
 import tomllib
+from fnmatch import fnmatchcase
 from pathlib import Path
 
 import pytest
-from setuptools import find_packages
 
 from DMAIC_V3 import self_smoke
 
@@ -14,16 +14,26 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def _discovered() -> set[str]:
+    """Packages setuptools finds, computed here because CI may lack setuptools."""
     config = tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="utf-8"))
     find = config["tool"]["setuptools"]["packages"]["find"]
-    found: set[str] = set()
-    for where in find["where"]:
-        found.update(
-            find_packages(
-                str(ROOT / where), include=find["include"], exclude=find["exclude"]
-            )
+    assert find["namespaces"] is False
+
+    def wanted(name: str) -> bool:
+        return any(fnmatchcase(name, rule) for rule in find["include"]) and not any(
+            fnmatchcase(name, rule) for rule in find["exclude"]
         )
-    return found
+
+    found: set[str] = set()
+    for base in (ROOT / "DMAIC_V3", ROOT / "src" / "dmaic"):
+        where = base.parent
+        assert where.relative_to(ROOT).as_posix() in find["where"]
+        for init in base.rglob("__init__.py"):
+            parts = init.parent.relative_to(where).parts
+            chain = [where.joinpath(*parts[: n + 1]) for n in range(len(parts))]
+            if all((folder / "__init__.py").is_file() for folder in chain):
+                found.add(".".join(parts))
+    return {name for name in found if wanted(name)}
 
 
 @pytest.mark.parametrize(

@@ -44,7 +44,9 @@ jobs:
           assert a['tree_sha'] == b['tree_sha']
           assert a['deterministic_sha256'] == b['deterministic_sha256']
           assert a['success'] and b['success']
-          print(json.dumps({'commit_sha': a['commit_sha'], 'tree_sha': a['tree_sha'], 'deterministic_sha256': a['deterministic_sha256'], 'passed': a['passed'], 'total': a['total']}, sort_keys=True))
+          keys = ('commit_sha', 'tree_sha', 'deterministic_sha256',
+                  'passed', 'total')
+          print(json.dumps({key: a[key] for key in keys}, sort_keys=True))
           PY
 
   installed-wheel:
