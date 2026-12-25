@@ -88,8 +88,8 @@ jobs:
           cd "$RUNNER_TEMP"
           clean/bin/abacus self-smoke > "$out/self-smoke-installed.json"
           jq -e --arg version "$EXPECTED" \
-            '.product_version == $version and .execution == \
-              "installed-package"' \
+            '.product_version == $version
+             and .execution == "installed-package"' \
             "$out/self-smoke-installed.json"
 
       - name: Notes, manifest and checksums
