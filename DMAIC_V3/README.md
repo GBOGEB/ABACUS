@@ -8,7 +8,7 @@
 
 ## 🎯 Overview
 
-The DOW (Data-Orchestrated Workflow) Integration enhances DMAIC outputs with recursive iteration tracking, convergence metrics, and knowledge extraction capabilities. This implementation provides a complete MCP-aligned pipeline for automated DOW structure injection.
+The DOW (Data Orchestration Workflow) Integration enhances DMAIC outputs with recursive iteration tracking, convergence metrics, and knowledge extraction capabilities. This implementation provides a complete MCP-aligned pipeline for automated DOW structure injection.
 
 ---
 

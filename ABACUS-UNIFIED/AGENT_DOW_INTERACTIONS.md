@@ -21,7 +21,7 @@
 
 ### What is DOW?
 
-**DOW (Dynamic Orchestration Workflow)** is the core execution engine that coordinates:
+**DOW (Data Orchestration Workflow)** is the core execution engine that coordinates:
 - Agent lifecycle management
 - Task scheduling and execution
 - Resource allocation

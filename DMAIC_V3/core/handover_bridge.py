@@ -14,7 +14,14 @@ from datetime import datetime  # noqa: E402
 from pathlib import Path  # noqa: E402
 from typing import Any, Dict, List, Optional, Tuple  # noqa: E402
 
-from src.dmaic import idempotency  # noqa: E402
+try:
+    from src.dmaic import idempotency  # noqa: E402
+except ModuleNotFoundError as exc:
+    # An installed wheel ships src/dmaic as the top-level package `dmaic`.
+    # Any other missing module is a real defect and must surface.
+    if exc.name not in ("src", "src.dmaic"):
+        raise
+    from dmaic import idempotency  # noqa: E402
 
 from .state import StateManager  # noqa: E402
 

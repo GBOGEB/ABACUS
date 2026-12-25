@@ -83,3 +83,24 @@ def test_sed_filter_drops_dynamic_context_and_keeps_branch(tmp_path):
     assert cov.config.run_omit == full.config.run_omit
     assert cov.config.report_omit == full.config.report_omit
     assert cov.config.exclude_list == full.config.exclude_list
+
+
+# Workflows that ran red on main from 2026-12-22 because a test subprocess in a
+# temporary folder could not find the repository's coverage settings. It then
+# wrote statement-only data, which cannot be combined with branch data.
+FULL_DMAIC_COVERAGE_WORKFLOWS = ("main.yml", "dmaic-v3-cd.yml")
+
+
+@pytest.mark.parametrize("name", FULL_DMAIC_COVERAGE_WORKFLOWS)
+def test_full_dmaic_coverage_run_names_its_config(name):
+    source = (ROOT / ".github" / "workflows" / name).read_text(encoding="utf-8")
+    # Join shell continuation lines, so each command is checked as a whole.
+    commands = re.sub(r"\\\n\s*", " ", source).splitlines()
+    runs = [
+        command
+        for command in commands
+        if "DMAIC_V3/tests/ " in command and "--cov=" in command
+    ]
+    assert runs, f"{name}: the full DMAIC coverage run was not found"
+    for command in runs:
+        assert "--cov-config=pyproject.toml" in command

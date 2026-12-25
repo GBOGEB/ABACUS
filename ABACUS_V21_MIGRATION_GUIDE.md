@@ -362,7 +362,7 @@ engine.track_execution_metadata(execution_id)
 
 ### Overview
 
-The DOW (Deployment Orchestration Workflow) orchestrator integrates all ABACUS versions.
+The DOW (Data Orchestration Workflow) orchestrator integrates all ABACUS versions.
 
 ### Components
 

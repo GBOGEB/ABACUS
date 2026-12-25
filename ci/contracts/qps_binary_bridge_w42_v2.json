@@ -3441,7 +3441,7 @@
   "schema": "qps.bridge.source-contract/2",
   "source_files": {
     ".github/workflows/code-purple-w42-remaining-arcs.yml": "f3af5a988f7b3bd85ace9cde8fbbcbb34681e0faf357d2abea740399696d219d",
-    "pyproject.toml": "f7a16e18281705339a228269142c487636330e92df12874040337ec39306b84c",
+    "pyproject.toml": "fb59f46b75842a6473b10903d29151771f9ebcf7e68edf0c01a3141d982c618c",
     "pytest.ini": "942d2f15b43392021599d572702678926a2dfae1f296d7fa606671cb2b06c95b",
     "scripts/qps_bridge_source_proof.py": "2f72e16bf3e83200c362cc3c69464ed904f869b37cf03f1a228a4433592afdf6",
     "tests/test_qps_binary_bridge.py": "269c8329a7e3f17400ea98b9751aacb5efd9b3a577f61202917e36f312cc5395",
