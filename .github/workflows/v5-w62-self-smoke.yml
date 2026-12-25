@@ -4,6 +4,7 @@ on:
   pull_request:
     paths:
       - 'DMAIC_V3/**'
+      - 'local_mcp/**'
       - 'src/dmaic/**'
       - 'ssot/**'
       - 'tests/test_abacus_wheel_packaging.py'
@@ -79,5 +80,5 @@ jobs:
           from pathlib import Path
           r = json.loads(Path('installed-smoke.json').read_text())
           assert r['execution'] == 'installed-package', r
-          assert r['success'] and r['passed'] == r['total'] == 5, r
+          assert r['success'] and r['passed'] == r['total'] == 6, r
           PY
