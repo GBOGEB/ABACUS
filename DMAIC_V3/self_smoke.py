@@ -25,6 +25,11 @@ def _sha256(path: Path) -> str:
     return h.hexdigest()
 
 
+def _is_source_checkout() -> bool:
+    """True in the repository; False when running from an installed wheel."""
+    return (Path(__file__).resolve().parents[1] / "pyproject.toml").is_file()
+
+
 def _git(*args: str) -> str:
     return subprocess.check_output(["git", *args], cwd=ROOT, text=True).strip()
 
@@ -92,6 +97,15 @@ def run_self_smoke() -> dict[str, Any]:
         ("agent_manager_import", _probe_agent_manager),
         ("handover_bridge_import", _probe_handover),
     ]
+    # An installed wheel has no repository around it. The two repository probes
+    # are then listed as not run; they are never counted as passed.
+    from_source = _is_source_checkout()
+    not_run: list[str] = []
+    if not from_source:
+        repository_only = {"ssot_authority", "schema_surfaces"}
+        not_run = [name for name, _ in probes if name in repository_only]
+        probes = [item for item in probes if item[0] not in repository_only]
+
     stages: list[dict[str, Any]] = []
     for name, probe in probes:
         captured = StringIO()
@@ -112,15 +126,18 @@ def run_self_smoke() -> dict[str, Any]:
             stage["captured_stdout"] = noise
         stages.append(stage)
 
-    commit_sha = _git("rev-parse", "HEAD")
-    tree_sha = _git("rev-parse", "HEAD^{tree}")
-    deterministic = {
+    commit_sha = _git("rev-parse", "HEAD") if from_source else None
+    tree_sha = _git("rev-parse", "HEAD^{tree}") if from_source else None
+    deterministic: dict[str, Any] = {
         "product_version": ABACUS_VERSION,
         "engine_version": ENGINE_VERSION,
         "commit_sha": commit_sha,
         "tree_sha": tree_sha,
         "stages": stages,
     }
+    if not from_source:
+        deterministic["execution"] = "installed-package"
+        deterministic["not_run"] = not_run
     digest = hashlib.sha256(
         json.dumps(deterministic, sort_keys=True, separators=(",", ":")).encode()
     ).hexdigest()

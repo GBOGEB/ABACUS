@@ -4,7 +4,9 @@ on:
   pull_request:
     paths:
       - 'DMAIC_V3/**'
+      - 'src/dmaic/**'
       - 'ssot/**'
+      - 'tests/test_abacus_wheel_packaging.py'
       - 'pyproject.toml'
       - '.github/workflows/v5-w62-self-smoke.yml'
   workflow_dispatch:
@@ -43,4 +45,33 @@ jobs:
           assert a['deterministic_sha256'] == b['deterministic_sha256']
           assert a['success'] and b['success']
           print(json.dumps({'commit_sha': a['commit_sha'], 'tree_sha': a['tree_sha'], 'deterministic_sha256': a['deterministic_sha256'], 'passed': a['passed'], 'total': a['total']}, sort_keys=True))
+          PY
+
+  installed-wheel:
+    name: Installed wheel self-smoke
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.14'
+      - name: Build the wheel and install it in a clean environment
+        shell: bash
+        run: |
+          python -m pip install build
+          python -m build --wheel --outdir "$RUNNER_TEMP/dist"
+          python -m venv "$RUNNER_TEMP/clean"
+          "$RUNNER_TEMP/clean/bin/pip" install "$RUNNER_TEMP"/dist/*.whl
+      - name: Run the installed command outside the checkout
+        shell: bash
+        working-directory: ${{ runner.temp }}
+        run: |
+          clean/bin/abacus version --json
+          clean/bin/abacus self-smoke | tee installed-smoke.json
+          clean/bin/python - <<'PY'
+          import json
+          from pathlib import Path
+          r = json.loads(Path('installed-smoke.json').read_text())
+          assert r['execution'] == 'installed-package', r
+          assert r['success'] and r['passed'] == r['total'] == 5, r
           PY
