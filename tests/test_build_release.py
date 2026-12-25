@@ -104,3 +104,64 @@ def test_manifest_hashes_every_asset_and_needs_a_wheel(tmp_path):
         "x.whl",
         "release-manifest.json",
     }
+
+
+@pytest.fixture
+def checkout(tmp_path, monkeypatch):
+    """A minimal checkout: pyproject.toml plus a git double with two merges."""
+    (tmp_path / "pyproject.toml").write_text(
+        '[project]\nname = "x"\nversion = "5.0.0"\n', encoding="utf-8"
+    )
+    answers = {
+        "rev-parse": "c" * 40,
+        "rev-list": "12",
+        "log": "Merge pull request #2 from o/fix/two\x1f\x1efeat: one (#1)\x1f\x1e",
+    }
+    monkeypatch.setattr(br, "ROOT", tmp_path)
+    monkeypatch.setattr(br, "load_policy", lambda: POLICY)
+    monkeypatch.setattr(br, "git", lambda *args: answers[args[0]])
+    return tmp_path
+
+
+def test_command_line_runs_a_release_end_to_end(checkout, capsys):
+    tag = ["--tag", "v5.0.0-rc.1"]
+    assert br.main(["base", *tag]) == 0
+    assert capsys.readouterr().out == "5.0.0\n"
+    assert br.main(["identity", *tag]) == 0
+    assert json.loads(capsys.readouterr().out)["package_version"] == "5.0.0rc1"
+    assert br.main(["stamp", *tag]) == 0
+    assert br.product_version(checkout / "pyproject.toml") == "5.0.0rc1"
+
+    assets = checkout / "assets"
+    rest = [*tag, "--version", "5.0.0", "--assets", str(assets)]
+    assert br.main(["notes", *rest]) == 0
+    assert "12 commits, 2 pull requests" in (assets / "RELEASE_NOTES.md").read_text(
+        "utf-8"
+    )
+    assert "- #2 fix/two" in (assets / "CHANGES.md").read_text("utf-8")
+    (assets / "x.whl").write_bytes(b"wheel")
+    assert br.main(["manifest", *rest]) == 0
+    manifest = json.loads((assets / "release-manifest.json").read_text("utf-8"))
+    assert manifest["source_sha"] == "c" * 40
+    assert set(manifest["assets"]) == {"CHANGES.md", "RELEASE_NOTES.md", "x.whl"}
+
+
+def test_stamp_refuses_an_ambiguous_version_line(tmp_path):
+    path = tmp_path / "pyproject.toml"
+    path.write_text(
+        '[project]\nversion = "5.0.0"\n[tool.x]\nversion = "5.0.0"\n', encoding="utf-8"
+    )
+    with pytest.raises(ValueError, match="exactly once"):
+        br.stamp(path, "5.0.0rc1")
+
+
+def test_git_runs_in_the_repository(monkeypatch):
+    seen = {}
+
+    def fake(command, cwd, text):
+        seen.update(command=command, cwd=cwd)
+        return " abc\n"
+
+    monkeypatch.setattr(br.subprocess, "check_output", fake)
+    assert br.git("rev-parse", "HEAD") == "abc"
+    assert seen == {"command": ["git", "rev-parse", "HEAD"], "cwd": br.ROOT}
