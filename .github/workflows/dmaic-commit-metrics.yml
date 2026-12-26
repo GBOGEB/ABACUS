@@ -58,110 +58,7 @@ jobs:
 
       - name: Collect DMAIC metrics
         id: metrics
-        run: |
-          python3 << 'PYEOF'
-          import json, pathlib, subprocess, datetime, sys, math
-
-          repo_root = pathlib.Path(".")
-          out_dir   = repo_root / "docs" / "api"
-          out_dir.mkdir(parents=True, exist_ok=True)
-
-          # ── Commit stats ─────────────────────────────────────────────────
-          result = subprocess.run(
-              ["git", "log", "--oneline", "--since=30 days ago"],
-              capture_output=True, text=True
-          )
-          recent_commits = [
-              line.strip()
-              for line in result.stdout.splitlines()
-              if line.strip()
-          ]
-          total_commits  = int(subprocess.run(
-              ["git", "rev-list", "--count", "HEAD"],
-              capture_output=True, text=True
-          ).stdout.strip() or "0")
-
-          # ── Python file / test stats ──────────────────────────────────────
-          py_files   = list(repo_root.rglob("*.py"))
-          test_files = [f for f in py_files if "test" in f.name.lower()]
-          total_loc  = 0
-          for f in py_files:
-              try:
-                  content = f.read_text(
-                      encoding="utf-8", errors="replace"
-                  )
-                  total_loc += len(content.splitlines())
-              except OSError:
-                  pass
-
-          # ── DMAIC phase health ────────────────────────────────────────────
-          dmaic_phases = {
-              "define":  {"pattern": "DMAIC_V3/core",  "weight": 20},
-              "measure": {"pattern": "DMAIC_V3/tests", "weight": 20},
-              "analyze": {"pattern": "DMAIC_V3",       "weight": 20},
-              "improve": {"pattern": "local_mcp",      "weight": 20},
-              "control": {"pattern": "docs",           "weight": 20},
-          }
-          phase_scores = {}
-          for phase, cfg in dmaic_phases.items():
-              matched = list(repo_root.glob(f'{cfg["pattern"]}/**/*.py'))
-              score   = min(100, len(matched) * 5)
-              phase_scores[phase] = {
-                  "files": len(matched),
-                  "score": score,
-                  "weight": cfg["weight"],
-              }
-
-          # ── Composite quality score ───────────────────────────────────────
-          raw_q = sum(
-              value["score"] * value["weight"] / 100
-              for value in phase_scores.values()
-          )
-          # Normalise: additional bonus for recent commit activity
-          activity_bonus = min(10, len(recent_commits) * 0.5)
-          quality_score  = round(min(100, raw_q + activity_bonus), 1)
-
-          # ── Doc coverage ─────────────────────────────────────────────────
-          html_files = list((repo_root / "docs").rglob("*.html"))
-          md_files   = list(repo_root.rglob("*.md"))
-
-          # ── Workflow health ───────────────────────────────────────────────
-          wf_dir   = repo_root / ".github" / "workflows"
-          wf_files = list(wf_dir.glob("*.yml")) if wf_dir.exists() else []
-
-          # ── Escalation signal ─────────────────────────────────────────────
-          escalate = quality_score < 70 or len(test_files) == 0
-
-          # ── Write metrics artefact ────────────────────────────────────────
-          timestamp = datetime.datetime.utcnow().isoformat() + "Z"
-          metrics = {
-              "timestamp":      timestamp,
-              "trigger":        "${{ github.event_name }}",
-              "ref":            "${{ github.ref_name }}",
-              "sha":            "${{ github.sha }}"[:12],
-              "quality_score":  quality_score,
-              "total_commits":  total_commits,
-              "recent_commits": len(recent_commits),
-              "python_files":   len(py_files),
-              "test_files":     len(test_files),
-              "total_loc":      total_loc,
-              "html_docs":      len(html_files),
-              "markdown_docs":  len(md_files),
-              "workflows":      len(wf_files),
-              "phase_scores":   phase_scores,
-              "escalate":       escalate,
-          }
-          (out_dir / "dmaic_metrics.json").write_text(
-              json.dumps(metrics, indent=2) + "\n", encoding="utf-8"
-          )
-          print(json.dumps(metrics, indent=2))
-
-          # ── GitHub Actions outputs ────────────────────────────────────────
-          with open("$GITHUB_OUTPUT", "a") as fh:
-              fh.write(f"quality_score={quality_score}\n")
-              fh.write(f"phase_health={json.dumps(phase_scores)}\n")
-              fh.write(f"escalate={'true' if escalate else 'false'}\n")
-          PYEOF
+        run: python3 scripts/ci/dmaic_commit_metrics.py
 
       - name: Generate Plotly metrics chart
         run: |
@@ -392,7 +289,11 @@ jobs:
   escalate:
     name: Escalate on Quality Regression
     needs: collect-metrics
-    if: needs.collect-metrics.outputs.escalate == 'true'
+    # The score is a file-count proxy, so it opens no issue until the owner sets the
+    # repository variable DMAIC_ESCALATION_ENABLED to 'true' (#2858).
+    if: >-
+      needs.collect-metrics.outputs.escalate == 'true' &&
+      vars.DMAIC_ESCALATION_ENABLED == 'true'
     runs-on: ubuntu-latest
     permissions:
       contents: read
