@@ -81,6 +81,30 @@ class SafetyReceiptTests(unittest.TestCase):
         )
         self.assert_status(data, 0, 2)
 
+    def test_inventory_match_normalizes_package_name(self):
+        data = receipt()
+        data["scanned_packages"]["demo"]["name"] = "Example_pkg"
+        expected = GUARD.parse_inventory("example-pkg==1.0\n")
+        self.assertEqual(GUARD.evaluate(json.dumps(data), 0, expected)[0], 0)
+
+    def test_wrong_version_partial_extra_and_duplicate_inventory(self):
+        data = receipt()
+        raw = json.dumps(data)
+        for expected in (
+            {"demo": "2.0"}, {"demo": "1.0", "extra": "2.0"}, {"other": "1.0"}
+        ):
+            with self.subTest(expected=expected):
+                self.assertEqual(GUARD.evaluate(raw, 0, expected)[0], 2)
+        data["scanned_packages"]["other"] = {"name": "DEMO", "version": "1.0"}
+        data["report_meta"]["packages_found"] = 2
+        self.assertEqual(GUARD.evaluate(json.dumps(data), 0, {"demo": "1.0"})[0], 2)
+
+    def test_inventory_invalid_duplicate_empty_and_unpinned(self):
+        for raw in ("", "demo", "demo==1\nDEMO==2", "demo @ file:///tmp/x"):
+            with self.subTest(raw=raw):
+                with self.assertRaises(ValueError):
+                    GUARD.parse_inventory(raw)
+
     def test_observed_deprecation_wrapper(self):
         notice = (
             "+=====+\n\n"

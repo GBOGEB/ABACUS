@@ -5,6 +5,7 @@ No report contents (including package names or account metadata) are logged.
 """
 
 import argparse
+import hashlib
 import json
 import re
 from pathlib import Path
@@ -40,7 +41,30 @@ def _count(meta, name):
     return value
 
 
-def evaluate(raw, scanner_exit):
+def _name(value):
+    return re.sub(r"[-_.]+", "-", value).lower()
+
+
+def parse_inventory(raw):
+    """Parse pip freeze's pinned target inventory, refusing duplicate names."""
+    result = {}
+    for line in raw.splitlines():
+        if not line.strip():
+            continue
+        match = re.fullmatch(r"([A-Za-z0-9][A-Za-z0-9._-]*)==([^\s=]+)", line.strip())
+        if not match:
+            raise ValueError("invalid inventory row")
+        name, version = match.groups()
+        key = _name(name)
+        if key in result:
+            raise ValueError("duplicate inventory name")
+        result[key] = version
+    if not result:
+        raise ValueError("empty target inventory")
+    return result
+
+
+def evaluate(raw, scanner_exit, expected=None):
     """Return (status, safe summary): 0 clean, 1 findings, 2 unknown/error."""
     try:
         # Only strip the observed notice at the boundaries, never scan ahead
@@ -85,6 +109,15 @@ def evaluate(raw, scanner_exit):
             or len(ignored_entries) != ignored
         ):
             raise ValueError("inconsistent receipt")
+        if expected is not None:
+            actual = {}
+            for entry in packages.values():
+                key = _name(entry["name"])
+                if key in actual:
+                    raise ValueError("duplicate scanned package name")
+                actual[key] = entry["version"]
+            if actual != expected:
+                raise ValueError("target inventory mismatch")
         if not all(
             isinstance(entry, dict) and entry.get("vulnerability_id")
             for entry in vulnerabilities + ignored_entries
@@ -108,13 +141,18 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("report", type=Path)
     parser.add_argument("--scanner-exit", type=int, required=True)
+    parser.add_argument("--inventory", type=Path, required=True)
     args = parser.parse_args()
     try:
         raw = args.report.read_text(encoding="utf-8")
-    except (OSError, UnicodeError):
-        print("Safety receipt UNKNOWN: report unavailable.")
+        inventory_bytes = args.inventory.read_bytes()
+        expected = parse_inventory(inventory_bytes.decode("utf-8"))
+    except (OSError, UnicodeError, ValueError):
+        print("Safety receipt UNKNOWN: report or target inventory unavailable/invalid.")
         return 2
-    status, summary = evaluate(raw, args.scanner_exit)
+    print(f"Target inventory: packages={len(expected)}; sha256="
+          f"{hashlib.sha256(inventory_bytes).hexdigest()}.")
+    status, summary = evaluate(raw, args.scanner_exit, expected)
     print(summary)
     return status
 
