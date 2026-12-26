@@ -174,13 +174,15 @@ def check_theme_file(theme_path: str) -> ContrastResults:
         texts = theme.get("text", {})
 
         primary_bg = surfaces.get("primary", "#FFFFFF")
-        secondary_bg = surfaces.get("secondary", "#F8F9FA")
+        secondary_bg = surfaces.get("secondary")
 
         # Text appears on both surfaces, so each colour must pass on each of them
         for surface_key, surface_bg in (
             ("primary", primary_bg),
             ("secondary", secondary_bg),
         ):
+            if surface_bg is None:
+                continue  # the theme declares no secondary surface
             for text_key, text_color in texts.items():
                 if not isinstance(text_color, str) or text_color.startswith("rgba"):
                     continue
