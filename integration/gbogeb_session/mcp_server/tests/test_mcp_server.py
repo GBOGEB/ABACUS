@@ -8,6 +8,7 @@ physics validation, asset listing, and test status reporting.
 
 from __future__ import annotations
 
+import asyncio
 import os
 import sys
 
@@ -16,6 +17,7 @@ import pytest
 # Ensure the src directory is on the path
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "src"))
 
+from gbogeb_mcp import tools
 from gbogeb_mcp.topology import Edge, Node, TopologyNavigator
 from gbogeb_mcp.tools import (
     GBA_ROOT,
@@ -409,29 +411,52 @@ class TestServerWiring:
 
         assert mcp is not None
 
-    def test_server_has_tools(self):
-        """All 7 tools are registered."""
-        from gbogeb_mcp.server import (
-            tool_get_asset_lineage,
-            tool_get_test_status,
-            tool_get_topology,
-            tool_list_assets,
-            tool_query_node,
-            tool_search_engineering_data,
-            tool_validate_physics,
-        )
+    def test_exposed_tools(self):
+        """Six tools are exposed; the ungoverned physics tool is withheld."""
+        from gbogeb_mcp.server import mcp
 
-        # Just verify they're callable
-        assert callable(tool_get_topology)
-        assert callable(tool_query_node)
-        assert callable(tool_search_engineering_data)
-        assert callable(tool_get_asset_lineage)
-        assert callable(tool_validate_physics)
-        assert callable(tool_list_assets)
-        assert callable(tool_get_test_status)
+        names = {tool.name for tool in asyncio.run(mcp.list_tools())}
+        assert names == {
+            "tool_get_asset_lineage",
+            "tool_get_test_status",
+            "tool_get_topology",
+            "tool_list_assets",
+            "tool_query_node",
+            "tool_search_engineering_data",
+        }
 
     def test_version(self):
         """Package version is set."""
         from gbogeb_mcp import __version__
 
-        assert __version__ == "1.0.0"
+        assert __version__ == "1.1.0"
+
+
+class TestConfiguration:
+    """Repository roots: a clone or its data folder, and clear setup errors."""
+
+    @staticmethod
+    def _data_folder(folder):
+        (folder / "config").mkdir(parents=True)
+        (folder / "config" / "knowledge_topology.json").write_text("{}")
+
+    def test_clone_root_resolves_to_its_data_folder(self, tmp_path):
+        nested = tmp_path / tools.GBA_DATA
+        self._data_folder(nested)
+        assert tools.resolve_root(str(tmp_path), tools.GBA_DATA) == str(nested)
+
+    def test_data_folder_is_used_as_given(self, tmp_path):
+        self._data_folder(tmp_path)
+        assert tools.resolve_root(str(tmp_path), tools.GBA_DATA) == str(tmp_path)
+
+    def test_missing_clone_is_named_and_stops_the_server(self, monkeypatch, capsys):
+        from gbogeb_mcp import server
+
+        assert tools.configuration_errors() == []
+        monkeypatch.setattr(tools, "GBC_ROOT", "/nonexistent")
+        with pytest.raises(SystemExit) as stopped:
+            server.main()
+        assert stopped.value.code == 2
+        message = capsys.readouterr().err
+        assert "GBOGEB_GBC_ROOT" in message and "GBOGEB/CODEX" in message
+        assert "GBOGEB_GBA_ROOT" not in message
