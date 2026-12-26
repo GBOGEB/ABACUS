@@ -289,8 +289,8 @@ jobs:
   escalate:
     name: Escalate on Quality Regression
     needs: collect-metrics
-    # The score is a file-count proxy, so it opens no issue until the owner sets the
-    # repository variable DMAIC_ESCALATION_ENABLED to 'true' (#2858).
+    # The score is a file-count proxy, so it opens no issue until the owner
+    # sets the repository variable DMAIC_ESCALATION_ENABLED to 'true' (#2858).
     if: >-
       needs.collect-metrics.outputs.escalate == 'true' &&
       vars.DMAIC_ESCALATION_ENABLED == 'true'
