@@ -18,9 +18,10 @@ from pathlib import Path
 CODES = ("E999", "F821", "F601", "F811", "E731", "E722", "E741", "F841")
 FINDING = re.compile(r"^(?P<path>.+?):\d+:\d+: (?P<code>[A-Z]+\d+) ")
 
-# (path, code) -> count. Both files are bound by SHA-256 to recorded evidence, so a style
-# edit would break the binding. Fix the finding when the file is next re-bound.
+# (path, code) -> count. These files are bound by content hash to recorded evidence, so a
+# style edit would break the binding. Fix the finding when the file is next re-bound.
 EXEMPT = {
+    ("DMAIC_V3/phases/phase4_improve.py", "F811"): 2,  # g3a_w16_epoch.json
     ("tests/test_wave_claims_portable.py", "E731"): 1,  # MIP/kit/KIT_MANIFEST.json
     ("tools/w70_wave_pulse_metrics.py", "E731"): 1,  # G3CS_CONVERGENCE_INPUT.json
 }
