@@ -2,8 +2,8 @@
 GBOGEB MCP Server — Model Context Protocol for dual-repository context sharing.
 
 Bridges GBOGEB/ABACUS (GBA) and GBOGEB/CODEX (GBC) through a unified
-MCP interface.  Exposes seven tools for AI assistants to query knowledge
-topologies, engineering data, asset lineage, and physics validation.
+MCP interface.  Exposes six tools for AI assistants to query knowledge
+topologies, engineering data, asset lineage and test status.
 
 Usage:
     # Run directly
@@ -18,17 +18,19 @@ Usage:
 
 from __future__ import annotations
 
+import sys
+
 from mcp.server.fastmcp import FastMCP
 
 from . import __version__
 from .tools import (
+    configuration_errors,
     get_asset_lineage,
     get_test_status,
     get_topology,
     list_assets,
     query_node,
     search_engineering_data,
-    validate_physics,
 )
 
 # ============================================================================
@@ -117,30 +119,10 @@ def tool_get_asset_lineage(asset_id: str) -> dict:
     return get_asset_lineage(asset_id)
 
 
-@mcp.tool()
-def tool_validate_physics(data: dict | None = None) -> dict:
-    """
-    Run Helium-4 thermodynamic physics validation.
-
-    Without arguments, validates the full engineering_data.yaml including
-    enthalpy calculations, mass balance (ṁ = Q/Δh), and lambda-point
-    phase detection.
-
-    With arguments, validates custom cryogenic parameters.
-
-    Args:
-        data: Optional dict with keys like:
-              - temperature_K: Supply temperature (default 2.0)
-              - pressure_bar: Supply pressure (default 1.2)
-              - return_temperature_K: Return temperature (default 4.5)
-              - Q_static_W: Static heat load in watts
-              - Q_dynamic_W: Dynamic heat load in watts
-
-    Examples:
-        tool_validate_physics()  → validate default engineering data
-        tool_validate_physics({"temperature_K": 2.0, "Q_static_W": 24.5, "Q_dynamic_W": 47.8})
-    """
-    return validate_physics(data)
+# validate_physics is deliberately not registered. Its helium polynomials ignore
+# pressure and treat 4.5 K at 1.2 bar as liquid, although helium is vapour there, so
+# the mass flow it returns there is about 3 times too high. Register it again only once it
+# uses the governed ABACUS property source.
 
 
 @mcp.tool()
@@ -177,6 +159,9 @@ def tool_get_test_status() -> dict:
 
 def main() -> None:
     """Run the GBOGEB MCP server (stdio transport)."""
+    if problems := configuration_errors():
+        print("\n".join(problems), file=sys.stderr)
+        raise SystemExit(2)
     mcp.run()
 
 
