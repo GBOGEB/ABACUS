@@ -1,7 +1,13 @@
+# Read by release/build_release.py; a tag that does not match is refused.
 release_policy:
-  release_tags:
+  current_target: "5.0.0"
+  rollback_tag: v4.4.0
+  tag_format: "vX.Y.Z, or vX.Y.Z-rc.N for a release candidate"
+  tag_authority: owner
+  require_review_approval: true
+  require_traceability: true
+  # Wave tags predate product releases and are kept as history only.
+  historical_wave_tags:
     - W000
     - W001
     - W002
-  require_review_approval: true
-  require_traceability: true

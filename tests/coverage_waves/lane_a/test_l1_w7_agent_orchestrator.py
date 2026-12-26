@@ -56,7 +56,7 @@ def orch(tmp_path, monkeypatch):
 
 
 def _install_import(monkeypatch, mapping):
-    """Stub importlib.import_module; mapping: path fragment -> module or exc."""
+    """Stub the agent loader; mapping: path fragment -> module or exc."""
     calls = []
 
     def fake_import(path):
@@ -68,7 +68,7 @@ def _install_import(monkeypatch, mapping):
                 return value
         raise ImportError("no module " + path)
 
-    monkeypatch.setattr(orch_mod.importlib, "import_module", fake_import)
+    monkeypatch.setattr(orch_mod, "_load_agent_module", fake_import)
     return calls
 
 
@@ -126,29 +126,31 @@ def test_initialize_agents_mixed_success_and_failure(orch, monkeypatch):
     assert orch.performance_metrics["errors_handled"] == 2
 
 
-def check_production_defect_dotted_module_names_never_import(
-    orch, tmp_path, monkeypatch
-):
-    # Reproduction of a production_defect (see WAVE_LEDGER.jsonl). Named check_*
-    # so the governed suite does not collect it: a pinned defect must never block
-    # the fix. Run on demand: pytest -o python_functions=check_* <this file>
-    # The configured module paths contain "v2.3", which import_module reads as
-    # sub-package "..._v2" plus module "3_OPTIMIZED", so no agent can load.
-    pkg_dir = tmp_path / "pkg"
-    pkg_dir.mkdir()
-    (pkg_dir / "analysis_smoke_test_v2.3_OPTIMIZED.py").write_bytes(
-        b"class MemoryEfficientSmokeTestV23:\n    pass\n"
-    )
-    root = types.ModuleType("local_mcp")
-    root.__path__ = [str(tmp_path)]
-    agents = types.ModuleType("local_mcp.agents")
-    agents.__path__ = [str(pkg_dir)]
-    monkeypatch.setitem(orch_mod.sys.modules, "local_mcp", root)
-    monkeypatch.setitem(orch_mod.sys.modules, "local_mcp.agents", agents)
+def test_real_agents_with_dotted_file_names_load(orch):
+    # Was a pinned production defect: import_module read "v2.3" as a package path,
+    # so no agent ever loaded while the status still said "initialized".
     result = orch.initialize_agents()
-    assert result["agents_loaded"] == 0
-    assert orch.agents["smoke_test"]["status"] == "failed"
-    assert "analysis_smoke_test_v2" in orch.agents["smoke_test"]["error"]
+    assert result["agents_failed"] == []
+    assert result["agents_loaded"] == len(orch.agents) == 4
+    assert result["status"] == "initialized"
+
+
+def test_no_loadable_agent_is_reported_as_failed(orch, monkeypatch):
+    _install_import(monkeypatch, {})
+    result = orch.initialize_agents()
+    assert result["status"] == "failed"
+    assert result["agents_loaded"] == 0 and len(result["agents_failed"]) == 4
+
+
+def test_missing_and_broken_agent_files_raise(tmp_path, monkeypatch):
+    with pytest.raises(ImportError, match="not found"):
+        orch_mod._load_agent_module("local_mcp.agents.absent_v2.3")
+    (tmp_path / "agents").mkdir()
+    (tmp_path / "agents" / "bad_v2.3.py").write_text("raise RuntimeError('boom')")
+    monkeypatch.setattr(orch_mod, "__file__", str(tmp_path / "orchestrator.py"))
+    with pytest.raises(RuntimeError, match="boom"):
+        orch_mod._load_agent_module("local_mcp.agents.bad_v2.3")
+    assert "local_mcp.agents.bad_v2_3" not in orch_mod.sys.modules
 
 
 def test_execute_agent_requires_initialization(orch):
