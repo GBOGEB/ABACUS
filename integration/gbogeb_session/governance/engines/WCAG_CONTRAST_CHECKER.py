@@ -174,30 +174,36 @@ def check_theme_file(theme_path: str) -> ContrastResults:
         texts = theme.get("text", {})
 
         primary_bg = surfaces.get("primary", "#FFFFFF")
+        secondary_bg = surfaces.get("secondary")
 
-        # Check all text colors against primary surface
-        for text_key, text_color in texts.items():
-            if not isinstance(text_color, str) or text_color.startswith("rgba"):
-                continue
-            try:
-                fg_rgb = hex_to_rgb(text_color)
-                bg_rgb = hex_to_rgb(primary_bg)
-                ratio = contrast_ratio(fg_rgb, bg_rgb)
-
+        # Text appears on both surfaces, so each colour must pass on each of them
+        for surface_key, surface_bg in (
+            ("primary", primary_bg),
+            ("secondary", secondary_bg),
+        ):
+            if surface_bg is None:
+                continue  # the theme declares no secondary surface
+            for text_key, text_color in texts.items():
+                if not isinstance(text_color, str) or text_color.startswith("rgba"):
+                    continue
+                try:
+                    ratio = contrast_ratio(
+                        hex_to_rgb(text_color), hex_to_rgb(surface_bg)
+                    )
+                except (AttributeError, ValueError):
+                    continue
                 # Normal text: 4.5:1
                 results.add(
                     ContrastFinding(
                         foreground=text_color,
-                        background=primary_bg,
+                        background=surface_bg,
                         ratio=ratio,
                         required_ratio=CONTRAST_AA_NORMAL,
                         context_type="normal_text",
-                        location=f"themes.{theme_name}.text.{text_key} on surface.primary",
+                        location=f"themes.{theme_name}.text.{text_key} on surface.{surface_key}",
                         passed=ratio >= CONTRAST_AA_NORMAL,
                     )
                 )
-            except ValueError:
-                continue
 
         # Check intent colors against surfaces
         intents = theme.get("intent", {})
