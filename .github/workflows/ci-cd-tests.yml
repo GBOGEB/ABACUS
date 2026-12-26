@@ -828,7 +828,7 @@ jobs:
         shell: bash
         run: |
           # Separate target receipts: a combined scan can collapse packages
-          # with the same name but different versions. Never accept partial coverage.
+          # with the same name but different versions. Reject partial coverage.
           python -m unittest discover -s tests -p test_safety_report_guard.py
           mkdir -p safety-reports
           overall=0
@@ -840,7 +840,8 @@ jobs:
               > "$report" 2> "safety-reports/${target}.stderr.log"
             status=$?
             set -e
-            echo "Safety target: $target; scanner exit: $status" >> "$GITHUB_STEP_SUMMARY"
+            echo "Safety target: $target; scanner exit: $status" \
+            >> "$GITHUB_STEP_SUMMARY"
             guard_status=0
             python scripts/ci/safety_report_guard.py "$report" \
               --scanner-exit "$status" --inventory "$inventory" \
