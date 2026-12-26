@@ -2,7 +2,6 @@
 
 **Model Context Protocol server for dual-repository context sharing between GBOGEB/ABACUS (GBA) and GBOGEB/CODEX (GBC).**
 
-[![Tests](https://img.shields.io/badge/tests-51%20passed-brightgreen)]()
 [![MCP](https://img.shields.io/badge/MCP-1.0-blue)]()
 [![Python](https://img.shields.io/badge/python-3.11%2B-blue)]()
 
@@ -15,7 +14,6 @@ The GBOGEB MCP Server bridges two engineering repositories through the [Model Co
 - **Knowledge Topology** — 27+ nodes, 21+ edges mapping governance engines, CI/CD pipelines, lineage tracking, and visual assets across both repos
 - **Engineering Data** — Cryogenic parameters (He-4 thermodynamics), heat load budgets, mass balance calculations for the ESS accelerator facility
 - **Asset Lineage** — SHA256-tracked SVG diagrams (cryomodule schematics, facility layouts, P&ID, electrical distribution, thermal flow)
-- **Physics Validation** — NIST polynomial-fit He-4 enthalpy/density/viscosity calculations with lambda-point phase detection
 
 ```
 ┌─────────────────────────────────────────────────────────┐
@@ -57,18 +55,21 @@ The GBOGEB MCP Server bridges two engineering repositories through the [Model Co
 
 - Python 3.11+
 - Both repositories cloned:
-  - `gbogeb_abacus` (GBA)
-  - `gbogeb_codex` (GBC)
+  - GBOGEB/ABACUS (GBA)
+  - GBOGEB/CODEX (GBC)
 
 ### Installation
 
 ```bash
-# Install from source
-cd gbogeb_mcp_server
+# From an ABACUS release
+pip install gbogeb_mcp_server-1.1.0-py3-none-any.whl
+
+# Install from source, inside an ABACUS clone
+cd integration/gbogeb_session/mcp_server
 pip install -e ".[dev]"
 
 # Or install dependencies directly
-pip install mcp pyyaml
+pip install "mcp>=1.2,<2" pyyaml
 ```
 
 ### Run the Server
@@ -80,7 +81,7 @@ gbogeb-mcp
 # Or via Python module
 python -m gbogeb_mcp.server
 
-# With custom repo paths
+# Required: point it at your two clones
 GBOGEB_GBA_ROOT=/path/to/abacus GBOGEB_GBC_ROOT=/path/to/codex gbogeb-mcp
 ```
 
@@ -103,12 +104,10 @@ Add to `~/.config/claude/claude_desktop_config.json`:
 {
   "mcpServers": {
     "gbogeb": {
-      "command": "python",
-      "args": ["-m", "gbogeb_mcp.server"],
+      "command": "gbogeb-mcp",
       "env": {
-        "GBOGEB_GBA_ROOT": "/home/ubuntu/gbogeb_abacus",
-        "GBOGEB_GBC_ROOT": "/home/ubuntu/gbogeb_codex",
-        "PYTHONPATH": "/home/ubuntu/gbogeb_mcp_server/src"
+        "GBOGEB_GBA_ROOT": "/path/to/ABACUS",
+        "GBOGEB_GBC_ROOT": "/path/to/CODEX"
       }
     }
   }
@@ -123,12 +122,10 @@ Add to `.vscode/settings.json`:
 {
   "mcp.servers": {
     "gbogeb": {
-      "command": "python",
-      "args": ["-m", "gbogeb_mcp.server"],
+      "command": "gbogeb-mcp",
       "env": {
-        "GBOGEB_GBA_ROOT": "${workspaceFolder}/../gbogeb_abacus",
-        "GBOGEB_GBC_ROOT": "${workspaceFolder}/../gbogeb_codex",
-        "PYTHONPATH": "${workspaceFolder}/src"
+        "GBOGEB_GBA_ROOT": "${workspaceFolder}/../ABACUS",
+        "GBOGEB_GBC_ROOT": "${workspaceFolder}/../CODEX"
       }
     }
   }
@@ -141,7 +138,7 @@ The server configuration is also available at `~/.config/mcp/servers.json`.
 
 ---
 
-## API Reference — 7 MCP Tools
+## API Reference — 6 MCP Tools
 
 ### 1. `tool_get_topology()`
 
@@ -201,32 +198,23 @@ Retrieve full lineage and provenance for a tracked visual asset.
 
 **Returns:** SHA256 hash, processing status, file existence, GBA consumers, visual registry metadata, topology connections.
 
-### 5. `tool_validate_physics(data: dict | None = None)`
-
-Run Helium-4 thermodynamic physics validation using the GBA HeliumPropertyEngine.
-
-**Parameters:**
-- `data` — Optional dict with keys: `temperature_K`, `pressure_bar`, `return_temperature_K`, `Q_static_W`, `Q_dynamic_W`
-
-**Without arguments:** Validates the full `engineering_data.yaml` (enthalpy, mass balance, lambda-point).
-
-**Example:**
-```
-tool_validate_physics({"temperature_K": 2.0, "Q_static_W": 24.5, "Q_dynamic_W": 47.8})
-→ enthalpy, density, viscosity, phase detection, mass balance ṁ = Q/Δh
-```
-
-### 6. `tool_list_assets()`
+### 5. `tool_list_assets()`
 
 List all tracked binary and SVG assets across both repositories.
 
 **Returns:** Manifest assets (with SHA256 hashes), visual registry assets (with dimensions), SVG files on disk, counts and version info.
 
-### 7. `tool_get_test_status()`
+### 6. `tool_get_test_status()`
 
 Run test suites for both GBA and GBC repositories and report results.
 
 **Returns:** Per-repo pass/fail/error counts, individual test names and statuses, summary lines.
+
+### Withheld: `validate_physics`
+
+This function is not exposed as a tool. Its helium polynomials ignore pressure and treat
+4.5 K at 1.2 bar as liquid, although helium is vapour there, so its mass flow is about
+3 times too high. It returns when it uses the governed ABACUS property source.
 
 ---
 
@@ -240,11 +228,11 @@ gbogeb_mcp_server/
 │   └── gbogeb_mcp/
 │       ├── __init__.py         # Package version
 │       ├── server.py           # FastMCP server + tool registrations
-│       ├── tools.py            # 7 tool implementations
+│       ├── tools.py            # tool implementations
 │       └── topology.py         # Knowledge graph navigator
 └── tests/
     ├── __init__.py
-    └── test_mcp_server.py      # 51 tests covering all tools
+    └── test_mcp_server.py      # tests covering all tools
 ```
 
 ## Environment Variables
