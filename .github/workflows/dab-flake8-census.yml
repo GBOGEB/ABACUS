@@ -55,9 +55,13 @@ jobs:
 
       - name: Hold the defect-hiding families at zero
         # A caller can pin an older commit that predates this check.
+        # Pinned and separate, so a new Flake8 release cannot turn this red.
         run: |
           if [ -f scripts/flake8_hard_zero.py ]; then
-            python scripts/flake8_hard_zero.py
+            python -m venv "$RUNNER_TEMP/hard-zero"
+            "$RUNNER_TEMP/hard-zero/bin/pip" install -q \
+              flake8==7.5.0 pyflakes==4.1.0 pycodestyle==2.15.0
+            "$RUNNER_TEMP/hard-zero/bin/python" scripts/flake8_hard_zero.py
           else
             echo "::notice::scripts/flake8_hard_zero.py not at this commit"
           fi
