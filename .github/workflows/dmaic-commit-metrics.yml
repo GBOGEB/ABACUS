@@ -140,6 +140,7 @@ jobs:
               "ref":            "${{ github.ref_name }}",
               "sha":            "${{ github.sha }}"[:12],
               "quality_score":  quality_score,
+              "score_basis":    "file-count and commit-activity proxy",
               "total_commits":  total_commits,
               "recent_commits": len(recent_commits),
               "python_files":   len(py_files),
@@ -155,13 +156,8 @@ jobs:
               json.dumps(metrics, indent=2) + "\n", encoding="utf-8"
           )
           print(json.dumps(metrics, indent=2))
-
-          # ── GitHub Actions outputs ────────────────────────────────────────
-          with open("$GITHUB_OUTPUT", "a") as fh:
-              fh.write(f"quality_score={quality_score}\n")
-              fh.write(f"phase_health={json.dumps(phase_scores)}\n")
-              fh.write(f"escalate={'true' if escalate else 'false'}\n")
           PYEOF
+          python3 scripts/dmaic_metrics_outputs.py docs/api/dmaic_metrics.json
 
       - name: Generate Plotly metrics chart
         run: |
@@ -389,10 +385,35 @@ jobs:
     with:
       exact_sha: ${{ needs.publish-metrics.outputs.child_sha }}
 
+  confirm-outputs:
+    name: Confirm Metrics Outputs Arrived
+    needs: collect-metrics
+    runs-on: ubuntu-latest
+    permissions: {}
+    steps:
+      - name: Fail if a job output is empty
+        env:
+          QUALITY_SCORE: ${{ needs.collect-metrics.outputs.quality_score }}
+          PHASE_HEALTH: ${{ needs.collect-metrics.outputs.phase_health }}
+          ESCALATE: ${{ needs.collect-metrics.outputs.escalate }}
+        run: |
+          set -euo pipefail
+          test -n "$QUALITY_SCORE"
+          jq -e 'type == "object" and length > 0' <<< "$PHASE_HEALTH"
+          case "$ESCALATE" in
+            true|false) ;;
+            *) echo "::error::escalate output is '$ESCALATE'"; exit 1 ;;
+          esac
+          echo "score=$QUALITY_SCORE escalate=$ESCALATE"
+
   escalate:
     name: Escalate on Quality Regression
     needs: collect-metrics
-    if: needs.collect-metrics.outputs.escalate == 'true'
+    # The score is a file-count and activity proxy, so it stays advisory: this
+    # job opens issues only if the owner sets the repository variable.
+    if: >-
+      needs.collect-metrics.outputs.escalate == 'true' &&
+      vars.DMAIC_ESCALATION_ENABLED == 'true'
     runs-on: ubuntu-latest
     permissions:
       contents: read

@@ -111,7 +111,7 @@ Make PR-triggered workflows with write-class GitHub token scopes explicit and re
 | 20 | `pr_domain` | `core_test` | `w2-ariana-isolated-xml-qa.yml` | pull_request | 1 | `keep` | — |
 | 20 | `pr_domain` | `core_test` | `w28-testpilot-git-failure-coverage.yml` | pull_request, workflow_dispatch | 1 | `keep` | — |
 | 20 | `pr_domain` | `dmaic` | `book-build.yml` | push, workflow_dispatch | 1 | `keep` | — |
-| 20 | `pr_domain` | `dmaic` | `dmaic-commit-metrics.yml` | push, workflow_run, workflow_dispatch | 5 | `keep` | — |
+| 20 | `pr_domain` | `dmaic` | `dmaic-commit-metrics.yml` | push, workflow_run, workflow_dispatch | 6 | `keep` | — |
 | 20 | `pr_domain` | `dmaic` | `dmaic-enterprise-ci.yml` | push, pull_request, workflow_dispatch | 7 | `keep` | — |
 | 20 | `pr_domain` | `dmaic` | `dmaic-phase-execution.yml` | none | 1 | `keep` | — |
 | 20 | `pr_domain` | `dmaic` | `dmaic-v3-cd.yml` | push, release, workflow_dispatch | 3 | `keep` | — |
