@@ -22,13 +22,14 @@ dev = [
 
 # Subpackages must be discovered: an explicit ["DMAIC_V3"] list ships only the
 # top-level modules, and the installed `abacus` cannot import the orchestrator.
+# `local_mcp` holds the agent orchestrator and its agents.
 # `dmaic` (src/dmaic) holds the shared idempotency helpers the engine imports.
 [tool.setuptools.package-dir]
 dmaic = "src/dmaic"
 
 [tool.setuptools.packages.find]
 where = [".", "src"]
-include = ["DMAIC_V3", "DMAIC_V3.*", "dmaic", "dmaic.*"]
+include = ["DMAIC_V3", "DMAIC_V3.*", "dmaic", "dmaic.*", "local_mcp", "local_mcp.*"]
 exclude = ["DMAIC_V3.tests", "DMAIC_V3.tests.*"]
 namespaces = false
 

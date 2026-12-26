@@ -3,8 +3,12 @@
 from __future__ import annotations
 
 import hashlib
+import importlib.util
 import json
+import re
 import subprocess
+import sys
+import tempfile
 from contextlib import redirect_stdout
 from io import StringIO
 from pathlib import Path
@@ -87,6 +91,42 @@ def _probe_handover() -> dict[str, Any]:
     return {"module": handover_bridge.__name__}
 
 
+def _probe_mcp_agents() -> dict[str, Any]:
+    """Load every shipped MCP agent and start the orchestrator's own agents."""
+    import local_mcp
+
+    folders = {
+        "local_mcp": Path(local_mcp.__file__).resolve().parent / "agents",
+        "DMAIC_V3.local_mcp": Path(__file__).resolve().parent / "local_mcp" / "agents",
+    }
+    loaded: dict[str, int] = {}
+    search_path = list(sys.path)
+    try:
+        for owner, folder in folders.items():
+            files = sorted(p for p in folder.glob("*.py") if p.stem != "__init__")
+            if not files:
+                raise FileNotFoundError(f"no agents shipped in {owner}.agents")
+            for path in files:
+                name = re.sub(r"\W", "_", f"{owner}_smoke_{path.stem}")
+                spec = importlib.util.spec_from_file_location(name, path)
+                module = importlib.util.module_from_spec(spec)
+                sys.modules[name] = module
+                try:
+                    spec.loader.exec_module(module)
+                finally:
+                    sys.modules.pop(name, None)
+            loaded[owner] = len(files)
+        with tempfile.TemporaryDirectory() as output:
+            orchestrator = local_mcp.AgentOrchestratorV3({"output_dir": output})
+            with redirect_stdout(StringIO()):
+                result = orchestrator.initialize_agents()
+    finally:
+        sys.path[:] = search_path
+    if result["agents_failed"]:
+        raise RuntimeError(f"orchestrator agents failed: {result['agents_failed']}")
+    return {"agent_files": loaded, "orchestrator_agents": result["agents_loaded"]}
+
+
 def run_self_smoke() -> dict[str, Any]:
     probes: list[tuple[str, Callable[[], dict[str, Any]]]] = [
         ("import_and_version", _probe_import),
@@ -96,6 +136,7 @@ def run_self_smoke() -> dict[str, Any]:
         ("twelve_cluster_import", _probe_orchestrator),
         ("agent_manager_import", _probe_agent_manager),
         ("handover_bridge_import", _probe_handover),
+        ("mcp_agents", _probe_mcp_agents),
     ]
     # An installed wheel has no repository around it. The two repository probes
     # are then listed as not run; they are never counted as passed.

@@ -25,7 +25,7 @@ def _discovered() -> set[str]:
         )
 
     found: set[str] = set()
-    for base in (ROOT / "DMAIC_V3", ROOT / "src" / "dmaic"):
+    for base in (ROOT / "DMAIC_V3", ROOT / "local_mcp", ROOT / "src" / "dmaic"):
         where = base.parent
         assert where.relative_to(ROOT).as_posix() in find["where"]
         for init in base.rglob("__init__.py"):
@@ -63,7 +63,7 @@ def test_installed_receipt_lists_repository_probes_as_not_run(monkeypatch):
     receipt = self_smoke.run_self_smoke()
     assert receipt["execution"] == "installed-package"
     assert receipt["not_run"] == ["ssot_authority", "schema_surfaces"]
-    assert receipt["total"] == 5
+    assert receipt["total"] == 6
     assert receipt["commit_sha"] is None
     assert not {"ssot_authority", "schema_surfaces"} & {
         stage["name"] for stage in receipt["stages"]
@@ -72,5 +72,27 @@ def test_installed_receipt_lists_repository_probes_as_not_run(monkeypatch):
 
 def test_source_receipt_is_unchanged():
     receipt = self_smoke.run_self_smoke()
-    assert receipt["total"] == 7
+    assert receipt["total"] == 8
     assert "execution" not in receipt and "not_run" not in receipt
+
+
+def test_mcp_agent_packages_are_shipped():
+    assert {
+        "local_mcp",
+        "local_mcp.agents",
+        "DMAIC_V3.local_mcp",
+        "DMAIC_V3.local_mcp.agents",
+    } <= _discovered()
+
+
+def test_smoke_loads_every_mcp_agent_file():
+    expected = {
+        "local_mcp": ROOT / "local_mcp" / "agents",
+        "DMAIC_V3.local_mcp": ROOT / "DMAIC_V3" / "local_mcp" / "agents",
+    }
+    detail = self_smoke._probe_mcp_agents()
+    assert detail["orchestrator_agents"] == 4
+    assert detail["agent_files"] == {
+        owner: len([p for p in folder.glob("*.py") if p.stem != "__init__"])
+        for owner, folder in expected.items()
+    }
