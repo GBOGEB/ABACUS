@@ -174,7 +174,6 @@ def check_theme_file(theme_path: str) -> ContrastResults:
         texts = theme.get("text", {})
 
         primary_bg = surfaces.get("primary", "#FFFFFF")
-        secondary_bg = surfaces.get("secondary", "#F8F9FA")
 
         # Check all text colors against primary surface
         for text_key, text_color in texts.items():

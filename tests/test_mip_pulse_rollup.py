@@ -14,10 +14,10 @@ spec.loader.exec_module(pulse)
 A = "a" * 40
 B = "b" * 40
 P = "c" * 64
-I = "d" * 64
+INSTRUMENT = "d" * 64
 
 
-def receipt(i, *, covered=10, population=P, instrument=I, unknown=2, roots=5):
+def receipt(i, *, covered=10, population=P, instrument=INSTRUMENT, unknown=2, roots=5):
     return {
         "schema": pulse.SCHEMA,
         "repository": "GBOGEB/ABACUS",

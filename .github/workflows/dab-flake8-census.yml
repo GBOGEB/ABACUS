@@ -53,6 +53,15 @@ jobs:
       - name: Install Flake8
         run: python -m pip install --upgrade flake8
 
+      - name: Hold the defect-hiding families at zero
+        # A caller can pin an older commit that predates this check.
+        run: |
+          if [ -f scripts/flake8_hard_zero.py ]; then
+            python scripts/flake8_hard_zero.py
+          else
+            echo "::notice::scripts/flake8_hard_zero.py not at this commit"
+          fi
+
       - name: Run exact DAB census
         run: |
           python scripts/dab_flake8_census.py --exact-sha "$EXACT_SHA"

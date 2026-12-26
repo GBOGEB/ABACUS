@@ -183,7 +183,9 @@ def plan(observation, mode="auto", day="2026-10-17", event="schedule", full_ack=
 
 
 def render_html(result):
-    esc = lambda v: html.escape(str(v), quote=True)
+    def esc(v):
+        return html.escape(str(v), quote=True)
+
     m = result["metrics"]
     cards = "".join(
         "<div class='kpi'><span>"

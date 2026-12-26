@@ -225,11 +225,9 @@ def test_lint_directory_missing(tmp_path):
     assert res.findings[0].rule == "directory_access"
 
 
-def check_production_defect_lint_directory_skips_dotted_root(tmp_path, monkeypatch):
-    """A root like '../docs' makes every file look hidden (path.parts, not rel)."""
-    # Reproduction of a production_defect (see WAVE_LEDGER.jsonl). Named check_*
-    # so the governed suite does not collect it: a pinned defect must never block
-    # the fix. Run on demand: pytest -o python_functions=check_* <this file>
+def test_lint_directory_reads_a_root_below_a_dotted_path(tmp_path, monkeypatch):
+    """A root like '../docs' is read; only names below the root can hide a file."""
+    # Was a pinned production_defect (WAVE_LEDGER.jsonl, wave 5); fixed for #2768.
     docs = tmp_path / "docs"
     docs.mkdir()
     (docs / "a.md").write_text("- orphan\n", encoding="utf-8")
@@ -237,7 +235,7 @@ def check_production_defect_lint_directory_skips_dotted_root(tmp_path, monkeypat
     work.mkdir()
     monkeypatch.chdir(work)
     res = rl.lint_directory("../docs", ["no_orphan_bullets"])
-    assert res.findings == []
+    assert [f.rule for f in res.findings] == ["no_orphan_bullets"]
 
 
 def call_main(monkeypatch, *args):

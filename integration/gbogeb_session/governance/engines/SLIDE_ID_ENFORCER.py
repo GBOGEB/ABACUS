@@ -274,14 +274,12 @@ def enforce_directory(directory: str) -> EnforcerResults:
     for path in sorted(root.rglob("*")):
         if not path.is_file():
             continue
-        # Skip hidden dirs and build artifacts
+        # Skip hidden dirs and build artifacts below root; root's own parents don't count
         if any(
             part.startswith(".") or part in ("_site", "__pycache__", "node_modules")
-            for part in path.parts
+            for part in path.relative_to(root).parts
         ):
             continue
-
-        rel = str(path.relative_to(root))
 
         if path.suffix == ".md":
             for finding in check_markdown_file(str(path)):

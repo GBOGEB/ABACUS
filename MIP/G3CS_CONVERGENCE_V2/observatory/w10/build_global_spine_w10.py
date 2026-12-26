@@ -85,7 +85,10 @@ def chart_svg(values=(17036, 17046)):
     lo = 17025
     hi = 17055
     xs = [256, 776]
-    ty = lambda v: b - (v - lo) / (hi - lo) * (b - t)
+
+    def ty(v):
+        return b - (v - lo) / (hi - lo) * (b - t)
+
     labels = ["N−1 | earlier main", "N | last green main"]
     parts = [
         f'<svg id="debtChart" class="chart" viewBox="0 0 {W} {H}" aria-label="Historical whole-number uncovered obligations: 17036 then 17046; conditional N plus one separately" role="img">'
@@ -136,7 +139,10 @@ def coverage_svg(d):
     l, r, t, b = 106, 940, 45, 222
     lo, hi = 66.5, 68.6
     xs = [200, 426, 653, 863]
-    yy = lambda v: b - (v - lo) / (hi - lo) * (b - t)
+
+    def yy(v):
+        return b - (v - lo) / (hi - lo) * (b - t)
+
     vals = [
         pct(old["covered"], old["eligible"]),
         pct(green["covered"], green["eligible"]),
@@ -197,7 +203,6 @@ def make_html(d, svg):
     lg = d["clocks"]["main_coverage"][1]
     scenario = d["next_scenario"]
     issue_next_open = issues["total_open"] - scenario["issues_closed_count"]
-    issue_next_closed = issues["total_closed"] + scenario["issues_closed_count"]
     rows = []
     for repo in issues["repos"]:
         o, c = repo["issue_open"], repo["issue_closed"]
@@ -218,11 +223,6 @@ def make_html(d, svg):
         md.append(
             f'<tr><td><code>{x["id"]}</code></td><td><b>{esc(x["goal"])}</b><small class="minor">{esc(x["evidence"])}</small></td><td><span class="pill {name}">{esc(x["state"])}</span></td></tr>'
         )
-    names = {
-        "ABACUS": "ABACUS runtime",
-        "CODEX": "CODEX governance",
-        "cryoplant-project": "QPS engineering",
-    }
     mirror = json.dumps(d, ensure_ascii=False, separators=(",", ":")).replace(
         "</", "<\\/"
     )

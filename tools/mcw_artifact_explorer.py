@@ -218,7 +218,9 @@ def evaluate(root, catalog, style, sha):
 
 
 def render(report, style):
-    esc = lambda x: html.escape(str(x), quote=True)
+    def esc(x):
+        return html.escape(str(x), quote=True)
+
     color = style["palette"]["tokens"]
     cards = []
     for item in report["artifacts"]:

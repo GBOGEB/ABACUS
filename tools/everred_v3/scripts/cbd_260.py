@@ -384,7 +384,9 @@ def wave_plan(proj):
 
 
 def render_html(proj):
-    esc = lambda x: html.escape(str(x), quote=True)
+    def esc(x):
+        return html.escape(str(x), quote=True)
+
     rows = []
     for f in proj["families"]:
         cells = "".join(

@@ -64,7 +64,7 @@ def validate(data):
         check(t['unique_confirmed_roots'] is None and t['coverage_delta']['comparable'] is False,'W70 closure/comparability invented')
         check(tuple(t['lanes'])==LANES or set(t['lanes'])==set(LANES),'missing W70 lane')
         for lane in LANES:
-            l=t['lanes'][lane];check(all(integer(l[k]) for k in ('open','closed','population')) and l['open']+l['closed']==l['population'],'W70 lane total inconsistent')
+            row=t['lanes'][lane];check(all(integer(row[k]) for k in ('open','closed','population')) and row['open']+row['closed']==row['population'],'W70 lane total inconsistent')
         check(sum(t['lanes'][s]['population'] for s in LANES)==76,'W70 population drift')
         check(sum(t['lanes'][s]['open'] for s in LANES)==t['open_manifestations'],'W70 open debt mismatch')
         check(sum(t['lanes'][s]['closed'] for s in LANES)==t['closed_manifestations'],'W70 closed debt mismatch')
