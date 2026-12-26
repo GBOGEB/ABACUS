@@ -4,6 +4,7 @@ on:
   pull_request:
     paths:
       - 'DMAIC_V3/**'
+      - 'integration/gbogeb_session/**'
       - 'local_mcp/**'
       - 'src/dmaic/**'
       - 'ssot/**'
@@ -82,3 +83,38 @@ jobs:
           assert r['execution'] == 'installed-package', r
           assert r['success'] and r['passed'] == r['total'] == 6, r
           PY
+
+  mcp-server:
+    name: MCP server package
+    runs-on: ubuntu-latest
+    env:
+      GBOGEB_GBA_ROOT: ${{ github.workspace }}
+      GBOGEB_GBC_ROOT: ${{ github.workspace }}/codex-source
+    steps:
+      # v7.0.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      # v7.0.1
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: GBOGEB/CODEX
+          ref: c5bc221a5682f0fc210afcd41424bb0a069dea46
+          path: codex-source
+          sparse-checkout: integrations/gbogeb_session/assets_governance
+          persist-credentials: false
+      # v7.1.0
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: '3.14'
+      - name: Build, install, test and use the server over stdio
+        shell: bash
+        run: |
+          set -euo pipefail
+          server=integration/gbogeb_session/mcp_server
+          python -m pip install build
+          python -m build --wheel --outdir "$RUNNER_TEMP/mcp-dist" "$server"
+          python -m venv "$RUNNER_TEMP/mcp"
+          "$RUNNER_TEMP/mcp/bin/pip" install \
+            "$RUNNER_TEMP"/mcp-dist/*.whl pytest pytest-asyncio
+          (cd "$server" && "$RUNNER_TEMP/mcp/bin/python" -m pytest -q)
+          "$RUNNER_TEMP/mcp/bin/python" "$server/scripts/stdio_smoke.py" \
+            "$RUNNER_TEMP/mcp/bin/gbogeb-mcp"

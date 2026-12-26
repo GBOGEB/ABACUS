@@ -164,7 +164,7 @@ Make PR-triggered workflows with write-class GitHub token scopes explicit and re
 | 20 | `pr_domain` | `runtime_governance` | `runtime-smoke.yml` | push, workflow_dispatch | 1 | `keep` | — |
 | 20 | `pr_domain` | `runtime_governance` | `runtime-verification.yml` | workflow_dispatch, workflow_run | 1 | `keep` | — |
 | 20 | `pr_domain` | `runtime_governance` | `triage-repo-census.yml` | pull_request, push | 1 | `keep` | — |
-| 20 | `pr_domain` | `runtime_governance` | `v5-w62-self-smoke.yml` | pull_request, workflow_dispatch | 2 | `keep` | — |
+| 20 | `pr_domain` | `runtime_governance` | `v5-w62-self-smoke.yml` | pull_request, workflow_dispatch | 3 | `keep` | — |
 | 20 | `pr_domain` | `runtime_governance` | `v5-w62-twelve-cluster-requalification.yml` | pull_request, workflow_dispatch | 1 | `keep` | — |
 | 20 | `pr_domain` | `runtime_governance` | `validate-setup.yml` | workflow_dispatch | 1 | `keep` | — |
 | 20 | `pr_domain` | `runtime_governance` | `validate_docs.yml` | push, pull_request, workflow_dispatch | 1 | `keep` | — |
