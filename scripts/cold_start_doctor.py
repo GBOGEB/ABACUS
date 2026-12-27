@@ -6,7 +6,6 @@
 """
 
 import json
-import os
 import shutil
 import subprocess
 import sys
@@ -16,8 +15,13 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def run(cmd):
+    """Run an explicit argument vector; never invoke a command shell."""
     try:
-        out = subprocess.run(cmd, capture_output=True, text=True, shell=os.name == "nt")
+        if not isinstance(cmd, (list, tuple)) or not cmd or not all(
+            isinstance(arg, str) and arg for arg in cmd
+        ):
+            raise ValueError("command must be a nonempty argument vector")
+        out = subprocess.run(cmd, capture_output=True, text=True, shell=False)
         return {
             "cmd": cmd,
             "rc": out.returncode,
@@ -64,7 +68,7 @@ def main():
         report["tools"][tool] = shutil.which(tool) or ""
 
     # Engine version
-    ev = run("python -m DMAIC_V3.dmaic_v3_engine --version")
+    ev = run([sys.executable, "-m", "DMAIC_V3.dmaic_v3_engine", "--version"])
     report["engine_version"] = ev
 
     # Knowledge and reports existence

@@ -36,10 +36,12 @@ def _fake_run(rc, stdout="", stderr=""):
 def test_run_captures_result_and_strips_output(monkeypatch):
     fake, calls = _fake_run(3, " out \n", " err\n")
     monkeypatch.setattr(mod.subprocess, "run", fake)
-    result = mod.run("tool --flag")
-    assert result == {"cmd": "tool --flag", "rc": 3, "stdout": "out", "stderr": "err"}
+    result = mod.run(["tool", "--flag"])
+    assert result == {"cmd": ["tool", "--flag"], "rc": 3, "stdout": "out", "stderr": "err"}
     assert calls[0][1]["capture_output"] is True
     assert calls[0][1]["text"] is True
+    assert calls[0][1]["shell"] is False
+    assert calls[0][0] == ["tool", "--flag"]
 
 
 def test_run_maps_exception_to_rc_127(monkeypatch):
@@ -47,7 +49,7 @@ def test_run_maps_exception_to_rc_127(monkeypatch):
         raise FileNotFoundError("no such tool")
 
     monkeypatch.setattr(mod.subprocess, "run", boom)
-    result = mod.run("ghost")
+    result = mod.run(["ghost"])
     assert result["rc"] == 127
     assert result["stdout"] == ""
     assert "no such tool" in result["stderr"]
@@ -75,7 +77,13 @@ def test_main_healthy_returns_0(monkeypatch, tmp_path, capsys):
     assert report["tools"] == {"pandoc": "", "xelatex": "", "gh": "/bin/gh"}
     assert report["engine_version"]["stdout"] == "3.3.0"
     assert report["actions"] == []
-    assert "DMAIC_V3.dmaic_v3_engine --version" in calls[0][0]
+    assert calls[0][0] == [
+        sys.executable,
+        "-m",
+        "DMAIC_V3.dmaic_v3_engine",
+        "--version",
+    ]
+    assert calls[0][1]["shell"] is False
     assert sys.path[0] == str(tmp_path)
 
 
@@ -102,3 +110,22 @@ def test_main_engine_failure_returns_2(monkeypatch, capsys):
     assert report["checks"]["import_DMAIC_V3"] is True
     assert report["engine_version"]["rc"] == 1
     assert report["engine_version"]["stderr"] == "boom"
+
+
+
+def test_shell_string_rejected_before_subprocess(monkeypatch):
+    fake, calls = _fake_run(0)
+    monkeypatch.setattr(mod.subprocess, "run", fake)
+    result = mod.run("tool && another")
+    assert result["rc"] == 127
+    assert "argument vector" in result["stderr"]
+    assert calls == []
+
+
+def test_shell_metacharacters_remain_literal_arguments(monkeypatch):
+    fake, calls = _fake_run(0)
+    monkeypatch.setattr(mod.subprocess, "run", fake)
+    argv = ["tool", "literal & | >"]
+    assert mod.run(argv)["rc"] == 0
+    assert calls[0][0] == argv
+    assert calls[0][1]["shell"] is False
