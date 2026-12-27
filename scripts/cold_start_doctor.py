@@ -5,31 +5,49 @@
 # Description: Auto-generated version header
 """
 
+import io
 import json
+import runpy
 import shutil
-import subprocess
 import sys
+from contextlib import redirect_stderr, redirect_stdout
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def run(cmd):
-    """Run an explicit argument vector; never invoke a command shell."""
+def probe_engine_version():
+    """Exercise the fixed module entry point in this diagnostic process."""
+    module = "DMAIC_V3.dmaic_v3_engine"
+    argv = [module, "--version"]
+    previous_argv = sys.argv
+    stdout, stderr = io.StringIO(), io.StringIO()
+    rc = 127
     try:
-        if not isinstance(cmd, (list, tuple)) or not cmd or not all(
-            isinstance(arg, str) and arg for arg in cmd
-        ):
-            raise ValueError("command must be a nonempty argument vector")
-        out = subprocess.run(cmd, capture_output=True, text=True, shell=False)
-        return {
-            "cmd": cmd,
-            "rc": out.returncode,
-            "stdout": out.stdout.strip(),
-            "stderr": out.stderr.strip(),
-        }
-    except Exception as e:
-        return {"cmd": cmd, "rc": 127, "stdout": "", "stderr": str(e)}
+        sys.argv = argv
+        with redirect_stdout(stdout), redirect_stderr(stderr):
+            try:
+                runpy.run_module(module, run_name="__main__", alter_sys=True)
+            except SystemExit as exc:
+                if exc.code is None:
+                    rc = 0
+                elif isinstance(exc.code, int):
+                    rc = exc.code
+                else:
+                    rc = 1
+                    print(exc.code, file=sys.stderr)
+            # The governed engine explicitly exits; a missing exit is not proof.
+    except Exception as exc:
+        print(str(exc), file=stderr)
+    finally:
+        sys.argv = previous_argv
+    return {
+        "cmd": [sys.executable, "-m", module, "--version"],
+        "execution": "in_process_module",
+        "rc": rc,
+        "stdout": stdout.getvalue().strip(),
+        "stderr": stderr.getvalue().strip(),
+    }
 
 
 def main():
@@ -68,7 +86,7 @@ def main():
         report["tools"][tool] = shutil.which(tool) or ""
 
     # Engine version
-    ev = run([sys.executable, "-m", "DMAIC_V3.dmaic_v3_engine", "--version"])
+    ev = probe_engine_version()
     report["engine_version"] = ev
 
     # Knowledge and reports existence
