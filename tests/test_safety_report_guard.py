@@ -2,8 +2,8 @@
 
 import importlib.util
 import json
-from pathlib import Path
 import unittest
+from pathlib import Path
 
 PATH = Path(__file__).resolve().parents[1] / "scripts/ci/safety_report_guard.py"
 SPEC = importlib.util.spec_from_file_location("safety_report_guard", PATH)
@@ -19,9 +19,7 @@ def receipt(found=0, ignored=0):
             "vulnerabilities_ignored": ignored,
         },
         "scanned_packages": {"demo": {"name": "demo", "version": "1.0"}},
-        "vulnerabilities": [
-            {"vulnerability_id": str(i)} for i in range(found)
-        ],
+        "vulnerabilities": [{"vulnerability_id": str(i)} for i in range(found)],
         "ignored_vulnerabilities": [
             {"vulnerability_id": str(i)} for i in range(ignored)
         ],
@@ -91,7 +89,9 @@ class SafetyReceiptTests(unittest.TestCase):
         data = receipt()
         raw = json.dumps(data)
         for expected in (
-            {"demo": "2.0"}, {"demo": "1.0", "extra": "2.0"}, {"other": "1.0"}
+            {"demo": "2.0"},
+            {"demo": "1.0", "extra": "2.0"},
+            {"other": "1.0"},
         ):
             with self.subTest(expected=expected):
                 self.assertEqual(GUARD.evaluate(raw, 0, expected)[0], 2)
@@ -114,9 +114,7 @@ class SafetyReceiptTests(unittest.TestCase):
             "which is easier to use, more powerful, and can be set up to "
             "mimic the deprecated command if required.\n\n+=====+"
         )
-        self.assert_status(
-            notice + "\n" + json.dumps(receipt()) + "\n" + notice, 0, 0
-        )
+        self.assert_status(notice + "\n" + json.dumps(receipt()) + "\n" + notice, 0, 0)
 
 
 if __name__ == "__main__":

@@ -150,8 +150,10 @@ def main():
     except (OSError, UnicodeError, ValueError):
         print("Safety receipt UNKNOWN: report or target inventory unavailable/invalid.")
         return 2
-    print(f"Target inventory: packages={len(expected)}; sha256="
-          f"{hashlib.sha256(inventory_bytes).hexdigest()}.")
+    print(
+        f"Target inventory: packages={len(expected)}; sha256="
+        f"{hashlib.sha256(inventory_bytes).hexdigest()}."
+    )
     status, summary = evaluate(raw, args.scanner_exit, expected)
     print(summary)
     return status
