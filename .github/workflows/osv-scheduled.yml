@@ -17,7 +17,7 @@ jobs:
   scan-scheduled:
     name: OSV Scan (schedule / manual)
     # Pin OSV Scanner v2.7.0 to an immutable commit SHA.
-    uses: "google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml@a2b667c3c1f146327c5e3ec33cc24173895ae77e"  # yamllint disable-line rule:line-length
+    uses: "google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml@b063649de1d90608953d3544d68935524358a428"  # yamllint disable-line rule:line-length
     with:
       scan-args: |-
         -r
