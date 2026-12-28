@@ -1,13 +1,12 @@
 """Behaviour tests for scripts/cold_start_doctor.py.
 
-``subprocess.run`` and ``shutil.which`` are faked; the ``DMAIC_V3`` import is
+``runpy.run_module`` and ``shutil.which`` are faked; the ``DMAIC_V3`` import is
 steered through ``sys.modules`` and ``sys.path`` is restored after each test.
 """
 
 import json
 import sys
 import types
-from types import SimpleNamespace
 
 import pytest
 
@@ -26,31 +25,45 @@ def _isolate(monkeypatch, tmp_path):
 def _fake_run(rc, stdout="", stderr=""):
     calls = []
 
-    def fake(cmd, **kwargs):
-        calls.append((cmd, kwargs))
-        return SimpleNamespace(returncode=rc, stdout=stdout, stderr=stderr)
+    def fake(module, **kwargs):
+        calls.append((module, kwargs, list(sys.argv)))
+        print(stdout, end="")
+        print(stderr, end="", file=sys.stderr)
+        raise SystemExit(rc)
 
     return fake, calls
 
 
-def test_run_captures_result_and_strips_output(monkeypatch):
+def test_probe_captures_result_and_restores_argv(monkeypatch):
     fake, calls = _fake_run(3, " out \n", " err\n")
-    monkeypatch.setattr(mod.subprocess, "run", fake)
-    result = mod.run("tool --flag")
-    assert result == {"cmd": "tool --flag", "rc": 3, "stdout": "out", "stderr": "err"}
-    assert calls[0][1]["capture_output"] is True
-    assert calls[0][1]["text"] is True
+    monkeypatch.setattr(mod.runpy, "run_module", fake)
+    previous = sys.argv
+    result = mod.probe_engine_version()
+    assert result["rc"] == 3
+    assert result["stdout"] == "out"
+    assert result["stderr"] == "err"
+    assert result["execution"] == "in_process_module"
+    assert sys.argv is previous
+    assert calls == [
+        (
+            "DMAIC_V3.dmaic_v3_engine",
+            {"run_name": "__main__", "alter_sys": True},
+            ["DMAIC_V3.dmaic_v3_engine", "--version"],
+        )
+    ]
 
 
-def test_run_maps_exception_to_rc_127(monkeypatch):
-    def boom(cmd, **kwargs):
-        raise FileNotFoundError("no such tool")
+def test_probe_maps_exception_to_rc_127(monkeypatch):
+    def boom(module, **kwargs):
+        raise ImportError("no such module")
 
-    monkeypatch.setattr(mod.subprocess, "run", boom)
-    result = mod.run("ghost")
+    monkeypatch.setattr(mod.runpy, "run_module", boom)
+    previous = sys.argv
+    result = mod.probe_engine_version()
     assert result["rc"] == 127
     assert result["stdout"] == ""
-    assert "no such tool" in result["stderr"]
+    assert "no such module" in result["stderr"]
+    assert sys.argv is previous
 
 
 def test_main_healthy_returns_0(monkeypatch, tmp_path, capsys):
@@ -59,7 +72,7 @@ def test_main_healthy_returns_0(monkeypatch, tmp_path, capsys):
     (tmp_path / "knowledge_packages").mkdir()
     monkeypatch.setitem(sys.modules, "DMAIC_V3", types.ModuleType("DMAIC_V3"))
     fake, calls = _fake_run(0, "3.3.0\n")
-    monkeypatch.setattr(mod.subprocess, "run", fake)
+    monkeypatch.setattr(mod.runpy, "run_module", fake)
     monkeypatch.setattr(
         mod.shutil, "which", lambda t: "/bin/" + t if t == "gh" else None
     )
@@ -75,14 +88,15 @@ def test_main_healthy_returns_0(monkeypatch, tmp_path, capsys):
     assert report["tools"] == {"pandoc": "", "xelatex": "", "gh": "/bin/gh"}
     assert report["engine_version"]["stdout"] == "3.3.0"
     assert report["actions"] == []
-    assert "DMAIC_V3.dmaic_v3_engine --version" in calls[0][0]
+    assert calls[0][0] == "DMAIC_V3.dmaic_v3_engine"
+    assert calls[0][2] == ["DMAIC_V3.dmaic_v3_engine", "--version"]
     assert sys.path[0] == str(tmp_path)
 
 
 def test_main_broken_import_returns_2_with_actions(monkeypatch, capsys):
     monkeypatch.setitem(sys.modules, "DMAIC_V3", None)
     fake, _ = _fake_run(0)
-    monkeypatch.setattr(mod.subprocess, "run", fake)
+    monkeypatch.setattr(mod.runpy, "run_module", fake)
     monkeypatch.setattr(mod.shutil, "which", lambda t: None)
     assert mod.main() == 2
     report = json.loads(capsys.readouterr().out)
@@ -95,10 +109,22 @@ def test_main_broken_import_returns_2_with_actions(monkeypatch, capsys):
 def test_main_engine_failure_returns_2(monkeypatch, capsys):
     monkeypatch.setitem(sys.modules, "DMAIC_V3", types.ModuleType("DMAIC_V3"))
     fake, _ = _fake_run(1, "", "boom")
-    monkeypatch.setattr(mod.subprocess, "run", fake)
+    monkeypatch.setattr(mod.runpy, "run_module", fake)
     monkeypatch.setattr(mod.shutil, "which", lambda t: None)
     assert mod.main() == 2
     report = json.loads(capsys.readouterr().out)
     assert report["checks"]["import_DMAIC_V3"] is True
     assert report["engine_version"]["rc"] == 1
     assert report["engine_version"]["stderr"] == "boom"
+
+def test_probe_requires_explicit_module_exit(monkeypatch):
+    monkeypatch.setattr(mod.runpy, "run_module", lambda *a, **k: {})
+    assert mod.probe_engine_version()["rc"] == 127
+
+
+def test_probe_noninteger_exit_is_failure(monkeypatch):
+    fake, _ = _fake_run("failure")
+    monkeypatch.setattr(mod.runpy, "run_module", fake)
+    result = mod.probe_engine_version()
+    assert result["rc"] == 1
+    assert result["stderr"] == "failure"
