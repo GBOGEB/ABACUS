@@ -10,7 +10,7 @@
 
 This document describes the complete knowledge systems architecture integrating:
 - **DMAIC V3**: Six Sigma methodology engine
-- **DOW (Devour of Words)**: Artifact ingestion and ranking engine
+- **DOW (Data Orchestration Workflow)**: Artifact ingestion and ranking engine
 - **KEN/KEB**: Knowledge Engine/Base
 - **GBOGEN/GBOGEB**: Evidence-based knowledge system
 - **HEPAK**: Domain-specific knowledge (cryogenics, thermodynamics)
@@ -21,7 +21,7 @@ This document describes the complete knowledge systems architecture integrating:
 
 ## 📚 System Taxonomy
 
-### 1. **DOW (Devour of Words)** - Main Engine
+### 1. **DOW (Data Orchestration Workflow)** - Main Engine
 **Purpose**: Body of knowledge and evidence ingestion, processing, and ranking
 
 **Location**: `ABACUS-v031/dow_engine/`

@@ -62,7 +62,7 @@ def test_all_probes_pass(root):
     ss.run_self_smoke()  # warm-up: first imports may print captured noise
     out = ss.run_self_smoke()
     assert out["success"] is True
-    assert out["passed"] == out["total"] == 7
+    assert out["passed"] == out["total"] == 8
     assert out["commit_sha"] == "commit" and out["tree_sha"] == "tree"
     stages = {s["name"]: s for s in out["stages"]}
     expected = hashlib.sha256(GOOD_SSOT.encode("utf-8")).hexdigest()
@@ -82,7 +82,7 @@ def test_missing_surfaces_fail(root):
     assert stages["ssot_authority"]["error"].startswith("FileNotFoundError")
     assert stages["schema_surfaces"]["status"] == "FAIL"
     assert "schema surfaces missing" in stages["schema_surfaces"]["error"]
-    assert out["passed"] == 5
+    assert out["passed"] == 6
 
 
 def test_ssot_missing_invariant(root):

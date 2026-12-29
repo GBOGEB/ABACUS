@@ -1,6 +1,6 @@
 # 🎯 START HERE: DMAIC Sprint System × DOW Integration
 
-**Welcome!** This is your entry point to the complete DMAIC Sprint System integration with the DOW (Devour of Words) Core Engine.
+**Welcome!** This is your entry point to the complete DMAIC Sprint System integration with the DOW (Data Orchestration Workflow) Core Engine.
 
 ---
 
@@ -329,7 +329,8 @@ git push origin v1.0.0-dmaic
 **Define-Measure-Analyze-Improve-Control** - Six Sigma methodology for continuous improvement
 
 ### DOW
-**Devour of Words** - Core engine for text/code processing with Git roundtrip
+**DOW (Data Orchestration Workflow, formerly Devour of Words)** -
+Core engine for text/code processing with Git roundtrip
 
 ### Sprint System
 Agile development framework with 6 sprints (5 complete, 1 active)
