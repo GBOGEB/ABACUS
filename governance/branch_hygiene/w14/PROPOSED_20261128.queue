@@ -1,0 +1,8 @@
+# ABACUS W14 queue, PROPOSAL under HOLD #1860: merging this file executes nothing.
+# Lists that need no unlanded-fix review, in order. Run only after the owner records a go in #1860,
+# as one dispatch with list=governance/branch_hygiene/w14/PROPOSED_20261128.queue (dry run first).
+# Not queued (review first, like W4): W4_ARCHIVE_NEVER_LANDED_20261025.tsv, W14_ARCHIVE_UNLANDED_20261123.tsv.
+W2_ARCHIVE_SUPERSEDED_20261025.tsv
+W3_ARCHIVE_EVOLVED_20261025.tsv
+W14_ARCHIVE_SUPERSEDED_20261123.tsv
+W14_ARCHIVE_EVOLVED_20261123.tsv

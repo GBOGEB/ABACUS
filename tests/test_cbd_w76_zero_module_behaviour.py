@@ -241,7 +241,7 @@ def test_self_smoke_probes_and_deterministic_fail_closed_receipt(tmp_path):
             first = m.run_self_smoke()
             second = m.run_self_smoke()
     assert first["success"] is True
-    assert first["passed"] == first["total"] == 7
+    assert first["passed"] == first["total"] == 8
     assert first["deterministic_sha256"] == second["deterministic_sha256"]
 
 
@@ -270,7 +270,7 @@ def test_self_smoke_preserves_failed_probe_and_captured_stdout(tmp_path):
     ):
         receipt = m.run_self_smoke()
     assert receipt["success"] is False
-    assert receipt["passed"] == 6
+    assert receipt["passed"] == 7
     assert receipt["stages"][1]["status"] == "FAIL"
     assert "synthetic red" in receipt["stages"][1]["error"]
     assert receipt["stages"][1]["captured_stdout"] == "synthetic diagnostic"

@@ -40,7 +40,14 @@ on:
     # Direct review, issue, comment and scheduled invalidation remain active.
     types: [completed]
   schedule:
-    - cron: "*/5 * * * *"
+    # Hourly backstop sweep (was every 5 minutes: 288 runs/day). Every PR,
+    # review, comment, tracking-issue and terminal CI event already re-censuses
+    # its PRs directly. The sweep only catches what no event delivers: the
+    # REVIEW_WAIT_CEILING (6 h) failure conclusion and deferral invalidation
+    # after an issue change by a non-writer. Both now wait up to ~60 min
+    # instead of ~5, so a stale deferral green can stay up to ~60 min (the
+    # sweep itself never admits). Minute 7 avoids the :00 peak.
+    - cron: "7 * * * *"
   workflow_dispatch:
     inputs:
       pr_number:

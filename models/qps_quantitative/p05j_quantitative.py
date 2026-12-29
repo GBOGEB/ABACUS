@@ -12,6 +12,7 @@ All outputs remain diagnostic unless separately source-accepted by the child aut
 from __future__ import annotations
 
 import json
+import sys
 from dataclasses import asdict, dataclass
 from math import exp, pi
 from pathlib import Path
@@ -22,6 +23,11 @@ import numpy as np
 from CoolProp.CoolProp import PropsSI
 
 ROOT = Path(__file__).resolve().parents[2]
+if str(ROOT) not in sys.path:  # CI runs this file as a script
+    sys.path.insert(0, str(ROOT))
+
+from models.helium_properties.provider import require_above_lambda  # noqa: E402
+
 OUT = (
     ROOT / "docs" / "qps_quantitative" / "generated" / "P05J_QUANTITATIVE_RECEIPT.json"
 )
@@ -59,7 +65,7 @@ def q1_vlp() -> dict:
     total_flow = 0.050
     boundary = 27.0
     local_limit = 31.0
-    T = 4.0
+    T = require_above_lambda(4.0, context="P05J Q1 VLP state")
     P = boundary * 100.0
     rho = PropsSI("D", "T", T, "P", P, FLUID)
     mu = PropsSI("V", "T", T, "P", P, FLUID)
@@ -116,9 +122,9 @@ def q2_ts_residual() -> dict:
     # Contract/current design-flow boundary: D~14 bar/40 K -> E~13 bar/60 K,
     # mdot~77 g/s, Q_TS=8200 W. Normal-fluid state; appropriate for CoolProp.
     pin = 14.0e5
-    tin = 40.0
+    tin = require_above_lambda(40.0, context="P05J Q2 state D")
     pout = 13.0e5
-    tout = 60.0
+    tout = require_above_lambda(60.0, context="P05J Q2 state E")
     mdot = 0.077
     source_q = 8200.0
     hin = PropsSI("H", "T", tin, "P", pin, FLUID)
@@ -160,6 +166,10 @@ class LineSCase:
     duration_s: float = 600.0
 
 
+class VesselInventoryDepletedError(ValueError):
+    """Diagnostic volume has no physical gas mass remaining; refuse continuation."""
+
+
 def q3_line_s() -> dict:
     # Diagnostic well-mixed gas-volume transient. Source-bound replacement remains required.
     R = PropsSI("GAS_CONSTANT", FLUID) / PropsSI("MOLAR_MASS", FLUID)
@@ -193,12 +203,20 @@ def q3_line_s() -> dict:
             hi = PropsSI("H", "T", 300.0, "P", max(p, 1e4), FLUID)
             ho = PropsSI("H", "T", T, "P", max(p, 1e4), FLUID)
             dm = (mi - mo) * dt
+            next_mass = m + dm
+            if next_mass <= 0.0:
+                raise VesselInventoryDepletedError(
+                    f"P05J Q3 Line-S inventory depleted: case={case.name} "
+                    f"time_s={time_s} mass_before_kg={m} requested_dm_kg={dm}"
+                )
             u += (mi * hi - mo * ho) * dt
-            m = max(m + dm, 1e-6)
-            # fixed-point update of T using local Cv.
+            m = next_mass
+            # fixed-point update of T using local Cv. This used to clamp T at 2.0 K,
+            # which is below the lambda point, where CoolProp only extrapolates.
+            # Fail closed there instead.
             for _ in range(4):
-                cv = PropsSI("CVMASS", "T", max(T, 2.0), "P", max(p, 1e4), FLUID)
-                T = max(u / (m * cv), 2.0)
+                cv = PropsSI("CVMASS", "T", T, "P", max(p, 1e4), FLUID)
+                T = require_above_lambda(u / (m * cv), context="P05J Q3 Line-S gas T")
                 p = m * R * T / case.volume_m3
             released += mi * dt
             recovered += mo * dt
@@ -390,7 +408,28 @@ def main() -> int:
         raise RuntimeError(f"CoolProp 7.2.0 required, got {CoolProp.__version__}")
     q1 = q1_vlp()
     q2 = q2_ts_residual()
-    q3 = q3_line_s()
+    try:
+        q3 = q3_line_s()
+    except VesselInventoryDepletedError as exc:
+        # Preserve the physical failure and write diagnostic provenance for the
+        # reviewer. Do NOT run Q4 with incomplete/fictional Q3 observations.
+        receipt = {
+            "wave": "W53/P05J",
+            "classification": "QUANTITATIVE_DIAGNOSTIC_BLOCKED",
+            "status": "FAIL_CLOSED_VESSEL_INVENTORY_DEPLETED",
+            "blocking_root": "P05J_Q3_LINE_S_PHYSICAL_DEPLETION",
+            "reason": str(exc),
+            "Q1_VLP": q1,
+            "Q2_TS_RESIDUAL": q2,
+            "Q3_LINE_S": None,
+            "Q4_PCA_BT": None,
+            "independent_engineering_acceptance": False,
+            "formal_credit_delta": 0,
+        }
+        OUT.parent.mkdir(parents=True, exist_ok=True)
+        OUT.write_text(json.dumps(receipt, indent=2) + "\n", encoding="utf-8")
+        print(json.dumps(receipt, indent=2))
+        return 2  # FAIL remains nonzero until independent engineering disposition.
     q4 = q4_decision(q1, q2, q3)
     receipt = {
         "wave": "W53/P05J",
