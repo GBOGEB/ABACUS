@@ -1,0 +1,13 @@
+# ABACUS W14 census 2026-11-23 against main 4390fb9e. Archive mode: each head is tagged archive/<branch> before the branch is removed.
+ci/a10-guard	58903c84631a675233a65a4aa6a17b6df77a1db4	archive
+copilot/fix-full-deployment-test-issues	f7d8d3f7e4f5e39e3430ffb09fe0ce14af5800d1	archive
+fix/d21-governance-only-ci-paths-20261102	975254f860fbbbb8be407e31dd8951205af8aef3	archive
+fix/osv-bd24-pypi-resolution	471ebbb9e147db95d4372ea9036fff6c355554e8	archive
+fix/phase0-runner-direct-exec-20261001	1f9c703b5e87387ee2dea2ac8d5c9b432c1bb31b	archive
+fix/qps-w08-dow-parent-ci-repair	53127e0b716269ff5f1d771c3053e859c25e2cf0	archive
+fix/restore-subprocess-fingerprint	52deb346e643254d3bc2e5b4a4aa0cf0b9118d2f	archive
+gm14-b1-main-flake8-advisory-20261001	6621007baa51ede6ef5c03432670410e471bad4d	archive
+mc2/1750-hard-gate-failure-probe	b3c667be15a260b6559c18be643fd1540154fc6c	archive
+probe/black-oracle	5fc561ac20cc7ca3b3ddc3fc8104aababeb81d76	archive
+probe/combined-red-fixes	8f8666320c71c7e58bd88c6079dbc524116c6a7b	archive
+tc4-branch-analysis-followup-f7a369d-20261002	13d7fe6341d4c60567edb7a30c804bf2cc884a6f	archive

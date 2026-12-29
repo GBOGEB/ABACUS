@@ -51,7 +51,10 @@ permission transfer.
 - **LDAB / LLDB** — Linked debugger-analysis evidence / native debugger
   execution.
   Assessment ≠ launch
-- **REX** — Independently accepted execution-return receipt.
+- **REX** — Return of Experience: a recorded lesson with its evidence.
+  Lesson ≠ receipt
+- **Execution-return receipt** — Independently accepted result of an external
+  execution (this list called it REX before 2026-12-24).
   Proposed return ≠ accepted
 - **MIP** — Iterative measured improvement process.
   Success requires native deltas
@@ -59,9 +62,8 @@ permission transfer.
   Preserve before and control baseline
 - **PCA/BT** — Evidence-qualified multivariate / Bradley–Terry prioritization.
   Not a promotion authority
-- **3P*** — Programme's typed proof/provenance/progression family; use
-  native authoritative definition for expansion.
-  Don't invent authority
+- **3P*** — Retired for new text; valid only inside older records.
+  Write G3P for three pulses, 3PR or 3PC for method stages
 - **A10** — Confidentiality adjudication gate.
   No automatic waiver or leak
 - **P0 admission** — Effective checks, security, eligible review and
