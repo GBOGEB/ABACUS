@@ -33,7 +33,7 @@ permissions:
 jobs:
   native-check-census:
     if: inputs.selector == 'all' || inputs.selector == 'native_checks'
-    uses: "GBOGEB/pipeline-automation-hub/.github/workflows/qps-metric-census-receiver.yml@26277220f16cf213250eb9b42d1909fa66961aff"
+    uses: "GBOGEB/pipeline-automation-hub/.github/workflows/qps-metric-census-receiver.yml@dd290b237e211c992ee87f5b995ea734e78039e9"
     with:
       route: native_checks
       wave: ${{ inputs.wave }}
@@ -44,7 +44,7 @@ jobs:
 
   coverage-catalog:
     if: inputs.selector == 'all' || inputs.selector == 'coverage_catalog'
-    uses: "GBOGEB/pipeline-automation-hub/.github/workflows/qps-metric-census-receiver.yml@26277220f16cf213250eb9b42d1909fa66961aff"
+    uses: "GBOGEB/pipeline-automation-hub/.github/workflows/qps-metric-census-receiver.yml@dd290b237e211c992ee87f5b995ea734e78039e9"
     with:
       route: coverage_catalog
       wave: ${{ inputs.wave }}
