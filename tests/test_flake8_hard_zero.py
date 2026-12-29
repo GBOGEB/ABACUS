@@ -1,7 +1,7 @@
 """The hard-zero Flake8 check must fail on a new finding, a stale exemption and a broken run."""
 
 import importlib.util
-import subprocess
+import sys
 from pathlib import Path
 
 import pytest
@@ -43,13 +43,30 @@ def test_unreadable_output_is_an_error():
         hz.evaluate(["Traceback (most recent call last):"], {})
 
 
-@pytest.mark.parametrize(
-    "code, out, err",
-    [(2, "", ""), (0, "", "plugin crashed"), (1, "", ""), (0, LINE, "")],
-)
-def test_broken_flake8_run_is_never_a_pass(monkeypatch, tmp_path, code, out, err):
-    fake = subprocess.CompletedProcess([], code, stdout=out, stderr=err)
-    monkeypatch.setattr(hz.subprocess, "run", lambda *a, **k: fake)
+@pytest.mark.parametrize("code, out", [(2, ""), (1, ""), (0, LINE)])
+def test_broken_flake8_run_is_never_a_pass(monkeypatch, tmp_path, code, out):
+    def fake(root, report):
+        report.write_text(out, encoding="utf-8")
+        return code
+
+    monkeypatch.setattr(hz, "run_flake8", fake)
+    assert hz.main(["--root", str(tmp_path)]) == 2
+
+
+def test_missing_flake8_is_never_a_pass(monkeypatch, tmp_path):
+    monkeypatch.setitem(sys.modules, "flake8.main.cli", None)
+    assert hz.main(["--root", str(tmp_path)]) == 2
+
+
+def test_plugin_crash_is_never_a_pass(monkeypatch, tmp_path):
+    checker = pytest.importorskip("flake8.checker")
+    from flake8.exceptions import PluginExecutionFailed
+
+    def crash(self):
+        raise PluginExecutionFailed("a.py", "pyflakes", ValueError("boom"))
+
+    monkeypatch.setattr(checker.Manager, "run", crash)
+    (tmp_path / "a.py").write_text("X = 1\n", encoding="utf-8")
     assert hz.main(["--root", str(tmp_path)]) == 2
 
 

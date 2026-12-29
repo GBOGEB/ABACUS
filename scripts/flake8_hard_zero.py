@@ -9,9 +9,10 @@ so the list can only shrink.
 from __future__ import annotations
 
 import argparse
+import contextlib
 import re
-import subprocess
 import sys
+import tempfile
 from collections import Counter
 from pathlib import Path
 
@@ -27,20 +28,28 @@ EXEMPT = {
 }
 
 
+def run_flake8(root: Path, report: Path) -> int:
+    """Run Flake8 in this process from ``root``; findings go to ``report``. Return its exit code."""
+    try:
+        from flake8.main.cli import main as flake8_main
+    except ImportError as exc:
+        raise RuntimeError(f"flake8 is not installed: {exc}") from exc
+    # No repository config, so an ignore list cannot hide a finding.
+    options = ["--isolated", "--disable-noqa", "--select=" + ",".join(CODES)]
+    with contextlib.chdir(root):
+        return int(flake8_main([*options, f"--output-file={report}", "."]))
+
+
 def scan(root: Path) -> list[str]:
-    """Run Flake8 without repository config, so an ignore list cannot hide a finding."""
-    result = subprocess.run(
-        [sys.executable, "-m", "flake8", "--isolated", "--disable-noqa"]
-        + ["--select=" + ",".join(CODES), "."],
-        cwd=root,
-        capture_output=True,
-        text=True,
-        check=False,
-    )
-    if result.returncode not in (0, 1) or result.stderr.strip():
-        raise RuntimeError(f"flake8 did not run cleanly: {result.stderr.strip()}")
-    lines = [line for line in result.stdout.splitlines() if line.strip()]
-    if (result.returncode == 1) != bool(lines):
+    """Return the finding lines, or raise if the run cannot be trusted."""
+    with tempfile.TemporaryDirectory() as folder:
+        report = Path(folder) / "findings.txt"
+        code = run_flake8(root, report)
+        text = report.read_text(encoding="utf-8") if report.exists() else ""
+    if code not in (0, 1):
+        raise RuntimeError(f"flake8 did not run cleanly: exit code {code}")
+    lines = [line for line in text.splitlines() if line.strip()]
+    if (code == 1) != bool(lines):
         raise RuntimeError("flake8 exit code and output disagree")
     return lines
 
