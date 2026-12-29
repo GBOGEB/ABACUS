@@ -10,14 +10,39 @@ Agent Orchestrator V3.0
 Memory-optimized DMAIC-based orchestrator for V2.3 agents
 Coordinates 6 V2.3 agents with 4M memory constraint
 """
-import importlib
+import importlib.util
 import json
+import re
 import sys
 import time
 import traceback
 from datetime import datetime
 from pathlib import Path
 from typing import Any, Dict, List, Optional
+
+
+def _load_agent_module(module_path: str) -> Any:
+    """Load an agent by file.
+
+    Agent file names contain a version ("..._v2.3_OPTIMIZED.py"). The normal import
+    system reads that dot as a package separator, so import_module can never find them.
+    """
+    stem = module_path.removeprefix("local_mcp.agents.")
+    path = Path(__file__).resolve().parent / "agents" / f"{stem}.py"
+    if not path.is_file():
+        raise ImportError(f"agent file not found: {path.name}")
+    name = "local_mcp.agents." + re.sub(r"\W", "_", stem)
+    spec = importlib.util.spec_from_file_location(name, path)
+    if spec is None or spec.loader is None:
+        raise ImportError(f"cannot load {path.name}")
+    module = importlib.util.module_from_spec(spec)
+    sys.modules[name] = module
+    try:
+        spec.loader.exec_module(module)
+    except BaseException:
+        sys.modules.pop(name, None)
+        raise
+    return module
 
 
 class AgentOrchestratorV3:
@@ -90,7 +115,7 @@ class AgentOrchestratorV3:
         for agent_name, module_path, class_name in agent_configs:
             try:
                 self._log_dmaic("INIT", f"Loading agent: {agent_name}")
-                module = importlib.import_module(module_path)
+                module = _load_agent_module(module_path)
                 agent_class = getattr(module, class_name)
 
                 self.agents[agent_name] = {
@@ -114,9 +139,11 @@ class AgentOrchestratorV3:
             f'Initialization complete: {self.performance_metrics["agents_initialized"]} agents loaded',
         )
 
+        failed = [k for k, v in self.agents.items() if v["status"] == "failed"]
         return {
-            "status": "initialized",
+            "status": "failed" if len(failed) == len(self.agents) else "initialized",
             "agents_loaded": self.performance_metrics["agents_initialized"],
+            "agents_failed": failed,
             "timestamp": datetime.now().isoformat(),
         }
 

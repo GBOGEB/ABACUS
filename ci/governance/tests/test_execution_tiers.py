@@ -19,10 +19,10 @@ WRITE_SCOPES = (
 )
 # Owner-approved immutable pin for the trusted-main SARIF publisher in
 # cd-pipeline.yml. Changing it is an explicit approval, not a Dependabot bump.
-# github/codeql-action v4.39.3, verified via ls-remote 2026-11-10
-APPROVED_UPLOAD_SARIF_PIN = "33d7b85da1a04171e211befe2c739303b9a4c066"
-# github/codeql-action v4.39.1 (previously approved; must now be rejected)
-SUPERSEDED_UPLOAD_SARIF_PIN = "9b3254085494b55a0f7c4c2b3d2d52cc712ce370"
+# github/codeql-action v4.39.7, verified via ls-remote 2026-12-24
+APPROVED_UPLOAD_SARIF_PIN = "536ab0cf61cdc964bbc218ac93b5274e7c297b2c"
+# github/codeql-action v4.39.3 (previously approved; must now be rejected)
+SUPERSEDED_UPLOAD_SARIF_PIN = "33d7b85da1a04171e211befe2c739303b9a4c066"
 
 
 class ExecutionTierTests(unittest.TestCase):

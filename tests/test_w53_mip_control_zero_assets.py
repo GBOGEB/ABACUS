@@ -160,7 +160,7 @@ def test_smoke_native_sha_is_deterministic_and_probes_observed(tmp_path, monkeyp
     first = mod.run_self_smoke()
     second = mod.run_self_smoke()
     assert first["success"] is True
-    assert first["passed"] == first["total"] == 7
+    assert first["passed"] == first["total"] == 8
     assert first["deterministic_sha256"] == second["deterministic_sha256"]
     assert len(first["deterministic_sha256"]) == 64
 
@@ -186,7 +186,7 @@ def test_smoke_failing_stage_is_reported_with_captured_stdout(monkeypatch):
 
     monkeypatch.setattr(mod, "_probe_ssot", fails)
     receipt = mod.run_self_smoke()
-    assert receipt["passed"] == 6
+    assert receipt["passed"] == 7
     assert receipt["success"] is False
     row = next(x for x in receipt["stages"] if x["name"] == "ssot_authority")
     assert row["status"] == "FAIL"
