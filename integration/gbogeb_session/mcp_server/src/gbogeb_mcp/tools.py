@@ -33,8 +33,39 @@ from .topology import TopologyNavigator
 # Repository root paths (configurable via environment variables)
 # ============================================================================
 
-GBA_ROOT = os.environ.get("GBOGEB_GBA_ROOT", "/home/ubuntu/gbogeb_abacus")
-GBC_ROOT = os.environ.get("GBOGEB_GBC_ROOT", "/home/ubuntu/gbogeb_codex")
+TOPOLOGY = Path("config") / "knowledge_topology.json"
+# Where the server's data sits inside a normal clone of each repository.
+GBA_DATA = Path("integration") / "gbogeb_session" / "governance"
+GBC_DATA = Path("integrations") / "gbogeb_session" / "assets_governance"
+
+
+def resolve_root(value: str, nested: Path) -> str:
+    """Accept either the data folder itself or a clone of the repository."""
+    root = Path(value)
+    if not (root / TOPOLOGY).is_file() and (root / nested / TOPOLOGY).is_file():
+        return str(root / nested)
+    return str(root)
+
+
+GBA_ROOT = resolve_root(
+    os.environ.get("GBOGEB_GBA_ROOT", "/home/ubuntu/gbogeb_abacus"), GBA_DATA
+)
+GBC_ROOT = resolve_root(
+    os.environ.get("GBOGEB_GBC_ROOT", "/home/ubuntu/gbogeb_codex"), GBC_DATA
+)
+
+
+def configuration_errors() -> list[str]:
+    """Setup problems that would make every tool fail, in plain words."""
+    return [
+        f"{variable}: no {TOPOLOGY.as_posix()} found in {root}; "
+        f"set it to your clone of GBOGEB/{repository}"
+        for variable, root, repository in (
+            ("GBOGEB_GBA_ROOT", GBA_ROOT, "ABACUS"),
+            ("GBOGEB_GBC_ROOT", GBC_ROOT, "CODEX"),
+        )
+        if not (Path(root) / TOPOLOGY).is_file()
+    ]
 
 
 def _get_navigator() -> TopologyNavigator:
@@ -397,9 +428,12 @@ def validate_physics(data: dict[str, Any] | None = None) -> dict[str, Any]:
             # Validate supplied parameters
             engine = HeliumPropertyEngine()
             temp_k = data.get("temperature_K", 2.0)
-            pressure_bar = data.get("pressure_bar", 1.2)
 
             results["input"] = data
+            if "pressure_bar" in data:
+                results["pressure_basis"] = (
+                    "pressure_bar is not used: the property fits depend on temperature only, at about 1.2 bar"
+                )
             results["enthalpy_J_g"] = engine.enthalpy(temp_k)
             results["density_kg_m3"] = engine.density(temp_k)
             results["viscosity_Pa_s"] = engine.viscosity(temp_k)

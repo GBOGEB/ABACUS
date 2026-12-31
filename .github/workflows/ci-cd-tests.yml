@@ -769,13 +769,19 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           python -m pip install --upgrade "setuptools>=83.0.0"
-          # Exact-head Safety 3.8.1 found three CVEs in transitive filelock
-          # 3.32.7. The reported affected ranges end at 4.2.0.
-          # Keep Safety enforcement unchanged; pin and verify the scanned
-          # environment instead of suppressing or ignoring findings.
-          python -m pip install "bandit==1.9.4" safety "filelock==4.2.12"
+          python -m pip install "bandit==1.9.4"
           python -m pip check
-          python -m pip show setuptools nltk filelock
+          # Safety gets its own environment (#2853). Installed beside a
+          # filelock pin, pip fell back to Safety 3.2.3, which crashes on
+          # start, so nothing was scanned.
+          python -m venv "$RUNNER_TEMP/safety"
+          "$RUNNER_TEMP/safety/bin/pip" install "safety==3.8.1"
+          "$RUNNER_TEMP/safety/bin/pip" check
+
+      - name: Resolve the dependencies ABACUS installs
+        run: >-
+          python scripts/ci/dependency_inventory.py
+          --out dependency-inventory
 
       - name: Run Bandit
         id: bandit
@@ -822,8 +828,11 @@ jobs:
         shell: bash
         run: |
           # Keep Safety's failing exit status; retain diagnostics privately.
+          INVENTORY=dependency-inventory
           set +e
-          safety check --json > safety-report.json 2> safety-stderr.log
+          "$RUNNER_TEMP/safety/bin/safety" check --json \
+            -r "$INVENTORY/runtime.txt" -r "$INVENTORY/test.txt" \
+            > safety-report.json 2> safety-stderr.log
           status=$?
           set -e
           echo "Safety exit status: $status" >> "$GITHUB_STEP_SUMMARY"
@@ -888,6 +897,7 @@ jobs:
             bandit-policy-decision.json
             safety-report.json
             safety-stderr.log
+            dependency-inventory/
             security-red-root-delta.json
           if-no-files-found: warn
 
