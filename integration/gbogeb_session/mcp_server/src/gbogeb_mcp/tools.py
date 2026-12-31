@@ -428,9 +428,12 @@ def validate_physics(data: dict[str, Any] | None = None) -> dict[str, Any]:
             # Validate supplied parameters
             engine = HeliumPropertyEngine()
             temp_k = data.get("temperature_K", 2.0)
-            pressure_bar = data.get("pressure_bar", 1.2)
 
             results["input"] = data
+            if "pressure_bar" in data:
+                results["pressure_basis"] = (
+                    "pressure_bar is not used: the property fits depend on temperature only, at about 1.2 bar"
+                )
             results["enthalpy_J_g"] = engine.enthalpy(temp_k)
             results["density_kg_m3"] = engine.density(temp_k)
             results["viscosity_Pa_s"] = engine.viscosity(temp_k)

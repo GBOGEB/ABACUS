@@ -30,10 +30,10 @@ def sr_bradley_terry(ids, comps, iterations=200, prior=0.1):
         w = idx.get(c["winnerId"])
         if w is None:
             continue
-        l = b if w == a else a
+        loser = b if w == a else a
         wins[w] += 1
-        losses[l] += 1
-        wij[w][l] += 1
+        losses[loser] += 1
+        wij[w][loser] += 1
         nij[a][b] += 1
         nij[b][a] += 1
     pi = [1.0] * n

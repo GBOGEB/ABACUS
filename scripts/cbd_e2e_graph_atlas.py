@@ -437,7 +437,10 @@ def main():
     parser.add_argument("--stage-receipt", type=Path, action="append", default=[])
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
-    load = lambda p: json.loads(p.read_text(encoding="utf-8"))
+
+    def load(p):
+        return json.loads(p.read_text(encoding="utf-8"))
+
     result = build(
         [load(p) for p in args.cohort],
         [load(p) for p in args.native],

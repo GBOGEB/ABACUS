@@ -60,7 +60,6 @@ def test_exact_covered_eligible_and_root_family_no_double_count():
 
 
 def test_expected_source_totals_must_match():
-    x = rollup(sample(), head_sha=SHA)
     correct = {
         "covered_lines": 5,
         "num_statements": 22,

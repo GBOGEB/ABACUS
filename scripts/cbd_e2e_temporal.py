@@ -294,7 +294,10 @@ def main():
     parser.add_argument("--timeline", type=Path, nargs=2, required=True)
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
-    data = lambda p: json.loads(p.read_text(encoding="utf-8"))
+
+    def data(p):
+        return json.loads(p.read_text(encoding="utf-8"))
+
     result = augment(data(args.graph), [data(x) for x in args.timeline])
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text(json.dumps(result, sort_keys=True, indent=2) + "\n")
