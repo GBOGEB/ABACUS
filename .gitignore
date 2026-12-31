@@ -219,3 +219,6 @@ venv*/
 
 # Local TestPilot receipts
 .testpilot/
+
+# Abacus AI platform workspace marker: local only, never commit
+.abacus.donotdelete
