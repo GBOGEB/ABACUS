@@ -7,8 +7,8 @@ import io
 import json
 import tempfile
 import unittest
+import unittest.mock
 from pathlib import Path
-from unittest import mock
 
 PATH = Path(__file__).resolve().parents[1] / "scripts/ci/safety_report_guard.py"
 SPEC = importlib.util.spec_from_file_location("safety_report_guard", PATH)
@@ -156,7 +156,7 @@ class CommandLineTests(unittest.TestCase):
                 str(inventory_path),
             ]
             out = io.StringIO()
-            with mock.patch("sys.argv", argv), contextlib.redirect_stdout(out):
+            with unittest.mock.patch("sys.argv", argv), contextlib.redirect_stdout(out):
                 status = GUARD.main()
         return status, out.getvalue()
 
