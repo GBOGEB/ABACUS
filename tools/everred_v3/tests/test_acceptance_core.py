@@ -5,7 +5,6 @@ from acceptance import core
 
 
 def fixture():
-    sh = "a" * 40
     ab = "GBOGEB/ABACUS"
     ctx = {
         repo: {

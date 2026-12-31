@@ -331,7 +331,10 @@ def main():
     parser.add_argument("--before", type=Path)
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
-    load = lambda path: json.loads(path.read_text(encoding="utf-8"))
+
+    def load(path):
+        return json.loads(path.read_text(encoding="utf-8"))
+
     after = load(args.graph)
     result = project(after)
     if args.before:

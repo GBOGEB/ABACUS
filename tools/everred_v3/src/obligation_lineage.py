@@ -196,7 +196,7 @@ def compare(before, after):
     for family in FAMILIES:
         old = before["totals"][family]
         new = after["totals"][family]
-        gain, regress, new_on_stable, retired_on_stable = set(), set(), set(), set()
+        gain, regress = set(), set()
         if profile_ok:
             for path in sorted(unchanged):
                 previous = all_left[path]

@@ -167,16 +167,14 @@ def test_enforce_directory_and_duplicates(tmp_path):
     assert not res.passed
 
 
-def check_production_defect_enforce_directory_skips_dotted_root(tmp_path, monkeypatch):
-    """A root like '../docs' makes every file look hidden (path.parts, not rel)."""
-    # Reproduction of a production_defect (see WAVE_LEDGER.jsonl). Named check_*
-    # so the governed suite does not collect it: a pinned defect must never block
-    # the fix. Run on demand: pytest -o python_functions=check_* <this file>
+def test_enforce_directory_reads_a_root_below_a_dotted_path(tmp_path, monkeypatch):
+    """A root like '../docs' is read; only names below the root can hide a file."""
+    # Was a pinned production_defect (WAVE_LEDGER.jsonl, wave 5); fixed for #2768.
     write(tmp_path / "docs" / "a.md", "---\nslide_id: d-s-1\n---\n")
     (tmp_path / "work").mkdir()
     monkeypatch.chdir(tmp_path / "work")
     res = se.enforce_directory("../docs")
-    assert res.findings == []
+    assert [f.slide_id for f in res.findings] == ["d-s-1"]
 
 
 def call_main(monkeypatch, *args):

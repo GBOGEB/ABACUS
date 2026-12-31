@@ -432,9 +432,6 @@ class Phase0Init:
 
 
 if __name__ == "__main__":
-    from ..config import DMAICConfig
-    from ..core.state import StateManager
-
     config = DMAICConfig()
     state_mgr = StateManager(config.paths.state_dir)
     phase0 = Phase0Init(config, state_mgr)

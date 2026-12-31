@@ -473,7 +473,7 @@ export function ResultsClient() {
                           ))}
                           <Tooltip
                             cursor={{ strokeDasharray: '3 3' }}
-                            formatter={(val: number) => fmt(val)}
+                            formatter={(val) => fmt(Number(val))}
                             labelFormatter={() => ''}
                             contentStyle={{ fontSize: 12 }}
                           />
@@ -527,9 +527,9 @@ export function ResultsClient() {
                           <CartesianGrid strokeDasharray="3 3" stroke="#E9D5FF" vertical={false} />
                           <XAxis dataKey="name" tick={{ fontSize: 11 }} />
                           <YAxis tickFormatter={(v: number) => `${Math.round(v * 100)}%`} tick={{ fontSize: 10 }} />
-                          <Tooltip formatter={(v: number) => pct(v)} contentStyle={{ fontSize: 12 }} />
+                          <Tooltip formatter={(v) => pct(Number(v))} contentStyle={{ fontSize: 12 }} />
                           <Bar dataKey="variance" fill="#7030A0" radius={[4, 4, 0, 0]}>
-                            <LabelList dataKey="variance" position="top" formatter={(v: number) => pct(v)} style={{ fontSize: 10, fill: '#4B5563' }} />
+                            <LabelList dataKey="variance" position="top" formatter={(v) => pct(Number(v))} style={{ fontSize: 10, fill: '#4B5563' }} />
                           </Bar>
                         </BarChart>
                       </ResponsiveContainer>
