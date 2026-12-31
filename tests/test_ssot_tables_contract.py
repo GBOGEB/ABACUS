@@ -8,11 +8,10 @@ fails here.
 
 from dataclasses import asdict
 
-from models.qps_line_s import ssot_tables
-from models.qps_line_s.contract_values import (
-    contract_values_sha256,
-    load_contract_values,
-)
+from models.qps_line_s import contract_values, ssot_tables
+
+load_contract_values = contract_values.load_contract_values
+contract_values_sha256 = contract_values.contract_values_sha256
 
 CONTRACT_SHA256 = "16b56d57a70034614a8b95ddb92e47aafb0d3328d99a6d9b7e46aa8729ee2779"
 # Update together with a new contract_values.json from the private repository.
@@ -86,10 +85,8 @@ def test_table_29_drift_is_reported():
 
 
 def test_edited_values_file_changes_the_digest(tmp_path):
-    from models.qps_line_s.contract_values import CONTRACT_VALUES_PATH
-
     edited = tmp_path / "contract_values.json"
-    text = CONTRACT_VALUES_PATH.read_text(encoding="utf-8")
+    text = contract_values.CONTRACT_VALUES_PATH.read_text(encoding="utf-8")
     edited.write_text(text.replace("10413.9", "10413.8"), encoding="utf-8")
     assert contract_values_sha256(edited) != VALUES_SHA256
 

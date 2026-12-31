@@ -38,7 +38,8 @@ def test_contract_values_hold_no_sentences():
         return [node] if isinstance(node, str) else []
 
     values = load_contract_values()
-    assert values.pop("note").startswith("Numbers only")
+    note = values.pop("note")
+    assert note.startswith("Numbers only")
     assert max(len(text.split()) for text in strings(values)) <= 2
 
 
@@ -47,7 +48,8 @@ def test_contract_values_hold_no_sentences():
 
 def test_ssot_heat_loads_rtm_292_envelope_matches_contract():
     bound = dict(_yaml("ssot_heat_loads.yaml")["rtm_292_envelope"])
-    assert bound.pop("source") == "RTM_292"
+    source = bound.pop("source")
+    assert source == "RTM_292"
     assert bound == rtm_292_envelope()
 
 
