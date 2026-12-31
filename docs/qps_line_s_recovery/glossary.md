@@ -19,15 +19,11 @@ Each entry gives the term, its type and its definition.
   events.
 - **RTM-261** (requirement): Requirement for the system to cope with helium
   return flow through Line S during normal and abnormal operation.
-- **RTM-292** (requirement): QRB.S flow conditions (Addendum II rev 146, p. 68):
-  nominal return pressure 1.1 bar +/- 5 mbar, minimum allowable pressure 1.05
-  bar, and return-flow use cases of 0.1, 100 (spikes to 150) and 200 g/s. It
-  sets no maximum pressure.
-- **RTM-293** (requirement): QPS design and operating sequences shall not let
-  the WPS.S pressure drop below the RTM-292 minimum (rev 146, p. 69).
-- **RTM-061** (requirement): Failure classes A, B and C for the availability and
-  reliability assessment (rev 146, p. 38). Classes A and B carry the Thermal
-  Shield temperature limit bullets mirrored as REQ-130 and REQ-131.
+- **RTM-292** (requirement): QRB.S envelope (Addendum II rev 146, p. 68). Numbers
+  in `contract_values.json`. It sets no maximum pressure.
+- **RTM-293** (requirement): Applies the RTM-292 minimum to QPS (rev 146, p. 69).
+- **RTM-061** (requirement): Failure classes A, B and C (rev 146, p. 38). The
+  shield limit must hold in A and B; those two rules are REQ-130 and REQ-131.
 - **Bounded pressure buffer** (concept): Temporary Line S accumulation accepted
   only if pressure remains below all applicable limits and no credited no-loss
   case vents helium.

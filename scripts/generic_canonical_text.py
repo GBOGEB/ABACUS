@@ -60,9 +60,8 @@ COPIES = {
     "rtm_integration/docs/QPLANT_RTM_Engineering_Handover.md": RTM_PAGE,
 }
 AUDIT_NOTE = "[line text removed: it quoted a controlled document]"
-# tests/test_rtm292_contract.py binds these two rows to the Line S contract extract in docs/qps_line_s_recovery.
-# That extract feeds the helium model with real values, so both stay until the owner decides on it.
-KEPT_ROWS = {"REQ-130", "REQ-131"}
+# Made generic after everything else, so that adding them left every other word choice unchanged.
+LATE_ROWS = {"REQ-130", "REQ-131"}
 WORDS = [
     "amber",
     "angle",
@@ -570,16 +569,19 @@ class Twinner:
             flags=re.DOTALL,
         )
 
-    def requirements(self, rows: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    def requirements(
+        self, rows: list[dict[str, Any]], late: bool = False
+    ) -> list[dict[str, Any]]:
+        """One pass per group: rows of the other group are returned as they are."""
         return [
             (
-                row
-                if row["id"] in KEPT_ROWS
-                else {
+                {
                     **row,
                     "text": self.text(row["text"]),
                     "section": self.line(row["section"]),
                 }
+                if (row["id"] in LATE_ROWS) == late
+                else row
             )
             for row in rows
         ]
@@ -612,6 +614,8 @@ def build(originals: Path) -> dict[str, str]:
             else:
                 twin = twinner.requirements(data)
             out[name] = json.dumps(twin, indent=2, ensure_ascii=False) + "\n"
+    rows = twinner.requirements(json.loads(out[REQUIREMENTS]), late=True)
+    out[REQUIREMENTS] = json.dumps(rows, indent=2, ensure_ascii=False) + "\n"
     out.update(rtm_files(originals))
     out.update({copy: out[first] for copy, first in COPIES.items()})
     out[AUDIT] = audit((originals / AUDIT).read_text(encoding="utf-8"))
@@ -620,8 +624,6 @@ def build(originals: Path) -> dict[str, str]:
 
 def strings(node: Any, key: str = "") -> list[str]:
     if isinstance(node, dict):
-        if node.get("id") in KEPT_ROWS:
-            return []
         return [
             s
             for k, v in node.items()

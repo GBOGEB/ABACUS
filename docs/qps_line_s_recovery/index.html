@@ -108,9 +108,9 @@
   </div>
   <div class="card">
     <h3>Contract source (private)</h3>
-    <p><a href="https://github.com/GBOGEB/cryoplant-project/blob/main/triage/w365/qpsdeck_icd_family/inputs/contract/addendum2_rev146.json">cryoplant-project W365 addendum2_rev146.json</a>.
-    CI compares it with the vendored extracts on every run, using the
-    repository secret <code>CRYOPLANT_READ_TOKEN</code>.</p>
+    <p>The contract text is kept in cryoplant-project. That repository derives
+    <code>contract_values.json</code> from it and compares the copy on ABACUS
+    main with the contract, so no token is needed here.</p>
   </div>
 </div>
 
@@ -144,27 +144,26 @@
 <h2>Contract source bindings</h2>
 <div class="wrap">
 <table>
-  <thead><tr><th>Vendored extract</th><th>Bound to</th><th>Test</th><th>Open</th></tr></thead>
+  <thead><tr><th>Contract numbers</th><th>Bound to</th><th>Test</th><th>Open</th></tr></thead>
   <tbody>
     <tr>
       <td>App. 11.2 Tables 27-29</td>
-      <td><code>ssot_tables.py</code> masses, Table 28 coefficients and equations, Table 29 enthalpy</td>
+      <td><code>ssot_tables.py</code> masses, Table 28 coefficients, Table 29 enthalpy</td>
       <td><code>tests/test_ssot_tables_contract.py</code></td>
-      <td class="links"><a href="addendum2_rev146_tables_27_29.json">Local</a>
-        <a href="https://github.com/GBOGEB/ABACUS/blob/main/docs/qps_line_s_recovery/addendum2_rev146_tables_27_29.json">GitHub</a></td>
+      <td class="links"><a href="contract_values.json">Local</a>
+        <a href="https://github.com/GBOGEB/ABACUS/blob/main/docs/qps_line_s_recovery/contract_values.json">GitHub</a></td>
     </tr>
     <tr>
       <td>RTM-292, RTM-293, RTM-061, Table 7</td>
       <td><code>ssot_heat_loads.yaml</code> RTM-292 envelope, ASSUM-PLIMIT sources, scenario inflows, qplant REQ-130/131</td>
       <td><code>tests/test_rtm292_contract.py</code></td>
-      <td class="links"><a href="addendum2_rev146_rtm_292_293_061.json">Local</a>
-        <a href="https://github.com/GBOGEB/ABACUS/blob/main/docs/qps_line_s_recovery/addendum2_rev146_rtm_292_293_061.json">GitHub</a></td>
+      <td class="links"><a href="contract_values.json">Local</a>
+        <a href="https://github.com/GBOGEB/ABACUS/blob/main/docs/qps_line_s_recovery/contract_values.json">GitHub</a></td>
     </tr>
   </tbody>
 </table>
 </div>
-<p>Upstream drift check (also run in CI):</p>
-<pre><code>python -m models.qps_line_s.contract_tables --contract &lt;path to addendum2_rev146.json&gt;</code></pre>
+<p>To update: derive the file again in cryoplant-project and copy it here unchanged.</p>
 
 <h2>What the bindings found</h2>
 <ul>

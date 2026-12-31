@@ -73,29 +73,27 @@ remaining mode topology and the full recovery procedure remain incomplete.
 
 ### RTM-292 interpretation
 
-RTM-292 sets the flow conditions at QRB.S (Addendum II rev 146, p. 68,
-"Warm Piping System (WPS) > Specificities for Line S interface"):
+RTM-292 (Addendum II rev 146, p. 68) sets the QRB.S envelope for the model:
 
-- nominal flow temperature: ambient temperature +/- 15 K;
-- nominal return pressure: 1.1 bar +/- 5 mbar;
-- minimum allowable pressure: 1.05 bar;
-- mass-flow use cases: residual return <= 0.1 g/s continuous;
-  uncontrolled reheating 100 g/s nominal with spikes to 150 g/s during
-  6-8 h; QVE insulation-vacuum break spike up to 200 g/s for ~100 s;
-- clean helium suitable for direct use.
+| Quantity | Value |
+| --- | --- |
+| Temperature | ambient, +/- 15 K |
+| Return pressure, nominal | 1.1 bar, +/- 5 mbar |
+| Return pressure, minimum | 1.05 bar |
+| Residual return | 0.1 g/s |
+| Reheating | 100 g/s, peaks of 150 g/s, 6-8 h |
+| QVE vacuum break | 200 g/s peak, about 100 s |
 
-RTM-293 (p. 69) adds that QPS design and operating sequences shall not let
-the WPS.S pressure drop below the RTM-292 minimum.
+RTM-293 (p. 69) makes the QPS keep to the same minimum pressure.
 
 RTM-292 states no maximum pressure or build-up ceiling. The earlier reading
 "pressure build-up requirement" was wrong.
 
 ### RTM-292 current evidence
 
-The wording is vendored verbatim in
-`docs/qps_line_s_recovery/addendum2_rev146_rtm_292_293_061.json`
-(cryoplant-project `b0dddd9b` contract extraction, contract JSON sha256
-`16b56d57...`). `tests/test_rtm292_contract.py` checks it against the
+The numbers are in `docs/qps_line_s_recovery/contract_values.json`, derived
+from the contract in the private project repository, which keeps the clause
+text. `tests/test_rtm292_contract.py` checks them against the
 `rtm_292_envelope` in `ssot_heat_loads.yaml` and the scenario flows.
 
 `ASSUM-PLIMIT` (1.30 bar) is the `p_fullop_backpressure` value from the
@@ -129,15 +127,9 @@ Remaining source/calibration items are listed below.
 
 ### REQ-130 / REQ-131 interpretation
 
-Each QCELL shall stay at or below the defined Thermal Shield temperature
-limit for the entire failure event. Both IDs carry the same wording
-(Addendum II "Availability & Reliability", paragraphs 538 and 543 in
-`qplant/canonical_master/attributes/requirements.json`).
-
-In contract numbering they are the Class A and Class B bullets of RTM-061
-(rev 146, p. 38): failure of sustaining 2 K operation (restored within
-24 h) and failure of sustaining 2 K refrigeration (recovered within 5 days).
-Class C allows the limit to be exceeded.
+The two IDs are the same rule for two failure classes of RTM-061 (rev 146,
+p. 38): in Class A and in Class B the shield limit must hold in every QCELL.
+In Class C it need not. The wording is kept in the private project repository.
 
 ### REQ-130 / REQ-131 current evidence
 
@@ -149,9 +141,9 @@ model. It reports `ts_at_dryout_k` and a 10-minute `series` of T_TS.
 magnitude and the dry-out bracket of that model.
 
 `tests/test_ssot_tables_contract.py` asserts that every Tables 27-29 value
-in `models/qps_line_s/ssot_tables.py` equals the vendored contract rows in
-`docs/qps_line_s_recovery/addendum2_rev146_tables_27_29.json`
-(cryoplant-project W365 extraction, contract JSON sha256 `16b56d57...`).
+in `models/qps_line_s/ssot_tables.py` equals the contract numbers in
+`docs/qps_line_s_recovery/contract_values.json`
+(contract extraction sha256 `16b56d57...`).
 
 The TS Mass lump is a thermal-shield proxy; QCELL-level temperatures are not
 modelled. Rev 146 gives no number for the Thermal Shield temperature limit.
@@ -175,10 +167,9 @@ compares T_TS(t) with it.
 - `models/qps_line_s/recovery_model.py`
 - `models/qps_line_s/loop_transient.py`
 - `models/qps_line_s/ssot_tables.py`
-- `docs/qps_line_s_recovery/addendum2_rev146_tables_27_29.json`
+- `docs/qps_line_s_recovery/contract_values.json`
 - `tests/test_loop_transient.py`
 - `tests/test_ssot_tables_contract.py`
-- `docs/qps_line_s_recovery/addendum2_rev146_rtm_292_293_061.json`
 - `tests/test_rtm292_contract.py`
 - `docs/qps_line_s_recovery/appendix_8_4_mode_valve_extraction.yaml`
 
@@ -191,8 +182,8 @@ compares T_TS(t) with it.
 
 ## Remaining traceability / evidence gaps
 
-1. Closed: RTM-292 wording and source location are bound (rev 146, p. 68;
-   vendored and tested).
+1. Closed: RTM-292 numbers and source location are bound (rev 146, p. 68;
+   tested here, and compared with the contract in the private repository).
 2. Bind source pedigree for `MDOT_IN_PRE_HP_MAX = 112 g/s`. It is not an
    RTM-292 use case; its only repository source is the HP compressor 72 Hz
    maximum reference, so it remains unresolved.
