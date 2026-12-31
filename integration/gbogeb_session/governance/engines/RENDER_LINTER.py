@@ -454,11 +454,11 @@ def lint_directory(
     for path in sorted(root.rglob("*")):
         if path.is_file() and path.suffix in LINTABLE_EXTENSIONS:
             # Skip build artifacts and hidden directories
-            rel = str(path.relative_to(root))
+            # (below root only: a hidden or build-named parent must not hide the whole tree)
             if any(
                 part.startswith(".")
                 or part in ("_site", "node_modules", "vendor", "__pycache__")
-                for part in path.parts
+                for part in path.relative_to(root).parts
             ):
                 continue
             file_results = lint_file(str(path), enabled_rules)
