@@ -14,11 +14,11 @@ from __future__ import annotations
 
 import argparse
 import ast
+import hashlib
 import html
 import importlib.util
 import io
 import json
-import random
 import re
 import sys
 from pathlib import Path
@@ -166,6 +166,16 @@ WORDS = [
     "winter",
     "wooden",
     "yellow",
+    "ant",
+    "bee",
+    "elm",
+    "fig",
+    "jam",
+    "oak",
+    "owl",
+    "sky",
+    "tea",
+    "toy",
 ]
 TRIGGERS = {"shall", "must", "should", "required"}
 RECORD = re.compile(r"\b(?:REQ|SEC|TAB|TBL|FIG|EQ|EQN|PARA)-\d+\b")
@@ -277,6 +287,16 @@ SAME = [
 ]
 
 
+SHORT = [word for word in WORDS if len(word) <= 5]
+TINY = [word for word in WORDS if len(word) == 3]
+WIDTH = 80  # the Markdown line limit: a twin must not add lines over it
+
+
+def too_long(line: str) -> bool:
+    """The linter's own rule: over the limit, and not just because of the last word."""
+    return " " in line[WIDTH:]
+
+
 class TwinError(RuntimeError):
     """A twin does not have the structure of its original."""
 
@@ -316,11 +336,7 @@ def shape(criteria: str) -> str:
 
 
 def rtm_text(source: str, seed: int) -> str:
-    pick, low, numbers = (
-        random.Random(seed),
-        source.lower(),
-        {},
-    )  # nosec B311 - word choice, not security
+    pick, low, numbers = Picker(str(seed)), source.lower(), {}
     kept = [m.span() for rule in RULES for m in re.finditer(re.escape(rule), low)]
 
     def swap(match: re.Match[str]) -> str:
@@ -333,7 +349,7 @@ def rtm_text(source: str, seed: int) -> str:
             a < match.end() and match.start() < b for a, b in kept
         ):
             return word
-        return pick.choice(QUIET)
+        return pick.choice([word for word in QUIET if len(word) <= 6])
 
     return re.sub(r"\d(?:[\d.,]*\d)?|[^\W\d_]+", swap, source)
 
@@ -372,7 +388,9 @@ def rtm_files(originals: Path) -> dict[str, str]:
             new_text, new_value = rtm_text(joined, 1_000_003 * index + attempt).split(
                 " | "
             )
-            if results(new_text) == results(text):
+            label = "**Description:** "
+            wraps = too_long(label + text) or not too_long(label + new_text)
+            if wraps and results(new_text) == results(text):
                 break
         else:
             raise TwinError(
@@ -414,7 +432,7 @@ def rtm_files(originals: Path) -> dict[str, str]:
     anchor = b"        requirements_data = ["
     raw = raw.replace(anchor, b"        " + marker.encode() + anchor, 1)
     head, _, rest = page.partition("\n")
-    return {GENERATOR: raw.decode("utf-8"), RTM_PAGE: f"{head}\n\n*{MARKER}*\n{rest}"}
+    return {GENERATOR: raw.decode("utf-8"), RTM_PAGE: f"{head}\n\n{MARKER}.\n{rest}"}
 
 
 def rtm_json(generator: Path) -> str:
@@ -452,22 +470,32 @@ def rtm_foreign_words(source: str) -> list[str]:
     )
 
 
+class Picker:
+    """Repeatable word choice. It depends on the seed and on how many words were chosen before."""
+
+    def __init__(self, seed: str) -> None:
+        self.seed, self.count = seed, 0
+
+    def choice(self, words: list[str]) -> str:
+        self.count += 1
+        digest = hashlib.sha256(f"{self.seed}/{self.count}".encode()).digest()
+        return words[int.from_bytes(digest[:8], "big") % len(words)]
+
+
 class Twinner:
     def __init__(self, seed: int = 2026) -> None:
         self.seed, self.seen = seed, {}
 
-    def text(self, source: str) -> str:
+    def text(self, source: str, attempt: int = 0, words: list[str] = WORDS) -> str:
         """Equal text gives equal output. The choice depends on first appearance only."""
         ordinal = self.seen.setdefault(source, len(self.seen))
-        pick = random.Random(
-            self.seed * 1_000_003 + ordinal
-        )  # nosec B311 - word choice, not security
+        pick = Picker(f"{self.seed}/{ordinal}/{attempt}")
 
         def swap(match: re.Match[str]) -> str:
             word = match.group(0)
             if word.lower() in TRIGGERS:
                 return word
-            return "X" if any(ch.isdigit() for ch in word) else pick.choice(WORDS)
+            return "X" if any(ch.isdigit() for ch in word) else pick.choice(words)
 
         out, position = [], 0
         for match in RECORD.finditer(source):
@@ -484,9 +512,30 @@ class Twinner:
         return head + self.text(source[len(head) :])
 
     def markdown(self, source: str) -> str:
-        lines = [self.line(line) for line in source.split("\n")]
-        lines[0] = f"{re.match(r'#* *', lines[0]).group(0)}{MARKER}"
-        return "\n".join(lines)
+        """Line for line. Short lines stay short and different headings stay different, as the linter requires."""
+        out, headings = [], {}
+        for line in source.split("\n"):
+            number = NUMBERING.match(line)
+            head = number.group(0) if number else ""
+            body = line[len(head) :]
+            for attempt in range(200):
+                twin = head + self.text(
+                    body,
+                    attempt,
+                    WORDS if not attempt else SHORT if attempt < 100 else TINY,
+                )
+                fits = too_long(line) or not too_long(twin)
+                title = twin.lstrip("# ") if line.startswith("#") else ""
+                if fits and (
+                    not title
+                    or headings.get(title, line.lstrip("# ")) == line.lstrip("# ")
+                ):
+                    break
+            if title:
+                headings[title] = line.lstrip("# ")
+            out.append(twin)
+        out[0] = f"{re.match(r'#* *', out[0]).group(0)}{MARKER}"
+        return "\n".join(out)
 
     def page(self, source: str) -> str:
         """HTML: tags, ids and links stay; text between tags goes. Style blocks hold no text."""
