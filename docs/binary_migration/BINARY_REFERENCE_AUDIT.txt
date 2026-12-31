@@ -1830,582 +1830,582 @@ deepagent-handover-package/analysis/QSYS_Analysis_Executive_Summary.md:86:2. **Q
 deepagent-handover-package/analysis/QSYS_Analysis_Executive_Summary.md:89:1. **QSYS - Commissioning Overview.pptx::11-13** - Commissioning procedures with lifecycle phases
 deepagent-handover-package/analysis/QSYS_Analysis_Executive_Summary.md:90:2. **QSYS - He Recovery.pptx::2** - He Recovery and Piping Pressure systems
 deepagent-handover-package/analysis/QSYS_Analysis_Executive_Summary.md:91:3. **QSYS - Installation Overview.pptx::17-23** - Installation procedures across multiple LCP phases
-deepagent-handover-package/analysis/qsys_analysis_report.md:15:| QSYS - ATS Database Management System.pptx | 20 | 9 | 0 | 2 | Buildings, Installation, ATS Database... |
-deepagent-handover-package/analysis/qsys_analysis_report.md:16:| QSYS - Architecture for MINERVA.pptx | 58 | 38 | 0 | 1 | Buildings, Installation, ATS Database... |
-deepagent-handover-package/analysis/qsys_analysis_report.md:17:| QSYS - Architecture for MINERVA_fontnorm.pptx | 8 | 0 | 0 | 1 | Buildings, Installation, ATS Database... |
-deepagent-handover-package/analysis/qsys_analysis_report.md:18:| QSYS - Commissioning Overview.pptx | 28 | 7 | 0 | 0 | He Recovery, Buildings, Top-level System... |
-deepagent-handover-package/analysis/qsys_analysis_report.md:19:| QSYS - He Recovery.pptx | 14 | 4 | 0 | 0 | He Recovery, ATS Database, IADR... |
-deepagent-handover-package/analysis/qsys_analysis_report.md:20:| QSYS - He Recovery_fontnorm.pptx | 14 | 4 | 0 | 0 | He Recovery, ATS Database, IADR... |
-deepagent-handover-package/analysis/qsys_analysis_report.md:21:| QSYS - IADR Overview.pptx | 10 | 3 | 0 | 1 | Buildings, Top-level System, ATS Database... |
-deepagent-handover-package/analysis/qsys_analysis_report.md:22:| QSYS - Installation Overview.pptx | 25 | 13 | 0 | 2 | He Recovery, Buildings, Top-level System... |
-deepagent-handover-package/analysis/qsys_analysis_report.md:23:| QSYS - Pipping Pressure Overview.pptx | 8 | 3 | 0 | 0 | He Recovery, Buildings, Top-level System... |
-deepagent-handover-package/analysis/qsys_analysis_report.md:24:| QSYS - Pipping Pressure Overview_fontnorm.pptx | 8 | 3 | 0 | 0 | He Recovery, Buildings, Top-level System... |
-deepagent-handover-package/analysis/qsys_analysis_report.md:25:| QSYS - Top-level system description.pptx | 31 | 10 | 0 | 2 | Buildings, Top-level System, ATS Database... |
-deepagent-handover-package/analysis/qsys_analysis_report.md:26:| QSYS Buildings Overview.pptx | 44 | 25 | 0 | 2 | He Recovery, Top-level System, Buildings... |
-deepagent-handover-package/analysis/qsys_analysis_report.md:27:| QSYS Buildings Overview_fontnorm.pptx | 44 | 25 | 0 | 2 | He Recovery, Top-level System, Buildings... |
-deepagent-handover-package/analysis/qsys_analysis_report.md:28:| QSYS Naming Conventions.pptx | 28 | 8 | 0 | 4 | He Recovery, Buildings, Installation... |
-deepagent-handover-package/analysis/qsys_analysis_report.md:29:| QSYS Naming Conventions_fontnorm.pptx | 28 | 8 | 0 | 4 | He Recovery, Buildings, Installation... |
-deepagent-handover-package/analysis/qsys_analysis_report.md:30:| QSYS Process and Utilities Overview.pptx | 16 | 10 | 0 | 2 | Buildings, Top-level System, ATS Database... |
-deepagent-handover-package/analysis/qsys_analysis_report.md:31:| Values_Commitments_v1 2025-06-05 19_04_08.pptx | 3 | 0 | 0 | 0 | Process Utilities |
-deepagent-handover-package/analysis/qsys_analysis_report.md:32:| redrawn_figure5.pptx | 1 | 0 | 0 | 0 | Architecture |
-deepagent-handover-package/analysis/qsys_analysis_report.md:33:| redrawn_figure5_fontnorm.pptx | 1 | 0 | 0 | 0 | Architecture |
-deepagent-handover-package/analysis/qsys_analysis_report.md:82:### QSYS - IADR Overview.pptx::5
-deepagent-handover-package/analysis/qsys_analysis_report.md:89:### QSYS Process and Utilities Overview.pptx::5
-deepagent-handover-package/analysis/qsys_analysis_report.md:96:### QSYS - Commissioning Overview.pptx::11
-deepagent-handover-package/analysis/qsys_analysis_report.md:103:### QSYS - Commissioning Overview.pptx::12
-deepagent-handover-package/analysis/qsys_analysis_report.md:110:### QSYS - Commissioning Overview.pptx::13
-deepagent-handover-package/analysis/qsys_analysis_report.md:117:### QSYS - He Recovery.pptx::2
-deepagent-handover-package/analysis/qsys_analysis_report.md:124:### QSYS - He Recovery_fontnorm.pptx::2
-deepagent-handover-package/analysis/qsys_analysis_report.md:131:### QSYS - Installation Overview.pptx::17
-deepagent-handover-package/analysis/qsys_analysis_report.md:138:### QSYS - Installation Overview.pptx::18
-deepagent-handover-package/analysis/qsys_analysis_report.md:145:### QSYS - Installation Overview.pptx::19
-deepagent-handover-package/analysis/qsys_analysis_report.md:152:### QSYS - Installation Overview.pptx::20
-deepagent-handover-package/analysis/qsys_analysis_report.md:159:### QSYS - Installation Overview.pptx::22
-deepagent-handover-package/analysis/qsys_analysis_report.md:166:### QSYS - Installation Overview.pptx::23
-deepagent-handover-package/analysis/qsys_analysis_report.md:173:### QSYS - ATS Database Management System.pptx::3
-deepagent-handover-package/analysis/qsys_analysis_report.md:180:### QSYS - ATS Database Management System.pptx::4
-deepagent-handover-package/analysis/qsys_analysis_report.md:187:### QSYS - ATS Database Management System.pptx::8
-deepagent-handover-package/analysis/qsys_analysis_report.md:194:### QSYS - ATS Database Management System.pptx::9
-deepagent-handover-package/analysis/qsys_analysis_report.md:201:### QSYS - Commissioning Overview.pptx::5
-deepagent-handover-package/analysis/qsys_analysis_report.md:208:### QSYS - Commissioning Overview.pptx::8
-deepagent-handover-package/analysis/qsys_analysis_report.md:215:### QSYS - Installation Overview.pptx::4
-deepagent-handover-package/analysis/qsys_analysis_report.md:458:| QSYS - ATS Database Management System.pptx::1 | QSYS –
-deepagent-handover-package/analysis/qsys_analysis_report.md:460:| QSYS - ATS Database Management System.pptx::2 |  | Index slide |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:461:| QSYS - ATS Database Management System.pptx::3 |  | Graphic Slide | Buildings; Installation | LCP 4 - Construction | Mechanical | TBL |
-deepagent-handover-package/analysis/qsys_analysis_report.md:462:| QSYS - ATS Database Management System.pptx::4 |  | Text Slide | Buildings | LCP 4 - Construction |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:463:| QSYS - ATS Database Management System.pptx::5 | Primary-system mnemonics (1) | Text Slide |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:464:| QSYS - ATS Database Management System.pptx::6 |  | Index slide |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:465:| QSYS - ATS Database Management System.pptx::7 | Status: 2nd ACC meeting 2025 | Title and Content |  | LCP 1 - Conceptual Design | Control Systems; Electrical... | TBL |
-deepagent-handover-package/analysis/qsys_analysis_report.md:466:| QSYS - ATS Database Management System.pptx::8 |  | Text Slide | ATS Database; Naming Conventions |  | Monitoring | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:467:| QSYS - ATS Database Management System.pptx::9 |  | Text Slide | ATS Database; Naming Conventions |  | Monitoring | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:468:| QSYS - ATS Database Management System.pptx::10 |  | 1_Text Slide |  |  | Electrical; HVAC |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:469:| QSYS - ATS Database Management System.pptx::11 |  | 1_Text Slide |  |  | Electrical | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:470:| QSYS - ATS Database Management System.pptx::12 |  | Text Slide |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:471:| QSYS - ATS Database Management System.pptx::13 |  | Text Slide |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:472:| QSYS - ATS Database Management System.pptx::14 |  | Text Slide |  |  | Electrical |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:473:| QSYS - ATS Database Management System.pptx::15 | Note on utilities | Text Slide | Process Utilities |  | Mechanical; Electrical... |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:474:| QSYS - ATS Database Management System.pptx::16 |  | Text Slide |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:475:| QSYS - ATS Database Management System.pptx::17 | Connections of the QVB | Text Slide |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:476:| QSYS - ATS Database Management System.pptx::18 | To do for mid-March release (15th) | 1_Text Slide |  |  | Monitoring; Electrical... | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:477:| QSYS - ATS Database Management System.pptx::19 | Use cases | 1_Text Slide |  |  | Electrical |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:478:| QSYS - ATS Database Management System.pptx::20 |  | Text Slide |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:479:| QSYS - Architecture for MINERVA.pptx::1 | QSYS Architecture
-deepagent-handover-package/analysis/qsys_analysis_report.md:481:| QSYS - Architecture for MINERVA.pptx::2 | MINERVA’s Cryo-Architecture | Text Slide | Architecture; Naming Conventions |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:482:| QSYS - Architecture for MINERVA.pptx::3 | MINERVA’s Cryo-Architecture | Text Slide | Architecture; Naming Conventions |  |  | TBL |
-deepagent-handover-package/analysis/qsys_analysis_report.md:483:| QSYS - Architecture for MINERVA.pptx::4 |  | 2_Text Slide | Architecture; Buildings... | LCP 2 - Detailed Design; LCP 3 - Procurement... |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:484:| QSYS - Architecture for MINERVA.pptx::5 |  | 2_Text Slide | Architecture |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:485:| QSYS - Architecture for MINERVA.pptx::6 |  | 2_Text Slide | Architecture; Buildings |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:486:| QSYS - Architecture for MINERVA.pptx::7 |  | 2_Text Slide | Architecture; Buildings |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:487:| QSYS - Architecture for MINERVA.pptx::8 |  | 2_Text Slide | Architecture; Buildings |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:488:| QSYS - Architecture for MINERVA.pptx::9 |  | 2_Text Slide | Architecture; Buildings |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:489:| QSYS - Architecture for MINERVA.pptx::10 |  | 2_Text Slide | Architecture; Buildings |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:490:| QSYS - Architecture for MINERVA.pptx::11 |  | Blank 1 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:491:| QSYS - Architecture for MINERVA.pptx::12 |  | Blank 1 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:492:| QSYS - Architecture for MINERVA.pptx::13 |  | Blank 1 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:493:| QSYS - Architecture for MINERVA.pptx::14 |  | Blank 1 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:494:| QSYS - Architecture for MINERVA.pptx::15 |  | Blank 1 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:495:| QSYS - Architecture for MINERVA.pptx::16 |  | Blank 1 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:496:| QSYS - Architecture for MINERVA.pptx::17 |  | Blank 1 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:497:| QSYS - Architecture for MINERVA.pptx::18 |  | Blank 1 |  | LCP 2 - Detailed Design |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:498:| QSYS - Architecture for MINERVA.pptx::19 |  | Blank 1 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:499:| QSYS - Architecture for MINERVA.pptx::20 |  | Blank 1 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:500:| QSYS - Architecture for MINERVA.pptx::21 |  | Text Slide 2 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:501:| QSYS - Architecture for MINERVA.pptx::22 |  | Text Slide 2 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:502:| QSYS - Architecture for MINERVA.pptx::23 |  | Text Slide 2 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:503:| QSYS - Architecture for MINERVA.pptx::24 |  | Text Slide 2 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:504:| QSYS - Architecture for MINERVA.pptx::25 |  | Text Slide 2 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:505:| QSYS - Architecture for MINERVA.pptx::26 |  | Text Slide 2 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:506:| QSYS - Architecture for MINERVA.pptx::27 |  | Text Slide 2 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:507:| QSYS - Architecture for MINERVA.pptx::28 |  | Text Slide 2 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:508:| QSYS - Architecture for MINERVA.pptx::29 |  | Text Slide 2 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:509:| QSYS - Architecture for MINERVA.pptx::30 |  | Text Slide 2 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:510:| QSYS - Architecture for MINERVA.pptx::31 |  | Text Slide 2 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:511:| QSYS - Architecture for MINERVA.pptx::32 |  | Text Slide 2 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:512:| QSYS - Architecture for MINERVA.pptx::33 |  | Text Slide 2 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:513:| QSYS - Architecture for MINERVA.pptx::34 |  | Text Slide 2 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:514:| QSYS - Architecture for MINERVA.pptx::35 |  | Text Slide 2 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:515:| QSYS - Architecture for MINERVA.pptx::36 |  | Text Slide 2 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:516:| QSYS - Architecture for MINERVA.pptx::37 |  | Text Slide 2 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:517:| QSYS - Architecture for MINERVA.pptx::38 |  | Text Slide 2 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:518:| QSYS - Architecture for MINERVA.pptx::39 | PERMISSION denied is OK for ONEDRIVE (root PC and ... | Text Slide 2 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:519:| QSYS - Architecture for MINERVA.pptx::40 | PERMISSION denied is OK for ONEDRIVE (root PC and ... | Text Slide 2 |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:520:| QSYS - Architecture for MINERVA.pptx::41 |  | Text Slide 2 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:521:| QSYS - Architecture for MINERVA.pptx::42 |  | Text Slide 2 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:522:| QSYS - Architecture for MINERVA.pptx::43 |  | Text Slide 2 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:523:| QSYS - Architecture for MINERVA.pptx::44 |  | Text Slide 2 |  |  | Control Systems | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:524:| QSYS - Architecture for MINERVA.pptx::45 |  | Text Slide 2 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:525:| QSYS - Architecture for MINERVA.pptx::46 |  | Text Slide 2 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:526:| QSYS - Architecture for MINERVA.pptx::47 |  | Text Slide 2 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:527:| QSYS - Architecture for MINERVA.pptx::48 |  | Text Slide 2 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:528:| QSYS - Architecture for MINERVA.pptx::49 |  | Text Slide 2 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:529:| QSYS - Architecture for MINERVA.pptx::50 |  | 2_Text Slide | Architecture; Buildings |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:530:| QSYS - Architecture for MINERVA.pptx::51 |  | 2_Text Slide | Architecture; Buildings... | LCP 2 - Detailed Design; LCP 3 - Procurement... |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:531:| QSYS - Architecture for MINERVA.pptx::52 |  | Graphic Slide |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:532:| QSYS - Architecture for MINERVA.pptx::53 |  | Graphic Slide |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:533:| QSYS - Architecture for MINERVA.pptx::54 |  | 2_Text Slide | Architecture; Buildings... | LCP 2 - Detailed Design; LCP 3 - Procurement... |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:534:| QSYS - Architecture for MINERVA.pptx::55 | Previous version | Titel Slide 5 | ATS Database |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:535:| QSYS - Architecture for MINERVA.pptx::56 | MINERVA’s Cryo-architecture
-deepagent-handover-package/analysis/qsys_analysis_report.md:537:| QSYS - Architecture for MINERVA.pptx::57 | MINERVA’s Cryo-architecture
-deepagent-handover-package/analysis/qsys_analysis_report.md:539:| QSYS - Architecture for MINERVA.pptx::58 | MINERVA’s Cryo-Architecture
-deepagent-handover-package/analysis/qsys_analysis_report.md:541:| QSYS - Architecture for MINERVA_fontnorm.pptx::1 | QSYS Architecture
-deepagent-handover-package/analysis/qsys_analysis_report.md:543:| QSYS - Architecture for MINERVA_fontnorm.pptx::2 | MINERVA’s Cryo-Architecture | Text Slide | Architecture; Naming Conventions |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:544:| QSYS - Architecture for MINERVA_fontnorm.pptx::3 | MINERVA’s Cryo-Architecture | Text Slide | Architecture; Naming Conventions |  |  | TBL |
-deepagent-handover-package/analysis/qsys_analysis_report.md:545:| QSYS - Architecture for MINERVA_fontnorm.pptx::4 |  | 2_Text Slide | Architecture; Buildings... | LCP 2 - Detailed Design; LCP 3 - Procurement... |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:546:| QSYS - Architecture for MINERVA_fontnorm.pptx::5 | Previous version | Titel Slide 5 | ATS Database |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:547:| QSYS - Architecture for MINERVA_fontnorm.pptx::6 | MINERVA’s Cryo-architecture
-deepagent-handover-package/analysis/qsys_analysis_report.md:549:| QSYS - Architecture for MINERVA_fontnorm.pptx::7 | MINERVA’s Cryo-architecture
-deepagent-handover-package/analysis/qsys_analysis_report.md:551:| QSYS - Architecture for MINERVA_fontnorm.pptx::8 | MINERVA’s Cryo-Architecture
-deepagent-handover-package/analysis/qsys_analysis_report.md:553:| QSYS - Commissioning Overview.pptx::1 | QSYS –
-deepagent-handover-package/analysis/qsys_analysis_report.md:555:| QSYS - Commissioning Overview.pptx::2 |  | Text Slide | Buildings |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:556:| QSYS - Commissioning Overview.pptx::3 | Definitions | Titel Slide 5 |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:557:| QSYS - Commissioning Overview.pptx::4 |  | Text Slide | Installation; Commissioning... | LCP 2 - Detailed Design; LCP 5 - Installation... | Control Systems; Monitoring... |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:558:| QSYS - Commissioning Overview.pptx::5 |  | Text Slide | Commissioning | LCP 3 - Procurement; LCP 5 - Installation |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:559:| QSYS - Commissioning Overview.pptx::6 | REX from ESS | Titel Slide 5 |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:560:| QSYS - Commissioning Overview.pptx::7 |  | Text Slide |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:561:| QSYS - Commissioning Overview.pptx::8 |  | Text Slide | Installation | LCP 5 - Installation |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:562:| QSYS - Commissioning Overview.pptx::9 |  | Text Slide |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:563:| QSYS - Commissioning Overview.pptx::10 | Other papers from ESS (Philipp) | Text Slide 2 | He Recovery; Commissioning... | LCP 5 - Installation | Control Systems; Safety Systems... |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:564:| QSYS - Commissioning Overview.pptx::11 | Paper 1 | Text Slide 2 | Piping Pressure; Installation | LCP 4 - Construction; LCP 5 - Installation... | Control Systems; Mechanical | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:565:| QSYS - Commissioning Overview.pptx::12 |  | Text Slide 2 | He Recovery; Piping Pressure... | LCP 5 - Installation; LCP 6 - Operation | Control Systems; Monitoring... | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:566:| QSYS - Commissioning Overview.pptx::13 |  | Text Slide 2 | He Recovery; Commissioning | LCP 3 - Procurement; LCP 5 - Installation... | Monitoring | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:567:| QSYS - Commissioning Overview.pptx::14 | QSYS Q&C Campaigns | Titel Slide 5 |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:568:| QSYS - Commissioning Overview.pptx::15 |  | Text Slide | Installation; Process Utilities | LCP 6 - Operation | Electrical |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:569:| QSYS - Commissioning Overview.pptx::16 |  | Text Slide | Process Utilities |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:570:| QSYS - Commissioning Overview.pptx::17 | Test list documentation | Text Slide 2 |  | LCP 3 - Procurement |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:571:| QSYS - Commissioning Overview.pptx::18 | QPLANT + QDB SAT overview | Text Slide 2 | Installation; Commissioning... | LCP 3 - Procurement; LCP 5 - Installation... | Monitoring; Mechanical... |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:572:| QSYS - Commissioning Overview.pptx::19 |  | Text Slide |  | LCP 3 - Procurement | Safety Systems |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:573:| QSYS - Commissioning Overview.pptx::20 |  | Text Slide | Installation; Commissioning... | LCP 3 - Procurement; LCP 5 - Installation... | Monitoring; Mechanical |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:574:| QSYS - Commissioning Overview.pptx::21 |  | Text Slide | Buildings; Installation... | LCP 3 - Procurement; LCP 5 - Installation | Mechanical; Electrical |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:575:| QSYS - Commissioning Overview.pptx::22 |  | Text Slide | Installation; Commissioning... | LCP 3 - Procurement; LCP 5 - Installation... | Control Systems; Mechanical |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:576:| QSYS - Commissioning Overview.pptx::23 |  | Text Slide |  |  | Monitoring |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:577:| QSYS - Commissioning Overview.pptx::24 |  | Titel Slide 5 |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:578:| QSYS - Commissioning Overview.pptx::25 | Test system vs simulator | Text Slide 2 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:579:| QSYS - Commissioning Overview.pptx::26 | Test system vs simulator | Text Slide 2 |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:580:| QSYS - Commissioning Overview.pptx::27 |  | Blank footer | ATS Database |  | Civil/Structural |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:581:| QSYS - Commissioning Overview.pptx::28 |  | Text Slide |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:582:| QSYS - He Recovery.pptx::1 | QSYS -
-deepagent-handover-package/analysis/qsys_analysis_report.md:584:| QSYS - He Recovery.pptx::2 |  | Text Slide | He Recovery; Piping Pressure | LCP 6 - Operation | Safety Systems; Mechanical | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:585:| QSYS - He Recovery.pptx::3 |  | Text Slide |  |  | Safety Systems |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:586:| QSYS - He Recovery.pptx::4 |  | Text Slide |  |  | Safety Systems |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:587:| QSYS - He Recovery.pptx::5 |  | Text Slide |  | LCP 6 - Operation | Control Systems; Safety Systems |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:588:| QSYS - He Recovery.pptx::6 |  | Text Slide |  |  | Safety Systems |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:589:| QSYS - He Recovery.pptx::7 |  | Text Slide | He Recovery; ATS Database... | LCP 6 - Operation | Safety Systems; Mechanical |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:590:| QSYS - He Recovery.pptx::8 |  | Text Slide |  | LCP 6 - Operation |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:591:| QSYS - He Recovery.pptx::9 |  | Text Slide |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:592:| QSYS - He Recovery.pptx::10 |  | Text Slide | Piping Pressure; IADR | LCP 6 - Operation | Safety Systems; Mechanical... |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:593:| QSYS - He Recovery.pptx::11 |  | Blank footer | ATS Database |  | Civil/Structural |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:594:| QSYS - He Recovery.pptx::12 |  | Text Slide |  |  | Safety Systems |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:595:| QSYS - He Recovery.pptx::13 |  | Text Slide 2 | Architecture |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:596:| QSYS - He Recovery.pptx::14 |  | Text Slide 2 |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:597:| QSYS - He Recovery_fontnorm.pptx::1 | QSYS -
-deepagent-handover-package/analysis/qsys_analysis_report.md:599:| QSYS - He Recovery_fontnorm.pptx::2 |  | Text Slide | He Recovery; Piping Pressure | LCP 6 - Operation | Safety Systems; Mechanical | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:600:| QSYS - He Recovery_fontnorm.pptx::3 |  | Text Slide |  |  | Safety Systems |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:601:| QSYS - He Recovery_fontnorm.pptx::4 |  | Text Slide |  |  | Safety Systems |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:602:| QSYS - He Recovery_fontnorm.pptx::5 |  | Text Slide |  | LCP 6 - Operation | Control Systems; Safety Systems |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:603:| QSYS - He Recovery_fontnorm.pptx::6 |  | Text Slide |  |  | Safety Systems |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:604:| QSYS - He Recovery_fontnorm.pptx::7 |  | Text Slide | He Recovery; ATS Database... | LCP 6 - Operation | Safety Systems; Mechanical |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:605:| QSYS - He Recovery_fontnorm.pptx::8 |  | Text Slide |  | LCP 6 - Operation |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:606:| QSYS - He Recovery_fontnorm.pptx::9 |  | Text Slide |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:607:| QSYS - He Recovery_fontnorm.pptx::10 |  | Text Slide | Piping Pressure; IADR | LCP 6 - Operation | Safety Systems; Mechanical... |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:608:| QSYS - He Recovery_fontnorm.pptx::11 |  | Blank footer | ATS Database |  | Civil/Structural |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:609:| QSYS - He Recovery_fontnorm.pptx::12 |  | Text Slide |  |  | Safety Systems |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:610:| QSYS - He Recovery_fontnorm.pptx::13 |  | Text Slide 2 | Architecture |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:611:| QSYS - He Recovery_fontnorm.pptx::14 |  | Text Slide 2 |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:612:| QSYS - IADR Overview.pptx::1 | QSYS – IADR Overview | Titel Slide 6 | ATS Database; IADR... |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:613:| QSYS - IADR Overview.pptx::2 |  | Text Slide | Buildings; Process Utilities | LCP 4 - Construction |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:614:| QSYS - IADR Overview.pptx::3 |  | Text Slide | Buildings |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:615:| QSYS - IADR Overview.pptx::4 | IADR with “ACC NF” | Titel Slide 5 | IADR |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:616:| QSYS - IADR Overview.pptx::5 |  | Text Slide | Buildings; Top-level System | LCP 4 - Construction |  | IMG, TBL |
-deepagent-handover-package/analysis/qsys_analysis_report.md:617:| QSYS - IADR Overview.pptx::6 |  | Text Slide | Process Utilities; Top-level System |  | Electrical; HVAC | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:618:| QSYS - IADR Overview.pptx::7 |  | Text Slide | Top-level System |  | Control Systems | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:619:| QSYS - IADR Overview.pptx::8 | IADR with “CIS” | Titel Slide 5 | IADR |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:620:| QSYS - IADR Overview.pptx::9 | IADR with “ACC PS” | Titel Slide 5 | IADR |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:621:| QSYS - IADR Overview.pptx::10 |  | Blank footer | ATS Database |  | Civil/Structural |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:622:| QSYS - Installation Overview.pptx::1 | QSYS –
-deepagent-handover-package/analysis/qsys_analysis_report.md:624:| QSYS - Installation Overview.pptx::2 |  | Text Slide |  |  |  | TBL |
-deepagent-handover-package/analysis/qsys_analysis_report.md:625:| QSYS - Installation Overview.pptx::3 |  | Text Slide | Buildings |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:626:| QSYS - Installation Overview.pptx::4 |  | Graphic Slide | Buildings; Installation | LCP 4 - Construction | Mechanical | TBL |
-deepagent-handover-package/analysis/qsys_analysis_report.md:627:| QSYS - Installation Overview.pptx::5 | QDB Sectorization | Text Slide 2 | Naming Conventions |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:628:| QSYS - Installation Overview.pptx::6 |  | Text Slide |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:629:| QSYS - Installation Overview.pptx::7 | Definitions | Titel Slide 5 |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:630:| QSYS - Installation Overview.pptx::8 |  | Text Slide |  | LCP 4 - Construction | Mechanical |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:631:| QSYS - Installation Overview.pptx::9 |  | Text Slide |  |  | Mechanical | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:632:| QSYS - Installation Overview.pptx::10 |  | Text Slide |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:633:| QSYS - Installation Overview.pptx::11 |  | Text Slide | Process Utilities |  | Control Systems; Safety Systems... | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:634:| QSYS - Installation Overview.pptx::12 | REX from ESS | Titel Slide 5 |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:635:| QSYS - Installation Overview.pptx::13 |  | Text Slide | Piping Pressure; Installation | LCP 5 - Installation; LCP 6 - Operation |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:636:| QSYS - Installation Overview.pptx::14 |  | Text Slide | Installation | LCP 5 - Installation |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:637:| QSYS - Installation Overview.pptx::15 |  | Text Slide |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:638:| QSYS - Installation Overview.pptx::16 | QSYS Installation
-deepagent-handover-package/analysis/qsys_analysis_report.md:640:| QSYS - Installation Overview.pptx::17 |  | Text Slide | Installation; Commissioning | LCP 3 - Procurement; LCP 5 - Installation | Monitoring; Mechanical... | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:641:| QSYS - Installation Overview.pptx::18 |  | Text Slide | Piping Pressure; Installation... | LCP 2 - Detailed Design; LCP 3 - Procurement... | Control Systems | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:642:| QSYS - Installation Overview.pptx::19 |  | Text Slide | Architecture; Piping Pressure... | LCP 1 - Conceptual Design; LCP 5 - Installation | Control Systems; Safety Systems... | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:643:| QSYS - Installation Overview.pptx::20 |  | Text Slide | Installation; Commissioning... | LCP 1 - Conceptual Design; LCP 3 - Procurement... | Electrical | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:644:| QSYS - Installation Overview.pptx::21 |  | Text Slide | Installation; Commissioning... | LCP 1 - Conceptual Design; LCP 5 - Installation |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:645:| QSYS - Installation Overview.pptx::22 |  | Text Slide | Buildings; Installation... | LCP 1 - Conceptual Design; LCP 3 - Procurement... | Electrical | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:646:| QSYS - Installation Overview.pptx::23 |  | Text Slide | He Recovery; Piping Pressure... | LCP 3 - Procurement; LCP 5 - Installation... | Control Systems; Safety Systems... | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:647:| QSYS - Installation Overview.pptx::24 |  | Blank footer | ATS Database |  | Civil/Structural |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:648:| QSYS - Installation Overview.pptx::25 |  | Text Slide | Buildings; Installation... | LCP 3 - Procurement; LCP 5 - Installation | Mechanical; Electrical |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:649:| QSYS - Pipping Pressure Overview.pptx::1 | QSYS – Pipping Pressure Overview | Titel Slide 6 | Piping Pressure; ATS Database... |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:650:| QSYS - Pipping Pressure Overview.pptx::2 |  | Text Slide | Buildings |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:651:| QSYS - Pipping Pressure Overview.pptx::3 | title | Titel Slide 5 |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:652:| QSYS - Pipping Pressure Overview.pptx::4 |  | Text Slide | Piping Pressure |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:653:| QSYS - Pipping Pressure Overview.pptx::5 |  | Text Slide | Piping Pressure |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:654:| QSYS - Pipping Pressure Overview.pptx::6 |  | Text Slide | Piping Pressure |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:655:| QSYS - Pipping Pressure Overview.pptx::7 |  | Text Slide | He Recovery; Piping Pressure |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:656:| QSYS - Pipping Pressure Overview.pptx::8 |  | Blank footer | ATS Database |  | Civil/Structural |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:657:| QSYS - Pipping Pressure Overview_fontnorm.pptx::1 | QSYS – Pipping Pressure Overview | Titel Slide 6 | Piping Pressure; ATS Database... |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:658:| QSYS - Pipping Pressure Overview_fontnorm.pptx::2 |  | Text Slide | Buildings |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:659:| QSYS - Pipping Pressure Overview_fontnorm.pptx::3 | title | Titel Slide 5 |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:660:| QSYS - Pipping Pressure Overview_fontnorm.pptx::4 |  | Text Slide | Piping Pressure |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:661:| QSYS - Pipping Pressure Overview_fontnorm.pptx::5 |  | Text Slide | Piping Pressure |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:662:| QSYS - Pipping Pressure Overview_fontnorm.pptx::6 |  | Text Slide | Piping Pressure |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:663:| QSYS - Pipping Pressure Overview_fontnorm.pptx::7 |  | Text Slide | He Recovery; Piping Pressure |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:664:| QSYS - Pipping Pressure Overview_fontnorm.pptx::8 |  | Blank footer | ATS Database |  | Civil/Structural |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:665:| QSYS - Top-level system description.pptx::1 | ACC CRYO
-deepagent-handover-package/analysis/qsys_analysis_report.md:667:| QSYS - Top-level system description.pptx::2 |  | Text Slide |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:668:| QSYS - Top-level system description.pptx::3 |  | Text Slide |  | LCP 6 - Operation |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:669:| QSYS - Top-level system description.pptx::4 |  | Text Slide |  | LCP 6 - Operation |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:670:| QSYS - Top-level system description.pptx::5 |  | Text Slide |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:671:| QSYS - Top-level system description.pptx::6 |  | Text Slide |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:672:| QSYS - Top-level system description.pptx::7 |  | Text Slide |  |  |  | IMG, TBL |
-deepagent-handover-package/analysis/qsys_analysis_report.md:673:| QSYS - Top-level system description.pptx::8 |  | Text Slide |  | LCP 1 - Conceptual Design |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:674:| QSYS - Top-level system description.pptx::9 |  | Text Slide |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:675:| QSYS - Top-level system description.pptx::10 |  | Text Slide |  |  |  | TBL |
-deepagent-handover-package/analysis/qsys_analysis_report.md:676:| QSYS - Top-level system description.pptx::11 |  | Text Slide |  | LCP 3 - Procurement | Control Systems; Mechanical |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:677:| QSYS - Top-level system description.pptx::12 |  | Text Slide |  | LCP 6 - Operation |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:678:| QSYS - Top-level system description.pptx::13 |  | Text Slide |  |  | Safety Systems | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:679:| QSYS - Top-level system description.pptx::14 |  | Text Slide | Buildings; Process Utilities |  | Control Systems; Safety Systems... |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:680:| QSYS - Top-level system description.pptx::15 |  | Text Slide | Buildings; Process Utilities |  | Control Systems; Safety Systems... |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:681:| QSYS - Top-level system description.pptx::16 |  | Text Slide | Buildings; Process Utilities |  | Control Systems; Safety Systems... |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:682:| QSYS - Top-level system description.pptx::17 |  | Text Slide |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:683:| QSYS - Top-level system description.pptx::18 |  | Blank footer | ATS Database |  | Civil/Structural |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:684:| QSYS - Top-level system description.pptx::19 |  | Text Slide |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:685:| QSYS - Top-level system description.pptx::20 |  | Text Slide |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:686:| QSYS - Top-level system description.pptx::21 |  | Text Slide | Architecture |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:687:| QSYS - Top-level system description.pptx::22 |  | 2_Text Slide | Piping Pressure; Top-level System |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:688:| QSYS - Top-level system description.pptx::23 |  | 2_Text Slide | Piping Pressure; Process Utilities |  | Mechanical | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:689:| QSYS - Top-level system description.pptx::24 |  | 2_Text Slide | Piping Pressure; Process Utilities |  | Mechanical | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:690:| QSYS - Top-level system description.pptx::25 |  | Blank 1 | Process Utilities |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:691:| QSYS - Top-level system description.pptx::26 |  | Blank 1 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:692:| QSYS - Top-level system description.pptx::27 |  | Blank 1 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:693:| QSYS - Top-level system description.pptx::28 |  | Blank 1 | IADR |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:694:| QSYS - Top-level system description.pptx::29 |  | Blank 1 | IADR |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:695:| QSYS - Top-level system description.pptx::30 |  | Blank 1 | IADR |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:696:| QSYS - Top-level system description.pptx::31 |  | Text Slide | Architecture | LCP 1 - Conceptual Design; LCP 6 - Operation |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:697:| QSYS Buildings Overview.pptx::1 | QSYS Buildings Overview
-deepagent-handover-package/analysis/qsys_analysis_report.md:699:| QSYS Buildings Overview.pptx::2 |  | Blank | Buildings | LCP 2 - Detailed Design; LCP 3 - Procurement... |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:700:| QSYS Buildings Overview.pptx::3 |  | Blank | Buildings | LCP 4 - Construction |  | TBL |
-deepagent-handover-package/analysis/qsys_analysis_report.md:701:| QSYS Buildings Overview.pptx::4 |  | 2_Text Slide | Buildings |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:702:| QSYS Buildings Overview.pptx::5 | 1. Buildings Masterplan | Subtitel slide 3 | Buildings | LCP 4 - Construction |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:703:| QSYS Buildings Overview.pptx::6 |  | Text Slide |  | LCP 4 - Construction |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:704:| QSYS Buildings Overview.pptx::7 |  | Text Slide | Buildings | LCP 4 - Construction |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:705:| QSYS Buildings Overview.pptx::8 | QSYS Buildings | Subtitel slide 3 | Buildings | LCP 4 - Construction |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:706:| QSYS Buildings Overview.pptx::9 |  | Graphic Slide | Buildings | LCP 4 - Construction |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:707:| QSYS Buildings Overview.pptx::10 |  | Graphic Slide | Buildings; Installation | LCP 4 - Construction | Mechanical | TBL |
-deepagent-handover-package/analysis/qsys_analysis_report.md:708:| QSYS Buildings Overview.pptx::11 |  | Text Slide | Buildings | LCP 4 - Construction |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:709:| QSYS Buildings Overview.pptx::12 |  | Text Slide 2 | Naming Conventions |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:710:| QSYS Buildings Overview.pptx::13 | QDB Sectorization | Text Slide 2 | Naming Conventions |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:711:| QSYS Buildings Overview.pptx::14 |  | Text Slide 2 | Buildings | LCP 4 - Construction |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:712:| QSYS Buildings Overview.pptx::15 | WPS Lines (Warm Piping System) | Text Slide 2 | Piping Pressure; Process Utilities |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:713:| QSYS Buildings Overview.pptx::16 | QB_1 – LTU/interior | Text Slide 2 |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:714:| QSYS Buildings Overview.pptx::17 | QB_2 – LTU/chicane | Text Slide 2 |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:715:| QSYS Buildings Overview.pptx::18 |  | Text Slide 2 | Top-level System |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:716:| QSYS Buildings Overview.pptx::19 |  | Graphic Slide | Architecture; Piping Pressure... | LCP 1 - Conceptual Design; LCP 3 - Procurement... | Mechanical |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:717:| QSYS Buildings Overview.pptx::20 | 2b. Buildings for QDB | Subtitel slide 3 | Buildings | LCP 4 - Construction |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:718:| QSYS Buildings Overview.pptx::21 | 2c. LTU (QSYS specific) | Subtitel slide 3 |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:719:| QSYS Buildings Overview.pptx::22 | 3a. CCB Building
-deepagent-handover-package/analysis/qsys_analysis_report.md:721:| QSYS Buildings Overview.pptx::23 |  | Text Slide 2 |  | LCP 3 - Procurement; LCP 4 - Construction | Mechanical; Electrical | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:722:| QSYS Buildings Overview.pptx::24 |  | Text Slide 2 |  |  | Electrical | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:723:| QSYS Buildings Overview.pptx::25 |  | Text Slide 2 | Piping Pressure |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:724:| QSYS Buildings Overview.pptx::26 |  | Text Slide 2 |  |  | Mechanical | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:725:| QSYS Buildings Overview.pptx::27 |  | Text Slide 2 | He Recovery |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:726:| QSYS Buildings Overview.pptx::28 | 3b. AUB Rooms
-deepagent-handover-package/analysis/qsys_analysis_report.md:728:| QSYS Buildings Overview.pptx::29 |  | Text Slide 2 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:729:| QSYS Buildings Overview.pptx::30 |  | Text Slide 2 | Piping Pressure |  | Electrical; Civil/Structural | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:730:| QSYS Buildings Overview.pptx::31 |  | Text Slide 2 | Piping Pressure |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:731:| QSYS Buildings Overview.pptx::32 | Nuclear Facilities (ACC NF) | Text Slide 2 |  |  | Civil/Structural | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:732:| QSYS Buildings Overview.pptx::33 | ColdBox Room | Text Slide 2 |  |  | Civil/Structural | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:733:| QSYS Buildings Overview.pptx::34 | Separate Cryogenic Compressor Building | Text Slide 2 |  | LCP 4 - Construction |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:734:| QSYS Buildings Overview.pptx::35 | WARM PIPE ROUTING | Text Slide 2 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:735:| QSYS Buildings Overview.pptx::36 |  | Graphic Slide |  |  | Mechanical | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:736:| QSYS Buildings Overview.pptx::37 | 4a. QRB Move In | Subtitel slide 3 |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:737:| QSYS Buildings Overview.pptx::38 | Cold Box - Dimensions | Graphic Slide |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:738:| QSYS Buildings Overview.pptx::39 | Cold Box - Transporting | Graphic Slide |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:739:| QSYS Buildings Overview.pptx::40 |  | Graphic Slide |  |  | Mechanical | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:740:| QSYS Buildings Overview.pptx::41 | Cold Box – Move into Building | Graphic Slide |  | LCP 4 - Construction |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:741:| QSYS Buildings Overview.pptx::42 |  | Graphic Slide | Architecture | LCP 1 - Conceptual Design |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:742:| QSYS Buildings Overview.pptx::43 | Masterplan - MINERVA | Graphic Slide | Architecture |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:743:| QSYS Buildings Overview.pptx::44 |  | Blank footer | ATS Database |  | Civil/Structural |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:744:| QSYS Buildings Overview_fontnorm.pptx::1 | QSYS Buildings Overview
-deepagent-handover-package/analysis/qsys_analysis_report.md:746:| QSYS Buildings Overview_fontnorm.pptx::2 |  | Blank | Buildings | LCP 2 - Detailed Design; LCP 3 - Procurement... |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:747:| QSYS Buildings Overview_fontnorm.pptx::3 |  | Blank | Buildings | LCP 4 - Construction |  | TBL |
-deepagent-handover-package/analysis/qsys_analysis_report.md:748:| QSYS Buildings Overview_fontnorm.pptx::4 |  | 2_Text Slide | Buildings |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:749:| QSYS Buildings Overview_fontnorm.pptx::5 | 1. Buildings Masterplan | Subtitel slide 3 | Buildings | LCP 4 - Construction |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:750:| QSYS Buildings Overview_fontnorm.pptx::6 |  | Text Slide |  | LCP 4 - Construction |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:751:| QSYS Buildings Overview_fontnorm.pptx::7 |  | Text Slide | Buildings | LCP 4 - Construction |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:752:| QSYS Buildings Overview_fontnorm.pptx::8 | QSYS Buildings | Subtitel slide 3 | Buildings | LCP 4 - Construction |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:753:| QSYS Buildings Overview_fontnorm.pptx::9 |  | Graphic Slide | Buildings | LCP 4 - Construction |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:754:| QSYS Buildings Overview_fontnorm.pptx::10 |  | Graphic Slide | Buildings; Installation | LCP 4 - Construction | Mechanical | TBL |
-deepagent-handover-package/analysis/qsys_analysis_report.md:755:| QSYS Buildings Overview_fontnorm.pptx::11 |  | Text Slide | Buildings | LCP 4 - Construction |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:756:| QSYS Buildings Overview_fontnorm.pptx::12 |  | Text Slide 2 | Naming Conventions |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:757:| QSYS Buildings Overview_fontnorm.pptx::13 | QDB Sectorization | Text Slide 2 | Naming Conventions |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:758:| QSYS Buildings Overview_fontnorm.pptx::14 |  | Text Slide 2 | Buildings | LCP 4 - Construction |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:759:| QSYS Buildings Overview_fontnorm.pptx::15 | WPS Lines (Warm Piping System) | Text Slide 2 | Piping Pressure; Process Utilities |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:760:| QSYS Buildings Overview_fontnorm.pptx::16 | QB_1 – LTU/interior | Text Slide 2 |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:761:| QSYS Buildings Overview_fontnorm.pptx::17 | QB_2 – LTU/chicane | Text Slide 2 |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:762:| QSYS Buildings Overview_fontnorm.pptx::18 |  | Text Slide 2 | Top-level System |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:763:| QSYS Buildings Overview_fontnorm.pptx::19 |  | Graphic Slide | Architecture; Piping Pressure... | LCP 1 - Conceptual Design; LCP 3 - Procurement... | Mechanical |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:764:| QSYS Buildings Overview_fontnorm.pptx::20 | 2b. Buildings for QDB | Subtitel slide 3 | Buildings | LCP 4 - Construction |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:765:| QSYS Buildings Overview_fontnorm.pptx::21 | 2c. LTU (QSYS specific) | Subtitel slide 3 |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:766:| QSYS Buildings Overview_fontnorm.pptx::22 | 3a. CCB Building
-deepagent-handover-package/analysis/qsys_analysis_report.md:768:| QSYS Buildings Overview_fontnorm.pptx::23 |  | Text Slide 2 |  | LCP 3 - Procurement; LCP 4 - Construction | Mechanical; Electrical | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:769:| QSYS Buildings Overview_fontnorm.pptx::24 |  | Text Slide 2 |  |  | Electrical | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:770:| QSYS Buildings Overview_fontnorm.pptx::25 |  | Text Slide 2 | Piping Pressure |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:771:| QSYS Buildings Overview_fontnorm.pptx::26 |  | Text Slide 2 |  |  | Mechanical | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:772:| QSYS Buildings Overview_fontnorm.pptx::27 |  | Text Slide 2 | He Recovery |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:773:| QSYS Buildings Overview_fontnorm.pptx::28 | 3b. AUB Rooms
-deepagent-handover-package/analysis/qsys_analysis_report.md:775:| QSYS Buildings Overview_fontnorm.pptx::29 |  | Text Slide 2 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:776:| QSYS Buildings Overview_fontnorm.pptx::30 |  | Text Slide 2 | Piping Pressure |  | Electrical; Civil/Structural | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:777:| QSYS Buildings Overview_fontnorm.pptx::31 |  | Text Slide 2 | Piping Pressure |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:778:| QSYS Buildings Overview_fontnorm.pptx::32 | Nuclear Facilities (ACC NF) | Text Slide 2 |  |  | Civil/Structural | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:779:| QSYS Buildings Overview_fontnorm.pptx::33 | ColdBox Room | Text Slide 2 |  |  | Civil/Structural | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:780:| QSYS Buildings Overview_fontnorm.pptx::34 | Separate Cryogenic Compressor Building | Text Slide 2 |  | LCP 4 - Construction |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:781:| QSYS Buildings Overview_fontnorm.pptx::35 | WARM PIPE ROUTING | Text Slide 2 |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:782:| QSYS Buildings Overview_fontnorm.pptx::36 |  | Graphic Slide |  |  | Mechanical | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:783:| QSYS Buildings Overview_fontnorm.pptx::37 | 4a. QRB Move In | Subtitel slide 3 |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:784:| QSYS Buildings Overview_fontnorm.pptx::38 | Cold Box - Dimensions | Graphic Slide |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:785:| QSYS Buildings Overview_fontnorm.pptx::39 | Cold Box - Transporting | Graphic Slide |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:786:| QSYS Buildings Overview_fontnorm.pptx::40 |  | Graphic Slide |  |  | Mechanical | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:787:| QSYS Buildings Overview_fontnorm.pptx::41 | Cold Box – Move into Building | Graphic Slide |  | LCP 4 - Construction |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:788:| QSYS Buildings Overview_fontnorm.pptx::42 |  | Graphic Slide | Architecture | LCP 1 - Conceptual Design |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:789:| QSYS Buildings Overview_fontnorm.pptx::43 | Masterplan - MINERVA | Graphic Slide | Architecture |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:790:| QSYS Buildings Overview_fontnorm.pptx::44 |  | Blank footer | ATS Database |  | Civil/Structural |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:791:| QSYS Naming Conventions.pptx::1 | CRYO Naming Conventions
-deepagent-handover-package/analysis/qsys_analysis_report.md:793:| QSYS Naming Conventions.pptx::2 | CRYO Architecture | Titel Slide 5 | Architecture |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:794:| QSYS Naming Conventions.pptx::3 | MINERVA’s Cryo-architecture | Text Slide | Architecture; Naming Conventions |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:795:| QSYS Naming Conventions.pptx::4 | Primary Systems | Titel Slide 5 | Naming Conventions |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:796:| QSYS Naming Conventions.pptx::5 | Primary-system mnemonics (1) | Text Slide |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:797:| QSYS Naming Conventions.pptx::6 | Primary-system mnemonics (2) | Text Slide |  |  |  | TBL |
-deepagent-handover-package/analysis/qsys_analysis_report.md:798:| QSYS Naming Conventions.pptx::7 | Other primary-system mnemonics | Text Slide | Naming Conventions |  | Control Systems; Monitoring... | TBL |
-deepagent-handover-package/analysis/qsys_analysis_report.md:799:| QSYS Naming Conventions.pptx::8 | Secondary Systems | Titel Slide 5 | Architecture; Naming Conventions |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:800:| QSYS Naming Conventions.pptx::9 | Naming convention – NF side
-deepagent-handover-package/analysis/qsys_analysis_report.md:802:| QSYS Naming Conventions.pptx::10 | Elements within the overall Cryogenic System | Titel Slide 5 | Naming Conventions |  | Monitoring; Mechanical |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:803:| QSYS Naming Conventions.pptx::11 | Naming of elements, valves and instrumentation | Text Slide | Architecture; Naming Conventions | LCP 1 - Conceptual Design | Control Systems; Safety Systems... |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:804:| QSYS Naming Conventions.pptx::12 | Element instance naming (tag) - Definition | 1_Text Slide | Commissioning; Naming Conventions | LCP 5 - Installation | Mechanical | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:805:| QSYS Naming Conventions.pptx::13 | Element instance naming for QCELL | 1_Text Slide | Naming Conventions |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:806:| QSYS Naming Conventions.pptx::14 | Element instance naming for QVE | 1_Text Slide | Naming Conventions |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:807:| QSYS Naming Conventions.pptx::15 | PFD conventions | Titel Slide 5 | Naming Conventions |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:808:| QSYS Naming Conventions.pptx::16 | Colour-coding for piping | Text Slide | Piping Pressure |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:809:| QSYS Naming Conventions.pptx::17 | LINAC operational cases (for design activities) | Titel Slide 5 |  | LCP 6 - Operation |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:810:| QSYS Naming Conventions.pptx::18 |  | 2_Text Slide |  | LCP 6 - Operation |  | TBL |
-deepagent-handover-package/analysis/qsys_analysis_report.md:811:| QSYS Naming Conventions.pptx::19 | Work in progress… | Subtitel slide 3 |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:812:| QSYS Naming Conventions.pptx::20 | Cryogenic headers and lines | Titel Slide 5 |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:813:| QSYS Naming Conventions.pptx::21 |  | 2_Text Slide | Buildings; Installation |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:814:| QSYS Naming Conventions.pptx::22 |  | 2_Text Slide |  |  |  | IMG, TBL |
-deepagent-handover-package/analysis/qsys_analysis_report.md:815:| QSYS Naming Conventions.pptx::23 |  | Text Slide 2 | He Recovery; Piping Pressure... | LCP 6 - Operation | Safety Systems |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:816:| QSYS Naming Conventions.pptx::24 |  | Text Slide 2 | Piping Pressure; Process Utilities |  | Monitoring |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:817:| QSYS Naming Conventions.pptx::25 | PFDs Elements within the Cryogenic System | Titel Slide 5 | Naming Conventions |  | Monitoring; Mechanical |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:818:| QSYS Naming Conventions.pptx::26 |  | Blank footer | ATS Database |  | Civil/Structural |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:819:| QSYS Naming Conventions.pptx::27 | ANNEX | Subtitel slide 3 |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:820:| QSYS Naming Conventions.pptx::28 | Examples of Equipment Codes according to the “KKS”... | Text Slide |  |  | Mechanical | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:821:| QSYS Naming Conventions_fontnorm.pptx::1 | CRYO Naming Conventions
-deepagent-handover-package/analysis/qsys_analysis_report.md:823:| QSYS Naming Conventions_fontnorm.pptx::2 | CRYO Architecture | Titel Slide 5 | Architecture |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:824:| QSYS Naming Conventions_fontnorm.pptx::3 | MINERVA’s Cryo-architecture | Text Slide | Architecture; Naming Conventions |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:825:| QSYS Naming Conventions_fontnorm.pptx::4 | Primary Systems | Titel Slide 5 | Naming Conventions |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:826:| QSYS Naming Conventions_fontnorm.pptx::5 | Primary-system mnemonics (1) | Text Slide |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:827:| QSYS Naming Conventions_fontnorm.pptx::6 | Primary-system mnemonics (2) | Text Slide |  |  |  | TBL |
-deepagent-handover-package/analysis/qsys_analysis_report.md:828:| QSYS Naming Conventions_fontnorm.pptx::7 | Other primary-system mnemonics | Text Slide | Naming Conventions |  | Control Systems; Monitoring... | TBL |
-deepagent-handover-package/analysis/qsys_analysis_report.md:829:| QSYS Naming Conventions_fontnorm.pptx::8 | Secondary Systems | Titel Slide 5 | Architecture; Naming Conventions |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:830:| QSYS Naming Conventions_fontnorm.pptx::9 | Naming convention – NF side
-deepagent-handover-package/analysis/qsys_analysis_report.md:832:| QSYS Naming Conventions_fontnorm.pptx::10 | Elements within the overall Cryogenic System | Titel Slide 5 | Naming Conventions |  | Monitoring; Mechanical |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:833:| QSYS Naming Conventions_fontnorm.pptx::11 | Naming of elements, valves and instrumentation | Text Slide | Architecture; Naming Conventions | LCP 1 - Conceptual Design | Control Systems; Safety Systems... |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:834:| QSYS Naming Conventions_fontnorm.pptx::12 | Element instance naming (tag) - Definition | 1_Text Slide | Commissioning; Naming Conventions | LCP 5 - Installation | Mechanical | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:835:| QSYS Naming Conventions_fontnorm.pptx::13 | Element instance naming for QCELL | 1_Text Slide | Naming Conventions |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:836:| QSYS Naming Conventions_fontnorm.pptx::14 | Element instance naming for QVE | 1_Text Slide | Naming Conventions |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:837:| QSYS Naming Conventions_fontnorm.pptx::15 | PFD conventions | Titel Slide 5 | Naming Conventions |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:838:| QSYS Naming Conventions_fontnorm.pptx::16 | Colour-coding for piping | Text Slide | Piping Pressure |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:839:| QSYS Naming Conventions_fontnorm.pptx::17 | LINAC operational cases (for design activities) | Titel Slide 5 |  | LCP 6 - Operation |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:840:| QSYS Naming Conventions_fontnorm.pptx::18 |  | 2_Text Slide |  | LCP 6 - Operation |  | TBL |
-deepagent-handover-package/analysis/qsys_analysis_report.md:841:| QSYS Naming Conventions_fontnorm.pptx::19 | Work in progress… | Subtitel slide 3 |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:842:| QSYS Naming Conventions_fontnorm.pptx::20 | Cryogenic headers and lines | Titel Slide 5 |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:843:| QSYS Naming Conventions_fontnorm.pptx::21 |  | 2_Text Slide | Buildings; Installation |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:844:| QSYS Naming Conventions_fontnorm.pptx::22 |  | 2_Text Slide |  |  |  | IMG, TBL |
-deepagent-handover-package/analysis/qsys_analysis_report.md:845:| QSYS Naming Conventions_fontnorm.pptx::23 |  | Text Slide 2 | He Recovery; Piping Pressure... | LCP 6 - Operation | Safety Systems |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:846:| QSYS Naming Conventions_fontnorm.pptx::24 |  | Text Slide 2 | Piping Pressure; Process Utilities |  | Monitoring |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:847:| QSYS Naming Conventions_fontnorm.pptx::25 | PFDs Elements within the Cryogenic System | Titel Slide 5 | Naming Conventions |  | Monitoring; Mechanical |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:848:| QSYS Naming Conventions_fontnorm.pptx::26 |  | Blank footer | ATS Database |  | Civil/Structural |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:849:| QSYS Naming Conventions_fontnorm.pptx::27 | ANNEX | Subtitel slide 3 |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:850:| QSYS Naming Conventions_fontnorm.pptx::28 | Examples of Equipment Codes according to the “KKS”... | Text Slide |  |  | Mechanical | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:851:| QSYS Process and Utilities Overview.pptx::1 | QSYS Process & Utilities Overview
-deepagent-handover-package/analysis/qsys_analysis_report.md:853:| QSYS Process and Utilities Overview.pptx::2 |  | Blank | Process Utilities | LCP 4 - Construction |  | TBL |
-deepagent-handover-package/analysis/qsys_analysis_report.md:854:| QSYS Process and Utilities Overview.pptx::3 |  | 2_Text Slide | Buildings |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:855:| QSYS Process and Utilities Overview.pptx::4 |  | 2_Text Slide | Process Utilities; Top-level System |  | Electrical; HVAC | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:856:| QSYS Process and Utilities Overview.pptx::5 |  | 2_Text Slide | Process Utilities |  | Control Systems; Mechanical... | IMG, TBL |
-deepagent-handover-package/analysis/qsys_analysis_report.md:857:| QSYS Process and Utilities Overview.pptx::6 | Utility interface requirements | Text Slide 2 | Process Utilities | LCP 1 - Conceptual Design | HVAC |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:858:| QSYS Process and Utilities Overview.pptx::7 | Cooling and Water Systems | Subtitel slide 3 |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:859:| QSYS Process and Utilities Overview.pptx::8 |  | 2_Text Slide | IADR; Top-level System |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:860:| QSYS Process and Utilities Overview.pptx::9 |  | 2_Text Slide |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:861:| QSYS Process and Utilities Overview.pptx::10 |  | 2_Text Slide |  |  | Mechanical | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:862:| QSYS Process and Utilities Overview.pptx::11 |  | 2_Text Slide | Process Utilities |  | Mechanical | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:863:| QSYS Process and Utilities Overview.pptx::12 |  | 2_Text Slide | IADR; Top-level System |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:864:| QSYS Process and Utilities Overview.pptx::13 | Industrial Gases | Subtitel slide 3 |  |  |  |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:865:| QSYS Process and Utilities Overview.pptx::14 |  | 2_Text Slide |  |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:866:| QSYS Process and Utilities Overview.pptx::15 |  | Blank footer | ATS Database |  | Civil/Structural |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:867:| QSYS Process and Utilities Overview.pptx::16 | Masterplan - MINERVA | Graphic Slide | Architecture |  |  | IMG |
-deepagent-handover-package/analysis/qsys_analysis_report.md:868:| Values_Commitments_v1 2025-06-05 19_04_08.pptx::1 | 🌍 Our Commitments to People and Planet | Title Slide |  |  | Safety Systems |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:869:| Values_Commitments_v1 2025-06-05 19_04_08.pptx::2 | 🔷 Value Commitments | Title and Content | Process Utilities | LCP 3 - Procurement | Safety Systems |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:870:| Values_Commitments_v1 2025-06-05 19_04_08.pptx::3 | 📊 Proof & Progress | Title and Content |  |  | Safety Systems |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:871:| redrawn_figure5.pptx::1 |  | Title Only | Architecture | LCP 6 - Operation | Control Systems; Safety Systems... |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:872:| redrawn_figure5_fontnorm.pptx::1 |  | Title Only | Architecture | LCP 6 - Operation | Control Systems; Safety Systems... |  |
-deepagent-handover-package/analysis/qsys_analysis_report.md:880:- QSYS - ATS Database Management System.pptx::1: QSYS –
-deepagent-handover-package/analysis/qsys_analysis_report.md:882:- QSYS - ATS Database Management System.pptx::8:
-deepagent-handover-package/analysis/qsys_analysis_report.md:883:- QSYS - ATS Database Management System.pptx::9:
-deepagent-handover-package/analysis/qsys_analysis_report.md:884:- QSYS - Architecture for MINERVA.pptx::1: QSYS Architecture
-deepagent-handover-package/analysis/qsys_analysis_report.md:886:- QSYS - Architecture for MINERVA.pptx::55: Previous version
-deepagent-handover-package/analysis/qsys_analysis_report.md:887:- QSYS - Architecture for MINERVA_fontnorm.pptx::1: QSYS Architecture
-deepagent-handover-package/analysis/qsys_analysis_report.md:889:- QSYS - Architecture for MINERVA_fontnorm.pptx::5: Previous version
-deepagent-handover-package/analysis/qsys_analysis_report.md:890:- QSYS - Commissioning Overview.pptx::1: QSYS –
-deepagent-handover-package/analysis/qsys_analysis_report.md:892:- QSYS - Commissioning Overview.pptx::27:
-deepagent-handover-package/analysis/qsys_analysis_report.md:893:- QSYS - He Recovery.pptx::7:
-deepagent-handover-package/analysis/qsys_analysis_report.md:897:- QSYS - ATS Database Management System.pptx::3:
-deepagent-handover-package/analysis/qsys_analysis_report.md:898:- QSYS - ATS Database Management System.pptx::4:
-deepagent-handover-package/analysis/qsys_analysis_report.md:899:- QSYS - Architecture for MINERVA.pptx::4:
-deepagent-handover-package/analysis/qsys_analysis_report.md:900:- QSYS - Architecture for MINERVA.pptx::6:
-deepagent-handover-package/analysis/qsys_analysis_report.md:901:- QSYS - Architecture for MINERVA.pptx::7:
-deepagent-handover-package/analysis/qsys_analysis_report.md:902:- QSYS - Architecture for MINERVA.pptx::8:
-deepagent-handover-package/analysis/qsys_analysis_report.md:903:- QSYS - Architecture for MINERVA.pptx::9:
-deepagent-handover-package/analysis/qsys_analysis_report.md:904:- QSYS - Architecture for MINERVA.pptx::10:
-deepagent-handover-package/analysis/qsys_analysis_report.md:905:- QSYS - Architecture for MINERVA.pptx::50:
-deepagent-handover-package/analysis/qsys_analysis_report.md:906:- QSYS - Architecture for MINERVA.pptx::51:
-deepagent-handover-package/analysis/qsys_analysis_report.md:910:- QSYS - ATS Database Management System.pptx::3:
-deepagent-handover-package/analysis/qsys_analysis_report.md:911:- QSYS - Architecture for MINERVA.pptx::4:
-deepagent-handover-package/analysis/qsys_analysis_report.md:912:- QSYS - Architecture for MINERVA.pptx::51:
-deepagent-handover-package/analysis/qsys_analysis_report.md:913:- QSYS - Architecture for MINERVA.pptx::54:
-deepagent-handover-package/analysis/qsys_analysis_report.md:914:- QSYS - Architecture for MINERVA_fontnorm.pptx::4:
-deepagent-handover-package/analysis/qsys_analysis_report.md:915:- QSYS - Commissioning Overview.pptx::4:
-deepagent-handover-package/analysis/qsys_analysis_report.md:916:- QSYS - Commissioning Overview.pptx::8:
-deepagent-handover-package/analysis/qsys_analysis_report.md:917:- QSYS - Commissioning Overview.pptx::11: Paper 1
-deepagent-handover-package/analysis/qsys_analysis_report.md:918:- QSYS - Commissioning Overview.pptx::15:
-deepagent-handover-package/analysis/qsys_analysis_report.md:919:- QSYS - Commissioning Overview.pptx::18: QPLANT + QDB SAT overview
-deepagent-handover-package/analysis/qsys_analysis_report.md:923:- QSYS - ATS Database Management System.pptx::8:
-deepagent-handover-package/analysis/qsys_analysis_report.md:924:- QSYS - ATS Database Management System.pptx::9:
-deepagent-handover-package/analysis/qsys_analysis_report.md:925:- QSYS - Architecture for MINERVA.pptx::2: MINERVA’s Cryo-Architecture
-deepagent-handover-package/analysis/qsys_analysis_report.md:926:- QSYS - Architecture for MINERVA.pptx::3: MINERVA’s Cryo-Architecture
-deepagent-handover-package/analysis/qsys_analysis_report.md:927:- QSYS - Architecture for MINERVA.pptx::56: MINERVA’s Cryo-architecture
-deepagent-handover-package/analysis/qsys_analysis_report.md:929:- QSYS - Architecture for MINERVA.pptx::57: MINERVA’s Cryo-architecture
-deepagent-handover-package/analysis/qsys_analysis_report.md:931:- QSYS - Architecture for MINERVA.pptx::58: MINERVA’s Cryo-Architecture
-deepagent-handover-package/analysis/qsys_analysis_report.md:933:- QSYS - Architecture for MINERVA_fontnorm.pptx::2: MINERVA’s Cryo-Architecture
-deepagent-handover-package/analysis/qsys_analysis_report.md:934:- QSYS - Architecture for MINERVA_fontnorm.pptx::3: MINERVA’s Cryo-Architecture
-deepagent-handover-package/analysis/qsys_analysis_report.md:935:- QSYS - Architecture for MINERVA_fontnorm.pptx::6: MINERVA’s Cryo-architecture
-deepagent-handover-package/analysis/qsys_analysis_report.md:940:- QSYS - ATS Database Management System.pptx::15: Note on utilities
-deepagent-handover-package/analysis/qsys_analysis_report.md:941:- QSYS - Architecture for MINERVA.pptx::56: MINERVA’s Cryo-architecture
-deepagent-handover-package/analysis/qsys_analysis_report.md:943:- QSYS - Architecture for MINERVA.pptx::57: MINERVA’s Cryo-architecture
-deepagent-handover-package/analysis/qsys_analysis_report.md:945:- QSYS - Architecture for MINERVA_fontnorm.pptx::6: MINERVA’s Cryo-architecture
-deepagent-handover-package/analysis/qsys_analysis_report.md:947:- QSYS - Architecture for MINERVA_fontnorm.pptx::7: MINERVA’s Cryo-architecture
-deepagent-handover-package/analysis/qsys_analysis_report.md:949:- QSYS - Commissioning Overview.pptx::4:
-deepagent-handover-package/analysis/qsys_analysis_report.md:950:- QSYS - Commissioning Overview.pptx::10: Other papers from ESS (Philipp)
-deepagent-handover-package/analysis/qsys_analysis_report.md:951:- QSYS - Commissioning Overview.pptx::15:
-deepagent-handover-package/analysis/qsys_analysis_report.md:952:- QSYS - Commissioning Overview.pptx::16:
-deepagent-handover-package/analysis/qsys_analysis_report.md:953:- QSYS - Commissioning Overview.pptx::20:
-deepagent-handover-package/analysis/qsys_analysis_report.md:957:- QSYS - Architecture for MINERVA.pptx::1: QSYS Architecture
-deepagent-handover-package/analysis/qsys_analysis_report.md:959:- QSYS - Architecture for MINERVA.pptx::2: MINERVA’s Cryo-Architecture
-deepagent-handover-package/analysis/qsys_analysis_report.md:960:- QSYS - Architecture for MINERVA.pptx::3: MINERVA’s Cryo-Architecture
-deepagent-handover-package/analysis/qsys_analysis_report.md:961:- QSYS - Architecture for MINERVA.pptx::4:
-deepagent-handover-package/analysis/qsys_analysis_report.md:962:- QSYS - Architecture for MINERVA.pptx::5:
-deepagent-handover-package/analysis/qsys_analysis_report.md:963:- QSYS - Architecture for MINERVA.pptx::6:
-deepagent-handover-package/analysis/qsys_analysis_report.md:964:- QSYS - Architecture for MINERVA.pptx::7:
-deepagent-handover-package/analysis/qsys_analysis_report.md:965:- QSYS - Architecture for MINERVA.pptx::8:
-deepagent-handover-package/analysis/qsys_analysis_report.md:966:- QSYS - Architecture for MINERVA.pptx::9:
-deepagent-handover-package/analysis/qsys_analysis_report.md:967:- QSYS - Architecture for MINERVA.pptx::10:
-deepagent-handover-package/analysis/qsys_analysis_report.md:971:- QSYS - Architecture for MINERVA.pptx::4:
-deepagent-handover-package/analysis/qsys_analysis_report.md:972:- QSYS - Architecture for MINERVA.pptx::51:
-deepagent-handover-package/analysis/qsys_analysis_report.md:973:- QSYS - Architecture for MINERVA.pptx::54:
-deepagent-handover-package/analysis/qsys_analysis_report.md:974:- QSYS - Architecture for MINERVA_fontnorm.pptx::4:
-deepagent-handover-package/analysis/qsys_analysis_report.md:975:- QSYS - Commissioning Overview.pptx::1: QSYS –
-deepagent-handover-package/analysis/qsys_analysis_report.md:977:- QSYS - Commissioning Overview.pptx::4:
-deepagent-handover-package/analysis/qsys_analysis_report.md:978:- QSYS - Commissioning Overview.pptx::5:
-deepagent-handover-package/analysis/qsys_analysis_report.md:979:- QSYS - Commissioning Overview.pptx::10: Other papers from ESS (Philipp)
-deepagent-handover-package/analysis/qsys_analysis_report.md:980:- QSYS - Commissioning Overview.pptx::12:
-deepagent-handover-package/analysis/qsys_analysis_report.md:981:- QSYS - Commissioning Overview.pptx::13:
-deepagent-handover-package/analysis/qsys_analysis_report.md:985:- QSYS - Commissioning Overview.pptx::1: QSYS –
-deepagent-handover-package/analysis/qsys_analysis_report.md:987:- QSYS - Commissioning Overview.pptx::18: QPLANT + QDB SAT overview
-deepagent-handover-package/analysis/qsys_analysis_report.md:988:- QSYS - IADR Overview.pptx::1: QSYS – IADR Overview
-deepagent-handover-package/analysis/qsys_analysis_report.md:989:- QSYS - IADR Overview.pptx::5:
-deepagent-handover-package/analysis/qsys_analysis_report.md:990:- QSYS - IADR Overview.pptx::6:
-deepagent-handover-package/analysis/qsys_analysis_report.md:991:- QSYS - IADR Overview.pptx::7:
-deepagent-handover-package/analysis/qsys_analysis_report.md:992:- QSYS - Installation Overview.pptx::1: QSYS –
-deepagent-handover-package/analysis/qsys_analysis_report.md:994:- QSYS - Pipping Pressure Overview.pptx::1: QSYS – Pipping Pressure Overview
-deepagent-handover-package/analysis/qsys_analysis_report.md:995:- QSYS - Pipping Pressure Overview_fontnorm.pptx::1: QSYS – Pipping Pressure Overview
-deepagent-handover-package/analysis/qsys_analysis_report.md:996:- QSYS - Top-level system description.pptx::1: ACC CRYO
-deepagent-handover-package/analysis/qsys_analysis_report.md:1001:- QSYS - Commissioning Overview.pptx::10: Other papers from ESS (Philipp)
-deepagent-handover-package/analysis/qsys_analysis_report.md:1002:- QSYS - Commissioning Overview.pptx::12:
-deepagent-handover-package/analysis/qsys_analysis_report.md:1003:- QSYS - Commissioning Overview.pptx::13:
-deepagent-handover-package/analysis/qsys_analysis_report.md:1004:- QSYS - He Recovery.pptx::1: QSYS -
-deepagent-handover-package/analysis/qsys_analysis_report.md:1006:- QSYS - He Recovery.pptx::2:
-deepagent-handover-package/analysis/qsys_analysis_report.md:1007:- QSYS - He Recovery.pptx::7:
-deepagent-handover-package/analysis/qsys_analysis_report.md:1008:- QSYS - He Recovery_fontnorm.pptx::1: QSYS -
-deepagent-handover-package/analysis/qsys_analysis_report.md:1010:- QSYS - He Recovery_fontnorm.pptx::2:
-deepagent-handover-package/analysis/qsys_analysis_report.md:1011:- QSYS - He Recovery_fontnorm.pptx::7:
-deepagent-handover-package/analysis/qsys_analysis_report.md:1012:- QSYS - Installation Overview.pptx::23:
-deepagent-handover-package/analysis/qsys_analysis_report.md:1016:- QSYS - Commissioning Overview.pptx::11: Paper 1
-deepagent-handover-package/analysis/qsys_analysis_report.md:1017:- QSYS - Commissioning Overview.pptx::12:
-deepagent-handover-package/analysis/qsys_analysis_report.md:1018:- QSYS - He Recovery.pptx::2:
-deepagent-handover-package/analysis/qsys_analysis_report.md:1019:- QSYS - He Recovery.pptx::10:
-deepagent-handover-package/analysis/qsys_analysis_report.md:1020:- QSYS - He Recovery_fontnorm.pptx::2:
-deepagent-handover-package/analysis/qsys_analysis_report.md:1021:- QSYS - He Recovery_fontnorm.pptx::10:
-deepagent-handover-package/analysis/qsys_analysis_report.md:1022:- QSYS - Installation Overview.pptx::13:
-deepagent-handover-package/analysis/qsys_analysis_report.md:1023:- QSYS - Installation Overview.pptx::18:
-deepagent-handover-package/analysis/qsys_analysis_report.md:1024:- QSYS - Installation Overview.pptx::19:
-deepagent-handover-package/analysis/qsys_analysis_report.md:1025:- QSYS - Installation Overview.pptx::23:
-deepagent-handover-package/analysis/qsys_analysis_report.md:1029:- QSYS - He Recovery.pptx::7:
-deepagent-handover-package/analysis/qsys_analysis_report.md:1030:- QSYS - He Recovery.pptx::10:
-deepagent-handover-package/analysis/qsys_analysis_report.md:1031:- QSYS - He Recovery_fontnorm.pptx::7:
-deepagent-handover-package/analysis/qsys_analysis_report.md:1032:- QSYS - He Recovery_fontnorm.pptx::10:
-deepagent-handover-package/analysis/qsys_analysis_report.md:1033:- QSYS - IADR Overview.pptx::1: QSYS – IADR Overview
-deepagent-handover-package/analysis/qsys_analysis_report.md:1034:- QSYS - IADR Overview.pptx::4: IADR with “ACC NF”
-deepagent-handover-package/analysis/qsys_analysis_report.md:1035:- QSYS - IADR Overview.pptx::8: IADR with “CIS”
-deepagent-handover-package/analysis/qsys_analysis_report.md:1036:- QSYS - IADR Overview.pptx::9: IADR with “ACC PS”
-deepagent-handover-package/analysis/qsys_analysis_report.md:1037:- QSYS - Top-level system description.pptx::28:
-deepagent-handover-package/analysis/qsys_analysis_report.md:1038:- QSYS - Top-level system description.pptx::29:
-deepagent-handover-package/analysis/qsys_slide_dump.json:10:      "filepath": "/home/ubuntu/Uploads/QSYS - ATS Database Management System.pptx",
-deepagent-handover-package/analysis/qsys_slide_dump.json:11:      "filename": "QSYS - ATS Database Management System.pptx",
-deepagent-handover-package/analysis/qsys_slide_dump.json:3108:      "filepath": "/home/ubuntu/Uploads/QSYS - Architecture for MINERVA.pptx",
-deepagent-handover-package/analysis/qsys_slide_dump.json:3109:      "filename": "QSYS - Architecture for MINERVA.pptx",
-deepagent-handover-package/analysis/qsys_slide_dump.json:8751:      "filepath": "/home/ubuntu/Uploads/QSYS - Architecture for MINERVA_fontnorm.pptx",
-deepagent-handover-package/analysis/qsys_slide_dump.json:8752:      "filename": "QSYS - Architecture for MINERVA_fontnorm.pptx",
-deepagent-handover-package/analysis/qsys_slide_dump.json:10961:      "filepath": "/home/ubuntu/Uploads/QSYS - Commissioning Overview.pptx",
-deepagent-handover-package/analysis/qsys_slide_dump.json:10962:      "filename": "QSYS - Commissioning Overview.pptx",
-deepagent-handover-package/analysis/qsys_slide_dump.json:14743:      "filepath": "/home/ubuntu/Uploads/QSYS - He Recovery.pptx",
-deepagent-handover-package/analysis/qsys_slide_dump.json:14744:      "filename": "QSYS - He Recovery.pptx",
-deepagent-handover-package/analysis/qsys_slide_dump.json:18426:      "filepath": "/home/ubuntu/Uploads/QSYS - He Recovery_fontnorm.pptx",
-deepagent-handover-package/analysis/qsys_slide_dump.json:18427:      "filename": "QSYS - He Recovery_fontnorm.pptx",
-deepagent-handover-package/analysis/qsys_slide_dump.json:22109:      "filepath": "/home/ubuntu/Uploads/QSYS - IADR Overview.pptx",
-deepagent-handover-package/analysis/qsys_slide_dump.json:22110:      "filename": "QSYS - IADR Overview.pptx",
-deepagent-handover-package/analysis/qsys_slide_dump.json:23440:      "filepath": "/home/ubuntu/Uploads/QSYS - Installation Overview.pptx",
-deepagent-handover-package/analysis/qsys_slide_dump.json:23441:      "filename": "QSYS - Installation Overview.pptx",
-deepagent-handover-package/analysis/qsys_slide_dump.json:26584:      "filepath": "/home/ubuntu/Uploads/QSYS - Pipping Pressure Overview.pptx",
-deepagent-handover-package/analysis/qsys_slide_dump.json:26585:      "filename": "QSYS - Pipping Pressure Overview.pptx",
-deepagent-handover-package/analysis/qsys_slide_dump.json:27731:      "filepath": "/home/ubuntu/Uploads/QSYS - Pipping Pressure Overview_fontnorm.pptx",
-deepagent-handover-package/analysis/qsys_slide_dump.json:27732:      "filename": "QSYS - Pipping Pressure Overview_fontnorm.pptx",
-deepagent-handover-package/analysis/qsys_slide_dump.json:28878:      "filepath": "/home/ubuntu/Uploads/QSYS - Top-level system description.pptx",
-deepagent-handover-package/analysis/qsys_slide_dump.json:28879:      "filename": "QSYS - Top-level system description.pptx",
-deepagent-handover-package/analysis/qsys_slide_dump.json:38531:      "filepath": "/home/ubuntu/Uploads/QSYS Buildings Overview.pptx",
-deepagent-handover-package/analysis/qsys_slide_dump.json:38532:      "filename": "QSYS Buildings Overview.pptx",
-deepagent-handover-package/analysis/qsys_slide_dump.json:45117:      "filepath": "/home/ubuntu/Uploads/QSYS Buildings Overview_fontnorm.pptx",
-deepagent-handover-package/analysis/qsys_slide_dump.json:45118:      "filename": "QSYS Buildings Overview_fontnorm.pptx",
-deepagent-handover-package/analysis/qsys_slide_dump.json:51703:      "filepath": "/home/ubuntu/Uploads/QSYS Naming Conventions.pptx",
-deepagent-handover-package/analysis/qsys_slide_dump.json:51704:      "filename": "QSYS Naming Conventions.pptx",
-deepagent-handover-package/analysis/qsys_slide_dump.json:54896:      "filepath": "/home/ubuntu/Uploads/QSYS Naming Conventions_fontnorm.pptx",
-deepagent-handover-package/analysis/qsys_slide_dump.json:54897:      "filename": "QSYS Naming Conventions_fontnorm.pptx",
-deepagent-handover-package/analysis/qsys_slide_dump.json:58089:      "filepath": "/home/ubuntu/Uploads/QSYS Process and Utilities Overview.pptx",
-deepagent-handover-package/analysis/qsys_slide_dump.json:58090:      "filename": "QSYS Process and Utilities Overview.pptx",
-deepagent-handover-package/analysis/qsys_slide_dump.json:60191:      "filepath": "/home/ubuntu/Uploads/Values_Commitments_v1 2025-06-05 19_04_08.pptx",
-deepagent-handover-package/analysis/qsys_slide_dump.json:60192:      "filename": "Values_Commitments_v1 2025-06-05 19_04_08.pptx",
-deepagent-handover-package/analysis/qsys_slide_dump.json:60345:      "filepath": "/home/ubuntu/Uploads/redrawn_figure5.pptx",
-deepagent-handover-package/analysis/qsys_slide_dump.json:60346:      "filename": "redrawn_figure5.pptx",
-deepagent-handover-package/analysis/qsys_slide_dump.json:60498:      "filepath": "/home/ubuntu/Uploads/redrawn_figure5_fontnorm.pptx",
-deepagent-handover-package/analysis/qsys_slide_dump.json:60499:      "filename": "redrawn_figure5_fontnorm.pptx",
+deepagent-handover-package/analysis/qsys_analysis_report.md:15:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:16:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:17:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:18:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:19:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:20:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:21:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:22:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:23:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:24:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:25:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:26:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:27:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:28:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:29:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:30:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:31:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:32:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:33:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:82:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:89:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:96:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:103:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:110:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:117:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:124:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:131:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:138:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:145:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:152:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:159:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:166:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:173:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:180:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:187:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:194:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:201:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:208:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:215:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:458:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:460:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:461:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:462:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:463:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:464:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:465:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:466:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:467:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:468:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:469:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:470:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:471:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:472:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:473:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:474:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:475:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:476:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:477:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:478:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:479:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:481:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:482:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:483:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:484:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:485:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:486:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:487:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:488:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:489:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:490:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:491:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:492:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:493:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:494:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:495:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:496:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:497:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:498:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:499:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:500:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:501:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:502:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:503:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:504:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:505:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:506:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:507:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:508:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:509:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:510:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:511:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:512:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:513:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:514:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:515:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:516:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:517:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:518:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:519:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:520:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:521:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:522:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:523:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:524:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:525:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:526:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:527:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:528:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:529:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:530:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:531:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:532:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:533:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:534:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:535:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:537:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:539:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:541:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:543:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:544:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:545:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:546:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:547:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:549:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:551:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:553:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:555:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:556:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:557:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:558:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:559:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:560:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:561:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:562:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:563:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:564:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:565:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:566:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:567:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:568:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:569:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:570:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:571:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:572:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:573:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:574:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:575:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:576:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:577:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:578:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:579:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:580:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:581:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:582:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:584:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:585:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:586:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:587:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:588:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:589:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:590:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:591:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:592:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:593:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:594:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:595:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:596:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:597:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:599:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:600:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:601:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:602:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:603:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:604:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:605:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:606:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:607:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:608:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:609:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:610:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:611:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:612:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:613:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:614:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:615:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:616:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:617:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:618:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:619:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:620:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:621:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:622:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:624:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:625:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:626:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:627:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:628:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:629:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:630:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:631:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:632:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:633:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:634:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:635:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:636:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:637:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:638:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:640:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:641:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:642:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:643:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:644:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:645:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:646:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:647:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:648:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:649:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:650:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:651:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:652:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:653:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:654:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:655:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:656:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:657:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:658:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:659:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:660:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:661:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:662:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:663:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:664:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:665:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:667:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:668:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:669:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:670:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:671:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:672:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:673:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:674:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:675:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:676:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:677:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:678:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:679:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:680:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:681:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:682:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:683:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:684:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:685:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:686:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:687:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:688:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:689:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:690:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:691:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:692:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:693:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:694:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:695:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:696:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:697:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:699:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:700:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:701:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:702:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:703:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:704:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:705:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:706:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:707:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:708:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:709:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:710:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:711:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:712:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:713:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:714:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:715:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:716:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:717:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:718:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:719:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:721:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:722:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:723:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:724:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:725:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:726:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:728:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:729:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:730:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:731:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:732:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:733:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:734:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:735:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:736:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:737:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:738:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:739:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:740:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:741:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:742:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:743:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:744:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:746:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:747:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:748:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:749:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:750:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:751:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:752:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:753:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:754:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:755:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:756:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:757:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:758:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:759:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:760:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:761:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:762:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:763:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:764:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:765:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:766:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:768:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:769:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:770:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:771:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:772:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:773:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:775:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:776:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:777:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:778:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:779:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:780:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:781:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:782:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:783:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:784:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:785:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:786:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:787:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:788:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:789:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:790:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:791:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:793:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:794:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:795:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:796:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:797:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:798:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:799:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:800:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:802:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:803:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:804:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:805:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:806:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:807:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:808:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:809:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:810:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:811:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:812:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:813:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:814:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:815:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:816:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:817:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:818:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:819:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:820:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:821:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:823:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:824:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:825:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:826:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:827:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:828:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:829:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:830:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:832:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:833:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:834:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:835:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:836:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:837:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:838:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:839:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:840:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:841:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:842:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:843:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:844:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:845:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:846:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:847:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:848:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:849:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:850:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:851:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:853:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:854:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:855:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:856:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:857:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:858:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:859:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:860:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:861:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:862:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:863:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:864:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:865:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:866:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:867:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:868:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:869:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:870:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:871:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:872:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:880:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:882:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:883:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:884:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:886:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:887:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:889:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:890:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:892:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:893:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:897:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:898:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:899:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:900:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:901:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:902:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:903:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:904:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:905:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:906:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:910:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:911:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:912:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:913:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:914:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:915:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:916:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:917:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:918:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:919:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:923:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:924:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:925:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:926:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:927:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:929:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:931:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:933:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:934:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:935:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:940:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:941:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:943:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:945:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:947:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:949:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:950:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:951:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:952:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:953:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:957:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:959:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:960:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:961:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:962:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:963:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:964:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:965:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:966:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:967:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:971:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:972:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:973:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:974:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:975:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:977:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:978:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:979:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:980:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:981:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:985:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:987:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:988:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:989:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:990:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:991:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:992:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:994:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:995:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:996:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:1001:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:1002:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:1003:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:1004:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:1006:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:1007:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:1008:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:1010:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:1011:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:1012:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:1016:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:1017:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:1018:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:1019:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:1020:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:1021:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:1022:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:1023:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:1024:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:1025:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:1029:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:1030:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:1031:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:1032:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:1033:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:1034:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:1035:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:1036:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:1037:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_analysis_report.md:1038:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_slide_dump.json:10:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_slide_dump.json:11:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_slide_dump.json:3108:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_slide_dump.json:3109:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_slide_dump.json:8751:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_slide_dump.json:8752:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_slide_dump.json:10961:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_slide_dump.json:10962:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_slide_dump.json:14743:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_slide_dump.json:14744:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_slide_dump.json:18426:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_slide_dump.json:18427:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_slide_dump.json:22109:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_slide_dump.json:22110:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_slide_dump.json:23440:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_slide_dump.json:23441:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_slide_dump.json:26584:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_slide_dump.json:26585:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_slide_dump.json:27731:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_slide_dump.json:27732:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_slide_dump.json:28878:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_slide_dump.json:28879:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_slide_dump.json:38531:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_slide_dump.json:38532:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_slide_dump.json:45117:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_slide_dump.json:45118:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_slide_dump.json:51703:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_slide_dump.json:51704:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_slide_dump.json:54896:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_slide_dump.json:54897:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_slide_dump.json:58089:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_slide_dump.json:58090:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_slide_dump.json:60191:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_slide_dump.json:60192:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_slide_dump.json:60345:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_slide_dump.json:60346:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_slide_dump.json:60498:[line text removed: it quoted a controlled document]
+deepagent-handover-package/analysis/qsys_slide_dump.json:60499:[line text removed: it quoted a controlled document]
 deepagent-handover-package/handover/01_conversation_tuple_document.md:664:├── Values_Commitments_v1 2025-06-05 19_04_08.pptx
 deepagent-handover-package/handover/01_conversation_tuple_document.md:665:├── redrawn_figure5_fontnorm.pptx
 deepagent-handover-package/handover/01_conversation_tuple_document.md:666:├── redrawn_figure5.pptx
@@ -2468,138 +2468,138 @@ docs/myrrha_handover/bt-artifacts.html:142:  {name:'design-guide.docx',type:'Doc
 docs/myrrha_handover/bt-artifacts.html:143:  {name:'editing-guide.docx',type:'Docs',importance:'Low',stability:'Stable',facing:false,btO:0.565,btT:0.785,interaction:4},
 docs/myrrha_handover/bt-artifacts.html:145:  {name:'slide-notes-guide.docx',type:'Docs',importance:'Low',stability:'Stable',facing:false,btO:0.552,btT:0.755,interaction:3},
 docs/myrrha_handover/bt-artifacts.html:148:  {name:'SUMMARY.docx',type:'Docs',importance:'Low',stability:'Stable',facing:false,btO:0.532,btT:0.710,interaction:2},
-docs/qplant/canonical_master/slices/flows_only.html:11:<p>Extracted from QPS (Addendum II)_Master.docx — 6 flow-related tables identified</p><h2>Table TBL-009 (6×5)</h2><table><tr><th>Operational Scenario</th><th>QCAV (W)</th><th>QTS (W)</th><th>mCPLR (g/s)</th><th>QB (W)</th></tr><tr><td>2 K Operation (2K-OP)</td><td>380-770</td><td>4800-8200</td><td>1.2-2.3</td><td>49-81</td></tr><tr><td>2 K Standby (2K-SB)</td><td>250-460</td><td>4800-8200</td><td>0-1.8</td><td>49-81</td></tr><tr><td>4 K Standby (4K-SB)</td><td>250-460</td><td>4800-8200</td><td>0-1.8</td><td>49-81</td></tr><tr><td>10 K Standby (10K-SB)</td><td>250-460</td><td>4800-8200</td><td>0-1.8</td><td>49-81</td></tr><tr><td>TS Standby (TS-SB)</td><td>-</td><td>4800-8200</td><td>-</td><td>-</td></tr></table><h2>Table TBL-011 (3×6)</h2><table><tr><th>Condition type</th><th>Operational Scenario</th><th>QCAV (W)</th><th>QTS (W)</th><th>mCPLR (g/s)</th><th>QB (W)</th></tr><tr><td>QPLANT Design Point</td><td>2K-OP (2 K Operation)</td><td>770</td><td>8200</td><td>2.3</td><td>81</td></tr>
+docs/qplant/canonical_master/slices/flows_only.html:11:[line text removed: it quoted a controlled document]
 docs/qps_line_s_recovery/QPS_LineS_TechnicalNote_RTM292.md:221:![Fig 1](figures/fig1_pressure_rise_cold.png)
 docs/qps_line_s_recovery/QPS_LineS_TechnicalNote_RTM292.md:223:![Fig 2](figures/fig2_t_available_heatmap.png)
 docs/qps_line_s_recovery/QPS_LineS_TechnicalNote_RTM292.md:240:![Fig 3](figures/fig3_boiloff_transient.png)
 docs/qps_line_s_recovery/QPS_LineS_TechnicalNote_RTM292.md:257:![Fig 4](figures/fig4_heat_loads_vs_T_TS.png)
 docs/qps_line_s_recovery/QPS_LineS_TechnicalNote_RTM292.md:259:![Fig 5](figures/fig5_nist_conductivity.png)
-docs/qps_offer_rtm_evaluation/CONTINUATION.md:18:Everything derives from ONE Excel workbook (`current/QPS_OFFER_Evaluation_FULL_v24.xlsx`).
-docs/qps_offer_rtm_evaluation/CONTINUATION.md:39:python3 scripts/compute_pca.py current/QPS_OFFER_Evaluation_FULL_v23.xlsx current/pca_results_v23.json
-docs/qps_offer_rtm_evaluation/CONTINUATION.md:40:python3 scripts/compute_weight_scenario4.py current/QPS_OFFER_Evaluation_FULL_v23.xlsx current/weight_scenario4_v23.json
-docs/qps_offer_rtm_evaluation/CONTINUATION.md:43:python3 scripts/export_nav_data.py current/QPS_OFFER_Evaluation_FULL_v24.xlsx current/nav_data_v24.json
-docs/qps_offer_rtm_evaluation/CONTINUATION.md:67:2. **`current/QPS_OFFER_Evaluation_FULL_v24.xlsx`** -- the SSOT workbook.
-docs/qps_offer_rtm_evaluation/CONTINUATION.md:95:Section 29): `current/QPS_OFFER_Evaluation_LITE_v24.xlsx` (was 1 version
-docs/qps_offer_rtm_evaluation/CONTINUATION.md:105:oversight): `current/BT_Method_Evaluation_v12.pptx` -- built against v23
-docs/qps_offer_rtm_evaluation/MANIFEST.yaml:14:    - {name: QPS_OFFER_Evaluation_FULL_v23.xlsx, role: "SSOT workbook -- 32 sheets, 722 RTMs x 50 OFFER items, 7-dim weighted BT scoring"}
-docs/qps_offer_rtm_evaluation/MANIFEST.yaml:15:    - {name: QPS_OFFER_Evaluation_LITE_v23.xlsx, role: "23-sheet reviewer trim of FULL, no internal audit/method sheets"}
-docs/qps_offer_rtm_evaluation/MANIFEST.yaml:17:    - {name: BT_Method_Evaluation_v12.pptx, role: "27-slide BT scoring methodology deck"}
-docs/qps_offer_rtm_evaluation/MANIFEST.yaml:18:    - {name: QPS_MTBF_WCS_DMAIC_v7.pptx, role: "38-slide MTBF/reliability DMAIC deck -- separate lineage, separate subject"}
-docs/qps_offer_rtm_evaluation/MANIFEST.yaml:34:    - {script: build_workbook_v23.py, produces: "QPS_OFFER_Evaluation_FULL_v23.xlsx from v22"}
-docs/qps_offer_rtm_evaluation/MANIFEST.yaml:35:    - {script: build_workbook_slim_v23.py, produces: "QPS_OFFER_Evaluation_LITE_v23.xlsx from FULL_v23"}
-docs/qps_offer_rtm_evaluation/MANIFEST.yaml:38:    - {script: build_bt_deck_v12.py, produces: "BT_Method_Evaluation_v12.pptx from v11"}
-docs/qps_offer_rtm_evaluation/README_ABACUS_IMPORT.md:10:**Canonical workbook:** `current/QPS_OFFER_Evaluation_FULL_v24.xlsx` (34
-docs/qps_offer_rtm_evaluation/current/ARTIFACT_REGISTRY.json:15:      "latest": "BT_Method_Evaluation_v12.pptx",
-docs/qps_offer_rtm_evaluation/current/ARTIFACT_REGISTRY.json:18:        "BT_Method_Evaluation_v12.pptx"
-docs/qps_offer_rtm_evaluation/current/ARTIFACT_REGISTRY.json:50:      "latest": "QPS_MTBF_WCS_DMAIC_v7.pptx",
-docs/qps_offer_rtm_evaluation/current/ARTIFACT_REGISTRY.json:53:        "QPS_MTBF_WCS_DMAIC_v7.pptx"
-docs/qps_offer_rtm_evaluation/current/ARTIFACT_REGISTRY.json:57:      "latest": "QPS_OFFER_Evaluation_FULL_v24.xlsx",
-docs/qps_offer_rtm_evaluation/current/ARTIFACT_REGISTRY.json:60:        "QPS_OFFER_Evaluation_FULL_v23.xlsx",
-docs/qps_offer_rtm_evaluation/current/ARTIFACT_REGISTRY.json:61:        "QPS_OFFER_Evaluation_FULL_v24.xlsx"
-docs/qps_offer_rtm_evaluation/current/ARTIFACT_REGISTRY.json:65:      "latest": "QPS_OFFER_Evaluation_LITE_v24.xlsx",
-docs/qps_offer_rtm_evaluation/current/ARTIFACT_REGISTRY.json:68:        "QPS_OFFER_Evaluation_LITE_v23.xlsx",
-docs/qps_offer_rtm_evaluation/current/ARTIFACT_REGISTRY.json:69:        "QPS_OFFER_Evaluation_LITE_v24.xlsx"
-docs/qps_offer_rtm_evaluation/current/ARTIFACT_REGISTRY.json:127:      "file": "BT_Method_Evaluation_v12.pptx",
-docs/qps_offer_rtm_evaluation/current/ARTIFACT_REGISTRY.json:172:      "file": "QPS_MTBF_WCS_DMAIC_v7.pptx",
-docs/qps_offer_rtm_evaluation/current/ARTIFACT_REGISTRY.json:181:      "file": "QPS_OFFER_Evaluation_FULL_v23.xlsx",
-docs/qps_offer_rtm_evaluation/current/ARTIFACT_REGISTRY.json:190:      "file": "QPS_OFFER_Evaluation_FULL_v24.xlsx",
-docs/qps_offer_rtm_evaluation/current/ARTIFACT_REGISTRY.json:199:      "file": "QPS_OFFER_Evaluation_LITE_v23.xlsx",
-docs/qps_offer_rtm_evaluation/current/ARTIFACT_REGISTRY.json:208:      "file": "QPS_OFFER_Evaluation_LITE_v24.xlsx",
-docs/qps_offer_rtm_evaluation/current/DELIVERABLES_INDEX.html:76:    <h3><a href="QPS_OFFER_Evaluation_FULL_v24.xlsx">Full evaluation workbook</a> <span class="badge current">SSOT</span></h3>
-docs/qps_offer_rtm_evaluation/current/DELIVERABLES_INDEX.html:77:    <div class="fname"><a href="QPS_OFFER_Evaluation_FULL_v24.xlsx">QPS_OFFER_Evaluation_FULL_v24.xlsx</a></div>
-docs/qps_offer_rtm_evaluation/current/DELIVERABLES_INDEX.html:84:    <h3><a href="QPS_OFFER_Evaluation_LITE_v24.xlsx">Reviewer workbook</a> <span class="badge current">trim</span></h3>
-docs/qps_offer_rtm_evaluation/current/DELIVERABLES_INDEX.html:85:    <div class="fname"><a href="QPS_OFFER_Evaluation_LITE_v24.xlsx">QPS_OFFER_Evaluation_LITE_v24.xlsx</a></div>
-docs/qps_offer_rtm_evaluation/current/DELIVERABLES_INDEX.html:99:    <h3><a href="BT_Method_Evaluation_v12.pptx">BT-method presentation deck</a></h3>
-docs/qps_offer_rtm_evaluation/current/DELIVERABLES_INDEX.html:100:    <div class="fname"><a href="BT_Method_Evaluation_v12.pptx">BT_Method_Evaluation_v12.pptx</a></div>
-docs/qps_offer_rtm_evaluation/current/DELIVERABLES_INDEX.html:107:    <h3><a href="QPS_MTBF_WCS_DMAIC_v7.pptx">MTBF / DMAIC reliability deck</a></h3>
-docs/qps_offer_rtm_evaluation/current/DELIVERABLES_INDEX.html:108:    <div class="fname"><a href="QPS_MTBF_WCS_DMAIC_v7.pptx">QPS_MTBF_WCS_DMAIC_v7.pptx</a></div>
-docs/qps_offer_rtm_evaluation/current/DELIVERABLES_INDEX.html:149:  <tr><td>Working the evaluation day-to-day</td><td><code><a href="QPS_OFFER_Evaluation_FULL_v24.xlsx">FULL_v24.xlsx</a></code></td><td>Only place with all 34 sheets, live formulas, and full audit trail.</td></tr>
-docs/qps_offer_rtm_evaluation/current/DELIVERABLES_INDEX.html:150:  <tr><td>An external reviewer or board member</td><td><code><a href="QPS_OFFER_Evaluation_LITE_v24.xlsx">LITE_v24.xlsx</a></code></td><td>Same numbers, none of the internal scaffolding to wade through.</td></tr>
-docs/qps_offer_rtm_evaluation/current/DELIVERABLES_INDEX.html:152:  <tr><td>Explaining <i>how</i> the ranking method works</td><td><code><a href="BT_Method_Evaluation_v12.pptx">BT_Method_Evaluation_v12.pptx</a></code></td><td>The methodology deck, not the results themselves — but not yet PCA-updated (watch).</td></tr>
-docs/qps_offer_rtm_evaluation/current/DELIVERABLES_INDEX.html:153:  <tr><td>Reviewing reliability / DMAIC content</td><td><code><a href="QPS_MTBF_WCS_DMAIC_v7.pptx">QPS_MTBF_WCS_DMAIC_v7.pptx</a></code></td><td>Separate subject from the OFFER ranking entirely.</td></tr>
-docs/qps_offer_rtm_evaluation/current/MASTER_DEVELOPER_DASHBOARD.html:89:    <tr><td>Working the evaluation day-to-day</td><td><code>QPS_OFFER_Evaluation_FULL_v24.xlsx</code></td><td>The only place with all sheets, live formulas, full audit trail. New in v24: <code>PCA_ANALYSIS</code> sheet, 4th weight-sensitivity scenario.</td></tr>
-docs/qps_offer_rtm_evaluation/current/MASTER_DEVELOPER_DASHBOARD.html:90:    <tr><td>An external reviewer or board member</td><td><code>QPS_OFFER_Evaluation_LITE_v24.xlsx</code></td><td>Same numbers, none of the internal build/audit scaffolding.</td></tr>
-docs/qps_offer_rtm_evaluation/current/MASTER_DEVELOPER_DASHBOARD.html:92:    <tr><td>Explaining <i>how</i> the ranking method works</td><td><code>BT_Method_Evaluation_v12.pptx</code></td><td>The methodology deck — weights, gate precedence, PCA structure. Not yet updated with this round's PCA/weight-scenario-4 findings (open, NEXT_ITERATION_BACKLOG.md 28d).</td></tr>
-docs/qps_offer_rtm_evaluation/current/MASTER_DEVELOPER_DASHBOARD.html:109:    <a href="#" onclick="return false;">QPS_OFFER_Evaluation_FULL_v24.xlsx</a>
-docs/qps_offer_rtm_evaluation/current/METRIC_HISTORY.json:525:    "file": "QPS_OFFER_Evaluation_FULL_v23.xlsx",
-docs/qps_offer_rtm_evaluation/current/METRIC_HISTORY.json:554:    "file": "QPS_OFFER_Evaluation_FULL_v24.xlsx",
-docs/qps_offer_rtm_evaluation/current/QPS_DMAIC_KPI_Dashboard.html:74:  <div class="sub">Delivery-process metrics, not the engineering DMAIC (that's the separate MTBF/DMAIC deck) — generated 2026-08-19 · SSOT: QPS_OFFER_Evaluation_FULL_v24.xlsx</div>
-docs/qps_offer_rtm_evaluation/current/QPS_DMAIC_KPI_Dashboard.html:92:    (reliability/MTBF), which lives in <span class="mono">QPS_MTBF_WCS_DMAIC_v7.pptx</span>. Every number
-docs/qps_offer_rtm_evaluation/current/QPS_DMAIC_KPI_Dashboard.html:115:        <div class="note">6/6 derived artefacts fully in sync with QPS_OFFER_Evaluation_FULL_v24.xlsx right now</div>
-docs/qps_offer_rtm_evaluation/current/QPS_DMAIC_KPI_Dashboard.html:236:      <td class="mono small">QPS_OFFER_Evaluation_FULL_v24.xlsx</td>
-docs/qps_offer_rtm_evaluation/current/QPS_DMAIC_KPI_Dashboard.html:242:      <td class="mono small">QPS_OFFER_Evaluation_LITE_v24.xlsx</td>
-docs/qps_offer_rtm_evaluation/current/QPS_DMAIC_KPI_Dashboard.html:254:      <td class="mono small">BT_Method_Evaluation_v12.pptx</td>
-docs/qps_offer_rtm_evaluation/current/QPS_DMAIC_KPI_Dashboard.html:260:      <td class="mono small">QPS_MTBF_WCS_DMAIC_v7.pptx</td>
-docs/qps_offer_rtm_evaluation/current/QPS_DMAIC_KPI_Dashboard.html:268:    <p class="desc">Which derived artefacts actually reflect the current canonical workbook (QPS_OFFER_Evaluation_FULL_v24.xlsx) at this moment — not whether they were correct when built.</p>
-docs/qps_offer_rtm_evaluation/current/QPS_DMAIC_KPI_Dashboard.html:273:      <td class="mono">QPS_OFFER_Evaluation_LITE_v24.xlsx</td>
-docs/qps_offer_rtm_evaluation/current/QPS_DMAIC_KPI_Dashboard.html:285:      <td class="mono">BT_Method_Evaluation_v12.pptx</td>
-docs/qps_offer_rtm_evaluation/current/QPS_RTM_BT_Navigator_v22.html:185:<script id="nav-data" type="application/json">{"rtmRanking": [{"rank": 1, "id": "RTM-693", "gate": "Yes", "tier": "T0 Gate", "domain": "Codes & Standards", "reqType": "PROJECT", "category": "Documentation & Compliance", "subcategory": "Technical File assembly", "cluster": "C7 \u2014 Quality, Testing & Risk", "pdfPage": 127, "section": "9.1", "sectionTitle": "Applicable legislation", "shall": "To demonstrate conformity with the applicable EU directives, the Contractor shall submit the Technical File well before the shipment of the first QPS parts. The Technical File shall include at least:", "fullVerbatim": "To demonstrate conformity with the applicable EU directives, the Contractor shall submit the Technical File well before the shipment of the first QPS parts. The Technical File shall include at least:\n\u2022 A general description of the QPS\n\u2022 An overall drawing of the product, as well as other drawings to cover specific aspects of the product, such as circuit diagrams. The dra
-docs/qps_offer_rtm_evaluation/current/nav_data_v24.json:1:{"rtmRanking": [{"rank": 1, "id": "RTM-693", "gate": "Yes", "tier": "T0 Gate", "domain": "Codes & Standards", "reqType": "PROJECT", "category": "Documentation & Compliance", "subcategory": "Technical File assembly", "cluster": "C7 \u2014 Quality, Testing & Risk", "pdfPage": 127, "section": "9.1", "sectionTitle": "Applicable legislation", "shall": "To demonstrate conformity with the applicable EU directives, the Contractor shall submit the Technical File well before the shipment of the first QPS parts. The Technical File shall include at least:", "fullVerbatim": "To demonstrate conformity with the applicable EU directives, the Contractor shall submit the Technical File well before the shipment of the first QPS parts. The Technical File shall include at least:\n\u2022 A general description of the QPS\n\u2022 An overall drawing of the product, as well as other drawings to cover specific aspects of the product, such as circuit diagrams. The drawings shall, where appropriate, be accompanied
-docs/qps_offer_rtm_evaluation/current/pca_results_v23.json:2:  "source_workbook": "current/QPS_OFFER_Evaluation_FULL_v23.xlsx",
-docs/qps_offer_rtm_evaluation/current/weight_scenario4_v23.json:2:  "source_workbook": "current/QPS_OFFER_Evaluation_FULL_v23.xlsx",
-docs/qps_offer_rtm_evaluation/docs/ENGINEERING_HANDOVER_SESSION.md:6:1. Open `QPS_OFFER_Evaluation_FULL_v23.xlsx` — this is the SSOT. Everything
-docs/qps_offer_rtm_evaluation/docs/ENGINEERING_HANDOVER_SESSION.md:56:| Full workbook | `QPS_OFFER_Evaluation_FULL_v23.xlsx` | SSOT, 32 sheets, 34-entry Deliverables Dossier |
-docs/qps_offer_rtm_evaluation/docs/ENGINEERING_HANDOVER_SESSION.md:57:| Reviewer workbook | `QPS_OFFER_Evaluation_LITE_v23.xlsx` | 23-sheet trim of FULL_v23 |
-docs/qps_offer_rtm_evaluation/docs/ENGINEERING_HANDOVER_SESSION.md:60:| MTBF/DMAIC deck | `QPS_MTBF_WCS_DMAIC_v7.pptx` | separate deck, untouched this round — not lost, just not this round's focus |
-docs/qps_offer_rtm_evaluation/docs/KNOWLEDGE_TAXONOMY_MAPPING.md:76:`QPS_MTBF_WCS_DMAIC_v7.pptx` deck — but as a **separate track**, not as a
-docs/qps_offer_rtm_evaluation/docs/NEXT_ITERATION_BACKLOG.md:689:Outputs: `QPS_OFFER_Evaluation_FULL_v23.xlsx`,
-docs/qps_offer_rtm_evaluation/docs/NEXT_ITERATION_BACKLOG.md:690:`QPS_OFFER_Evaluation_LITE_v23.xlsx` (rebuilt via `build_workbook_slim_v23.py`,
-docs/qps_offer_rtm_evaluation/docs/NEXT_ITERATION_BACKLOG.md:809:Workbook now at v24 (`QPS_OFFER_Evaluation_FULL_v24.xlsx`), Navigator at v22
-docs/qps_offer_rtm_evaluation/docs/NEXT_ITERATION_BACKLOG.md:954:Produced `current/QPS_OFFER_Evaluation_LITE_v24.xlsx` (24 sheets kept, 10
-docs/qps_offer_rtm_evaluation/docs/NEXT_ITERATION_BACKLOG.md:1020:  registry are **current**; `BT_Method_Evaluation_v12.pptx` is explicitly
-docs/qps_offer_rtm_evaluation/docs/NEXT_ITERATION_BACKLOG.md:1023:  scenario (that's 28d, not attempted); `QPS_MTBF_WCS_DMAIC_v7.pptx` stays
-docs/qps_offer_rtm_evaluation/docs/NEXT_ITERATION_BACKLOG.md:1151:**Not done this round**: `BT_Method_Evaluation_v12.pptx` (28d, unchanged,
-docs/qps_offer_rtm_evaluation/docs/PIPELINE_DIAGRAM.md:45:   ||        QPS_OFFER_Evaluation_FULL_v24.xlsx ||          QPS_MTBF_WCS_DMAIC_v7.pptx
-docs/qps_offer_rtm_evaluation/docs/PIPELINE_DIAGRAM.md:101:   1. QPS_OFFER_Evaluation_FULL_v24.xlsx   -- SSOT, internal working file
-docs/qps_offer_rtm_evaluation/docs/PIPELINE_DIAGRAM.md:102:   2. QPS_OFFER_Evaluation_LITE_v23.xlsx   -- external reviewer trim (1 version stale)
-docs/qps_offer_rtm_evaluation/docs/PIPELINE_DIAGRAM.md:104:   4. BT_Method_Evaluation_v12.pptx        -- BT methodology deck (stale, see 28d)
-docs/qps_offer_rtm_evaluation/docs/PIPELINE_DIAGRAM.md:105:   5. QPS_MTBF_WCS_DMAIC_v7.pptx           -- MTBF/reliability deck (separate lineage)
-docs/qps_offer_rtm_evaluation/docs/SESSION_ARTEFACT_AND_TASK_INDEX.md:17:| Master workbook | `QPS_OFFER_Evaluation_FULL_v23.xlsx` | The SSOT — 722 RTMs, 50 OFFER items, BT/weighted-S scoring, taxonomy, clusters, review queue, all audit sheets. Everything else derives from this file. |
-docs/qps_offer_rtm_evaluation/docs/SESSION_ARTEFACT_AND_TASK_INDEX.md:18:| Reviewer workbook | `QPS_OFFER_Evaluation_LITE_v23.xlsx` | 23-sheet reviewer-shareable subset of FULL, kept in lockstep. |
-docs/qps_offer_rtm_evaluation/docs/SESSION_ARTEFACT_AND_TASK_INDEX.md:21:| MTBF/DMAIC deck | `QPS_MTBF_WCS_DMAIC_v7.pptx` | Separate deck — reliability/MTBF story, DMAIC framing. **Exists, untouched this session** (not lost — this round's work has been on the workbook/BT-deck/Navigator triangle per your prioritisation). An earlier pre-DMAIC version (`QPS_MTBF_WCS.pptx`) also still exists on disk but is superseded. |
-docs/qps_offer_rtm_evaluation/docs/SESSION_SSOT.yaml:49:    canonical: QPS_OFFER_Evaluation_FULL_v24.xlsx
-docs/qps_offer_rtm_evaluation/docs/SESSION_SSOT.yaml:83:    canonical: QPS_OFFER_Evaluation_LITE_v23.xlsx
-docs/qps_offer_rtm_evaluation/docs/SESSION_SSOT.yaml:143:    canonical: BT_Method_Evaluation_v12.pptx
-docs/qps_offer_rtm_evaluation/docs/SESSION_SSOT.yaml:152:      - {script: build_bt_deck_v12.py, in: v11, out: BT_Method_Evaluation_v12.pptx, summary: "Control-phase + task #59 round. REBUILT EVAL-S12 (Deliverables Dossier) in place against nav_data_v23.json -- was stale at 32 entries/6 groups, now 34/8 (AD_07/08 added). Deleted+re-appended via python-pptx XML surgery (no in-place slide-edit API exists); verified safe since nothing in this deck references slides by position, only by badge code. Appended 3 new slides: EVAL-S13 'Honest ranking: official (gate-first) vs pure weighted-S' (direct response to GBO's 'do not want to warp picture' ask -- gate coloring kept, pure-score column added as disclosure, not a replacement rank; all 6 gate items drop an avg of 11.3 places under pure scoring, confirming gate status and score are genuinely independent); EVAL-S14 weight-scenario side-by-side (Base/Equal/Cost=70%, message banner, real Spearman findings from backlog Section 19); EVAL-S15 granular OFFER cross-reference (Code/Standard, Explicit delive
-docs/qps_offer_rtm_evaluation/docs/SESSION_SSOT.yaml:155:    canonical: QPS_MTBF_WCS_DMAIC_v7.pptx
-docs/qps_offer_rtm_evaluation/git_history.txt:81: BT_Method_Evaluation_v12.pptx | Bin 0 -> 2841564 bytes
-docs/qps_offer_rtm_evaluation/git_history.txt:246: QPS_OFFER_Evaluation_FULL_v23.xlsx | Bin 0 -> 624673 bytes
-docs/qps_offer_rtm_evaluation/git_history.txt:247: QPS_OFFER_Evaluation_LITE_v23.xlsx | Bin 0 -> 580955 bytes
-docs/qps_offer_rtm_evaluation/git_history.txt:852: QPS_MTBF_WCS_DMAIC_v7.pptx                         |  Bin 0 -> 6337683 bytes
-docs/qps_offer_rtm_evaluation/scripts/add_cluster_aggregate_view.py:31:    os.path.join(BASE_DIR, "current", "QPS_OFFER_Evaluation_FULL_v24.xlsx"),
-docs/qps_offer_rtm_evaluation/scripts/add_cluster_aggregate_view.py:32:    os.path.join(BASE_DIR, "current", "QPS_OFFER_Evaluation_LITE_v24.xlsx"),
-docs/qps_offer_rtm_evaluation/scripts/build_bt_deck_v12.py:35:OUT: BT_Method_Evaluation_v12.pptx
-docs/qps_offer_rtm_evaluation/scripts/build_bt_deck_v12.py:47:OUT = "BT_Method_Evaluation_v12.pptx"
-docs/qps_offer_rtm_evaluation/scripts/build_bt_deck_v12.py:49:WB = "QPS_OFFER_Evaluation_FULL_v23.xlsx"
-docs/qps_offer_rtm_evaluation/scripts/build_handover_package.py:33:    "QPS_OFFER_Evaluation_FULL_v23.xlsx",
-docs/qps_offer_rtm_evaluation/scripts/build_handover_package.py:34:    "QPS_OFFER_Evaluation_LITE_v23.xlsx",
-docs/qps_offer_rtm_evaluation/scripts/build_handover_package.py:36:    "BT_Method_Evaluation_v12.pptx",
-docs/qps_offer_rtm_evaluation/scripts/build_handover_package.py:37:    "QPS_MTBF_WCS_DMAIC_v7.pptx",
-docs/qps_offer_rtm_evaluation/scripts/build_handover_package.py:116:    - {{name: QPS_OFFER_Evaluation_FULL_v23.xlsx, role: "SSOT workbook -- 32 sheets, 722 RTMs x 50 OFFER items, 7-dim weighted BT scoring"}}
-docs/qps_offer_rtm_evaluation/scripts/build_handover_package.py:117:    - {{name: QPS_OFFER_Evaluation_LITE_v23.xlsx, role: "23-sheet reviewer trim of FULL, no internal audit/method sheets"}}
-docs/qps_offer_rtm_evaluation/scripts/build_handover_package.py:119:    - {{name: BT_Method_Evaluation_v12.pptx, role: "27-slide BT scoring methodology deck"}}
-docs/qps_offer_rtm_evaluation/scripts/build_handover_package.py:120:    - {{name: QPS_MTBF_WCS_DMAIC_v7.pptx, role: "38-slide MTBF/reliability DMAIC deck -- separate lineage, separate subject"}}
-docs/qps_offer_rtm_evaluation/scripts/build_handover_package.py:136:    - {{script: build_workbook_v23.py, produces: "QPS_OFFER_Evaluation_FULL_v23.xlsx from v22"}}
-docs/qps_offer_rtm_evaluation/scripts/build_handover_package.py:137:    - {{script: build_workbook_slim_v23.py, produces: "QPS_OFFER_Evaluation_LITE_v23.xlsx from FULL_v23"}}
-docs/qps_offer_rtm_evaluation/scripts/build_handover_package.py:140:    - {{script: build_bt_deck_v12.py, produces: "BT_Method_Evaluation_v12.pptx from v11"}}
-docs/qps_offer_rtm_evaluation/scripts/build_handover_package.py:203:Everything derives from ONE Excel workbook (`current/QPS_OFFER_Evaluation_FULL_v23.xlsx`).
-docs/qps_offer_rtm_evaluation/scripts/build_handover_package.py:225:python3 scripts/export_nav_data.py current/QPS_OFFER_Evaluation_FULL_v23.xlsx /tmp/nav_data_v23.json
-docs/qps_offer_rtm_evaluation/scripts/build_kpi_dashboard_html.py:190:    (reliability/MTBF), which lives in <span class="mono">QPS_MTBF_WCS_DMAIC_v7.pptx</span>. Every number
-docs/qps_offer_rtm_evaluation/scripts/build_workbook_slim_v23.py:27:FULL = "QPS_OFFER_Evaluation_FULL_v23.xlsx"
-docs/qps_offer_rtm_evaluation/scripts/build_workbook_slim_v23.py:28:OUT = "QPS_OFFER_Evaluation_LITE_v23.xlsx"
-docs/qps_offer_rtm_evaluation/scripts/build_workbook_slim_v24.py:3:workbook from QPS_OFFER_Evaluation_FULL_v24.xlsx.
-docs/qps_offer_rtm_evaluation/scripts/build_workbook_slim_v24.py:39:FULL = "QPS_OFFER_Evaluation_FULL_v24.xlsx"
-docs/qps_offer_rtm_evaluation/scripts/build_workbook_slim_v24.py:40:OUT = "QPS_OFFER_Evaluation_LITE_v24.xlsx"
-docs/qps_offer_rtm_evaluation/scripts/build_workbook_v23.py:32:OUT: QPS_OFFER_Evaluation_FULL_v23.xlsx
-docs/qps_offer_rtm_evaluation/scripts/build_workbook_v23.py:40:OUT = "QPS_OFFER_Evaluation_FULL_v23.xlsx"
-docs/qps_offer_rtm_evaluation/scripts/build_workbook_v24.py:28:IN:  QPS_OFFER_Evaluation_FULL_v23.xlsx
-docs/qps_offer_rtm_evaluation/scripts/build_workbook_v24.py:31:OUT: QPS_OFFER_Evaluation_FULL_v24.xlsx
-docs/qps_offer_rtm_evaluation/scripts/build_workbook_v24.py:40:IN = "QPS_OFFER_Evaluation_FULL_v23.xlsx"
-docs/qps_offer_rtm_evaluation/scripts/build_workbook_v24.py:41:OUT = "QPS_OFFER_Evaluation_FULL_v24.xlsx"
-docs/qps_offer_rtm_evaluation/scripts/pca_pareto_cluster.py:44:IN = "QPS_OFFER_Evaluation_FULL_v23.xlsx"
-docs/qps_offer_rtm_evaluation/scripts/recompute_rtm_ranking.py:45:FULL_PATH = os.path.join(BASE_DIR, 'current', 'QPS_OFFER_Evaluation_FULL_v23.xlsx')
-docs/qps_offer_rtm_evaluation/scripts/recompute_rtm_ranking.py:46:LITE_PATH = os.path.join(BASE_DIR, 'current', 'QPS_OFFER_Evaluation_LITE_v23.xlsx')
-docs/qps_offer_rtm_evaluation/scripts/splice_navigator.py:11:    python3 export_nav_data.py QPS_OFFER_Evaluation_FULL_v23.xlsx /tmp/nav_data_v23.json
+docs/qps_offer_rtm_evaluation/CONTINUATION.md:18:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/CONTINUATION.md:39:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/CONTINUATION.md:40:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/CONTINUATION.md:43:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/CONTINUATION.md:67:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/CONTINUATION.md:95:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/CONTINUATION.md:105:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/MANIFEST.yaml:14:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/MANIFEST.yaml:15:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/MANIFEST.yaml:17:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/MANIFEST.yaml:18:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/MANIFEST.yaml:34:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/MANIFEST.yaml:35:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/MANIFEST.yaml:38:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/README_ABACUS_IMPORT.md:10:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/ARTIFACT_REGISTRY.json:15:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/ARTIFACT_REGISTRY.json:18:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/ARTIFACT_REGISTRY.json:50:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/ARTIFACT_REGISTRY.json:53:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/ARTIFACT_REGISTRY.json:57:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/ARTIFACT_REGISTRY.json:60:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/ARTIFACT_REGISTRY.json:61:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/ARTIFACT_REGISTRY.json:65:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/ARTIFACT_REGISTRY.json:68:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/ARTIFACT_REGISTRY.json:69:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/ARTIFACT_REGISTRY.json:127:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/ARTIFACT_REGISTRY.json:172:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/ARTIFACT_REGISTRY.json:181:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/ARTIFACT_REGISTRY.json:190:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/ARTIFACT_REGISTRY.json:199:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/ARTIFACT_REGISTRY.json:208:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/DELIVERABLES_INDEX.html:76:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/DELIVERABLES_INDEX.html:77:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/DELIVERABLES_INDEX.html:84:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/DELIVERABLES_INDEX.html:85:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/DELIVERABLES_INDEX.html:99:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/DELIVERABLES_INDEX.html:100:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/DELIVERABLES_INDEX.html:107:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/DELIVERABLES_INDEX.html:108:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/DELIVERABLES_INDEX.html:149:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/DELIVERABLES_INDEX.html:150:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/DELIVERABLES_INDEX.html:152:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/DELIVERABLES_INDEX.html:153:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/MASTER_DEVELOPER_DASHBOARD.html:89:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/MASTER_DEVELOPER_DASHBOARD.html:90:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/MASTER_DEVELOPER_DASHBOARD.html:92:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/MASTER_DEVELOPER_DASHBOARD.html:109:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/METRIC_HISTORY.json:525:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/METRIC_HISTORY.json:554:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/QPS_DMAIC_KPI_Dashboard.html:74:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/QPS_DMAIC_KPI_Dashboard.html:92:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/QPS_DMAIC_KPI_Dashboard.html:115:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/QPS_DMAIC_KPI_Dashboard.html:236:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/QPS_DMAIC_KPI_Dashboard.html:242:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/QPS_DMAIC_KPI_Dashboard.html:254:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/QPS_DMAIC_KPI_Dashboard.html:260:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/QPS_DMAIC_KPI_Dashboard.html:268:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/QPS_DMAIC_KPI_Dashboard.html:273:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/QPS_DMAIC_KPI_Dashboard.html:285:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/QPS_RTM_BT_Navigator_v22.html:185:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/nav_data_v24.json:1:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/pca_results_v23.json:2:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/current/weight_scenario4_v23.json:2:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/docs/ENGINEERING_HANDOVER_SESSION.md:6:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/docs/ENGINEERING_HANDOVER_SESSION.md:56:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/docs/ENGINEERING_HANDOVER_SESSION.md:57:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/docs/ENGINEERING_HANDOVER_SESSION.md:60:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/docs/KNOWLEDGE_TAXONOMY_MAPPING.md:76:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/docs/NEXT_ITERATION_BACKLOG.md:689:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/docs/NEXT_ITERATION_BACKLOG.md:690:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/docs/NEXT_ITERATION_BACKLOG.md:809:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/docs/NEXT_ITERATION_BACKLOG.md:954:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/docs/NEXT_ITERATION_BACKLOG.md:1020:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/docs/NEXT_ITERATION_BACKLOG.md:1023:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/docs/NEXT_ITERATION_BACKLOG.md:1151:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/docs/PIPELINE_DIAGRAM.md:45:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/docs/PIPELINE_DIAGRAM.md:101:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/docs/PIPELINE_DIAGRAM.md:102:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/docs/PIPELINE_DIAGRAM.md:104:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/docs/PIPELINE_DIAGRAM.md:105:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/docs/SESSION_ARTEFACT_AND_TASK_INDEX.md:17:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/docs/SESSION_ARTEFACT_AND_TASK_INDEX.md:18:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/docs/SESSION_ARTEFACT_AND_TASK_INDEX.md:21:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/docs/SESSION_SSOT.yaml:49:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/docs/SESSION_SSOT.yaml:83:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/docs/SESSION_SSOT.yaml:143:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/docs/SESSION_SSOT.yaml:152:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/docs/SESSION_SSOT.yaml:155:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/git_history.txt:81:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/git_history.txt:246:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/git_history.txt:247:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/git_history.txt:852:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/scripts/add_cluster_aggregate_view.py:31:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/scripts/add_cluster_aggregate_view.py:32:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/scripts/build_bt_deck_v12.py:35:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/scripts/build_bt_deck_v12.py:47:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/scripts/build_bt_deck_v12.py:49:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/scripts/build_handover_package.py:33:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/scripts/build_handover_package.py:34:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/scripts/build_handover_package.py:36:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/scripts/build_handover_package.py:37:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/scripts/build_handover_package.py:116:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/scripts/build_handover_package.py:117:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/scripts/build_handover_package.py:119:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/scripts/build_handover_package.py:120:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/scripts/build_handover_package.py:136:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/scripts/build_handover_package.py:137:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/scripts/build_handover_package.py:140:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/scripts/build_handover_package.py:203:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/scripts/build_handover_package.py:225:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/scripts/build_kpi_dashboard_html.py:190:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/scripts/build_workbook_slim_v23.py:27:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/scripts/build_workbook_slim_v23.py:28:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/scripts/build_workbook_slim_v24.py:3:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/scripts/build_workbook_slim_v24.py:39:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/scripts/build_workbook_slim_v24.py:40:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/scripts/build_workbook_v23.py:32:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/scripts/build_workbook_v23.py:40:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/scripts/build_workbook_v24.py:28:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/scripts/build_workbook_v24.py:31:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/scripts/build_workbook_v24.py:40:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/scripts/build_workbook_v24.py:41:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/scripts/pca_pareto_cluster.py:44:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/scripts/recompute_rtm_ranking.py:45:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/scripts/recompute_rtm_ranking.py:46:[line text removed: it quoted a controlled document]
+docs/qps_offer_rtm_evaluation/scripts/splice_navigator.py:11:[line text removed: it quoted a controlled document]
 docs_versioned/handover_book/ch01_introduction.md:18:The `QPLANT_RTM.xlsx` contains 16 formal requirements tracked across the DMAIC lifecycle:
 docs_versioned/handover_book/ch01_introduction.md:19:- Located at: `rtm_integration/automation/docs/rtm/QPLANT_RTM.xlsx`
 myrrha_handover/bt-artifacts.html:138:  {name:'truth.docx',type:'Docs',importance:'Low',stability:'Stable',facing:false,btO:0.597,btT:0.860,interaction:6},
@@ -2609,7 +2609,7 @@ myrrha_handover/bt-artifacts.html:143:  {name:'editing-guide.docx',type:'Docs',i
 myrrha_handover/bt-artifacts.html:145:  {name:'slide-notes-guide.docx',type:'Docs',importance:'Low',stability:'Stable',facing:false,btO:0.552,btT:0.755,interaction:3},
 myrrha_handover/bt-artifacts.html:148:  {name:'SUMMARY.docx',type:'Docs',importance:'Low',stability:'Stable',facing:false,btO:0.532,btT:0.710,interaction:2},
 qplant/CHANGELOG.md:119:  - Parsed QPS (Addendum II)_Master.docx (1,347 requirements, 89 equations)
-qplant/canonical_master/slices/flows_only.html:11:<p>Extracted from QPS (Addendum II)_Master.docx — 6 flow-related tables identified</p><h2>Table TBL-009 (6×5)</h2><table><tr><th>Operational Scenario</th><th>QCAV (W)</th><th>QTS (W)</th><th>mCPLR (g/s)</th><th>QB (W)</th></tr><tr><td>2 K Operation (2K-OP)</td><td>380-770</td><td>4800-8200</td><td>1.2-2.3</td><td>49-81</td></tr><tr><td>2 K Standby (2K-SB)</td><td>250-460</td><td>4800-8200</td><td>0-1.8</td><td>49-81</td></tr><tr><td>4 K Standby (4K-SB)</td><td>250-460</td><td>4800-8200</td><td>0-1.8</td><td>49-81</td></tr><tr><td>10 K Standby (10K-SB)</td><td>250-460</td><td>4800-8200</td><td>0-1.8</td><td>49-81</td></tr><tr><td>TS Standby (TS-SB)</td><td>-</td><td>4800-8200</td><td>-</td><td>-</td></tr></table><h2>Table TBL-011 (3×6)</h2><table><tr><th>Condition type</th><th>Operational Scenario</th><th>QCAV (W)</th><th>QTS (W)</th><th>mCPLR (g/s)</th><th>QB (W)</th></tr><tr><td>QPLANT Design Point</td><td>2K-OP (2 K Operation)</td><td>770</td><td>8200</td><td>2.3</td><td>81</td></tr>
+qplant/canonical_master/slices/flows_only.html:11:[line text removed: it quoted a controlled document]
 qplant/docs/RECURSIVE_FRAMEWORK_GUIDE.md:7:> **SSOT:** QPS (Addendum II)_Master.docx (Rev. 52)
 qplant/docs/phase3/SSOT_LINEAGE_REPORT.md:17:| **Original Name** | QPS (Addendum II)_Master.docx |
 qplant/docs/phase3/SSOT_LINEAGE_REPORT.md:248:*SSOT: QPS (Addendum II)_Master.docx — SCK CEN/90508872*

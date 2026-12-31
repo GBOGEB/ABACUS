@@ -79,7 +79,7 @@ qplant/
 ├── visual_regression/           # Visual QA testing
 ├── sbom/                        # Software Bill of Materials
 ├── config_service/              # Centralized SSOT service
-├── canonical_master/            # Parsed QPS documents
+├── canonical_master/            # Generic versions of the parsed QPS documents
 │   ├── attributes/             # Extracted sections, tables, figures
 │   ├── slices/                 # Topic-specific HTML slices
 │   └── source_documents/       # Original QPS contract docs

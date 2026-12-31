@@ -1,1031 +1,1031 @@
-# QSYS System Analysis Report
+# GENERIC TWIN: synthetic text, not a source document
 
-**Generated:** 2025-09-09T20:51:00.266717  
-**Total Presentations:** 19  
-**Total Slides:** 389
+**ribbon:** X-X-X:X:X.X  
+**pocket corner:** X  
+**beacon arrow:** X
 
-## Executive Summary
+## marble orchard
 
-This report provides a comprehensive analysis of 19 QSYS-related PowerPoint presentations containing 389 slides. The analysis identifies key system components, lifecycle phases, technical subsystems, and hierarchical relationships to support the creation of a ROOT-compliant merged presentation.
+summer branch stone branch pepper lemon crystal X diamond-yellow corner border dahlia X cradle. bronze flower mellow raven ribbon ivory, flower grass, circle yellow, violet gentle granite angle maple meadow marble saffron harvest brush-bottle crystal ladder.
 
-## Presentation Inventory
+## quarry jasmine
 
-| Filename | Slides | Images | Charts | Tables | Main Topics |
+| harbor | tulip | golden | ribbon | honey | otter branch |
 |----------|--------|--------|--------|--------|-------------|
-| QSYS - ATS Database Management System.pptx | 20 | 9 | 0 | 2 | Buildings, Installation, ATS Database... |
-| QSYS - Architecture for MINERVA.pptx | 58 | 38 | 0 | 1 | Buildings, Installation, ATS Database... |
-| QSYS - Architecture for MINERVA_fontnorm.pptx | 8 | 0 | 0 | 1 | Buildings, Installation, ATS Database... |
-| QSYS - Commissioning Overview.pptx | 28 | 7 | 0 | 0 | He Recovery, Buildings, Top-level System... |
-| QSYS - He Recovery.pptx | 14 | 4 | 0 | 0 | He Recovery, ATS Database, IADR... |
-| QSYS - He Recovery_fontnorm.pptx | 14 | 4 | 0 | 0 | He Recovery, ATS Database, IADR... |
-| QSYS - IADR Overview.pptx | 10 | 3 | 0 | 1 | Buildings, Top-level System, ATS Database... |
-| QSYS - Installation Overview.pptx | 25 | 13 | 0 | 2 | He Recovery, Buildings, Top-level System... |
-| QSYS - Pipping Pressure Overview.pptx | 8 | 3 | 0 | 0 | He Recovery, Buildings, Top-level System... |
-| QSYS - Pipping Pressure Overview_fontnorm.pptx | 8 | 3 | 0 | 0 | He Recovery, Buildings, Top-level System... |
-| QSYS - Top-level system description.pptx | 31 | 10 | 0 | 2 | Buildings, Top-level System, ATS Database... |
-| QSYS Buildings Overview.pptx | 44 | 25 | 0 | 2 | He Recovery, Top-level System, Buildings... |
-| QSYS Buildings Overview_fontnorm.pptx | 44 | 25 | 0 | 2 | He Recovery, Top-level System, Buildings... |
-| QSYS Naming Conventions.pptx | 28 | 8 | 0 | 4 | He Recovery, Buildings, Installation... |
-| QSYS Naming Conventions_fontnorm.pptx | 28 | 8 | 0 | 4 | He Recovery, Buildings, Installation... |
-| QSYS Process and Utilities Overview.pptx | 16 | 10 | 0 | 2 | Buildings, Top-level System, ATS Database... |
-| Values_Commitments_v1 2025-06-05 19_04_08.pptx | 3 | 0 | 0 | 0 | Process Utilities |
-| redrawn_figure5.pptx | 1 | 0 | 0 | 0 | Architecture |
-| redrawn_figure5_fontnorm.pptx | 1 | 0 | 0 | 0 | Architecture |
+| hollow - forest river tulip mellow.ladder | X | X | X | X | granite, orange, hollow nectar... |
+| carpet - honey velvet meadow.meadow | X | X | X | X | violet, poppy, beacon candle... |
+| orange - golden otter rocket rabbit.saffron | X | X | X | X | clover, button, raven hazel... |
+| copper - orange laurel.pillow | X | X | X | X | cloud birch, border, cedar-violet purple... |
+| eagle - brush pebble.feather | X | X | X | X | harvest ribbon, arrow orange, pillow... |
+| granite - stone corner river.jasmine | X | X | X | X | flower ribbon, pocket quarry, cradle... |
+| forest - summer raven.desert | X | X | X | X | hazel, thistle-rabbit canvas, button feather... |
+| birch - bright planet.brush | X | X | X | X | bronze harvest, timber, cradle-silver lily... |
+| orchard - summer beacon cloud.jasmine | X | X | X | X | corner olive, brush, grass-pepper castle... |
+| cedar - honey mirror scarlet saffron.mosaic | X | X | X | X | apple brush, amber, castle-mirror rabbit... |
+| copper - pepper-feather poppy linen.apple | X | X | X | X | diamond, cradle-basket morning, marble hazel... |
+| ivory scarlet fiddle.candle | X | X | X | X | linen stone, bottle-meadow saffron, grass... |
+| basket border golden bright.velvet | X | X | X | X | pepper pebble, honey-tulip morning, purple... |
+| otter mellow planet.bottle | X | X | X | X | cotton apple, harvest, teapot... |
+| yellow meadow scarlet apple.falcon | X | X | X | X | rocket falcon, ginger, spring... |
+| ivory winter flower crystal winter.timber | X | X | X | X | orchard, eagle-golden blanket, ivory maple... |
+| amber lantern X X-X-X X X X.ribbon | X | X | X | X | walnut spring |
+| amber X.quarry | X | X | X | X | tulip |
+| orange X angle.jasmine | X | X | X | X | pillow |
 
 
-## QSYS System Components Analysis
+## garden harvest poppy pocket
 
-### Component Distribution
-- **ATS Database**: 31 slides
-- **Buildings**: 55 slides
-- **Installation**: 32 slides
-- **Naming Conventions**: 43 slides
-- **Process Utilities**: 37 slides
-- **Architecture**: 47 slides
-- **Commissioning**: 23 slides
-- **Top-level System**: 19 slides
-- **He Recovery**: 16 slides
-- **Piping Pressure**: 39 slides
-- **IADR**: 13 slides
-
-
-### Lifecycle Phase Distribution (LCP 1-6)
-- **LCP 4 - Construction**: 42 slides
-- **LCP 1 - Conceptual Design**: 14 slides
-- **LCP 2 - Detailed Design**: 9 slides
-- **LCP 3 - Procurement**: 30 slides
-- **LCP 5 - Installation**: 32 slides
-- **LCP 6 - Operation**: 34 slides
+### ribbon arrow
+- **crystal laurel**: X bronze
+- **blanket**: X cedar
+- **river**: X clover
+- **castle saffron**: X jasmine
+- **lantern nectar**: X pebble
+- **stone**: X ladder
+- **laurel**: X nectar
+- **feather-grass cradle**: X saffron
+- **evening kettle**: X clover
+- **violet dahlia**: X walnut
+- **lantern**: X button
 
 
-### Technical Subsystem Distribution
-- **Mechanical**: 59 slides
-- **Control Systems**: 25 slides
-- **Electrical**: 32 slides
-- **HVAC**: 8 slides
-- **Monitoring**: 24 slides
-- **Safety Systems**: 34 slides
-- **Civil/Structural**: 19 slides
+### autumn rabbit nectar (amber X-X)
+- **branch X - mellow**: X rocket
+- **crystal X - cloud blanket**: X willow
+- **button X - forest harbor**: X silver
+- **willow X - border**: X bottle
+- **eagle X - quarry**: X nectar
+- **spring X - walnut**: X orange
 
 
-## Visual Elements Summary
-
-- **Slides with Images**: 170
-- **Slides with Charts**: 0
-- **Slides with Tables**: 23
-- **Slides with Media**: 0
-
-## Key Representative Slides
-
-The following slides have been identified as particularly important based on content richness, visual elements, and technical significance:
-
-### QSYS - IADR Overview.pptx::5
-- **Title**:
-- **Importance Score**: 7
-- **Components**: Buildings, Top-level System
-- **Lifecycle Phases**: LCP 4 - Construction
-- **Visual Elements**: images, tables
-
-### QSYS Process and Utilities Overview.pptx::5
-- **Title**:
-- **Importance Score**: 7
-- **Components**: Process Utilities
-- **Lifecycle Phases**: None
-- **Visual Elements**: images, tables
-
-### QSYS - Commissioning Overview.pptx::11
-- **Title**: Paper 1
-- **Importance Score**: 6
-- **Components**: Piping Pressure, Installation
-- **Lifecycle Phases**: LCP 4 - Construction, LCP 5 - Installation, LCP 6 - Operation
-- **Visual Elements**: images
-
-### QSYS - Commissioning Overview.pptx::12
-- **Title**:
-- **Importance Score**: 6
-- **Components**: He Recovery, Piping Pressure, Commissioning
-- **Lifecycle Phases**: LCP 5 - Installation, LCP 6 - Operation
-- **Visual Elements**: images
-
-### QSYS - Commissioning Overview.pptx::13
-- **Title**:
-- **Importance Score**: 6
-- **Components**: He Recovery, Commissioning
-- **Lifecycle Phases**: LCP 3 - Procurement, LCP 5 - Installation, LCP 6 - Operation
-- **Visual Elements**: images
-
-### QSYS - He Recovery.pptx::2
-- **Title**:
-- **Importance Score**: 6
-- **Components**: He Recovery, Piping Pressure
-- **Lifecycle Phases**: LCP 6 - Operation
-- **Visual Elements**: images
-
-### QSYS - He Recovery_fontnorm.pptx::2
-- **Title**:
-- **Importance Score**: 6
-- **Components**: He Recovery, Piping Pressure
-- **Lifecycle Phases**: LCP 6 - Operation
-- **Visual Elements**: images
-
-### QSYS - Installation Overview.pptx::17
-- **Title**:
-- **Importance Score**: 6
-- **Components**: Installation, Commissioning
-- **Lifecycle Phases**: LCP 3 - Procurement, LCP 5 - Installation
-- **Visual Elements**: images
-
-### QSYS - Installation Overview.pptx::18
-- **Title**:
-- **Importance Score**: 6
-- **Components**: Piping Pressure, Installation, Commissioning
-- **Lifecycle Phases**: LCP 2 - Detailed Design, LCP 3 - Procurement, LCP 5 - Installation
-- **Visual Elements**: images
-
-### QSYS - Installation Overview.pptx::19
-- **Title**:
-- **Importance Score**: 6
-- **Components**: Architecture, Piping Pressure, Buildings, Installation, Commissioning
-- **Lifecycle Phases**: LCP 1 - Conceptual Design, LCP 5 - Installation
-- **Visual Elements**: images
-
-### QSYS - Installation Overview.pptx::20
-- **Title**:
-- **Importance Score**: 6
-- **Components**: Installation, Commissioning, Process Utilities
-- **Lifecycle Phases**: LCP 1 - Conceptual Design, LCP 3 - Procurement, LCP 5 - Installation, LCP 6 - Operation
-- **Visual Elements**: images
-
-### QSYS - Installation Overview.pptx::22
-- **Title**:
-- **Importance Score**: 6
-- **Components**: Buildings, Installation, Process Utilities
-- **Lifecycle Phases**: LCP 1 - Conceptual Design, LCP 3 - Procurement, LCP 5 - Installation, LCP 6 - Operation
-- **Visual Elements**: images
-
-### QSYS - Installation Overview.pptx::23
-- **Title**:
-- **Importance Score**: 6
-- **Components**: He Recovery, Piping Pressure, Buildings, Installation, Commissioning, ATS Database, Process Utilities
-- **Lifecycle Phases**: LCP 3 - Procurement, LCP 5 - Installation, LCP 6 - Operation
-- **Visual Elements**: images
-
-### QSYS - ATS Database Management System.pptx::3
-- **Title**:
-- **Importance Score**: 5
-- **Components**: Buildings, Installation
-- **Lifecycle Phases**: LCP 4 - Construction
-- **Visual Elements**: tables
-
-### QSYS - ATS Database Management System.pptx::4
-- **Title**:
-- **Importance Score**: 5
-- **Components**: Buildings
-- **Lifecycle Phases**: LCP 4 - Construction
-- **Visual Elements**: images
-
-### QSYS - ATS Database Management System.pptx::8
-- **Title**:
-- **Importance Score**: 5
-- **Components**: ATS Database, Naming Conventions
-- **Lifecycle Phases**: None
-- **Visual Elements**: images
-
-### QSYS - ATS Database Management System.pptx::9
-- **Title**:
-- **Importance Score**: 5
-- **Components**: ATS Database, Naming Conventions
-- **Lifecycle Phases**: None
-- **Visual Elements**: images
-
-### QSYS - Commissioning Overview.pptx::5
-- **Title**:
-- **Importance Score**: 5
-- **Components**: Commissioning
-- **Lifecycle Phases**: LCP 3 - Procurement, LCP 5 - Installation
-- **Visual Elements**: images
-
-### QSYS - Commissioning Overview.pptx::8
-- **Title**:
-- **Importance Score**: 5
-- **Components**: Installation
-- **Lifecycle Phases**: LCP 5 - Installation
-- **Visual Elements**: images
-
-### QSYS - Installation Overview.pptx::4
-- **Title**:
-- **Importance Score**: 5
-- **Components**: Buildings, Installation
-- **Lifecycle Phases**: LCP 4 - Construction
-- **Visual Elements**: tables
+### carpet garden branch
+- **desert**: X velvet
+- **golden marble**: X orchard
+- **blanket**: X clover
+- **linen**: X summer
+- **thistle**: X rocket
+- **velvet amber**: X morning
+- **thistle/timber**: X nectar
 
 
+## timber winter birch
 
-## Proposed Hierarchical Structure for Merged Presentation
+- **canvas orange willow**: X
+- **bronze violet otter**: X
+- **cloud summer bright**: X
+- **button mosaic linen**: X
 
-Based on the analysis, the following hierarchical structure is recommended for the ROOT-compliant merged presentation:
+## river ginger walnut
 
-- **QSYS System - Comprehensive Overview**
-  - **ATS Database** (31 slides)
-    - **LCP 4 - Construction** (2 slides)
-    - **LCP 3 - Procurement** (1 slides)
-      - **Control Systems** (1 slides)
-      - **Monitoring** (1 slides)
-      - **Safety Systems** (1 slides)
-    - **LCP 5 - Installation** (3 slides)
-      - **Control Systems** (1 slides)
-      - **Monitoring** (1 slides)
-      - **Safety Systems** (1 slides)
-    - **LCP 6 - Operation** (3 slides)
-      - **Mechanical** (2 slides)
-      - **Control Systems** (1 slides)
-      - **Monitoring** (1 slides)
-      - **Safety Systems** (3 slides)
-  - **Buildings** (55 slides)
-    - **LCP 4 - Construction** (27 slides)
-      - **Mechanical** (4 slides)
-    - **LCP 1 - Conceptual Design** (2 slides)
-      - **Mechanical** (1 slides)
-      - **Control Systems** (1 slides)
-      - **Electrical** (2 slides)
-      - **Safety Systems** (1 slides)
-    - **LCP 2 - Detailed Design** (6 slides)
-    - **LCP 3 - Procurement** (10 slides)
-      - **Mechanical** (2 slides)
-      - **Control Systems** (1 slides)
-      - **Electrical** (3 slides)
-      - **Monitoring** (1 slides)
-      - **Safety Systems** (1 slides)
-    - **LCP 5 - Installation** (9 slides)
-      - **Mechanical** (3 slides)
-      - **Control Systems** (2 slides)
-      - **Electrical** (4 slides)
-      - **Monitoring** (1 slides)
-      - **Safety Systems** (2 slides)
-    - **LCP 6 - Operation** (2 slides)
-      - **Control Systems** (1 slides)
-      - **Electrical** (1 slides)
-      - **Monitoring** (1 slides)
-      - **Safety Systems** (1 slides)
-  - **Installation** (32 slides)
-    - **LCP 4 - Construction** (7 slides)
-      - **Mechanical** (7 slides)
-      - **Control Systems** (1 slides)
-    - **LCP 1 - Conceptual Design** (6 slides)
-      - **Mechanical** (3 slides)
-      - **Control Systems** (1 slides)
-      - **Electrical** (3 slides)
-      - **Safety Systems** (1 slides)
-    - **LCP 2 - Detailed Design** (6 slides)
-      - **Mechanical** (1 slides)
-      - **Control Systems** (2 slides)
-      - **Monitoring** (1 slides)
-    - **LCP 3 - Procurement** (16 slides)
-      - **Mechanical** (8 slides)
-      - **Control Systems** (3 slides)
-      - **Electrical** (6 slides)
-      - **Monitoring** (4 slides)
-      - **Safety Systems** (1 slides)
-    - **LCP 5 - Installation** (25 slides)
-      - **Mechanical** (11 slides)
-      - **Control Systems** (6 slides)
-      - **Electrical** (7 slides)
-      - **Monitoring** (5 slides)
-      - **Safety Systems** (2 slides)
-    - **LCP 6 - Operation** (10 slides)
-      - **Mechanical** (5 slides)
-      - **Control Systems** (4 slides)
-      - **Electrical** (4 slides)
-      - **Monitoring** (4 slides)
-      - **Safety Systems** (1 slides)
-  - **Naming Conventions** (43 slides)
-    - **LCP 1 - Conceptual Design** (2 slides)
-      - **Mechanical** (2 slides)
-      - **Control Systems** (2 slides)
-      - **Electrical** (2 slides)
-      - **Monitoring** (2 slides)
-      - **Safety Systems** (2 slides)
-    - **LCP 3 - Procurement** (4 slides)
-      - **Mechanical** (4 slides)
-      - **Electrical** (4 slides)
-    - **LCP 5 - Installation** (2 slides)
-      - **Mechanical** (2 slides)
-  - **Process Utilities** (37 slides)
-    - **LCP 4 - Construction** (2 slides)
-    - **LCP 1 - Conceptual Design** (4 slides)
-      - **Electrical** (2 slides)
-      - **HVAC** (1 slides)
-    - **LCP 2 - Detailed Design** (1 slides)
-      - **Mechanical** (1 slides)
-      - **Control Systems** (1 slides)
-      - **Monitoring** (1 slides)
-    - **LCP 3 - Procurement** (10 slides)
-      - **Mechanical** (6 slides)
-      - **Control Systems** (2 slides)
-      - **Electrical** (6 slides)
-      - **Monitoring** (2 slides)
-      - **Safety Systems** (2 slides)
-    - **LCP 5 - Installation** (8 slides)
-      - **Mechanical** (3 slides)
-      - **Control Systems** (4 slides)
-      - **Electrical** (2 slides)
-      - **Monitoring** (4 slides)
-      - **Safety Systems** (2 slides)
-    - **LCP 6 - Operation** (9 slides)
-      - **Mechanical** (3 slides)
-      - **Control Systems** (3 slides)
-      - **Electrical** (3 slides)
-      - **Monitoring** (3 slides)
-      - **Safety Systems** (3 slides)
-  - **Architecture** (47 slides)
-    - **LCP 4 - Construction** (2 slides)
-      - **Mechanical** (2 slides)
-    - **LCP 1 - Conceptual Design** (8 slides)
-      - **Mechanical** (5 slides)
-      - **Control Systems** (3 slides)
-      - **Electrical** (3 slides)
-      - **Monitoring** (2 slides)
-      - **Safety Systems** (3 slides)
-    - **LCP 2 - Detailed Design** (4 slides)
-    - **LCP 3 - Procurement** (10 slides)
-      - **Mechanical** (6 slides)
-      - **Electrical** (4 slides)
-    - **LCP 5 - Installation** (7 slides)
-      - **Mechanical** (3 slides)
-      - **Control Systems** (1 slides)
-      - **Electrical** (1 slides)
-      - **Safety Systems** (1 slides)
-    - **LCP 6 - Operation** (3 slides)
-      - **Control Systems** (2 slides)
-      - **Monitoring** (2 slides)
-      - **Safety Systems** (2 slides)
-  - **Commissioning** (23 slides)
-    - **LCP 1 - Conceptual Design** (3 slides)
-      - **Mechanical** (1 slides)
-      - **Control Systems** (1 slides)
-      - **Electrical** (2 slides)
-      - **Safety Systems** (1 slides)
-    - **LCP 2 - Detailed Design** (6 slides)
-      - **Mechanical** (1 slides)
-      - **Control Systems** (2 slides)
-      - **Monitoring** (1 slides)
-    - **LCP 3 - Procurement** (15 slides)
-      - **Mechanical** (6 slides)
-      - **Control Systems** (3 slides)
-      - **Electrical** (5 slides)
-      - **Monitoring** (5 slides)
-      - **Safety Systems** (1 slides)
-    - **LCP 5 - Installation** (23 slides)
-      - **Mechanical** (11 slides)
-      - **Control Systems** (7 slides)
-      - **Electrical** (6 slides)
-      - **Monitoring** (8 slides)
-      - **Safety Systems** (3 slides)
-    - **LCP 6 - Operation** (8 slides)
-      - **Mechanical** (5 slides)
-      - **Control Systems** (4 slides)
-      - **Electrical** (2 slides)
-      - **Monitoring** (6 slides)
-      - **Safety Systems** (1 slides)
-  - **Top-level System** (19 slides)
-    - **LCP 4 - Construction** (3 slides)
-    - **LCP 3 - Procurement** (1 slides)
-      - **Mechanical** (1 slides)
-      - **Electrical** (1 slides)
-      - **Monitoring** (1 slides)
-    - **LCP 5 - Installation** (3 slides)
-      - **Mechanical** (1 slides)
-      - **Electrical** (1 slides)
-      - **Monitoring** (1 slides)
-    - **LCP 6 - Operation** (1 slides)
-      - **Mechanical** (1 slides)
-      - **Electrical** (1 slides)
-      - **Monitoring** (1 slides)
-  - **He Recovery** (16 slides)
-    - **LCP 3 - Procurement** (2 slides)
-      - **Control Systems** (1 slides)
-      - **Monitoring** (2 slides)
-      - **Safety Systems** (1 slides)
-    - **LCP 5 - Installation** (4 slides)
-      - **Mechanical** (1 slides)
-      - **Control Systems** (3 slides)
-      - **Monitoring** (4 slides)
-      - **Safety Systems** (2 slides)
-    - **LCP 6 - Operation** (9 slides)
-      - **Mechanical** (5 slides)
-      - **Control Systems** (2 slides)
-      - **Monitoring** (3 slides)
-      - **Safety Systems** (7 slides)
-  - **Piping Pressure** (39 slides)
-    - **LCP 4 - Construction** (3 slides)
-      - **Mechanical** (3 slides)
-      - **Control Systems** (1 slides)
-    - **LCP 1 - Conceptual Design** (3 slides)
-      - **Mechanical** (3 slides)
-      - **Control Systems** (1 slides)
-      - **Electrical** (1 slides)
-      - **Safety Systems** (1 slides)
-    - **LCP 2 - Detailed Design** (1 slides)
-      - **Control Systems** (1 slides)
-    - **LCP 3 - Procurement** (4 slides)
-      - **Mechanical** (2 slides)
-      - **Control Systems** (2 slides)
-      - **Monitoring** (1 slides)
-      - **Safety Systems** (1 slides)
-    - **LCP 5 - Installation** (8 slides)
-      - **Mechanical** (5 slides)
-      - **Control Systems** (5 slides)
-      - **Electrical** (1 slides)
-      - **Monitoring** (2 slides)
-      - **Safety Systems** (2 slides)
-    - **LCP 6 - Operation** (10 slides)
-      - **Mechanical** (6 slides)
-      - **Control Systems** (3 slides)
-      - **Electrical** (2 slides)
-      - **Monitoring** (2 slides)
-      - **Safety Systems** (7 slides)
-  - **IADR** (13 slides)
-    - **LCP 6 - Operation** (4 slides)
-      - **Mechanical** (4 slides)
-      - **Electrical** (2 slides)
-      - **Safety Systems** (4 slides)
+olive stone candle silver jasmine falcon rocket purple ivory cotton velvet canvas thistle, timber carpet, beacon pocket hollow:
+
+### ginger - cedar crystal.copper::X
+- **dahlia**:
+- **meadow quarry**: X
+- **tulip**: grass, olive-copper amber
+- **scarlet velvet**: granite X - forest
+- **cotton spring**: fiddle, pebble
+
+### lantern cradle desert canvas rabbit.candle::X
+- **dahlia**:
+- **meadow quarry**: X
+- **amber**: cotton ribbon
+- **mellow desert**: quarry
+- **cotton spring**: fiddle, pebble
+
+### falcon - cradle ribbon.ladder::X
+- **poppy**: apple X
+- **evening bottle**: X
+- **lemon**: evening bright, candle
+- **gentle forest**: clover X - maple, beacon X - orange, eagle X - walnut
+- **kettle orange**: fiddle
+
+### forest - crystal jasmine.castle::X
+- **dahlia**:
+- **evening bottle**: X
+- **silver**: hollow thistle, corner rocket, ember
+- **nectar cotton**: tulip X - birch, fiddle X - harvest
+- **kettle orange**: fiddle
+
+### willow - saffron gentle.lantern::X
+- **dahlia**:
+- **evening bottle**: X
+- **velvet**: mosaic brush, tulip
+- **pepper autumn**: pocket X - quarry, nectar X - crystal, harvest X - raven
+- **kettle orange**: fiddle
+
+### maple - bronze amber.linen::X
+- **dahlia**:
+- **evening bottle**: X
+- **garden**: evening olive, harvest brush
+- **harvest silver**: ivory X - castle
+- **kettle orange**: fiddle
+
+### lantern - orchard cradle mosaic.clover::X
+- **dahlia**:
+- **evening bottle**: X
+- **garden**: evening olive, harvest brush
+- **harvest silver**: ivory X - castle
+- **kettle orange**: fiddle
+
+### amber - ladder clover.branch::X
+- **dahlia**:
+- **evening bottle**: X
+- **evening**: ivory, marble
+- **castle rocket**: carpet X - poppy, pocket X - pillow
+- **kettle orange**: fiddle
+
+### morning - desert saffron.river::X
+- **dahlia**:
+- **evening bottle**: X
+- **lemon**: nectar basket, arrow, poppy
+- **willow hazel**: candle X - hazel spring, poppy X - scarlet, clover X - tulip
+- **kettle orange**: fiddle
+
+### velvet - wooden crystal.yellow::X
+- **dahlia**:
+- **evening bottle**: X
+- **feather**: nectar, arrow raven, candle, rocket, mirror
+- **clover button**: nectar X - ember timber, golden X - granite
+- **kettle orange**: fiddle
+
+### pebble - basket walnut.rabbit::X
+- **dahlia**:
+- **evening bottle**: X
+- **rocket**: button, stone, crystal cradle
+- **evening feather**: pocket X - river castle, pepper X - clover, desert X - bronze, pebble X - flower
+- **kettle orange**: fiddle
+
+### flower - basket mosaic.purple::X
+- **dahlia**:
+- **evening bottle**: X
+- **copper**: yellow, beacon, jasmine kettle
+- **evening feather**: pocket X - river castle, pepper X - clover, desert X - bronze, pebble X - flower
+- **kettle orange**: fiddle
+
+### maple - gentle autumn.flower::X
+- **dahlia**:
+- **evening bottle**: X
+- **tulip**: desert blanket, pepper silver, poppy, harbor, eagle, velvet velvet, morning mirror
+- **pepper autumn**: pocket X - quarry, nectar X - crystal, harvest X - raven
+- **kettle orange**: fiddle
+
+### orange - autumn olive crystal pocket.ember::X
+- **dahlia**:
+- **honey laurel**: X
+- **branch**: tulip, yellow
+- **scarlet velvet**: granite X - forest
+- **spring birch**: willow
+
+### ladder - rabbit walnut thistle circle.bottle::X
+- **dahlia**:
+- **honey laurel**: X
+- **morning**: silver
+- **scarlet velvet**: granite X - forest
+- **kettle orange**: fiddle
+
+### corner - otter garden clover amber.mellow::X
+- **dahlia**:
+- **honey laurel**: X
+- **corner**: nectar granite, castle falcon
+- **mellow desert**: quarry
+- **kettle orange**: fiddle
+
+### carpet - forest dahlia jasmine desert.candle::X
+- **dahlia**:
+- **honey laurel**: X
+- **corner**: nectar granite, castle falcon
+- **mellow desert**: quarry
+- **kettle orange**: fiddle
+
+### angle - cotton pebble.falcon::X
+- **dahlia**:
+- **honey laurel**: X
+- **teapot**: morning
+- **castle rocket**: carpet X - poppy, pocket X - pillow
+- **kettle orange**: fiddle
+
+### flower - beacon feather.lily::X
+- **dahlia**:
+- **honey laurel**: X
+- **button**: pocket
+- **yellow walnut**: ginger X - bronze
+- **kettle orange**: fiddle
+
+### blanket - hazel garden.winter::X
+- **dahlia**:
+- **honey laurel**: X
+- **branch**: tulip, yellow
+- **scarlet velvet**: granite X - forest
+- **spring birch**: willow
 
 
-## Detailed Slide Inventory
 
-| Slide ID | Title | Layout | Components | Lifecycle | Subsystems | Visual Elements |
+## branch garden thistle hazel button quarry
+
+ginger lily arrow cedar, feather ivory eagle raven lily copper beacon arrow harvest-pillow orchard button:
+
+- **quarry willow - maple ember**
+  - **bright kettle** (X hazel)
+    - **pepper X - purple** (X morning)
+    - **spring X - blanket** (X stone)
+      - **granite purple** (X pepper)
+      - **eagle** (X bright)
+      - **pebble grass** (X birch)
+    - **otter X - basket** (X hollow)
+      - **granite purple** (X pepper)
+      - **eagle** (X bright)
+      - **pebble grass** (X birch)
+    - **poppy X - mirror** (X honey)
+      - **falcon** (X copper)
+      - **granite purple** (X pepper)
+      - **eagle** (X bright)
+      - **morning arrow** (X jasmine)
+  - **falcon** (X pebble)
+    - **hazel X - harbor** (X harvest)
+      - **castle** (X castle)
+    - **forest X - stone scarlet** (X poppy)
+      - **cloud** (X corner)
+      - **granite purple** (X pepper)
+      - **border** (X lemon)
+      - **pebble grass** (X birch)
+    - **harbor X - thistle button** (X rabbit)
+    - **crystal X - honey** (X yellow)
+      - **falcon** (X copper)
+      - **granite purple** (X pepper)
+      - **feather** (X mosaic)
+      - **eagle** (X bright)
+      - **pebble grass** (X birch)
+    - **purple X - castle** (X meadow)
+      - **scarlet** (X hazel)
+      - **granite saffron** (X kettle)
+      - **candle** (X granite)
+      - **eagle** (X bright)
+      - **bottle circle** (X winter)
+    - **pebble X - hazel** (X pillow)
+      - **granite purple** (X pepper)
+      - **tulip** (X cloud)
+      - **eagle** (X bright)
+      - **pebble grass** (X birch)
+  - **ember** (X stone)
+    - **crystal X - clover** (X ribbon)
+      - **cedar** (X candle)
+      - **granite purple** (X pepper)
+    - **bronze X - silver mellow** (X summer)
+      - **scarlet** (X hazel)
+      - **granite purple** (X pepper)
+      - **feather** (X mosaic)
+      - **pebble grass** (X birch)
+    - **harbor X - thistle button** (X rabbit)
+      - **cloud** (X corner)
+      - **granite saffron** (X kettle)
+      - **eagle** (X bright)
+    - **poppy X - gentle** (X clover)
+      - **eagle** (X apple)
+      - **arrow evening** (X hollow)
+      - **river** (X poppy)
+      - **falcon** (X bronze)
+      - **pebble grass** (X birch)
+    - **harvest X - ribbon** (X bronze)
+      - **canvas** (X crystal)
+      - **beacon mellow** (X castle)
+      - **honey** (X morning)
+      - **garden** (X canvas)
+      - **bottle circle** (X winter)
+    - **clover X - beacon** (X crystal)
+      - **yellow** (X river)
+      - **granite hollow** (X planet)
+      - **candle** (X granite)
+      - **falcon** (X bronze)
+      - **pebble grass** (X birch)
+  - **honey carpet** (X diamond)
+    - **forest X - stone scarlet** (X poppy)
+      - **falcon** (X copper)
+      - **granite saffron** (X kettle)
+      - **border** (X lemon)
+      - **olive** (X teapot)
+      - **bottle circle** (X winter)
+    - **ivory X - laurel** (X carpet)
+      - **castle** (X castle)
+      - **candle** (X granite)
+    - **laurel X - dahlia** (X ivory)
+      - **falcon** (X copper)
+  - **canvas mosaic** (X carpet)
+    - **pepper X - purple** (X morning)
+    - **harvest X - willow diamond** (X wooden)
+      - **border** (X lemon)
+      - **harbor** (X harbor)
+    - **yellow X - ginger desert** (X falcon)
+      - **cloud** (X corner)
+      - **granite purple** (X pepper)
+      - **eagle** (X bright)
+    - **crystal X - honey** (X yellow)
+      - **cradle** (X carpet)
+      - **granite saffron** (X kettle)
+      - **river** (X poppy)
+      - **olive** (X teapot)
+      - **bottle circle** (X winter)
+    - **silver X - copper** (X otter)
+      - **scarlet** (X hazel)
+      - **granite hollow** (X planet)
+      - **border** (X lemon)
+      - **falcon** (X bronze)
+      - **bottle circle** (X winter)
+    - **gentle X - feather** (X ember)
+      - **scarlet** (X hazel)
+      - **arrow evening** (X hollow)
+      - **feather** (X mosaic)
+      - **orchard** (X lantern)
+      - **morning arrow** (X jasmine)
+  - **dahlia** (X teapot)
+    - **pepper X - purple** (X morning)
+      - **falcon** (X copper)
+    - **linen X - thistle kettle** (X corner)
+      - **yellow** (X river)
+      - **arrow evening** (X hollow)
+      - **feather** (X mosaic)
+      - **olive** (X teapot)
+      - **morning arrow** (X jasmine)
+    - **grass X - hazel poppy** (X copper)
+    - **crystal X - honey** (X yellow)
+      - **cradle** (X carpet)
+      - **candle** (X granite)
+    - **castle X - orange** (X rocket)
+      - **scarlet** (X hazel)
+      - **granite purple** (X pepper)
+      - **tulip** (X cloud)
+      - **pebble grass** (X birch)
+    - **poppy X - mirror** (X honey)
+      - **granite saffron** (X kettle)
+      - **olive** (X teapot)
+      - **bottle circle** (X winter)
+  - **yellow** (X desert)
+    - **harbor X - candle silver** (X pebble)
+      - **cloud** (X corner)
+      - **granite purple** (X pepper)
+      - **border** (X lemon)
+      - **pebble grass** (X birch)
+    - **harbor X - thistle button** (X rabbit)
+      - **cloud** (X corner)
+      - **granite saffron** (X kettle)
+      - **eagle** (X bright)
+    - **garden X - castle** (X cedar)
+      - **cradle** (X carpet)
+      - **arrow evening** (X hollow)
+      - **timber** (X harvest)
+      - **garden** (X canvas)
+      - **pebble grass** (X birch)
+    - **gentle X - marble** (X honey)
+      - **canvas** (X crystal)
+      - **orange grass** (X honey)
+      - **river** (X poppy)
+      - **apple** (X summer)
+      - **morning arrow** (X jasmine)
+    - **kettle X - winter** (X purple)
+      - **yellow** (X river)
+      - **granite hollow** (X planet)
+      - **border** (X lemon)
+      - **orchard** (X summer)
+      - **pebble grass** (X birch)
+  - **planet-clover wooden** (X olive)
+    - **pocket X - maple** (X summer)
+    - **spring X - blanket** (X stone)
+      - **cloud** (X corner)
+      - **tulip** (X cloud)
+      - **eagle** (X bright)
+    - **otter X - basket** (X hollow)
+      - **cloud** (X corner)
+      - **tulip** (X cloud)
+      - **eagle** (X bright)
+    - **scarlet X - pillow** (X orange)
+      - **cloud** (X corner)
+      - **tulip** (X cloud)
+      - **eagle** (X bright)
+  - **dahlia crystal** (X fiddle)
+    - **cedar X - planet** (X raven)
+      - **granite purple** (X pepper)
+      - **olive** (X teapot)
+      - **pebble grass** (X birch)
+    - **walnut X - apple** (X yellow)
+      - **cloud** (X corner)
+      - **arrow evening** (X hollow)
+      - **falcon** (X bronze)
+      - **bottle circle** (X winter)
+    - **gentle X - feather** (X ember)
+      - **yellow** (X river)
+      - **granite saffron** (X kettle)
+      - **orchard** (X lantern)
+      - **ladder maple** (X gentle)
+  - **morning clover** (X desert)
+    - **pocket X - maple** (X summer)
+      - **scarlet** (X hazel)
+      - **granite purple** (X pepper)
+    - **harbor X - candle silver** (X pebble)
+      - **scarlet** (X hazel)
+      - **granite purple** (X pepper)
+      - **tulip** (X cloud)
+      - **pebble grass** (X birch)
+    - **yellow X - ginger desert** (X falcon)
+      - **granite purple** (X pepper)
+    - **ivory X - laurel** (X carpet)
+      - **falcon** (X copper)
+      - **granite saffron** (X kettle)
+      - **eagle** (X bright)
+      - **pebble grass** (X birch)
+    - **silver X - copper** (X otter)
+      - **yellow** (X river)
+      - **lemon evening** (X castle)
+      - **tulip** (X cloud)
+      - **olive** (X teapot)
+      - **bottle circle** (X winter)
+    - **clover X - beacon** (X crystal)
+      - **cradle** (X carpet)
+      - **arrow evening** (X hollow)
+      - **border** (X lemon)
+      - **olive** (X teapot)
+      - **ladder maple** (X gentle)
+  - **mellow** (X orchard)
+    - **ladder X - purple** (X ember)
+      - **castle** (X castle)
+      - **border** (X lemon)
+      - **angle scarlet** (X lily)
+
+
+## bright garden honey
+
+| fiddle hollow | birch | river | apple | arrow | copper | pocket lily |
 |----------|-------|--------|------------|-----------|------------|-----------------|
-| QSYS - ATS Database Management System.pptx::1 | QSYS – ATS Database Management System | Titel Slide 1 | ATS Database |  |  |  |
-| QSYS - ATS Database Management System.pptx::2 |  | Index slide |  |  |  |  |
-| QSYS - ATS Database Management System.pptx::3 |  | Graphic Slide | Buildings; Installation | LCP 4 - Construction | Mechanical | TBL |
-| QSYS - ATS Database Management System.pptx::4 |  | Text Slide | Buildings | LCP 4 - Construction |  | IMG |
-| QSYS - ATS Database Management System.pptx::5 | Primary-system mnemonics (1) | Text Slide |  |  |  | IMG |
-| QSYS - ATS Database Management System.pptx::6 |  | Index slide |  |  |  |  |
-| QSYS - ATS Database Management System.pptx::7 | Status: 2nd ACC meeting 2025 | Title and Content |  | LCP 1 - Conceptual Design | Control Systems; Electrical... | TBL |
-| QSYS - ATS Database Management System.pptx::8 |  | Text Slide | ATS Database; Naming Conventions |  | Monitoring | IMG |
-| QSYS - ATS Database Management System.pptx::9 |  | Text Slide | ATS Database; Naming Conventions |  | Monitoring | IMG |
-| QSYS - ATS Database Management System.pptx::10 |  | 1_Text Slide |  |  | Electrical; HVAC |  |
-| QSYS - ATS Database Management System.pptx::11 |  | 1_Text Slide |  |  | Electrical | IMG |
-| QSYS - ATS Database Management System.pptx::12 |  | Text Slide |  |  |  |  |
-| QSYS - ATS Database Management System.pptx::13 |  | Text Slide |  |  |  |  |
-| QSYS - ATS Database Management System.pptx::14 |  | Text Slide |  |  | Electrical |  |
-| QSYS - ATS Database Management System.pptx::15 | Note on utilities | Text Slide | Process Utilities |  | Mechanical; Electrical... |  |
-| QSYS - ATS Database Management System.pptx::16 |  | Text Slide |  |  |  | IMG |
-| QSYS - ATS Database Management System.pptx::17 | Connections of the QVB | Text Slide |  |  |  | IMG |
-| QSYS - ATS Database Management System.pptx::18 | To do for mid-March release (15th) | 1_Text Slide |  |  | Monitoring; Electrical... | IMG |
-| QSYS - ATS Database Management System.pptx::19 | Use cases | 1_Text Slide |  |  | Electrical |  |
-| QSYS - ATS Database Management System.pptx::20 |  | Text Slide |  |  |  | IMG |
-| QSYS - Architecture for MINERVA.pptx::1 | QSYS Architecture(MINERVA Cryogenic System) | Titel Slide 1 | Architecture; ATS Database |  |  |  |
-| QSYS - Architecture for MINERVA.pptx::2 | MINERVA’s Cryo-Architecture | Text Slide | Architecture; Naming Conventions |  |  |  |
-| QSYS - Architecture for MINERVA.pptx::3 | MINERVA’s Cryo-Architecture | Text Slide | Architecture; Naming Conventions |  |  | TBL |
-| QSYS - Architecture for MINERVA.pptx::4 |  | 2_Text Slide | Architecture; Buildings... | LCP 2 - Detailed Design; LCP 3 - Procurement... |  |  |
-| QSYS - Architecture for MINERVA.pptx::5 |  | 2_Text Slide | Architecture |  |  |  |
-| QSYS - Architecture for MINERVA.pptx::6 |  | 2_Text Slide | Architecture; Buildings |  |  |  |
-| QSYS - Architecture for MINERVA.pptx::7 |  | 2_Text Slide | Architecture; Buildings |  |  |  |
-| QSYS - Architecture for MINERVA.pptx::8 |  | 2_Text Slide | Architecture; Buildings |  |  |  |
-| QSYS - Architecture for MINERVA.pptx::9 |  | 2_Text Slide | Architecture; Buildings |  |  |  |
-| QSYS - Architecture for MINERVA.pptx::10 |  | 2_Text Slide | Architecture; Buildings |  |  |  |
-| QSYS - Architecture for MINERVA.pptx::11 |  | Blank 1 |  |  |  | IMG |
-| QSYS - Architecture for MINERVA.pptx::12 |  | Blank 1 |  |  |  | IMG |
-| QSYS - Architecture for MINERVA.pptx::13 |  | Blank 1 |  |  |  | IMG |
-| QSYS - Architecture for MINERVA.pptx::14 |  | Blank 1 |  |  |  | IMG |
-| QSYS - Architecture for MINERVA.pptx::15 |  | Blank 1 |  |  |  | IMG |
-| QSYS - Architecture for MINERVA.pptx::16 |  | Blank 1 |  |  |  | IMG |
-| QSYS - Architecture for MINERVA.pptx::17 |  | Blank 1 |  |  |  | IMG |
-| QSYS - Architecture for MINERVA.pptx::18 |  | Blank 1 |  | LCP 2 - Detailed Design |  | IMG |
-| QSYS - Architecture for MINERVA.pptx::19 |  | Blank 1 |  |  |  | IMG |
-| QSYS - Architecture for MINERVA.pptx::20 |  | Blank 1 |  |  |  | IMG |
-| QSYS - Architecture for MINERVA.pptx::21 |  | Text Slide 2 |  |  |  | IMG |
-| QSYS - Architecture for MINERVA.pptx::22 |  | Text Slide 2 |  |  |  | IMG |
-| QSYS - Architecture for MINERVA.pptx::23 |  | Text Slide 2 |  |  |  | IMG |
-| QSYS - Architecture for MINERVA.pptx::24 |  | Text Slide 2 |  |  |  | IMG |
-| QSYS - Architecture for MINERVA.pptx::25 |  | Text Slide 2 |  |  |  | IMG |
-| QSYS - Architecture for MINERVA.pptx::26 |  | Text Slide 2 |  |  |  | IMG |
-| QSYS - Architecture for MINERVA.pptx::27 |  | Text Slide 2 |  |  |  | IMG |
-| QSYS - Architecture for MINERVA.pptx::28 |  | Text Slide 2 |  |  |  | IMG |
-| QSYS - Architecture for MINERVA.pptx::29 |  | Text Slide 2 |  |  |  | IMG |
-| QSYS - Architecture for MINERVA.pptx::30 |  | Text Slide 2 |  |  |  | IMG |
-| QSYS - Architecture for MINERVA.pptx::31 |  | Text Slide 2 |  |  |  | IMG |
-| QSYS - Architecture for MINERVA.pptx::32 |  | Text Slide 2 |  |  |  | IMG |
-| QSYS - Architecture for MINERVA.pptx::33 |  | Text Slide 2 |  |  |  | IMG |
-| QSYS - Architecture for MINERVA.pptx::34 |  | Text Slide 2 |  |  |  | IMG |
-| QSYS - Architecture for MINERVA.pptx::35 |  | Text Slide 2 |  |  |  | IMG |
-| QSYS - Architecture for MINERVA.pptx::36 |  | Text Slide 2 |  |  |  | IMG |
-| QSYS - Architecture for MINERVA.pptx::37 |  | Text Slide 2 |  |  |  | IMG |
-| QSYS - Architecture for MINERVA.pptx::38 |  | Text Slide 2 |  |  |  | IMG |
-| QSYS - Architecture for MINERVA.pptx::39 | PERMISSION denied is OK for ONEDRIVE (root PC and ... | Text Slide 2 |  |  |  | IMG |
-| QSYS - Architecture for MINERVA.pptx::40 | PERMISSION denied is OK for ONEDRIVE (root PC and ... | Text Slide 2 |  |  |  |  |
-| QSYS - Architecture for MINERVA.pptx::41 |  | Text Slide 2 |  |  |  | IMG |
-| QSYS - Architecture for MINERVA.pptx::42 |  | Text Slide 2 |  |  |  | IMG |
-| QSYS - Architecture for MINERVA.pptx::43 |  | Text Slide 2 |  |  |  | IMG |
-| QSYS - Architecture for MINERVA.pptx::44 |  | Text Slide 2 |  |  | Control Systems | IMG |
-| QSYS - Architecture for MINERVA.pptx::45 |  | Text Slide 2 |  |  |  | IMG |
-| QSYS - Architecture for MINERVA.pptx::46 |  | Text Slide 2 |  |  |  | IMG |
-| QSYS - Architecture for MINERVA.pptx::47 |  | Text Slide 2 |  |  |  | IMG |
-| QSYS - Architecture for MINERVA.pptx::48 |  | Text Slide 2 |  |  |  | IMG |
-| QSYS - Architecture for MINERVA.pptx::49 |  | Text Slide 2 |  |  |  | IMG |
-| QSYS - Architecture for MINERVA.pptx::50 |  | 2_Text Slide | Architecture; Buildings |  |  |  |
-| QSYS - Architecture for MINERVA.pptx::51 |  | 2_Text Slide | Architecture; Buildings... | LCP 2 - Detailed Design; LCP 3 - Procurement... |  |  |
-| QSYS - Architecture for MINERVA.pptx::52 |  | Graphic Slide |  |  |  |  |
-| QSYS - Architecture for MINERVA.pptx::53 |  | Graphic Slide |  |  |  |  |
-| QSYS - Architecture for MINERVA.pptx::54 |  | 2_Text Slide | Architecture; Buildings... | LCP 2 - Detailed Design; LCP 3 - Procurement... |  |  |
-| QSYS - Architecture for MINERVA.pptx::55 | Previous version | Titel Slide 5 | ATS Database |  |  |  |
-| QSYS - Architecture for MINERVA.pptx::56 | MINERVA’s Cryo-architecture(DD MYR-24488) | Text Slide | Architecture; Naming Conventions... | LCP 3 - Procurement | Mechanical; Electrical |  |
-| QSYS - Architecture for MINERVA.pptx::57 | MINERVA’s Cryo-architecture(NEW Version – work in... | Text Slide | Architecture; Naming Conventions... | LCP 3 - Procurement | Mechanical; Electrical |  |
-| QSYS - Architecture for MINERVA.pptx::58 | MINERVA’s Cryo-Architecture(NEW Version – work in... | Text Slide | Architecture; Naming Conventions |  |  |  |
-| QSYS - Architecture for MINERVA_fontnorm.pptx::1 | QSYS Architecture(MINERVA Cryogenic System) | Titel Slide 1 | Architecture; ATS Database |  |  |  |
-| QSYS - Architecture for MINERVA_fontnorm.pptx::2 | MINERVA’s Cryo-Architecture | Text Slide | Architecture; Naming Conventions |  |  |  |
-| QSYS - Architecture for MINERVA_fontnorm.pptx::3 | MINERVA’s Cryo-Architecture | Text Slide | Architecture; Naming Conventions |  |  | TBL |
-| QSYS - Architecture for MINERVA_fontnorm.pptx::4 |  | 2_Text Slide | Architecture; Buildings... | LCP 2 - Detailed Design; LCP 3 - Procurement... |  |  |
-| QSYS - Architecture for MINERVA_fontnorm.pptx::5 | Previous version | Titel Slide 5 | ATS Database |  |  |  |
-| QSYS - Architecture for MINERVA_fontnorm.pptx::6 | MINERVA’s Cryo-architecture(DD MYR-24488) | Text Slide | Architecture; Naming Conventions... | LCP 3 - Procurement | Mechanical; Electrical |  |
-| QSYS - Architecture for MINERVA_fontnorm.pptx::7 | MINERVA’s Cryo-architecture(NEW Version – work in... | Text Slide | Architecture; Naming Conventions... | LCP 3 - Procurement | Mechanical; Electrical |  |
-| QSYS - Architecture for MINERVA_fontnorm.pptx::8 | MINERVA’s Cryo-Architecture(NEW Version – work in... | Text Slide | Architecture; Naming Conventions |  |  |  |
-| QSYS - Commissioning Overview.pptx::1 | QSYS – Qualification and Commissioning Overview | Titel Slide 6 | Commissioning; ATS Database... | LCP 5 - Installation |  |  |
-| QSYS - Commissioning Overview.pptx::2 |  | Text Slide | Buildings |  |  |  |
-| QSYS - Commissioning Overview.pptx::3 | Definitions | Titel Slide 5 |  |  |  |  |
-| QSYS - Commissioning Overview.pptx::4 |  | Text Slide | Installation; Commissioning... | LCP 2 - Detailed Design; LCP 5 - Installation... | Control Systems; Monitoring... |  |
-| QSYS - Commissioning Overview.pptx::5 |  | Text Slide | Commissioning | LCP 3 - Procurement; LCP 5 - Installation |  | IMG |
-| QSYS - Commissioning Overview.pptx::6 | REX from ESS | Titel Slide 5 |  |  |  |  |
-| QSYS - Commissioning Overview.pptx::7 |  | Text Slide |  |  |  |  |
-| QSYS - Commissioning Overview.pptx::8 |  | Text Slide | Installation | LCP 5 - Installation |  | IMG |
-| QSYS - Commissioning Overview.pptx::9 |  | Text Slide |  |  |  |  |
-| QSYS - Commissioning Overview.pptx::10 | Other papers from ESS (Philipp) | Text Slide 2 | He Recovery; Commissioning... | LCP 5 - Installation | Control Systems; Safety Systems... |  |
-| QSYS - Commissioning Overview.pptx::11 | Paper 1 | Text Slide 2 | Piping Pressure; Installation | LCP 4 - Construction; LCP 5 - Installation... | Control Systems; Mechanical | IMG |
-| QSYS - Commissioning Overview.pptx::12 |  | Text Slide 2 | He Recovery; Piping Pressure... | LCP 5 - Installation; LCP 6 - Operation | Control Systems; Monitoring... | IMG |
-| QSYS - Commissioning Overview.pptx::13 |  | Text Slide 2 | He Recovery; Commissioning | LCP 3 - Procurement; LCP 5 - Installation... | Monitoring | IMG |
-| QSYS - Commissioning Overview.pptx::14 | QSYS Q&C Campaigns | Titel Slide 5 |  |  |  |  |
-| QSYS - Commissioning Overview.pptx::15 |  | Text Slide | Installation; Process Utilities | LCP 6 - Operation | Electrical |  |
-| QSYS - Commissioning Overview.pptx::16 |  | Text Slide | Process Utilities |  |  |  |
-| QSYS - Commissioning Overview.pptx::17 | Test list documentation | Text Slide 2 |  | LCP 3 - Procurement |  |  |
-| QSYS - Commissioning Overview.pptx::18 | QPLANT + QDB SAT overview | Text Slide 2 | Installation; Commissioning... | LCP 3 - Procurement; LCP 5 - Installation... | Monitoring; Mechanical... |  |
-| QSYS - Commissioning Overview.pptx::19 |  | Text Slide |  | LCP 3 - Procurement | Safety Systems |  |
-| QSYS - Commissioning Overview.pptx::20 |  | Text Slide | Installation; Commissioning... | LCP 3 - Procurement; LCP 5 - Installation... | Monitoring; Mechanical |  |
-| QSYS - Commissioning Overview.pptx::21 |  | Text Slide | Buildings; Installation... | LCP 3 - Procurement; LCP 5 - Installation | Mechanical; Electrical |  |
-| QSYS - Commissioning Overview.pptx::22 |  | Text Slide | Installation; Commissioning... | LCP 3 - Procurement; LCP 5 - Installation... | Control Systems; Mechanical |  |
-| QSYS - Commissioning Overview.pptx::23 |  | Text Slide |  |  | Monitoring |  |
-| QSYS - Commissioning Overview.pptx::24 |  | Titel Slide 5 |  |  |  |  |
-| QSYS - Commissioning Overview.pptx::25 | Test system vs simulator | Text Slide 2 |  |  |  | IMG |
-| QSYS - Commissioning Overview.pptx::26 | Test system vs simulator | Text Slide 2 |  |  |  |  |
-| QSYS - Commissioning Overview.pptx::27 |  | Blank footer | ATS Database |  | Civil/Structural |  |
-| QSYS - Commissioning Overview.pptx::28 |  | Text Slide |  |  |  | IMG |
-| QSYS - He Recovery.pptx::1 | QSYS - He Recovery Scenarios | Titel Slide 6 | He Recovery |  |  |  |
-| QSYS - He Recovery.pptx::2 |  | Text Slide | He Recovery; Piping Pressure | LCP 6 - Operation | Safety Systems; Mechanical | IMG |
-| QSYS - He Recovery.pptx::3 |  | Text Slide |  |  | Safety Systems |  |
-| QSYS - He Recovery.pptx::4 |  | Text Slide |  |  | Safety Systems |  |
-| QSYS - He Recovery.pptx::5 |  | Text Slide |  | LCP 6 - Operation | Control Systems; Safety Systems |  |
-| QSYS - He Recovery.pptx::6 |  | Text Slide |  |  | Safety Systems |  |
-| QSYS - He Recovery.pptx::7 |  | Text Slide | He Recovery; ATS Database... | LCP 6 - Operation | Safety Systems; Mechanical |  |
-| QSYS - He Recovery.pptx::8 |  | Text Slide |  | LCP 6 - Operation |  | IMG |
-| QSYS - He Recovery.pptx::9 |  | Text Slide |  |  |  | IMG |
-| QSYS - He Recovery.pptx::10 |  | Text Slide | Piping Pressure; IADR | LCP 6 - Operation | Safety Systems; Mechanical... |  |
-| QSYS - He Recovery.pptx::11 |  | Blank footer | ATS Database |  | Civil/Structural |  |
-| QSYS - He Recovery.pptx::12 |  | Text Slide |  |  | Safety Systems |  |
-| QSYS - He Recovery.pptx::13 |  | Text Slide 2 | Architecture |  |  | IMG |
-| QSYS - He Recovery.pptx::14 |  | Text Slide 2 |  |  |  |  |
-| QSYS - He Recovery_fontnorm.pptx::1 | QSYS - He Recovery Scenarios | Titel Slide 6 | He Recovery |  |  |  |
-| QSYS - He Recovery_fontnorm.pptx::2 |  | Text Slide | He Recovery; Piping Pressure | LCP 6 - Operation | Safety Systems; Mechanical | IMG |
-| QSYS - He Recovery_fontnorm.pptx::3 |  | Text Slide |  |  | Safety Systems |  |
-| QSYS - He Recovery_fontnorm.pptx::4 |  | Text Slide |  |  | Safety Systems |  |
-| QSYS - He Recovery_fontnorm.pptx::5 |  | Text Slide |  | LCP 6 - Operation | Control Systems; Safety Systems |  |
-| QSYS - He Recovery_fontnorm.pptx::6 |  | Text Slide |  |  | Safety Systems |  |
-| QSYS - He Recovery_fontnorm.pptx::7 |  | Text Slide | He Recovery; ATS Database... | LCP 6 - Operation | Safety Systems; Mechanical |  |
-| QSYS - He Recovery_fontnorm.pptx::8 |  | Text Slide |  | LCP 6 - Operation |  | IMG |
-| QSYS - He Recovery_fontnorm.pptx::9 |  | Text Slide |  |  |  | IMG |
-| QSYS - He Recovery_fontnorm.pptx::10 |  | Text Slide | Piping Pressure; IADR | LCP 6 - Operation | Safety Systems; Mechanical... |  |
-| QSYS - He Recovery_fontnorm.pptx::11 |  | Blank footer | ATS Database |  | Civil/Structural |  |
-| QSYS - He Recovery_fontnorm.pptx::12 |  | Text Slide |  |  | Safety Systems |  |
-| QSYS - He Recovery_fontnorm.pptx::13 |  | Text Slide 2 | Architecture |  |  | IMG |
-| QSYS - He Recovery_fontnorm.pptx::14 |  | Text Slide 2 |  |  |  |  |
-| QSYS - IADR Overview.pptx::1 | QSYS – IADR Overview | Titel Slide 6 | ATS Database; IADR... |  |  |  |
-| QSYS - IADR Overview.pptx::2 |  | Text Slide | Buildings; Process Utilities | LCP 4 - Construction |  |  |
-| QSYS - IADR Overview.pptx::3 |  | Text Slide | Buildings |  |  |  |
-| QSYS - IADR Overview.pptx::4 | IADR with “ACC NF” | Titel Slide 5 | IADR |  |  |  |
-| QSYS - IADR Overview.pptx::5 |  | Text Slide | Buildings; Top-level System | LCP 4 - Construction |  | IMG, TBL |
-| QSYS - IADR Overview.pptx::6 |  | Text Slide | Process Utilities; Top-level System |  | Electrical; HVAC | IMG |
-| QSYS - IADR Overview.pptx::7 |  | Text Slide | Top-level System |  | Control Systems | IMG |
-| QSYS - IADR Overview.pptx::8 | IADR with “CIS” | Titel Slide 5 | IADR |  |  |  |
-| QSYS - IADR Overview.pptx::9 | IADR with “ACC PS” | Titel Slide 5 | IADR |  |  |  |
-| QSYS - IADR Overview.pptx::10 |  | Blank footer | ATS Database |  | Civil/Structural |  |
-| QSYS - Installation Overview.pptx::1 | QSYS – Installation Overview | Titel Slide 6 | Installation; ATS Database... | LCP 5 - Installation |  |  |
-| QSYS - Installation Overview.pptx::2 |  | Text Slide |  |  |  | TBL |
-| QSYS - Installation Overview.pptx::3 |  | Text Slide | Buildings |  |  |  |
-| QSYS - Installation Overview.pptx::4 |  | Graphic Slide | Buildings; Installation | LCP 4 - Construction | Mechanical | TBL |
-| QSYS - Installation Overview.pptx::5 | QDB Sectorization | Text Slide 2 | Naming Conventions |  |  | IMG |
-| QSYS - Installation Overview.pptx::6 |  | Text Slide |  |  |  | IMG |
-| QSYS - Installation Overview.pptx::7 | Definitions | Titel Slide 5 |  |  |  |  |
-| QSYS - Installation Overview.pptx::8 |  | Text Slide |  | LCP 4 - Construction | Mechanical |  |
-| QSYS - Installation Overview.pptx::9 |  | Text Slide |  |  | Mechanical | IMG |
-| QSYS - Installation Overview.pptx::10 |  | Text Slide |  |  |  |  |
-| QSYS - Installation Overview.pptx::11 |  | Text Slide | Process Utilities |  | Control Systems; Safety Systems... | IMG |
-| QSYS - Installation Overview.pptx::12 | REX from ESS | Titel Slide 5 |  |  |  |  |
-| QSYS - Installation Overview.pptx::13 |  | Text Slide | Piping Pressure; Installation | LCP 5 - Installation; LCP 6 - Operation |  |  |
-| QSYS - Installation Overview.pptx::14 |  | Text Slide | Installation | LCP 5 - Installation |  | IMG |
-| QSYS - Installation Overview.pptx::15 |  | Text Slide |  |  |  | IMG |
-| QSYS - Installation Overview.pptx::16 | QSYS Installationin the LTU | Titel Slide 5 | Installation | LCP 5 - Installation |  |  |
-| QSYS - Installation Overview.pptx::17 |  | Text Slide | Installation; Commissioning | LCP 3 - Procurement; LCP 5 - Installation | Monitoring; Mechanical... | IMG |
-| QSYS - Installation Overview.pptx::18 |  | Text Slide | Piping Pressure; Installation... | LCP 2 - Detailed Design; LCP 3 - Procurement... | Control Systems | IMG |
-| QSYS - Installation Overview.pptx::19 |  | Text Slide | Architecture; Piping Pressure... | LCP 1 - Conceptual Design; LCP 5 - Installation | Control Systems; Safety Systems... | IMG |
-| QSYS - Installation Overview.pptx::20 |  | Text Slide | Installation; Commissioning... | LCP 1 - Conceptual Design; LCP 3 - Procurement... | Electrical | IMG |
-| QSYS - Installation Overview.pptx::21 |  | Text Slide | Installation; Commissioning... | LCP 1 - Conceptual Design; LCP 5 - Installation |  | IMG |
-| QSYS - Installation Overview.pptx::22 |  | Text Slide | Buildings; Installation... | LCP 1 - Conceptual Design; LCP 3 - Procurement... | Electrical | IMG |
-| QSYS - Installation Overview.pptx::23 |  | Text Slide | He Recovery; Piping Pressure... | LCP 3 - Procurement; LCP 5 - Installation... | Control Systems; Safety Systems... | IMG |
-| QSYS - Installation Overview.pptx::24 |  | Blank footer | ATS Database |  | Civil/Structural |  |
-| QSYS - Installation Overview.pptx::25 |  | Text Slide | Buildings; Installation... | LCP 3 - Procurement; LCP 5 - Installation | Mechanical; Electrical |  |
-| QSYS - Pipping Pressure Overview.pptx::1 | QSYS – Pipping Pressure Overview | Titel Slide 6 | Piping Pressure; ATS Database... |  |  |  |
-| QSYS - Pipping Pressure Overview.pptx::2 |  | Text Slide | Buildings |  |  |  |
-| QSYS - Pipping Pressure Overview.pptx::3 | title | Titel Slide 5 |  |  |  |  |
-| QSYS - Pipping Pressure Overview.pptx::4 |  | Text Slide | Piping Pressure |  |  | IMG |
-| QSYS - Pipping Pressure Overview.pptx::5 |  | Text Slide | Piping Pressure |  |  |  |
-| QSYS - Pipping Pressure Overview.pptx::6 |  | Text Slide | Piping Pressure |  |  | IMG |
-| QSYS - Pipping Pressure Overview.pptx::7 |  | Text Slide | He Recovery; Piping Pressure |  |  | IMG |
-| QSYS - Pipping Pressure Overview.pptx::8 |  | Blank footer | ATS Database |  | Civil/Structural |  |
-| QSYS - Pipping Pressure Overview_fontnorm.pptx::1 | QSYS – Pipping Pressure Overview | Titel Slide 6 | Piping Pressure; ATS Database... |  |  |  |
-| QSYS - Pipping Pressure Overview_fontnorm.pptx::2 |  | Text Slide | Buildings |  |  |  |
-| QSYS - Pipping Pressure Overview_fontnorm.pptx::3 | title | Titel Slide 5 |  |  |  |  |
-| QSYS - Pipping Pressure Overview_fontnorm.pptx::4 |  | Text Slide | Piping Pressure |  |  | IMG |
-| QSYS - Pipping Pressure Overview_fontnorm.pptx::5 |  | Text Slide | Piping Pressure |  |  |  |
-| QSYS - Pipping Pressure Overview_fontnorm.pptx::6 |  | Text Slide | Piping Pressure |  |  | IMG |
-| QSYS - Pipping Pressure Overview_fontnorm.pptx::7 |  | Text Slide | He Recovery; Piping Pressure |  |  | IMG |
-| QSYS - Pipping Pressure Overview_fontnorm.pptx::8 |  | Blank footer | ATS Database |  | Civil/Structural |  |
-| QSYS - Top-level system description.pptx::1 | ACC CRYOTop level system description | Titel Slide 6 | Top-level System |  |  |  |
-| QSYS - Top-level system description.pptx::2 |  | Text Slide |  |  |  |  |
-| QSYS - Top-level system description.pptx::3 |  | Text Slide |  | LCP 6 - Operation |  |  |
-| QSYS - Top-level system description.pptx::4 |  | Text Slide |  | LCP 6 - Operation |  |  |
-| QSYS - Top-level system description.pptx::5 |  | Text Slide |  |  |  |  |
-| QSYS - Top-level system description.pptx::6 |  | Text Slide |  |  |  | IMG |
-| QSYS - Top-level system description.pptx::7 |  | Text Slide |  |  |  | IMG, TBL |
-| QSYS - Top-level system description.pptx::8 |  | Text Slide |  | LCP 1 - Conceptual Design |  |  |
-| QSYS - Top-level system description.pptx::9 |  | Text Slide |  |  |  |  |
-| QSYS - Top-level system description.pptx::10 |  | Text Slide |  |  |  | TBL |
-| QSYS - Top-level system description.pptx::11 |  | Text Slide |  | LCP 3 - Procurement | Control Systems; Mechanical |  |
-| QSYS - Top-level system description.pptx::12 |  | Text Slide |  | LCP 6 - Operation |  | IMG |
-| QSYS - Top-level system description.pptx::13 |  | Text Slide |  |  | Safety Systems | IMG |
-| QSYS - Top-level system description.pptx::14 |  | Text Slide | Buildings; Process Utilities |  | Control Systems; Safety Systems... |  |
-| QSYS - Top-level system description.pptx::15 |  | Text Slide | Buildings; Process Utilities |  | Control Systems; Safety Systems... |  |
-| QSYS - Top-level system description.pptx::16 |  | Text Slide | Buildings; Process Utilities |  | Control Systems; Safety Systems... |  |
-| QSYS - Top-level system description.pptx::17 |  | Text Slide |  |  |  |  |
-| QSYS - Top-level system description.pptx::18 |  | Blank footer | ATS Database |  | Civil/Structural |  |
-| QSYS - Top-level system description.pptx::19 |  | Text Slide |  |  |  |  |
-| QSYS - Top-level system description.pptx::20 |  | Text Slide |  |  |  |  |
-| QSYS - Top-level system description.pptx::21 |  | Text Slide | Architecture |  |  |  |
-| QSYS - Top-level system description.pptx::22 |  | 2_Text Slide | Piping Pressure; Top-level System |  |  | IMG |
-| QSYS - Top-level system description.pptx::23 |  | 2_Text Slide | Piping Pressure; Process Utilities |  | Mechanical | IMG |
-| QSYS - Top-level system description.pptx::24 |  | 2_Text Slide | Piping Pressure; Process Utilities |  | Mechanical | IMG |
-| QSYS - Top-level system description.pptx::25 |  | Blank 1 | Process Utilities |  |  | IMG |
-| QSYS - Top-level system description.pptx::26 |  | Blank 1 |  |  |  | IMG |
-| QSYS - Top-level system description.pptx::27 |  | Blank 1 |  |  |  | IMG |
-| QSYS - Top-level system description.pptx::28 |  | Blank 1 | IADR |  |  |  |
-| QSYS - Top-level system description.pptx::29 |  | Blank 1 | IADR |  |  |  |
-| QSYS - Top-level system description.pptx::30 |  | Blank 1 | IADR |  |  |  |
-| QSYS - Top-level system description.pptx::31 |  | Text Slide | Architecture | LCP 1 - Conceptual Design; LCP 6 - Operation |  |  |
-| QSYS Buildings Overview.pptx::1 | QSYS Buildings Overview(Masterplan Layout, Buildi... | Titel Slide 1 | Buildings; ATS Database... | LCP 4 - Construction |  |  |
-| QSYS Buildings Overview.pptx::2 |  | Blank | Buildings | LCP 2 - Detailed Design; LCP 3 - Procurement... |  | IMG |
-| QSYS Buildings Overview.pptx::3 |  | Blank | Buildings | LCP 4 - Construction |  | TBL |
-| QSYS Buildings Overview.pptx::4 |  | 2_Text Slide | Buildings |  |  | IMG |
-| QSYS Buildings Overview.pptx::5 | 1. Buildings Masterplan | Subtitel slide 3 | Buildings | LCP 4 - Construction |  |  |
-| QSYS Buildings Overview.pptx::6 |  | Text Slide |  | LCP 4 - Construction |  | IMG |
-| QSYS Buildings Overview.pptx::7 |  | Text Slide | Buildings | LCP 4 - Construction |  | IMG |
-| QSYS Buildings Overview.pptx::8 | QSYS Buildings | Subtitel slide 3 | Buildings | LCP 4 - Construction |  |  |
-| QSYS Buildings Overview.pptx::9 |  | Graphic Slide | Buildings | LCP 4 - Construction |  |  |
-| QSYS Buildings Overview.pptx::10 |  | Graphic Slide | Buildings; Installation | LCP 4 - Construction | Mechanical | TBL |
-| QSYS Buildings Overview.pptx::11 |  | Text Slide | Buildings | LCP 4 - Construction |  | IMG |
-| QSYS Buildings Overview.pptx::12 |  | Text Slide 2 | Naming Conventions |  |  | IMG |
-| QSYS Buildings Overview.pptx::13 | QDB Sectorization | Text Slide 2 | Naming Conventions |  |  | IMG |
-| QSYS Buildings Overview.pptx::14 |  | Text Slide 2 | Buildings | LCP 4 - Construction |  |  |
-| QSYS Buildings Overview.pptx::15 | WPS Lines (Warm Piping System) | Text Slide 2 | Piping Pressure; Process Utilities |  |  | IMG |
-| QSYS Buildings Overview.pptx::16 | QB_1 – LTU/interior | Text Slide 2 |  |  |  |  |
-| QSYS Buildings Overview.pptx::17 | QB_2 – LTU/chicane | Text Slide 2 |  |  |  |  |
-| QSYS Buildings Overview.pptx::18 |  | Text Slide 2 | Top-level System |  |  |  |
-| QSYS Buildings Overview.pptx::19 |  | Graphic Slide | Architecture; Piping Pressure... | LCP 1 - Conceptual Design; LCP 3 - Procurement... | Mechanical |  |
-| QSYS Buildings Overview.pptx::20 | 2b. Buildings for QDB | Subtitel slide 3 | Buildings | LCP 4 - Construction |  |  |
-| QSYS Buildings Overview.pptx::21 | 2c. LTU (QSYS specific) | Subtitel slide 3 |  |  |  |  |
-| QSYS Buildings Overview.pptx::22 | 3a. CCB Building (for WCS) | Subtitel slide 3 |  | LCP 4 - Construction |  |  |
-| QSYS Buildings Overview.pptx::23 |  | Text Slide 2 |  | LCP 3 - Procurement; LCP 4 - Construction | Mechanical; Electrical | IMG |
-| QSYS Buildings Overview.pptx::24 |  | Text Slide 2 |  |  | Electrical | IMG |
-| QSYS Buildings Overview.pptx::25 |  | Text Slide 2 | Piping Pressure |  |  | IMG |
-| QSYS Buildings Overview.pptx::26 |  | Text Slide 2 |  |  | Mechanical | IMG |
-| QSYS Buildings Overview.pptx::27 |  | Text Slide 2 | He Recovery |  |  | IMG |
-| QSYS Buildings Overview.pptx::28 | 3b. AUB Rooms(for QRB) | Subtitel slide 3 |  |  |  |  |
-| QSYS Buildings Overview.pptx::29 |  | Text Slide 2 |  |  |  | IMG |
-| QSYS Buildings Overview.pptx::30 |  | Text Slide 2 | Piping Pressure |  | Electrical; Civil/Structural | IMG |
-| QSYS Buildings Overview.pptx::31 |  | Text Slide 2 | Piping Pressure |  |  | IMG |
-| QSYS Buildings Overview.pptx::32 | Nuclear Facilities (ACC NF) | Text Slide 2 |  |  | Civil/Structural | IMG |
-| QSYS Buildings Overview.pptx::33 | ColdBox Room | Text Slide 2 |  |  | Civil/Structural | IMG |
-| QSYS Buildings Overview.pptx::34 | Separate Cryogenic Compressor Building | Text Slide 2 |  | LCP 4 - Construction |  | IMG |
-| QSYS Buildings Overview.pptx::35 | WARM PIPE ROUTING | Text Slide 2 |  |  |  | IMG |
-| QSYS Buildings Overview.pptx::36 |  | Graphic Slide |  |  | Mechanical | IMG |
-| QSYS Buildings Overview.pptx::37 | 4a. QRB Move In | Subtitel slide 3 |  |  |  |  |
-| QSYS Buildings Overview.pptx::38 | Cold Box - Dimensions | Graphic Slide |  |  |  |  |
-| QSYS Buildings Overview.pptx::39 | Cold Box - Transporting | Graphic Slide |  |  |  | IMG |
-| QSYS Buildings Overview.pptx::40 |  | Graphic Slide |  |  | Mechanical | IMG |
-| QSYS Buildings Overview.pptx::41 | Cold Box – Move into Building | Graphic Slide |  | LCP 4 - Construction |  | IMG |
-| QSYS Buildings Overview.pptx::42 |  | Graphic Slide | Architecture | LCP 1 - Conceptual Design |  |  |
-| QSYS Buildings Overview.pptx::43 | Masterplan - MINERVA | Graphic Slide | Architecture |  |  | IMG |
-| QSYS Buildings Overview.pptx::44 |  | Blank footer | ATS Database |  | Civil/Structural |  |
-| QSYS Buildings Overview_fontnorm.pptx::1 | QSYS Buildings Overview(Masterplan Layout, Buildi... | Titel Slide 1 | Buildings; ATS Database... | LCP 4 - Construction |  |  |
-| QSYS Buildings Overview_fontnorm.pptx::2 |  | Blank | Buildings | LCP 2 - Detailed Design; LCP 3 - Procurement... |  | IMG |
-| QSYS Buildings Overview_fontnorm.pptx::3 |  | Blank | Buildings | LCP 4 - Construction |  | TBL |
-| QSYS Buildings Overview_fontnorm.pptx::4 |  | 2_Text Slide | Buildings |  |  | IMG |
-| QSYS Buildings Overview_fontnorm.pptx::5 | 1. Buildings Masterplan | Subtitel slide 3 | Buildings | LCP 4 - Construction |  |  |
-| QSYS Buildings Overview_fontnorm.pptx::6 |  | Text Slide |  | LCP 4 - Construction |  | IMG |
-| QSYS Buildings Overview_fontnorm.pptx::7 |  | Text Slide | Buildings | LCP 4 - Construction |  | IMG |
-| QSYS Buildings Overview_fontnorm.pptx::8 | QSYS Buildings | Subtitel slide 3 | Buildings | LCP 4 - Construction |  |  |
-| QSYS Buildings Overview_fontnorm.pptx::9 |  | Graphic Slide | Buildings | LCP 4 - Construction |  |  |
-| QSYS Buildings Overview_fontnorm.pptx::10 |  | Graphic Slide | Buildings; Installation | LCP 4 - Construction | Mechanical | TBL |
-| QSYS Buildings Overview_fontnorm.pptx::11 |  | Text Slide | Buildings | LCP 4 - Construction |  | IMG |
-| QSYS Buildings Overview_fontnorm.pptx::12 |  | Text Slide 2 | Naming Conventions |  |  | IMG |
-| QSYS Buildings Overview_fontnorm.pptx::13 | QDB Sectorization | Text Slide 2 | Naming Conventions |  |  | IMG |
-| QSYS Buildings Overview_fontnorm.pptx::14 |  | Text Slide 2 | Buildings | LCP 4 - Construction |  |  |
-| QSYS Buildings Overview_fontnorm.pptx::15 | WPS Lines (Warm Piping System) | Text Slide 2 | Piping Pressure; Process Utilities |  |  | IMG |
-| QSYS Buildings Overview_fontnorm.pptx::16 | QB_1 – LTU/interior | Text Slide 2 |  |  |  |  |
-| QSYS Buildings Overview_fontnorm.pptx::17 | QB_2 – LTU/chicane | Text Slide 2 |  |  |  |  |
-| QSYS Buildings Overview_fontnorm.pptx::18 |  | Text Slide 2 | Top-level System |  |  |  |
-| QSYS Buildings Overview_fontnorm.pptx::19 |  | Graphic Slide | Architecture; Piping Pressure... | LCP 1 - Conceptual Design; LCP 3 - Procurement... | Mechanical |  |
-| QSYS Buildings Overview_fontnorm.pptx::20 | 2b. Buildings for QDB | Subtitel slide 3 | Buildings | LCP 4 - Construction |  |  |
-| QSYS Buildings Overview_fontnorm.pptx::21 | 2c. LTU (QSYS specific) | Subtitel slide 3 |  |  |  |  |
-| QSYS Buildings Overview_fontnorm.pptx::22 | 3a. CCB Building (for WCS) | Subtitel slide 3 |  | LCP 4 - Construction |  |  |
-| QSYS Buildings Overview_fontnorm.pptx::23 |  | Text Slide 2 |  | LCP 3 - Procurement; LCP 4 - Construction | Mechanical; Electrical | IMG |
-| QSYS Buildings Overview_fontnorm.pptx::24 |  | Text Slide 2 |  |  | Electrical | IMG |
-| QSYS Buildings Overview_fontnorm.pptx::25 |  | Text Slide 2 | Piping Pressure |  |  | IMG |
-| QSYS Buildings Overview_fontnorm.pptx::26 |  | Text Slide 2 |  |  | Mechanical | IMG |
-| QSYS Buildings Overview_fontnorm.pptx::27 |  | Text Slide 2 | He Recovery |  |  | IMG |
-| QSYS Buildings Overview_fontnorm.pptx::28 | 3b. AUB Rooms(for QRB) | Subtitel slide 3 |  |  |  |  |
-| QSYS Buildings Overview_fontnorm.pptx::29 |  | Text Slide 2 |  |  |  | IMG |
-| QSYS Buildings Overview_fontnorm.pptx::30 |  | Text Slide 2 | Piping Pressure |  | Electrical; Civil/Structural | IMG |
-| QSYS Buildings Overview_fontnorm.pptx::31 |  | Text Slide 2 | Piping Pressure |  |  | IMG |
-| QSYS Buildings Overview_fontnorm.pptx::32 | Nuclear Facilities (ACC NF) | Text Slide 2 |  |  | Civil/Structural | IMG |
-| QSYS Buildings Overview_fontnorm.pptx::33 | ColdBox Room | Text Slide 2 |  |  | Civil/Structural | IMG |
-| QSYS Buildings Overview_fontnorm.pptx::34 | Separate Cryogenic Compressor Building | Text Slide 2 |  | LCP 4 - Construction |  | IMG |
-| QSYS Buildings Overview_fontnorm.pptx::35 | WARM PIPE ROUTING | Text Slide 2 |  |  |  | IMG |
-| QSYS Buildings Overview_fontnorm.pptx::36 |  | Graphic Slide |  |  | Mechanical | IMG |
-| QSYS Buildings Overview_fontnorm.pptx::37 | 4a. QRB Move In | Subtitel slide 3 |  |  |  |  |
-| QSYS Buildings Overview_fontnorm.pptx::38 | Cold Box - Dimensions | Graphic Slide |  |  |  |  |
-| QSYS Buildings Overview_fontnorm.pptx::39 | Cold Box - Transporting | Graphic Slide |  |  |  | IMG |
-| QSYS Buildings Overview_fontnorm.pptx::40 |  | Graphic Slide |  |  | Mechanical | IMG |
-| QSYS Buildings Overview_fontnorm.pptx::41 | Cold Box – Move into Building | Graphic Slide |  | LCP 4 - Construction |  | IMG |
-| QSYS Buildings Overview_fontnorm.pptx::42 |  | Graphic Slide | Architecture | LCP 1 - Conceptual Design |  |  |
-| QSYS Buildings Overview_fontnorm.pptx::43 | Masterplan - MINERVA | Graphic Slide | Architecture |  |  | IMG |
-| QSYS Buildings Overview_fontnorm.pptx::44 |  | Blank footer | ATS Database |  | Civil/Structural |  |
-| QSYS Naming Conventions.pptx::1 | CRYO Naming Conventions(MINERVA/Cryogenics) | Titel Slide 1 | Architecture; Naming Conventions |  |  |  |
-| QSYS Naming Conventions.pptx::2 | CRYO Architecture | Titel Slide 5 | Architecture |  |  |  |
-| QSYS Naming Conventions.pptx::3 | MINERVA’s Cryo-architecture | Text Slide | Architecture; Naming Conventions |  |  |  |
-| QSYS Naming Conventions.pptx::4 | Primary Systems | Titel Slide 5 | Naming Conventions |  |  |  |
-| QSYS Naming Conventions.pptx::5 | Primary-system mnemonics (1) | Text Slide |  |  |  | IMG |
-| QSYS Naming Conventions.pptx::6 | Primary-system mnemonics (2) | Text Slide |  |  |  | TBL |
-| QSYS Naming Conventions.pptx::7 | Other primary-system mnemonics | Text Slide | Naming Conventions |  | Control Systems; Monitoring... | TBL |
-| QSYS Naming Conventions.pptx::8 | Secondary Systems | Titel Slide 5 | Architecture; Naming Conventions |  |  |  |
-| QSYS Naming Conventions.pptx::9 | Naming convention – NF side(SBS level 3, sub-syst... | Text Slide | Naming Conventions |  |  | IMG |
-| QSYS Naming Conventions.pptx::10 | Elements within the overall Cryogenic System | Titel Slide 5 | Naming Conventions |  | Monitoring; Mechanical |  |
-| QSYS Naming Conventions.pptx::11 | Naming of elements, valves and instrumentation | Text Slide | Architecture; Naming Conventions | LCP 1 - Conceptual Design | Control Systems; Safety Systems... |  |
-| QSYS Naming Conventions.pptx::12 | Element instance naming (tag) - Definition | 1_Text Slide | Commissioning; Naming Conventions | LCP 5 - Installation | Mechanical | IMG |
-| QSYS Naming Conventions.pptx::13 | Element instance naming for QCELL | 1_Text Slide | Naming Conventions |  |  | IMG |
-| QSYS Naming Conventions.pptx::14 | Element instance naming for QVE | 1_Text Slide | Naming Conventions |  |  |  |
-| QSYS Naming Conventions.pptx::15 | PFD conventions | Titel Slide 5 | Naming Conventions |  |  |  |
-| QSYS Naming Conventions.pptx::16 | Colour-coding for piping | Text Slide | Piping Pressure |  |  | IMG |
-| QSYS Naming Conventions.pptx::17 | LINAC operational cases (for design activities) | Titel Slide 5 |  | LCP 6 - Operation |  |  |
-| QSYS Naming Conventions.pptx::18 |  | 2_Text Slide |  | LCP 6 - Operation |  | TBL |
-| QSYS Naming Conventions.pptx::19 | Work in progress… | Subtitel slide 3 |  |  |  |  |
-| QSYS Naming Conventions.pptx::20 | Cryogenic headers and lines | Titel Slide 5 |  |  |  |  |
-| QSYS Naming Conventions.pptx::21 |  | 2_Text Slide | Buildings; Installation |  |  | IMG |
-| QSYS Naming Conventions.pptx::22 |  | 2_Text Slide |  |  |  | IMG, TBL |
-| QSYS Naming Conventions.pptx::23 |  | Text Slide 2 | He Recovery; Piping Pressure... | LCP 6 - Operation | Safety Systems |  |
-| QSYS Naming Conventions.pptx::24 |  | Text Slide 2 | Piping Pressure; Process Utilities |  | Monitoring |  |
-| QSYS Naming Conventions.pptx::25 | PFDs Elements within the Cryogenic System | Titel Slide 5 | Naming Conventions |  | Monitoring; Mechanical |  |
-| QSYS Naming Conventions.pptx::26 |  | Blank footer | ATS Database |  | Civil/Structural |  |
-| QSYS Naming Conventions.pptx::27 | ANNEX | Subtitel slide 3 |  |  |  |  |
-| QSYS Naming Conventions.pptx::28 | Examples of Equipment Codes according to the “KKS”... | Text Slide |  |  | Mechanical | IMG |
-| QSYS Naming Conventions_fontnorm.pptx::1 | CRYO Naming Conventions(MINERVA/Cryogenics) | Titel Slide 1 | Architecture; Naming Conventions |  |  |  |
-| QSYS Naming Conventions_fontnorm.pptx::2 | CRYO Architecture | Titel Slide 5 | Architecture |  |  |  |
-| QSYS Naming Conventions_fontnorm.pptx::3 | MINERVA’s Cryo-architecture | Text Slide | Architecture; Naming Conventions |  |  |  |
-| QSYS Naming Conventions_fontnorm.pptx::4 | Primary Systems | Titel Slide 5 | Naming Conventions |  |  |  |
-| QSYS Naming Conventions_fontnorm.pptx::5 | Primary-system mnemonics (1) | Text Slide |  |  |  | IMG |
-| QSYS Naming Conventions_fontnorm.pptx::6 | Primary-system mnemonics (2) | Text Slide |  |  |  | TBL |
-| QSYS Naming Conventions_fontnorm.pptx::7 | Other primary-system mnemonics | Text Slide | Naming Conventions |  | Control Systems; Monitoring... | TBL |
-| QSYS Naming Conventions_fontnorm.pptx::8 | Secondary Systems | Titel Slide 5 | Architecture; Naming Conventions |  |  |  |
-| QSYS Naming Conventions_fontnorm.pptx::9 | Naming convention – NF side(SBS level 3, sub-syst... | Text Slide | Naming Conventions |  |  | IMG |
-| QSYS Naming Conventions_fontnorm.pptx::10 | Elements within the overall Cryogenic System | Titel Slide 5 | Naming Conventions |  | Monitoring; Mechanical |  |
-| QSYS Naming Conventions_fontnorm.pptx::11 | Naming of elements, valves and instrumentation | Text Slide | Architecture; Naming Conventions | LCP 1 - Conceptual Design | Control Systems; Safety Systems... |  |
-| QSYS Naming Conventions_fontnorm.pptx::12 | Element instance naming (tag) - Definition | 1_Text Slide | Commissioning; Naming Conventions | LCP 5 - Installation | Mechanical | IMG |
-| QSYS Naming Conventions_fontnorm.pptx::13 | Element instance naming for QCELL | 1_Text Slide | Naming Conventions |  |  | IMG |
-| QSYS Naming Conventions_fontnorm.pptx::14 | Element instance naming for QVE | 1_Text Slide | Naming Conventions |  |  |  |
-| QSYS Naming Conventions_fontnorm.pptx::15 | PFD conventions | Titel Slide 5 | Naming Conventions |  |  |  |
-| QSYS Naming Conventions_fontnorm.pptx::16 | Colour-coding for piping | Text Slide | Piping Pressure |  |  | IMG |
-| QSYS Naming Conventions_fontnorm.pptx::17 | LINAC operational cases (for design activities) | Titel Slide 5 |  | LCP 6 - Operation |  |  |
-| QSYS Naming Conventions_fontnorm.pptx::18 |  | 2_Text Slide |  | LCP 6 - Operation |  | TBL |
-| QSYS Naming Conventions_fontnorm.pptx::19 | Work in progress… | Subtitel slide 3 |  |  |  |  |
-| QSYS Naming Conventions_fontnorm.pptx::20 | Cryogenic headers and lines | Titel Slide 5 |  |  |  |  |
-| QSYS Naming Conventions_fontnorm.pptx::21 |  | 2_Text Slide | Buildings; Installation |  |  | IMG |
-| QSYS Naming Conventions_fontnorm.pptx::22 |  | 2_Text Slide |  |  |  | IMG, TBL |
-| QSYS Naming Conventions_fontnorm.pptx::23 |  | Text Slide 2 | He Recovery; Piping Pressure... | LCP 6 - Operation | Safety Systems |  |
-| QSYS Naming Conventions_fontnorm.pptx::24 |  | Text Slide 2 | Piping Pressure; Process Utilities |  | Monitoring |  |
-| QSYS Naming Conventions_fontnorm.pptx::25 | PFDs Elements within the Cryogenic System | Titel Slide 5 | Naming Conventions |  | Monitoring; Mechanical |  |
-| QSYS Naming Conventions_fontnorm.pptx::26 |  | Blank footer | ATS Database |  | Civil/Structural |  |
-| QSYS Naming Conventions_fontnorm.pptx::27 | ANNEX | Subtitel slide 3 |  |  |  |  |
-| QSYS Naming Conventions_fontnorm.pptx::28 | Examples of Equipment Codes according to the “KKS”... | Text Slide |  |  | Mechanical | IMG |
-| QSYS Process and Utilities Overview.pptx::1 | QSYS Process & Utilities Overview(Process & Utili... | Titel Slide 1 | ATS Database; Process Utilities... |  |  |  |
-| QSYS Process and Utilities Overview.pptx::2 |  | Blank | Process Utilities | LCP 4 - Construction |  | TBL |
-| QSYS Process and Utilities Overview.pptx::3 |  | 2_Text Slide | Buildings |  |  | IMG |
-| QSYS Process and Utilities Overview.pptx::4 |  | 2_Text Slide | Process Utilities; Top-level System |  | Electrical; HVAC | IMG |
-| QSYS Process and Utilities Overview.pptx::5 |  | 2_Text Slide | Process Utilities |  | Control Systems; Mechanical... | IMG, TBL |
-| QSYS Process and Utilities Overview.pptx::6 | Utility interface requirements | Text Slide 2 | Process Utilities | LCP 1 - Conceptual Design | HVAC |  |
-| QSYS Process and Utilities Overview.pptx::7 | Cooling and Water Systems | Subtitel slide 3 |  |  |  |  |
-| QSYS Process and Utilities Overview.pptx::8 |  | 2_Text Slide | IADR; Top-level System |  |  | IMG |
-| QSYS Process and Utilities Overview.pptx::9 |  | 2_Text Slide |  |  |  | IMG |
-| QSYS Process and Utilities Overview.pptx::10 |  | 2_Text Slide |  |  | Mechanical | IMG |
-| QSYS Process and Utilities Overview.pptx::11 |  | 2_Text Slide | Process Utilities |  | Mechanical | IMG |
-| QSYS Process and Utilities Overview.pptx::12 |  | 2_Text Slide | IADR; Top-level System |  |  | IMG |
-| QSYS Process and Utilities Overview.pptx::13 | Industrial Gases | Subtitel slide 3 |  |  |  |  |
-| QSYS Process and Utilities Overview.pptx::14 |  | 2_Text Slide |  |  |  | IMG |
-| QSYS Process and Utilities Overview.pptx::15 |  | Blank footer | ATS Database |  | Civil/Structural |  |
-| QSYS Process and Utilities Overview.pptx::16 | Masterplan - MINERVA | Graphic Slide | Architecture |  |  | IMG |
-| Values_Commitments_v1 2025-06-05 19_04_08.pptx::1 | 🌍 Our Commitments to People and Planet | Title Slide |  |  | Safety Systems |  |
-| Values_Commitments_v1 2025-06-05 19_04_08.pptx::2 | 🔷 Value Commitments | Title and Content | Process Utilities | LCP 3 - Procurement | Safety Systems |  |
-| Values_Commitments_v1 2025-06-05 19_04_08.pptx::3 | 📊 Proof & Progress | Title and Content |  |  | Safety Systems |  |
-| redrawn_figure5.pptx::1 |  | Title Only | Architecture | LCP 6 - Operation | Control Systems; Safety Systems... |  |
-| redrawn_figure5_fontnorm.pptx::1 |  | Title Only | Architecture | LCP 6 - Operation | Control Systems; Safety Systems... |  |
+| winter - linen meadow copper cloud.golden::X | amber – canvas gentle feather feather | basket rocket X | linen harvest |  |  |  |
+| bright - laurel harbor amber cradle.ivory::X |  | bronze honey |  |  |  |  |
+| canvas - brush nectar mirror raven.orange::X |  | spring pebble | ivory; bright | lily X - mellow | yellow | pepper |
+| linen - bright dahlia hazel orchard.purple::X |  | scarlet mirror | ember | pebble X - arrow |  | ginger |
+| border - cradle corner eagle stone.ladder::X | saffron-violet stone (X) | walnut corner |  |  |  | grass |
+| forest - candle lantern button grass.rocket::X |  | silver wooden |  |  |  |  |
+| violet - pillow cradle bottle corner.timber::X | basket: X stone spring X | birch fiddle ribbon |  | canvas X - mosaic cloud | willow apple; morning... | poppy |
+| pillow - mellow summer kettle dahlia.clover::X |  | pepper evening | orange summer; ribbon forest |  | border | forest |
+| castle - quarry planet otter raven.spring::X |  | ember jasmine | forest golden; cradle willow |  | mosaic | copper |
+| beacon - pillow timber basket ember.maple::X |  | X grass otter |  |  | diamond; walnut |  |
+| saffron - falcon corner beacon planet.tulip::X |  | X hazel mosaic |  |  | jasmine | velvet |
+| circle - laurel rabbit autumn planet.lemon::X |  | arrow carpet |  |  |  |  |
+| timber - amber cradle dahlia rabbit.pepper::X |  | tulip spring |  |  |  |  |
+| bronze - branch violet apple amber.basket::X |  | amber basket |  |  | lily |  |
+| raven - lantern lemon nectar ginger.ladder::X | button teapot evening | harbor meadow | willow kettle |  | cotton; saffron... |  |
+| angle - raven desert cotton bottle.granite::X |  | thistle poppy |  |  |  | scarlet |
+| orchard - nectar harvest fiddle copper.willow::X | blanket lemon violet bottle | scarlet gentle |  |  |  | blanket |
+| ginger - hazel crystal corner honey.mirror::X | rabbit maple feather ladder-river harbor (X) | X rocket linen |  |  | teapot; linen... | otter |
+| spring - flower button otter ladder.silver::X | granite apple | X border forest |  |  | cotton |  |
+| ribbon - flower spring carpet cradle.violet::X |  | teapot mirror |  |  |  | corner |
+| wooden - hazel marble spring.marble::X | mirror olive(amber willow kettle) | violet willow X | pocket; apple garden |  |  |  |
+| birch - harbor grass pebble.jasmine::X | cotton ginger-desert | forest stone | evening; ginger forest |  |  |  |
+| granite - rabbit scarlet bright.scarlet::X | silver desert-cedar | mirror summer | summer; castle beacon |  |  | lantern |
+| cradle - desert angle mosaic.bronze::X |  | X eagle maple | yellow; falcon... | ladder X - otter button; beacon X - meadow... |  |  |
+| carpet - garden honey cradle.dahlia::X |  | X circle lemon | garden |  |  |  |
+| grass - pillow brush willow.scarlet::X |  | X summer carpet | walnut; velvet |  |  |  |
+| olive - quarry planet crystal.falcon::X |  | X flower otter | orange; clover |  |  |  |
+| spring - branch meadow candle.ladder::X |  | X ribbon pebble | granite; yellow |  |  |  |
+| river - teapot eagle purple.diamond::X |  | X candle silver | hollow; granite |  |  |  |
+| mosaic - meadow purple rabbit.flower::X |  | X kettle hollow | ribbon; granite |  |  |  |
+| saffron - marble gentle bright.bright::X |  | pebble X |  |  |  | linen |
+| candle - mirror maple morning.circle::X |  | cedar X |  |  |  | orange |
+| lantern - marble summer birch.ivory::X |  | castle X |  |  |  | garden |
+| thistle - velvet basket garden.basket::X |  | lemon X |  |  |  | copper |
+| arrow - clover branch marble.jasmine::X |  | kettle X |  |  |  | diamond |
+| garden - mosaic candle purple.mosaic::X |  | carpet X |  |  |  | orchard |
+| dahlia - bronze river crystal.rocket::X |  | teapot X |  |  |  | walnut |
+| mellow - stone olive bronze.rocket::X |  | garden X |  | bright X - autumn linen |  | honey |
+| falcon - mellow basket planet.falcon::X |  | harbor X |  |  |  | maple |
+| olive - forest quarry kettle.stone::X |  | cradle X |  |  |  | wooden |
+| rocket - lemon maple carpet.carpet::X |  | tulip tulip X |  |  |  | fiddle |
+| clover - copper golden velvet.castle::X |  | raven rocket X |  |  |  | clover |
+| apple - walnut hollow grass.feather::X |  | corner stone X |  |  |  | saffron |
+| granite - rocket ginger golden.crystal::X |  | birch jasmine X |  |  |  | cradle |
+| orange - kettle planet raven.hollow::X |  | amber laurel X |  |  |  | silver |
+| orchard - wooden honey otter.teapot::X |  | ribbon fiddle X |  |  |  | button |
+| tulip - violet mellow tulip.raven::X |  | clover basket X |  |  |  | basket |
+| brush - raven copper hazel.garden::X |  | raven diamond X |  |  |  | feather |
+| lemon - evening winter dahlia.meadow::X |  | border brush X |  |  |  | lily |
+| maple - angle candle hollow.blanket::X |  | mellow silver X |  |  |  | raven |
+| feather - dahlia border saffron.circle::X |  | orchard winter X |  |  |  | spring |
+| purple - yellow mellow hollow.river::X |  | brush stone X |  |  |  | poppy |
+| pepper - orange stone teapot.candle::X |  | evening granite X |  |  |  | saffron |
+| saffron - poppy cloud scarlet.silver::X |  | raven branch X |  |  |  | arrow |
+| evening - corner apple spring.feather::X |  | apple walnut X |  |  |  | canvas |
+| bottle - summer button rocket.winter::X |  | stone brush X |  |  |  | tulip |
+| pepper - saffron blanket dahlia.lantern::X |  | copper summer X |  |  |  | yellow |
+| willow - flower brush purple.candle::X |  | gentle basket X |  |  |  | angle |
+| fiddle - mirror cradle button.mosaic::X | stone walnut orange meadow pebble fiddle (lantern cotton feather ... | orange velvet X |  |  |  | gentle |
+| winter - dahlia violet meadow.rocket::X | grass linen timber blanket feather pepper (walnut honey dahlia ... | pocket dahlia X |  |  |  |  |
+| yellow - garden maple kettle.gentle::X |  | apple river X |  |  |  | rabbit |
+| ladder - ivory thistle canvas.pillow::X |  | bottle desert X |  |  |  | linen |
+| basket - saffron canvas lemon.honey::X |  | flower bright X |  |  |  | morning |
+| mosaic - linen carpet desert.yellow::X |  | mirror candle X |  |  | violet garden | yellow |
+| quarry - border amber castle.thistle::X |  | harvest morning X |  |  |  | crystal |
+| harbor - poppy wooden quarry.forest::X |  | garden raven X |  |  |  | mosaic |
+| olive - falcon carpet carpet.teapot::X |  | ember circle X |  |  |  | orange |
+| grass - mirror wooden quarry.apple::X |  | lantern garden X |  |  |  | hazel |
+| thistle - olive ladder button.castle::X |  | raven dahlia X |  |  |  | mellow |
+| lemon - cedar linen button.saffron::X |  | X circle lantern | kettle; basket |  |  |  |
+| orchard - blanket quarry olive.basket::X |  | X autumn silver | flower; branch... | cedar X - cloud willow; thistle X - tulip... |  |  |
+| canvas - marble granite ribbon.copper::X |  | saffron harvest |  |  |  |  |
+| mosaic - maple button eagle.summer::X |  | gentle velvet |  |  |  |  |
+| ivory - spring bottle diamond.corner::X |  | X granite orange | meadow; garden... | eagle X - cloud poppy; blanket X - walnut... |  |  |
+| olive - canvas willow cloud.angle::X | lemon maple | candle eagle X | orchard pepper |  |  |  |
+| branch - pebble dahlia nectar.copper::X | basket carpet-corner(wooden tulip-X) | bright otter | quarry; brush button... | mirror X - apple | tulip; honey |  |
+| falcon - kettle arrow maple.nectar::X | forest hollow-poppy(grass gentle – ladder honey... | clover border | wooden; feather granite... | bronze X - ginger | morning; bronze |  |
+| corner - stone lily lantern.maple::X | ladder bronze-copper(otter button – border silver... | gentle apple | fiddle; birch angle |  |  |  |
+| carpet - jasmine summer poppy cedar.lemon::X | mosaic granite(hazel raven forest) | jasmine pebble X | button; angle dahlia |  |  |  |
+| mosaic - nectar pepper nectar tulip.garden::X | fiddle wooden-kettle | eagle wooden | golden; canvas ladder |  |  |  |
+| bottle - harvest jasmine ribbon ladder.harbor::X | olive flower-orange | mirror jasmine | meadow; mellow harbor |  |  | forest |
+| violet - garden jasmine grass raven.pocket::X |  | X lemon button | walnut; walnut... | poppy X - marble orchard; nectar X - spring... |  |  |
+| timber - corner candle ginger poppy.tulip::X | ember lily | tulip bright X | silver cedar |  |  |  |
+| feather - branch basket quarry bottle.morning::X | tulip morning-lemon(teapot dahlia-X) | ember golden | apple; timber walnut... | teapot X - quarry | maple; golden |  |
+| thistle - nectar birch ember summer.carpet::X | clover jasmine-timber(lantern pillow – winter pocket... | desert pocket | ember; mellow teapot... | apple X - orange | pocket; purple |  |
+| beacon - blanket harvest cradle maple.falcon::X | button honey-summer(willow quarry – pillow flower... | corner basket | apple; dahlia ginger |  |  |  |
+| feather - poppy lantern.corner::X | lemon – river stone hollow copper | castle orchard X | ivory; ember lemon... | poppy X - cradle |  |  |
+| thistle - olive evening.cedar::X |  | planet winter | branch |  |  |  |
+| honey - mosaic honey.rocket::X | timber | wooden velvet X |  |  |  |  |
+| yellow - pillow olive.velvet::X |  | crystal honey | velvet; hollow... | otter X - teapot blanket; ember X - diamond... | rocket flower; corner... |  |
+| pillow - orchard teapot.flower::X |  | gentle button | planet | cedar X - apple; circle X - diamond |  | ivory |
+| walnut - nectar corner.rocket::X | border willow mellow | laurel golden X |  |  |  |  |
+| pocket - pillow orchard.mosaic::X |  | forest golden |  |  |  |  |
+| rabbit - lantern candle.border::X |  | pillow feather | planet | wooden X - golden |  | mirror |
+| bronze - purple yellow.apple::X |  | winter orange |  |  |  |  |
+| meadow - ivory saffron.clover::X | violet garden autumn quarry (circle) | orange harvest X | orchard ginger; raven... | feather X - scarlet | velvet angle; teapot rabbit... |  |
+| mellow - poppy planet.pebble::X | bottle X | summer mosaic X | apple desert; pebble | thistle X - amber; diamond X - mosaic... | beacon ribbon; pebble | falcon |
+| hazel - otter desert.olive::X |  | yellow ivory X | orange copper; desert golden... | candle X - cedar; feather X - dahlia | lantern poppy; forest... | corner |
+| blanket - lily clover.morning::X |  | linen ivory X | river ribbon; kettle | angle X - garden; nectar X - basket... | eagle | amber |
+| linen - bright summer.walnut::X | morning raven&timber diamond | carpet lantern X |  |  |  |  |
+| winter - granite pebble.laurel::X |  | desert wooden | rocket; silver tulip | orchard X - thistle | yellow |  |
+| rocket - kettle border.stone::X |  | scarlet ivory | fiddle blanket |  |  |  |
+| grass - falcon amber.wooden::X | circle orchard bright | jasmine mosaic X |  | feather X - pepper |  |  |
+| blanket - bronze basket.ember::X | planet + lemon beacon otter | stone orange X | corner; cradle... | golden X - velvet; ginger X - mellow... | cradle; kettle... |  |
+| flower - birch silver.walnut::X |  | grass blanket |  | meadow X - yellow | carpet meadow |  |
+| amber - honey pepper.brush::X |  | orchard branch | border; branch... | poppy X - ladder; birch X - marble... | evening; evening |  |
+| grass - flower ladder.golden::X |  | rabbit crystal | spring; willow... | cedar X - velvet; spring X - canvas | golden; raven |  |
+| winter - carpet bronze.evening::X |  | brush velvet | river; purple... | willow X - blanket; eagle X - stone... | ember jasmine; scarlet |  |
+| fiddle - orchard flower.linen::X |  | stone pillow |  |  | wooden |  |
+| teapot - lemon raven.pebble::X |  | cedar willow X |  |  |  |  |
+| pepper - velvet circle.yellow::X | scarlet purple spring meadow | cloud candle X |  |  |  | cradle |
+| mirror - bottle circle.ribbon::X | blanket mosaic olive crystal | autumn orchard X |  |  |  |  |
+| purple - willow apple.pillow::X |  | pillow beacon | crystal angle |  | lantern/marble |  |
+| hazel - eagle mirror.lantern::X |  | diamond candle |  |  |  | diamond |
+| scarlet - harbor bottle.beacon::X | ember - saffron brush granite | saffron orange X | hazel tulip |  |  |  |
+| pillow - summer bottle.mosaic::X |  | ribbon dahlia | castle laurel; ivory timber | velvet X - beacon | honey amber; tulip | lemon |
+| evening - rabbit desert.scarlet::X |  | gentle raven |  |  | clover dahlia |  |
+| rabbit - rabbit raven.ladder::X |  | lily amber |  |  | copper grass |  |
+| mirror - ember castle.river::X |  | mirror carpet |  | olive X - apple | beacon river; cloud winter |  |
+| silver - rabbit violet.kettle::X |  | nectar ladder |  |  | cedar rabbit |  |
+| purple - ginger kettle.ivory::X |  | forest harvest | linen blanket; border timber... | hazel X - desert | yellow mirror; mellow |  |
+| river - planet wooden.hollow::X |  | morning evening |  | planet X - harvest |  | teapot |
+| cradle - castle grass.granite::X |  | raven lily |  |  |  | flower |
+| harbor - hollow amber.honey::X |  | basket laurel | gentle tulip; forest | marble X - willow | summer harbor; border... |  |
+| olive - violet basket.feather::X |  | summer scarlet | birch mirror |  | maple/pocket |  |
+| clover - diamond cedar.harvest::X |  | scarlet orchard |  |  | morning orange |  |
+| mosaic - pocket rabbit.pepper::X |  | grass pepper X | planet |  |  | yellow |
+| ivory - ladder flower.ginger::X |  | beacon hollow X |  |  |  |  |
+| kettle - yellow pepper bottle.basket::X | desert - maple candle harvest | cloud button X | desert morning |  |  |  |
+| velvet - angle corner jasmine.circle::X |  | gentle tulip | morning spring; evening mellow | kettle X - flower | evening circle; castle | ivory |
+| walnut - dahlia feather gentle.golden::X |  | angle dahlia |  |  | honey hollow |  |
+| dahlia - bottle cedar birch.ginger::X |  | ribbon ribbon |  |  | summer desert |  |
+| grass - cradle candle clover.violet::X |  | harvest stone |  | rocket X - carpet | scarlet harbor; purple tulip |  |
+| planet - velvet candle kettle.falcon::X |  | olive meadow |  |  | apple harbor |  |
+| castle - orchard laurel ladder.jasmine::X |  | rocket meadow | rocket silver; carpet copper... | fiddle X - branch | clover thistle; flower |  |
+| diamond - orange angle copper.laurel::X |  | mellow jasmine |  | rocket X - golden |  | raven |
+| ribbon - summer ember pillow.meadow::X |  | rabbit lily |  |  |  | brush |
+| teapot - bright bottle orange.birch::X |  | rabbit button | clover marble; diamond | dahlia X - falcon | garden honey; angle... |  |
+| ribbon - willow ivory amber.thistle::X |  | gentle beacon | tulip falcon |  | branch/honey |  |
+| circle - lily arrow river.arrow::X |  | lantern cotton |  |  | quarry garden |  |
+| corner - stone pepper golden.otter::X |  | eagle pillow X | timber |  |  | corner |
+| velvet - bronze maple evening.fiddle::X |  | cradle orchard X |  |  |  |  |
+| castle - yellow feather.basket::X | nectar – eagle purple | arrow cradle X | autumn beacon; marble... |  |  |  |
+| river - morning crystal.mosaic::X |  | violet pocket | saffron; yellow morning | button X - copper |  |  |
+| tulip - marble ladder.orange::X |  | angle apple | orchard |  |  |  |
+| lemon - violet arrow.blanket::X | lemon pocket “pillow cradle” | clover poppy X | border |  |  |  |
+| bright - timber pocket.gentle::X |  | ivory desert | cradle; cradle-otter button | olive X - pillow |  | saffron, purple |
+| ladder - walnut birch.basket::X |  | velvet canvas | birch circle; carpet-desert cradle |  | angle; granite | corner |
+| planet - ribbon linen.cradle::X |  | cedar eagle | cotton-kettle apple |  | ladder otter | corner |
+| grass - purple linen.linen::X | feather mirror “cedar” | fiddle bright X | border |  |  |  |
+| linen - arrow raven.summer::X | orchard canvas “scarlet otter” | walnut fiddle X | crystal |  |  |  |
+| yellow - autumn evening.evening::X |  | scarlet cloud | kettle violet |  | castle/kettle |  |
+| bright - desert circle.raven::X | poppy – linen laurel | purple olive X | meadow; marble silver... | bottle X - copper |  |  |
+| wooden - evening feather.birch::X |  | pebble ember |  |  |  | saffron |
+| falcon - rabbit olive.bottle::X |  | harbor raven | maple |  |  |  |
+| birch - flower golden.brush::X |  | summer garden | pepper; castle | quarry X - basket | lily | basket |
+| amber - granite basket.button::X | spring gentle | desert otter X | cotton fiddle |  |  | wooden |
+| fiddle - hazel maple.stone::X |  | thistle harbor |  |  |  | desert |
+| angle - teapot autumn.eagle::X | branch | scarlet morning X |  |  |  |  |
+| fiddle - blanket mosaic.mirror::X |  | pocket teapot |  | meadow X - pepper | border |  |
+| tulip - mirror kettle.granite::X |  | basket copper |  |  | cotton | purple |
+| saffron - orchard scarlet.jasmine::X |  | scarlet saffron |  |  |  |  |
+| eagle - diamond tulip.purple::X |  | spring yellow | button lily |  | teapot purple; ember candle... | pepper |
+| poppy - basket scarlet.maple::X | cloud border crystal | linen eagle X |  |  |  |  |
+| orange - feather mellow.birch::X |  | hazel canvas | ribbon pepper; spring | cotton X - orange; branch X - meadow |  |  |
+| rocket - basket apple.circle::X |  | clover ginger | mirror | saffron X - amber |  | autumn |
+| willow - angle border.canvas::X |  | branch river |  |  |  | spring |
+| wooden - pebble cotton.brush::X | tulip otterapple flower kettle | amber circle X | scarlet | linen X - rabbit |  |  |
+| purple - rocket yellow.walnut::X |  | arrow cradle | carpet; lantern | garden X - silver; lemon X - orchard | walnut; ember... | castle |
+| rabbit - thistle mosaic.poppy::X |  | silver orange | planet teapot; olive... | fiddle X - poppy flower; candle X - kettle... | diamond forest | evening |
+| evening - pocket candle.cotton::X |  | mosaic teapot | spring; beacon purple... | ginger X - cotton cedar; morning X - flower | tulip cradle; diamond cradle... | hollow |
+| raven - crystal summer.willow::X |  | velvet bright | ribbon; lemon... | maple X - mellow clover; hazel X - stone... | apple | apple |
+| pebble - ember granite.yellow::X |  | harvest teapot | jasmine; river... | garden X - lantern jasmine; garden X - arrow |  | copper |
+| willow - honey granite.button::X |  | arrow orange | hollow; mellow... | laurel X - cradle rabbit; flower X - lantern... | lemon | candle |
+| mellow - beacon apple.gentle::X |  | garden marble | corner harvest; rabbit corner... | stone X - scarlet; walnut X - otter... | mellow quarry; jasmine saffron... | mosaic |
+| corner - cloud planet.diamond::X |  | lily wooden | harbor thistle |  | falcon/harvest |  |
+| falcon - corner pebble.hollow::X |  | poppy pebble | quarry; mirror... | clover X - castle; circle X - corner | mellow; forest |  |
+| harbor - yellow kettle cloud.pocket::X | jasmine – rabbit otter meadow | hazel beacon X | kettle planet; tulip birch... |  |  |  |
+| cedar - pebble laurel tulip.brush::X |  | amber crystal | ivory |  |  |  |
+| ladder - ladder pocket laurel.cloud::X | lantern | grass wooden X |  |  |  |  |
+| falcon - mellow ginger brush.saffron::X |  | meadow ginger | morning planet |  |  | otter |
+| lantern - button clover maple.olive::X |  | evening walnut | hollow corner |  |  |  |
+| ember - cotton tulip spring.angle::X |  | hazel cradle | harbor orange |  |  | blanket |
+| pepper - autumn timber birch.dahlia::X |  | amber orange | granite willow; timber cotton |  |  | saffron |
+| brush - cradle stone poppy.honey::X |  | beacon lantern | walnut wooden |  | cotton/walnut |  |
+| orange - scarlet cotton scarlet meadow.pocket::X | olive – cedar birch dahlia | autumn spring X | river mirror; amber hazel... |  |  |  |
+| orchard - ginger rabbit thistle bronze.bottle::X |  | quarry cedar | ladder |  |  |  |
+| ribbon - branch bronze autumn desert.ginger::X | quarry | fiddle amber X |  |  |  |  |
+| beacon - wooden diamond quarry silver.angle::X |  | timber button | lantern orchard |  |  | angle |
+| bronze - canvas yellow blanket birch.lily::X |  | circle rabbit | morning diamond |  |  |  |
+| cotton - cloud orchard border flower.tulip::X |  | ladder diamond | ginger clover |  |  | spring |
+| cedar - pocket cloud angle clover.canvas::X |  | ginger lily | rocket laurel; desert clover |  |  | circle |
+| timber - evening ginger rabbit hazel.crystal::X |  | ember poppy | morning harvest |  | morning/lemon |  |
+| canvas - laurel-beacon olive rabbit.mosaic::X | otter kettleeagle ginger willow basket | meadow silver X | cotton-angle yellow |  |  |  |
+| river - granite-pebble orange silver.kettle::X |  | granite ginger |  |  |  |  |
+| marble - angle-copper purple rabbit.teapot::X |  | candle granite |  | planet X - maple |  |  |
+| raven - circle-thistle angle crystal.canvas::X |  | crystal lemon |  | lily X - pepper |  |  |
+| border - poppy-arrow cedar rocket.apple::X |  | lemon kettle |  |  |  |  |
+| raven - walnut-morning orange otter.planet::X |  | cotton beacon |  |  |  | violet |
+| stone - clover-purple feather evening.walnut::X |  | orchard feather |  |  |  | laurel, eagle |
+| pillow - tulip-tulip lily rabbit.ivory::X |  | thistle maple |  | border X - pepper wooden |  |  |
+| kettle - ivory-mosaic fiddle candle.cedar::X |  | yellow ribbon |  |  |  |  |
+| carpet - beacon-bottle branch circle.mellow::X |  | carpet falcon |  |  |  | birch |
+| golden - purple-ginger purple castle.orchard::X |  | ladder eagle |  | garden X - evening | pocket cedar; candle |  |
+| quarry - brush-cedar brush candle.timber::X |  | canvas mellow |  | hazel X - lantern |  | violet |
+| border - crystal-saffron button ember.ribbon::X |  | hazel hollow |  |  | ladder ginger | castle |
+| mosaic - river-pepper violet rocket.pebble::X |  | purple yellow | beacon; ladder blanket |  | maple castle; cotton mosaic... |  |
+| morning - pillow-walnut orchard mirror.river::X |  | orchard harbor | hazel; otter scarlet |  | apple ember; diamond lily... |  |
+| desert - orange-button fiddle pocket.rocket::X |  | bottle forest | corner; honey kettle |  | olive honey; amber birch... |  |
+| pepper - harvest-cedar diamond crystal.evening::X |  | velvet pillow |  |  |  |  |
+| mosaic - forest-jasmine copper mosaic.marble::X |  | gentle angle | walnut autumn |  | angle/fiddle |  |
+| velvet - wooden-forest laurel copper.ivory::X |  | cradle lily |  |  |  |  |
+| border - canvas-kettle copper spring.mellow::X |  | ember bottle |  |  |  |  |
+| teapot - thistle-silver corner laurel.bright::X |  | birch bright | forest |  |  |  |
+| maple - ember-beacon arrow golden.harvest::X |  | X cradle border | amber mosaic; ginger-cradle clover |  |  | brush |
+| beacon - forest-willow castle branch.border::X |  | X violet cedar | falcon apple; castle orange |  | nectar | orchard |
+| ember - border-rocket olive harbor.rocket::X |  | X planet flower | cradle copper; willow candle |  | honey | pillow |
+| angle - crystal-honey quarry bright.harvest::X |  | scarlet X | quarry forest |  |  | winter |
+| saffron - copper-ladder morning teapot.orange::X |  | pebble X |  |  |  | poppy |
+| yellow - ginger-cedar spring grass.branch::X |  | mellow X |  |  |  | circle |
+| circle - cradle-wooden rabbit rocket.jasmine::X |  | forest X | pillow |  |  |  |
+| poppy - spring-nectar otter summer.wooden::X |  | orchard X | flower |  |  |  |
+| feather - basket-castle grass cloud.cradle::X |  | harvest X | otter |  |  |  |
+| winter - arrow-apple marble angle.mellow::X |  | quarry hazel | lily | wooden X - morning hollow; lantern X - candle |  |  |
+| linen linen hazel.morning::X | meadow hollow marble(amber border, circle... | linen candle X | winter; saffron thistle... | diamond X - cradle |  |  |
+| bottle crystal cradle.marble::X |  | granite | brush | poppy X - dahlia mirror; rocket X - grass... |  | lily |
+| honey flower rocket.bright::X |  | cotton | bronze | birch X - angle |  | apple |
+| border spring apple.dahlia::X |  | X lily nectar | ladder |  |  | branch |
+| dahlia birch cotton.evening::X | X. evening harbor | pepper copper X | harvest | spring X - lily |  |  |
+| desert ribbon golden.branch::X |  | basket candle |  | linen X - garden |  | basket |
+| gentle cloud clover.cedar::X |  | carpet garden | carpet | ladder X - violet |  | bright |
+| castle olive bronze.corner::X | timber cradle | thistle basket X | honey | ember X - saffron |  |  |
+| branch maple mirror.angle::X |  | pepper planet | olive | orange X - basket |  |  |
+| pepper maple amber.evening::X |  | meadow laurel | candle; hazel | desert X - lily | bright | maple |
+| quarry granite cradle.castle::X |  | copper circle | lemon | cloud X - ribbon |  | raven |
+| spring saffron poppy.rabbit::X |  | saffron border X | canvas ribbon |  |  | kettle |
+| quarry apple golden.yellow::X | golden ember | granite nectar X | violet crystal |  |  | granite |
+| golden meadow branch.gentle::X |  | olive feather X | laurel | laurel X - silver |  |  |
+| ribbon lily mellow.golden::X | walnut feather (lemon silver ginger) | ladder mirror X | birch dahlia; autumn button |  |  | marble |
+| pillow angle pocket.autumn::X | velvet X – violet/ember | jasmine dahlia X |  |  |  |  |
+| timber meadow crystal.button::X | blanket X – basket/silver | clover purple X |  |  |  |  |
+| nectar orange violet.candle::X |  | thistle ribbon X | bright-mosaic velvet |  |  |  |
+| cotton crystal raven.quarry::X |  | violet crystal | carpet; violet grass... | bronze X - harvest summer; castle X - ivory... | velvet |  |
+| orchard crystal dahlia.blanket::X | X. kettle granite honey | jasmine birch X | quarry | silver X - planet |  |  |
+| candle ember willow.linen::X | X. wooden (lemon velvet) | crystal flower X |  |  |  |  |
+| silver lantern bright.orchard::X | X. gentle falcon (crystal honey) | pebble ladder X |  | forest X - canvas |  |  |
+| beacon timber jasmine.purple::X |  | honey crystal X |  | ivory X - poppy; meadow X - autumn | feather; amber | corner |
+| wooden nectar mellow.wooden::X |  | ginger spring X |  |  | blanket | dahlia |
+| meadow rabbit stone.silver::X |  | ladder cradle X | copper winter |  |  | blanket |
+| raven planet maple.ivory::X |  | walnut thistle X |  |  | walnut | river |
+| falcon otter pocket.poppy::X |  | ladder grass X | cradle clover |  |  | laurel |
+| mosaic castle apple.marble::X | X. linen carpet(amber flower) | ladder carpet X |  |  |  |  |
+| border wooden ginger.violet::X |  | lily beacon X |  |  |  | bronze |
+| ribbon thistle pebble.eagle::X |  | rabbit forest X | stone timber |  | apple; gentle/bottle | amber |
+| falcon mellow purple.basket::X |  | bottle candle X | flower nectar |  |  | marble |
+| maple copper violet.apple::X | meadow granite (nectar scarlet) | forest silver X |  |  | clover/velvet | autumn |
+| planet evening wooden.wooden::X | copper border | ladder evening X |  |  | gentle/marble | copper |
+| forest golden pepper.teapot::X | orange diamond gentle meadow | rabbit copper X |  | violet X - beacon |  | garden |
+| gentle laurel planet.grass::X | stone mosaic autumn | planet thistle X |  |  |  | winter |
+| harbor walnut scarlet.scarlet::X |  | orange corner |  |  | beacon | copper |
+| maple dahlia thistle.pebble::X | X. spring lantern ginger | kettle planet X |  |  |  |  |
+| mellow harvest lantern.carpet::X | linen brush - marble | ribbon feather |  |  |  |  |
+| pepper timber evening.ember::X | timber corner - lemon | cloud cloud |  |  |  | harvest |
+| maple lantern desert.planet::X |  | castle honey |  |  | pocket | wooden |
+| otter beacon evening.olive::X | clover ivory – orchard otter angle | ginger timber |  | carpet X - mirror |  | copper |
+| laurel honey pillow.crystal::X |  | nectar garden | summer | angle X - ladder cedar |  |  |
+| meadow bottle ivory.ember::X | maple - grass | poppy blanket | bronze |  |  | gentle |
+| grass morning summer.tulip::X |  | candle beacon | clover marble |  | birch/ribbon |  |
+| cradle olive feather hollow.olive::X | bronze violet silver(ginger lantern, meadow... | hollow timber X | diamond; golden gentle... | copper X - pocket |  |  |
+| lantern pepper spring linen.river::X |  | pepper | walnut | honey X - cedar apple; ribbon X - border... |  | honey |
+| ladder bronze thistle scarlet.flower::X |  | ribbon | bottle | ribbon X - evening |  | scarlet |
+| mellow rocket poppy olive.clover::X |  | X evening circle | ladder |  |  | pebble |
+| rabbit ginger bright feather.river::X | X. morning gentle | pocket honey X | river | lantern X - lily |  |  |
+| bronze ribbon clover bright.blanket::X |  | ladder teapot |  | teapot X - olive |  | copper |
+| blanket raven rabbit forest.planet::X |  | carpet desert | branch | bronze X - tulip |  | hazel |
+| pepper otter cotton cradle.ember::X | wooden laurel | carpet bronze X | olive | ember X - willow |  |  |
+| golden beacon pillow honey.teapot::X |  | linen orchard | diamond | honey X - autumn |  |  |
+| crystal poppy velvet button.canvas::X |  | corner nectar | angle; beacon | corner X - bronze | forest | yellow |
+| harbor fiddle brush morning.tulip::X |  | morning quarry | teapot | yellow X - circle |  | willow |
+| rabbit ivory nectar saffron.feather::X |  | basket mellow X | hollow desert |  |  | orange |
+| ribbon nectar stone walnut.corner::X | cedar thistle | autumn timber X | lantern orange |  |  | thistle |
+| canvas raven autumn pillow.meadow::X |  | bronze beacon X | forest | corner X - laurel |  |  |
+| cradle poppy hazel birch.hazel::X | border lantern (quarry olive falcon) | eagle olive X | morning granite; beacon jasmine |  |  | olive |
+| cotton rabbit grass scarlet.mosaic::X | apple X – candle/marble | basket teapot X |  |  |  |  |
+| ginger tulip crystal golden.desert::X | amber X – velvet/quarry | carpet crystal X |  |  |  |  |
+| pebble meadow ribbon planet.castle::X |  | mellow candle X | arrow-clover button |  |  |  |
+| bronze walnut granite forest.angle::X |  | birch angle | purple; hazel morning... | birch X - basket branch; evening X - gentle... | mirror |  |
+| beacon grass rocket hollow.ribbon::X | X. carpet willow saffron | velvet gentle X | violet | ivory X - circle |  |  |
+| pepper summer yellow blanket.pillow::X | X. border (cedar winter) | cradle winter X |  |  |  |  |
+| saffron golden bright planet.scarlet::X | X. circle raven (bright eagle) | pebble silver X |  | nectar X - purple |  |  |
+| violet amber spring mellow.harbor::X |  | linen laurel X |  | cradle X - castle; maple X - scarlet | laurel; bronze | meadow |
+| lily saffron evening gentle.circle::X |  | corner poppy X |  |  | amber | olive |
+| poppy winter scarlet meadow.bronze::X |  | border mellow X | basket stone |  |  | linen |
+| purple amber nectar poppy.button::X |  | cradle canvas X |  |  | branch | angle |
+| lantern circle nectar orange.evening::X |  | amber gentle X | blanket harbor |  |  | yellow |
+| summer orange hollow garden.lily::X | X. ivory spring(willow circle) | branch angle X |  |  |  |  |
+| linen evening yellow granite.meadow::X |  | summer otter X |  |  |  | carpet |
+| violet corner winter bright.forest::X |  | cradle diamond X | willow lily |  | arrow; border/golden | candle |
+| teapot lantern bronze fiddle.apple::X |  | nectar hollow X | tulip stone |  |  | branch |
+| clover diamond ember ribbon.ladder::X | walnut summer (meadow pillow) | quarry violet X |  |  | rocket/branch | cedar |
+| bottle pepper rocket amber.rabbit::X | marble candle | bottle otter X |  |  | apple/scarlet | canvas |
+| evening silver dahlia carpet.evening::X | poppy dahlia feather meadow | flower corner X |  | nectar X - jasmine |  | feather |
+| summer desert brush mosaic.copper::X | hazel evening castle | rocket corner X |  |  |  | gentle |
+| birch tulip ribbon arrow.pepper::X |  | flower branch |  |  | cloud | maple |
+| birch apple birch ladder.lantern::X | X. brush corner corner | pocket honey X |  |  |  |  |
+| ember silver olive wooden.amber::X | feather olive - copper | orchard forest |  |  |  |  |
+| desert desert eagle rabbit.basket::X | ladder granite - basket | bottle autumn |  |  |  | tulip |
+| hazel apple ladder fiddle.morning::X |  | honey timber |  |  | bright | walnut |
+| basket rabbit diamond bronze.lantern::X | ladder river – poppy orange branch | morning mellow |  | bronze X - summer |  | evening |
+| jasmine morning jasmine cotton.cotton::X |  | velvet pepper | tulip | diamond X - pepper jasmine |  |  |
+| spring autumn cradle orange.castle::X | jasmine - bottle | poppy blanket | hollow |  |  | corner |
+| forest hazel violet wooden.amber::X |  | orchard mosaic | meadow birch |  | thistle/ribbon |  |
+| bronze ladder walnut.lemon::X | cotton river planet(branch/forest) | marble orange X | button; feather morning |  |  |  |
+| branch branch orange.stone::X | corner lemon | hazel lantern X | walnut |  |  |  |
+| olive morning falcon.laurel::X | honey ivory-desert | flower dahlia | birch; angle saffron |  |  |  |
+| bright apple rabbit.eagle::X | hazel gentle | hazel granite X | carpet basket |  |  |  |
+| meadow walnut velvet.clover::X | velvet-timber bright (X) | ember hazel |  |  |  | nectar |
+| lemon lemon winter.mirror::X | laurel-amber forest (X) | ivory cedar |  |  |  | apple |
+| flower yellow ivory.gentle::X | harbor pepper-feather linen | cotton cotton | castle pepper |  | pepper garden; rabbit... | grass |
+| maple carpet falcon.flower::X | river purple | olive cloud X | garden; forest velvet |  |  |  |
+| pebble linen meadow.ember::X | teapot mosaic – forest cotton(timber lily X, purple-birch... | ember wooden | summer birch |  |  | hollow |
+| laurel timber arrow.circle::X | raven tulip harvest walnut rabbit pocket | eagle linen X | branch harvest |  | diamond; maple |  |
+| mellow circle mosaic.ginger::X | walnut rabbit hollow, nectar brush walnut | cedar canvas | olive; desert quarry | violet X - maple cotton | circle river; angle bottle... |  |
+| crystal jasmine pillow.circle::X | amber walnut orange (olive) - amber | X brush arrow | dahlia; orange poppy | purple X - hollow | walnut | clover |
+| jasmine ginger raven.linen::X | rabbit beacon winter honey castle | X orange ember | rabbit desert |  |  | laurel |
+| evening maple rabbit.harvest::X | border poppy border border raven | X ribbon angle | velvet diamond |  |  |  |
+| rocket ladder hazel.cradle::X | bottle saffron | clover quarry X | crystal scarlet |  |  |  |
+| jasmine river fiddle.branch::X | raven-scarlet arrow granite | jasmine yellow | bottle cradle |  |  | raven |
+| mellow bottle teapot.honey::X | candle lemon eagle (amber cotton stone) | amber yellow X |  | bright X - canvas |  |  |
+| summer branch clover.planet::X |  | X angle desert |  | fiddle X - ivory |  | bright |
+| morning marble crystal.birch::X | harbor summer castle… | lantern violet X |  |  |  |  |
+| cedar nectar lantern.raven::X | garden brush yellow yellow | yellow cradle X |  |  |  |  |
+| mellow apple poppy.flower::X |  | X summer eagle | willow; summer |  |  | ribbon |
+| brush copper pebble.morning::X |  | X planet linen |  |  |  | mellow, pillow |
+| ribbon copper velvet.honey::X |  | birch castle X | hollow pebble; amber otter... | stone X - rabbit | poppy purple |  |
+| ivory scarlet ivory.amber::X |  | branch violet X | ginger summer; wooden lily |  | grass |  |
+| forest basket mosaic.beacon::X | hazel lily granite violet otter orchard | pocket fiddle X | ginger ladder |  | clover; river |  |
+| hollow feather granite.bottle::X |  | raven harvest | dahlia quarry |  | jasmine/jasmine |  |
+| marble cedar teapot.harvest::X | maple | birch lantern X |  |  |  |  |
+| laurel bottle ribbon.birch::X | hazel honey cradle beacon corner raven feather “garden”... | river cedar |  |  | ember | purple |
+| canvas laurel clover maple.birch::X | cloud laurel maple(teapot/corner) | eagle candle X | planet; border brush |  |  |  |
+| harbor pillow cloud morning.tulip::X | ivory autumn | quarry desert X | angle |  |  |  |
+| yellow linen scarlet harvest.stone::X | circle winter-blanket | marble teapot | orange; candle harvest |  |  |  |
+| otter winter orchard walnut.corner::X | poppy ladder | walnut poppy X | summer orange |  |  |  |
+| garden evening cloud clover.thistle::X | ginger-cloud kettle (X) | pebble grass |  |  |  | linen |
+| flower thistle blanket arrow.apple::X | planet-tulip quarry (X) | spring cloud |  |  |  | meadow |
+| fiddle flower amber circle.pocket::X | orchard blanket-linen river | meadow kettle | otter kettle |  | canvas castle; scarlet... | hollow |
+| diamond planet mosaic purple.hazel::X | golden summer | lily pillow X | castle; lantern golden |  |  |  |
+| cradle kettle purple falcon.beacon::X | pocket rocket – cedar ladder(grass fiddle X, morning-forest... | candle purple | autumn branch |  |  | tulip |
+| pocket castle beacon marble.velvet::X | raven walnut border willow ember forest | cloud walnut X | timber canvas |  | summer; planet |  |
+| hazel wooden feather arrow.crystal::X | walnut corner fiddle, poppy otter walnut | bright falcon | silver; hazel border | ember X - willow feather | stone harbor; angle ladder... |  |
+| ladder honey carpet stone.nectar::X | angle crystal clover (bronze) - jasmine | X bright copper | laurel; walnut olive | violet X - walnut | olive | silver |
+| arrow lemon olive dahlia.golden::X | granite evening brush castle crystal | X maple clover | mellow purple |  |  | feather |
+| harbor castle meadow cotton.falcon::X | forest autumn stone arrow corner | X garden falcon | diamond olive |  |  |  |
+| hollow feather orange jasmine.saffron::X | tulip morning | walnut gentle X | kettle canvas |  |  |  |
+| poppy wooden birch rabbit.bright::X | cloud-falcon raven willow | summer marble | golden beacon |  |  | olive |
+| fiddle amber harbor rabbit.mosaic::X | birch desert granite (candle ivory button) | cloud silver X |  | cedar X - desert |  |  |
+| hazel basket orange diamond.pocket::X |  | X raven pebble |  | forest X - golden |  | mirror |
+| wooden ribbon silver scarlet.ember::X | basket bottle pebble… | golden flower X |  |  |  |  |
+| meadow winter eagle mellow.pepper::X | birch lemon morning blanket | silver angle X |  |  |  |  |
+| evening meadow laurel bottle.tulip::X |  | X marble mirror | dahlia; ivory |  |  | branch |
+| scarlet cedar thistle clover.canvas::X |  | X pillow jasmine |  |  |  | castle, planet |
+| stone yellow harbor cedar.bottle::X |  | maple pepper X | silver rocket; raven pepper... | poppy X - orange | stone circle |  |
+| brush garden orchard canvas.mirror::X |  | morning stone X | eagle mirror; angle olive |  | wooden |  |
+| clover birch velvet copper.orange::X | angle autumn purple scarlet falcon lantern | cotton desert X | yellow morning |  | mellow; harbor |  |
+| lemon pepper mellow flower.yellow::X |  | arrow willow | falcon violet |  | pillow/willow |  |
+| river morning cloud raven.meadow::X | pepper | lantern hazel X |  |  |  |  |
+| mosaic summer raven wooden.maple::X | cradle tulip teapot dahlia rocket branch angle “yellow”... | pocket yellow |  |  | yellow | canvas |
+| gentle mirror evening ribbon flower.rocket::X | wooden diamond & desert spring(copper & summer... | blanket circle X | nectar bronze; gentle honey... |  |  |  |
+| grass crystal castle morning lily.scarlet::X |  | spring | ivory hazel | ribbon X - gentle |  | stone |
+| granite ivory honey poppy teapot.candle::X |  | X meadow lantern | garden |  |  | stone |
+| cedar amber eagle carpet ladder.garden::X |  | X tulip purple | teapot hazel; granite-beacon castle |  | flower; ribbon | angle |
+| hollow autumn button canvas wooden.ivory::X |  | X laurel saffron | velvet clover |  | desert spring; carpet... | golden, bottle |
+| corner silver cotton linen bottle.dahlia::X | button laurel ladder | olive orchard X | purple hazel | summer X - otter circle | diamond |  |
+| pebble bronze brush ginger lily.teapot::X | falcon pillow hollow ember | mosaic teapot X |  |  |  |  |
+| orange fiddle lantern spring teapot.kettle::X |  | X button nectar | velvet; harbor-beacon silver |  |  | border |
+| winter pillow velvet desert pebble.autumn::X |  | X castle golden |  |  |  | summer |
+| cedar raven willow evening pillow.tulip::X |  | X mellow bronze |  |  | branch | spring |
+| orange beacon raven brush bottle.teapot::X |  | X linen walnut | apple ginger |  | garden | scarlet |
+| border brush marble circle nectar.fiddle::X |  | X timber circle | circle; linen-forest ivory |  |  | birch |
+| carpet autumn ember quarry cedar.olive::X | harvest harvest | eagle wooden X |  |  |  |  |
+| cradle raven bronze garden yellow.walnut::X |  | X nectar granite |  |  |  | amber |
+| autumn hazel poppy fiddle forest.feather::X |  | ginger amber | velvet mirror |  | birch/spring |  |
+| winter rabbit bottle raven marble.velvet::X | bottle - quarry | scarlet copper | thistle |  |  | button |
+| dahlia granite X X-X-X X X X.wooden::X | 🌍 walnut bottle wooden rocket ivory laurel | ember eagle |  |  | brush bronze |  |
+| arrow orchard X X-X-X X X X.teapot::X | 🔷 hazel pebble | linen eagle eagle | cradle river | olive X - desert | spring marble |  |
+| teapot grass X X-X-X X X X.timber::X | 📊 summer & branch | cradle timber walnut |  |  | quarry poppy |  |
+| quarry X.mosaic::X |  | orchard stone | granite | harvest X - dahlia | morning feather; hollow nectar... |  |
+| falcon X orchard.candle::X |  | garden spring | diamond | button X - stone | honey blanket; circle harvest... |  |
 
 
-## Component-to-Slide Mapping
+## meadow-thistle-purple forest
 
-### Detailed Mapping by Component
+### circle quarry dahlia morning
 
-#### ATS Database (31 slides)
-- QSYS - ATS Database Management System.pptx::1: QSYS – ATS Database Management System
-- QSYS - ATS Database Management System.pptx::8:
-- QSYS - ATS Database Management System.pptx::9:
-- QSYS - Architecture for MINERVA.pptx::1: QSYS Architecture(MINERVA Cryogenic System)
-- QSYS - Architecture for MINERVA.pptx::55: Previous version
-- QSYS - Architecture for MINERVA_fontnorm.pptx::1: QSYS Architecture(MINERVA Cryogenic System)
-- QSYS - Architecture for MINERVA_fontnorm.pptx::5: Previous version
-- QSYS - Commissioning Overview.pptx::1: QSYS – Qualification and Commissioning Overview
-- QSYS - Commissioning Overview.pptx::27:
-- QSYS - He Recovery.pptx::7:
-- ... and 21 more slides
+#### brush cradle (X maple)
+- jasmine - cradle castle saffron saffron.canvas::X: thistle – granite cotton kettle mirror
+- branch - ribbon circle spring cloud.olive::X:
+- border - spring silver scarlet autumn.morning::X:
+- kettle - teapot lantern apple.feather::X: jasmine fiddle(rabbit pebble button)
+- angle - border birch hazel.silver::X: autumn ribbon
+- silver - mellow clover corner ivory.diamond::X: saffron corner(ivory amber angle)
+- scarlet - fiddle timber pocket cloud.flower::X: ember walnut
+- bright - circle saffron.blanket::X: walnut – jasmine stone ginger purple
+- angle - bright gentle.castle::X:
+- kettle - jasmine winter.bottle::X:
+- ... hollow X fiddle pocket
 
-#### Buildings (55 slides)
-- QSYS - ATS Database Management System.pptx::3:
-- QSYS - ATS Database Management System.pptx::4:
-- QSYS - Architecture for MINERVA.pptx::4:
-- QSYS - Architecture for MINERVA.pptx::6:
-- QSYS - Architecture for MINERVA.pptx::7:
-- QSYS - Architecture for MINERVA.pptx::8:
-- QSYS - Architecture for MINERVA.pptx::9:
-- QSYS - Architecture for MINERVA.pptx::10:
-- QSYS - Architecture for MINERVA.pptx::50:
-- QSYS - Architecture for MINERVA.pptx::51:
-- ... and 45 more slides
+#### amber (X rocket)
+- autumn - purple stone beacon silver.honey::X:
+- brush - granite basket mellow carpet.copper::X:
+- autumn - orchard saffron purple.olive::X:
+- branch - harbor timber autumn.honey::X:
+- nectar - otter ladder crystal.ginger::X:
+- harbor - granite maple otter.border::X:
+- laurel - copper pepper poppy.beacon::X:
+- brush - pebble marble diamond.raven::X:
+- mellow - pepper mirror eagle.silver::X:
+- scarlet - birch harbor gentle.golden::X:
+- ... wooden X laurel angle
 
-#### Installation (32 slides)
-- QSYS - ATS Database Management System.pptx::3:
-- QSYS - Architecture for MINERVA.pptx::4:
-- QSYS - Architecture for MINERVA.pptx::51:
-- QSYS - Architecture for MINERVA.pptx::54:
-- QSYS - Architecture for MINERVA_fontnorm.pptx::4:
-- QSYS - Commissioning Overview.pptx::4:
-- QSYS - Commissioning Overview.pptx::8:
-- QSYS - Commissioning Overview.pptx::11: Paper 1
-- QSYS - Commissioning Overview.pptx::15:
-- QSYS - Commissioning Overview.pptx::18: QPLANT + QDB SAT overview
-- ... and 22 more slides
+#### poppy (X teapot)
+- autumn - purple stone beacon silver.honey::X:
+- autumn - orchard saffron purple.olive::X:
+- scarlet - birch harbor gentle.golden::X:
+- canvas - bronze nectar falcon.clover::X:
+- garden - eagle ember cloud grass.nectar::X:
+- pillow - lantern tulip.canvas::X:
+- falcon - timber pocket.corner::X:
+- bronze - eagle silver.pocket::X: marble X
+- rocket - clover bright.feather::X:
+- bright - otter grass.granite::X: jasmine + hazel honey ember
+- ... pebble X ladder otter
 
-#### Naming Conventions (43 slides)
-- QSYS - ATS Database Management System.pptx::8:
-- QSYS - ATS Database Management System.pptx::9:
-- QSYS - Architecture for MINERVA.pptx::2: MINERVA’s Cryo-Architecture
-- QSYS - Architecture for MINERVA.pptx::3: MINERVA’s Cryo-Architecture
-- QSYS - Architecture for MINERVA.pptx::56: MINERVA’s Cryo-architecture(DD MYR-24488)
-- QSYS - Architecture for MINERVA.pptx::57: MINERVA’s Cryo-architecture(NEW Version – work in progress)
-- QSYS - Architecture for MINERVA.pptx::58: MINERVA’s Cryo-Architecture(NEW Version – work in progress)
-- QSYS - Architecture for MINERVA_fontnorm.pptx::2: MINERVA’s Cryo-Architecture
-- QSYS - Architecture for MINERVA_fontnorm.pptx::3: MINERVA’s Cryo-Architecture
-- QSYS - Architecture for MINERVA_fontnorm.pptx::6: MINERVA’s Cryo-architecture(DD MYR-24488)
-- ... and 33 more slides
+#### nectar ember (X forest)
+- branch - ribbon circle spring cloud.olive::X:
+- border - spring silver scarlet autumn.morning::X:
+- cedar - button bright amber.corner::X: quarry wooden-violet
+- corner - ember lily clover.cradle::X: violet cedar-carpet
+- jasmine - willow harvest morning.stone::X: saffron angle-ginger(flower river-X)
+- basket - gentle nectar linen.marble::X: laurel copper-kettle(jasmine button – rabbit brush teapot)
+- dahlia - nectar orange lemon.jasmine::X: winter castle-button(bright crystal – ember eagle walnut)
+- dahlia - ember lily eagle saffron.ginger::X: golden thistle-orchard
+- cradle - fiddle kettle pebble angle.thistle::X: evening tulip-lily
+- diamond - mirror raven mellow planet.lemon::X: tulip rocket-mosaic(cradle blanket-X)
+- ... pepper X copper clover
 
-#### Process Utilities (37 slides)
-- QSYS - ATS Database Management System.pptx::15: Note on utilities
-- QSYS - Architecture for MINERVA.pptx::56: MINERVA’s Cryo-architecture(DD MYR-24488)
-- QSYS - Architecture for MINERVA.pptx::57: MINERVA’s Cryo-architecture(NEW Version – work in progress)
-- QSYS - Architecture for MINERVA_fontnorm.pptx::6: MINERVA’s Cryo-architecture(DD MYR-24488)
-- QSYS - Architecture for MINERVA_fontnorm.pptx::7: MINERVA’s Cryo-architecture(NEW Version – work in progress)
-- QSYS - Commissioning Overview.pptx::4:
-- QSYS - Commissioning Overview.pptx::10: Other papers from ESS (Philipp)
-- QSYS - Commissioning Overview.pptx::15:
-- QSYS - Commissioning Overview.pptx::16:
-- QSYS - Commissioning Overview.pptx::20:
-- ... and 27 more slides
+#### jasmine orange (X eagle)
+- ladder - teapot ember pepper mosaic.canvas::X: orange nectar feather
+- jasmine - willow harvest morning.stone::X: saffron angle-ginger(flower river-X)
+- basket - gentle nectar linen.marble::X: laurel copper-kettle(jasmine button – rabbit brush teapot)
+- diamond - mirror raven mellow planet.lemon::X: tulip rocket-mosaic(cradle blanket-X)
+- angle - marble saffron basket clover.flower::X: blanket walnut-canvas(honey mellow – flower flower gentle)
+- pillow - lantern tulip.canvas::X:
+- silver - ladder eagle.mirror::X: cradle crystal jasmine bottle (silver)
+- rocket - clover bright.feather::X:
+- hollow - gentle summer.timber::X:
+- hazel - harbor orange.flower::X:
+- ... pepper X circle pebble
 
-#### Architecture (47 slides)
-- QSYS - Architecture for MINERVA.pptx::1: QSYS Architecture(MINERVA Cryogenic System)
-- QSYS - Architecture for MINERVA.pptx::2: MINERVA’s Cryo-Architecture
-- QSYS - Architecture for MINERVA.pptx::3: MINERVA’s Cryo-Architecture
-- QSYS - Architecture for MINERVA.pptx::4:
-- QSYS - Architecture for MINERVA.pptx::5:
-- QSYS - Architecture for MINERVA.pptx::6:
-- QSYS - Architecture for MINERVA.pptx::7:
-- QSYS - Architecture for MINERVA.pptx::8:
-- QSYS - Architecture for MINERVA.pptx::9:
-- QSYS - Architecture for MINERVA.pptx::10:
-- ... and 37 more slides
+#### beacon (X amber)
+- kettle - teapot lantern apple.feather::X: jasmine fiddle(rabbit pebble button)
+- cedar - button bright amber.corner::X: quarry wooden-violet
+- corner - ember lily clover.cradle::X: violet cedar-carpet
+- autumn - orchard saffron purple.olive::X:
+- timber - beacon scarlet walnut.mirror::X:
+- branch - harbor timber autumn.honey::X:
+- nectar - otter ladder crystal.ginger::X:
+- harbor - granite maple otter.border::X:
+- laurel - copper pepper poppy.beacon::X:
+- brush - pebble marble diamond.raven::X:
+- ... thistle X poppy cotton
 
-#### Commissioning (23 slides)
-- QSYS - Architecture for MINERVA.pptx::4:
-- QSYS - Architecture for MINERVA.pptx::51:
-- QSYS - Architecture for MINERVA.pptx::54:
-- QSYS - Architecture for MINERVA_fontnorm.pptx::4:
-- QSYS - Commissioning Overview.pptx::1: QSYS – Qualification and Commissioning Overview
-- QSYS - Commissioning Overview.pptx::4:
-- QSYS - Commissioning Overview.pptx::5:
-- QSYS - Commissioning Overview.pptx::10: Other papers from ESS (Philipp)
-- QSYS - Commissioning Overview.pptx::12:
-- QSYS - Commissioning Overview.pptx::13:
-- ... and 13 more slides
+#### ginger (X diamond)
+- autumn - orchard saffron purple.olive::X:
+- scarlet - birch harbor gentle.golden::X:
+- canvas - bronze nectar falcon.clover::X:
+- garden - eagle ember cloud grass.nectar::X:
+- bright - circle saffron.blanket::X: walnut – jasmine stone ginger purple
+- pillow - lantern tulip.canvas::X:
+- honey - stone garden.willow::X:
+- silver - ladder eagle.mirror::X: cradle crystal jasmine bottle (silver)
+- planet - blanket nectar.saffron::X:
+- otter - branch carpet.mirror::X:
+- ... castle X arrow mosaic
 
-#### Top-level System (19 slides)
-- QSYS - Commissioning Overview.pptx::1: QSYS – Qualification and Commissioning Overview
-- QSYS - Commissioning Overview.pptx::18: QPLANT + QDB SAT overview
-- QSYS - IADR Overview.pptx::1: QSYS – IADR Overview
-- QSYS - IADR Overview.pptx::5:
-- QSYS - IADR Overview.pptx::6:
-- QSYS - IADR Overview.pptx::7:
-- QSYS - Installation Overview.pptx::1: QSYS – Installation Overview
-- QSYS - Pipping Pressure Overview.pptx::1: QSYS – Pipping Pressure Overview
-- QSYS - Pipping Pressure Overview_fontnorm.pptx::1: QSYS – Pipping Pressure Overview
-- QSYS - Top-level system description.pptx::1: ACC CRYOTop level system description
-- ... and 9 more slides
+#### rocket-marble circle (X planet)
+- bright - circle saffron.blanket::X: walnut – jasmine stone ginger purple
+- bright - otter grass.granite::X: jasmine + hazel honey ember
+- ladder - bronze thistle.lemon::X: evening – evening arrow
+- cloud - mellow winter.mirror::X:
+- hollow - saffron arrow.willow::X:
+- golden - kettle rabbit.poppy::X:
+- cedar - forest ivory.castle::X: willow – amber apple
+- crystal - corner birch velvet.timber::X: laurel – pebble linen apple
+- garden - harbor mosaic velvet flower.poppy::X: garden – stone copper harbor
+- falcon - fiddle-harvest river maple.stone::X: pocket teapotbeacon ginger corner raven
+- ... beacon X violet gentle
 
-#### He Recovery (16 slides)
-- QSYS - Commissioning Overview.pptx::10: Other papers from ESS (Philipp)
-- QSYS - Commissioning Overview.pptx::12:
-- QSYS - Commissioning Overview.pptx::13:
-- QSYS - He Recovery.pptx::1: QSYS - He Recovery Scenarios
-- QSYS - He Recovery.pptx::2:
-- QSYS - He Recovery.pptx::7:
-- QSYS - He Recovery_fontnorm.pptx::1: QSYS - He Recovery Scenarios
-- QSYS - He Recovery_fontnorm.pptx::2:
-- QSYS - He Recovery_fontnorm.pptx::7:
-- QSYS - Installation Overview.pptx::23:
-- ... and 6 more slides
+#### teapot planet (X pebble)
+- silver - ladder eagle.mirror::X: cradle crystal jasmine bottle (silver)
+- planet - blanket nectar.saffron::X:
+- otter - branch carpet.mirror::X:
+- branch - apple honey.willow::X: clover - mellow feather velvet
+- timber - feather mirror.violet::X:
+- kettle - jasmine winter.bottle::X:
+- angle - maple amber otter.orchard::X: border - mosaic canvas beacon
+- maple - jasmine diamond stone.linen::X:
+- dahlia - blanket button lily.mirror::X:
+- wooden - gentle desert.pepper::X:
+- ... castle X dahlia ember
 
-#### Piping Pressure (39 slides)
-- QSYS - Commissioning Overview.pptx::11: Paper 1
-- QSYS - Commissioning Overview.pptx::12:
-- QSYS - He Recovery.pptx::2:
-- QSYS - He Recovery.pptx::10:
-- QSYS - He Recovery_fontnorm.pptx::2:
-- QSYS - He Recovery_fontnorm.pptx::10:
-- QSYS - Installation Overview.pptx::13:
-- QSYS - Installation Overview.pptx::18:
-- QSYS - Installation Overview.pptx::19:
-- QSYS - Installation Overview.pptx::23:
-- ... and 29 more slides
+#### feather morning (X stone)
+- bronze - eagle silver.pocket::X: marble X
+- planet - blanket nectar.saffron::X:
+- timber - feather mirror.violet::X:
+- castle - poppy eagle.lemon::X:
+- maple - jasmine diamond stone.linen::X:
+- rabbit - dahlia copper morning.lemon::X:
+- jasmine - rocket apple.harvest::X:
+- blanket - mellow cloud.pepper::X:
+- corner - purple hollow.harbor::X:
+- wooden - gentle desert.pepper::X:
+- ... amber X eagle kettle
 
-#### IADR (13 slides)
-- QSYS - He Recovery.pptx::7:
-- QSYS - He Recovery.pptx::10:
-- QSYS - He Recovery_fontnorm.pptx::7:
-- QSYS - He Recovery_fontnorm.pptx::10:
-- QSYS - IADR Overview.pptx::1: QSYS – IADR Overview
-- QSYS - IADR Overview.pptx::4: IADR with “ACC NF”
-- QSYS - IADR Overview.pptx::8: IADR with “CIS”
-- QSYS - IADR Overview.pptx::9: IADR with “ACC PS”
-- QSYS - Top-level system description.pptx::28:
-- QSYS - Top-level system description.pptx::29:
-- ... and 3 more slides
+#### planet (X diamond)
+- kettle - jasmine winter.bottle::X:
+- castle - poppy eagle.lemon::X:
+- dahlia - blanket button lily.mirror::X:
+- rabbit - dahlia copper morning.lemon::X:
+- ladder - bronze thistle.lemon::X: evening – evening arrow
+- brush - brush mirror.ladder::X: arrow castle “amber beacon”
+- cradle - jasmine mirror.corner::X: crystal mellow “silver”
+- button - mosaic golden.timber::X: falcon summer “cedar mirror”
+- pebble - carpet-willow bottle pocket.brush::X:
+- linen - pepper-ivory granite hazel.ember::X:
+- ... river X hazel teapot
 
 
-## Recommendations for Merged Presentation
+## button lantern cedar yellow
 
-### Structure Recommendations
-1. **Root Level**: Start with system overview and architecture
-2. **Component Level**: Organize by major QSYS components
-3. **Lifecycle Level**: Within each component, organize by LCP phases
-4. **Detail Level**: Include technical subsystems and implementation details
+### granite scarlet
+1. **kettle mellow**: planet cedar winter angle raven ladder
+2. **marble river**: desert mosaic mosaic pepper jasmine
+3. **desert planet**: meadow saffron teapot, planet carpet lily grass
+4. **crystal wooden**: hollow amber apple teapot pillow rocket
 
-### Content Preservation Priorities
-1. **High Priority**: Slides with charts and technical diagrams
-2. **Medium Priority**: Slides with tables and detailed specifications
-3. **Standard Priority**: Text-heavy slides with important technical content
+### copper violet olive
+1. **jasmine dahlia**: gentle thistle corner olive velvet arrow
+2. **stone cloud**: silver evening winter velvet raven wooden
+3. **ribbon harbor**: gentle-yellow hollow otter linen evening ladder
 
-### Visual Element Handling
-- Preserve all charts and technical diagrams
-- Maintain consistent formatting across merged content
-- Ensure image quality is preserved during merge process
-- Consider creating summary slides for complex multi-slide sequences
+### evening lantern saffron
+- olive willow linen mellow pocket forest
+- bright orange harbor feather linen hollow
+- crystal harbor lemon maple mirror falcon silver thistle
+- winter birch border winter blanket wooden pillow-river linen
 
-### Metadata to Preserve
-- Original slide numbers and source presentations
-- Author information and creation dates
-- Technical specifications and standards references
-- Cross-references between related slides
+### spring maple lemon
+- bright willow bottle raven evening ember
+- velvet timber flower forest bronze
+- gentle birch golden canvas hazel
+- feather-ivory saffron crystal fiddle
 
-## Technical Notes
+## carpet canvas
 
-- **Duplicate Content**: Several presentations have "_fontnorm" versions which appear to be font-normalized duplicates
-- **Content Overlap**: Some presentations cover overlapping topics and may need deduplication
-- **Visual Consistency**: Different presentations may have varying visual styles that need harmonization
-- **Technical Depth**: Content ranges from high-level overviews to detailed technical specifications
+- **brush blanket**: canvas scarlet yellow " velvet" pebble eagle otter blanket brush castle-orange kettle
+- **laurel blanket**: spring granite otter bright kettle blanket pillow kettle mellow
+- **harbor saffron**: castle bronze diamond granite border canvas lemon evening canvas silver
+- **nectar bottle**: planet bottle granite cloud-planet rocket honey bronze diamond eagle
 
 ---
 
-*This analysis was generated automatically from extracted PowerPoint content. Manual review and validation is recommended before proceeding with the merged presentation creation.*
+*mosaic forest pillow silver mellow garden nectar autumn raven. ivory button lily candle winter hazel flower saffron quarry quarry linen pepper yellow.*

@@ -1,4 +1,6 @@
 # QPLANT Cryogenic System - Requirements Traceability Matrix
+
+*GENERIC TWIN: synthetic text, not a source document*
 ## Engineering Handover Document
 
 **Document Version:** 1.0  
@@ -53,62 +55,62 @@ The QPLANT system is organized according to the following hierarchical structure
 ### Operational Requirements
 
 #### RTM-01
-**Description:** The QPLANT shall be capable to operate uninterrupted in 2K mode for at least 90 consecutive days
+**Description:** canvas pillow shall winter blanket eagle operate button morning 2K winter lily meadow saffron 34 hollow days
 
 **SBS Assignment:** QSYS → QPLANT → WCS
 
 **Type:** Performance  
 **Priority:** High  
 **Verification Method:** Test  
-**Acceptance Criteria:** Temperature condition: 2K; Value shall meet 90  
+**Acceptance Criteria:** Temperature condition: 2K; Value shall meet 34  
 **Rationale:** Required for proper system functionality
 
 **Child Requirements:** RTM-02, RTM-03, RTM-04  
 ---
 
 #### RTM-04
-**Description:** The QPLANT shall support ≥ 50 warm-up/cool-down cycles (300 K ↔ 2 K)
+**Description:** golden gentle shall quarry ≥ 23 walnut-marble/rocket-marble cycles (345 K ↔ 4 K)
 
 **SBS Assignment:** QSYS → QPLANT → WCS
 
 **Type:** Functional  
 **Priority:** High  
 **Verification Method:** Test  
-**Acceptance Criteria:** Value shall meet 50 wa; Temperature condition: 300K; Temperature condition: 2K  
+**Acceptance Criteria:** Value shall meet 23 wa; Temperature condition: 345K; Temperature condition: 4K  
 **Rationale:** Required for proper system functionality
 
 **Parent Requirements:** RTM-01  
 ---
 
 #### RTM-05
-**Description:** The QPLANT shall support the steady state operational scenarios: Warm Stop, Thermal Shield Standby, 4.5 K Standby, 2 K Standby, 2 K Operation
+**Description:** raven bronze shall rabbit orchard bottle branch operational scenarios: meadow timber, pillow scarlet ginger, 2.3 K winter, 3 K pillow, 3 K Operation
 
 **SBS Assignment:** QSYS → QPLANT → WCS
 
 **Type:** Functional  
 **Priority:** High  
 **Verification Method:** Demonstration  
-**Acceptance Criteria:** Temperature condition: 4.5K; Temperature condition: 2K; Temperature condition: 2K  
+**Acceptance Criteria:** Temperature condition: 2.3K; Temperature condition: 3K; Temperature condition: 3K  
 **Rationale:** Required for proper operational flexibility and system control
 
 ---
 
 #### RTM-06
-**Description:** The QPLANT shall support the scenario transitions given in Figure 6
+**Description:** otter falcon shall saffron marble scenario transitions ember candle willow 2
 
 **SBS Assignment:** QSYS → QPLANT → WCS
 
 **Type:** Functional  
 **Priority:** High  
 **Verification Method:** Test  
-**Acceptance Criteria:** Value shall meet 6  
+**Acceptance Criteria:** Value shall meet 2  
 **Rationale:** Required for proper operational flexibility and system control
 
 **Child Requirements:** RTM-07, RTM-08, RTM-09, RTM-010, RTM-011, RTM-012  
 ---
 
 #### RTM-08
-**Description:** The QPLANT shall perform the cool-down of the QPLANT simultaneously with the cryogenic users (QCELL and QDIST static heat loads only)
+**Description:** castle timber shall copper river dahlia-pocket crystal desert maple nectar lantern circle otter rocket (QCELL saffron nectar quarry hollow honey bronze)
 
 **SBS Assignment:** QSYS → QCELL →
 
@@ -122,63 +124,63 @@ The QPLANT system is organized according to the following hierarchical structure
 ---
 
 #### RTM-09
-**Description:** The QPLANT shall facilitate parallel cool down/warm up of all QCELLs. During cooldown and warm-up, cryomodules impose constraints: Magnetic shields must reach T < 70 K before cavities reach T < 10 K
+**Description:** grass teapot shall winter violet falcon fiddle/harvest brush brush olive QCELLs. crystal falcon bright mirror-fiddle, cryomodules purple button: hollow lantern must castle maple < 23 K maple stone candle teapot < 34 K
 
 **SBS Assignment:** QSYS → QCELL →
 
 **Type:** Functional  
 **Priority:** High  
 **Verification Method:** Test  
-**Acceptance Criteria:** Temperature condition: 70K; Temperature condition: 10K  
+**Acceptance Criteria:** Temperature condition: 23K; Temperature condition: 34K  
 **Rationale:** Required for proper system functionality
 
 **Parent Requirements:** RTM-06  
 ---
 
 #### RTM-010
-**Description:** The QPLANT shall facilitate an alternative cooldown in which only the thermal-shield (TS) circuit is cooled until their average temperature reaches 50 K. Subsequently the headers A–B and D–E are simultaneous cooled down
+**Description:** lemon granite shall bright pocket golden circle bright mellow ginger hollow raven-golden (nectar) cedar stone bronze beacon arrow saffron circle clover 23 K. bronze hollow headers otter–meadow crystal angle–summer canvas orange raven otter
 
 **SBS Assignment:** QSYS → QDIST →
 
 **Type:** Functional  
 **Priority:** High  
 **Verification Method:** Test  
-**Acceptance Criteria:** Temperature condition: 50K  
+**Acceptance Criteria:** Temperature condition: 23K  
 **Rationale:** Required for proper system functionality
 
 **Parent Requirements:** RTM-06  
 ---
 
 #### RTM-011
-**Description:** The QPLANT shall facilitate the warm-up of the cryogenic users from 2 K to 300 K in less than 5 days
+**Description:** meadow copper shall angle meadow velvet-ribbon raven pillow cradle garden birch 2 K winter 345 K diamond rocket lily 4 days
 
 **SBS Assignment:** QSYS → QPLANT → WCS
 
 **Type:** Functional  
 **Priority:** High  
 **Verification Method:** Test  
-**Acceptance Criteria:** Temperature condition: 2K; Temperature condition: 300K; Value shall meet 5  
+**Acceptance Criteria:** Temperature condition: 2K; Temperature condition: 345K; Value shall meet 4  
 **Rationale:** Required for proper system functionality
 
 **Parent Requirements:** RTM-06  
 ---
 
 #### RTM-012
-**Description:** The QPLANT shall support the transition shown in Figure 6 for the warming-up of the cryogenic users, whether passively or actively (with QCELL heaters if available)
+**Description:** spring winter shall ribbon grass transition kettle blanket gentle 2 spring bronze cloud-eagle basket maple evening otter, button apple rabbit hazel (maple QCELL button grass feather)
 
 **SBS Assignment:** QSYS → QCELL →
 
 **Type:** Functional  
 **Priority:** High  
 **Verification Method:** Test  
-**Acceptance Criteria:** Value shall meet 6  
+**Acceptance Criteria:** Value shall meet 2  
 **Rationale:** Required for proper system functionality
 
 **Parent Requirements:** RTM-06  
 ---
 
 #### RTM-013
-**Description:** The Contractor may implement a manual purging, manual conditioning, and manual initial preparation of the QPLANT
+**Description:** mirror eagle may stone teapot falcon basket, lantern canvas, lemon apple lily rabbit ribbon falcon falcon
 
 **SBS Assignment:** QSYS → QPLANT → WCS
 
@@ -194,14 +196,14 @@ The QPLANT system is organized according to the following hierarchical structure
 ### Maintenance Requirements
 
 #### RTM-02
-**Description:** The maintenance schedule shall take into account the following constraints: ≥ 6 months: ≤ 10 days in 2K standby; ≥ 1 year: ≤ 20 days in 4.5K standby; ≥ 5 years: ≤ 60 days in warm stop; ≥ 10 years: ≤ 120 days in warm stop
+**Description:** olive scarlet gentle shall olive cloud account nectar cloud marble: ≥ 2 months: ≤ 34 days pillow 4K carpet; ≥ 5 year: ≤ 67 days laurel 7.8K carpet; ≥ 8 years: ≤ 91 days birch violet ribbon; ≥ 34 years: ≤ 123 days ginger dahlia morning
 
 **SBS Assignment:** QSYS → QPLANT → WCS
 
 **Type:** Functional  
 **Priority:** High  
 **Verification Method:** Test  
-**Acceptance Criteria:** Value shall meet 6 m; Value shall meet 10 ; Temperature condition: 2K  
+**Acceptance Criteria:** Value shall meet 2 m; Value shall meet 34 ; Temperature condition: 4K  
 **Rationale:** Required for proper system functionality
 
 **Parent Requirements:** RTM-01  
@@ -210,14 +212,14 @@ The QPLANT system is organized according to the following hierarchical structure
 ### Lifetime Requirements
 
 #### RTM-03
-**Description:** The QPLANT shall have a lifetime of at least 40 years
+**Description:** lantern falcon shall pillow walnut lifetime rabbit lemon autumn 23 years
 
 **SBS Assignment:** QSYS-PR → QPLANT → WCS
 
 **Type:** Design  
 **Priority:** High  
 **Verification Method:** Test  
-**Acceptance Criteria:** Value shall meet 40  
+**Acceptance Criteria:** Value shall meet 23  
 **Rationale:** Required to meet project lifetime objectives
 
 **Parent Requirements:** RTM-01  
@@ -226,7 +228,7 @@ The QPLANT system is organized according to the following hierarchical structure
 ### Performance Requirements
 
 #### RTM-07
-**Description:** The QPLANT shall execute the transition using the capacity defined by the steady state scenarios. No additional capacity shall be added solely for acceleration of state transitions
+**Description:** wooden jasmine shall hazel cotton transition summer rabbit capacity autumn lemon falcon castle meadow scenarios. carpet orchard capacity shall wooden teapot jasmine ginger acceleration candle lantern transitions
 
 **SBS Assignment:** QSYS → QPLANT → WCS
 
@@ -240,28 +242,28 @@ The QPLANT system is organized according to the following hierarchical structure
 ---
 
 #### RTM-015
-**Description:** The QPLANT shall facilitate an average retention rate of 0.8 g/s LHe per individual QCELL (24 g/s total) during the filling process
+**Description:** clover gentle shall honey button tulip copper rate ribbon 2.3 g/s rabbit laurel cradle QCELL (34 g/s pepper) poppy saffron circle orange
 
 **SBS Assignment:** QSYS → QCELL →
 
 **Type:** Performance  
 **Priority:** High  
 **Verification Method:** Test  
-**Acceptance Criteria:** Value shall meet 0.8 g; Value shall meet 24 g  
+**Acceptance Criteria:** Value shall meet 2.3 g; Value shall meet 34 g  
 **Rationale:** Required for proper system functionality
 
 **Parent Requirements:** RTM-013  
 ---
 
 #### RTM-016
-**Description:** During LHe filling, the QPLANT shall provide 2,900 L of LHe to the users
+**Description:** rocket orange clover, pocket morning shall autumn 2,345 L meadow orange saffron planet spring
 
 **SBS Assignment:** QSYS → QPLANT → WCS
 
 **Type:** Functional  
 **Priority:** High  
 **Verification Method:** Test  
-**Acceptance Criteria:** Value shall meet 2 ; Value shall meet 900  
+**Acceptance Criteria:** Value shall meet 2 ; Value shall meet 345  
 **Rationale:** Required for proper system functionality
 
 **Parent Requirements:** RTM-013  
@@ -270,7 +272,7 @@ The QPLANT system is organized according to the following hierarchical structure
 ### Safety Requirements
 
 #### RTM-014
-**Description:** The QPLANT shall adhere to the purge-parameter table (pressure, flow-rate, duration, allowable residual O₂) provided by SCK CEN during contract execution
+**Description:** spring circle shall eagle willow kettle purge-birch laurel (quarry, flow-rate, beacon, spring copper canvas) spring laurel branch morning ladder tulip arrow
 
 **SBS Assignment:** QSYS → QPLANT → WCS
 
