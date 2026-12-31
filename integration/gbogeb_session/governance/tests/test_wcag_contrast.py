@@ -109,3 +109,16 @@ class TestThemeFile:
         data = json.loads(output)
         assert "passed" in data
         assert "findings" in data
+
+
+def test_text_is_checked_on_the_secondary_surface(tmp_path):
+    theme = tmp_path / "theme.yaml"
+    theme.write_text(
+        "themes:\n  t:\n"
+        "    surface: {primary: '#FFFFFF', secondary: '#777777'}\n"
+        "    text: {body: '#767676'}\n",
+        encoding="utf-8",
+    )
+    outcome = {f.location: f.passed for f in check_theme_file(str(theme)).findings}
+    assert outcome["themes.t.text.body on surface.primary"] is True
+    assert outcome["themes.t.text.body on surface.secondary"] is False

@@ -94,7 +94,6 @@ def render_html(projection, graph, sipoc, temporal, local_testflight=None):
             if item["latest_evidence_url"]
             else "<span class='muted'>No receipt</span>"
         )
-        evidence = item["latest_evidence_url"] or ""
         rows.append(
             "<article class='debt' data-repo='"
             + esc(item["repo"])

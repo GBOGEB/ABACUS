@@ -74,7 +74,7 @@ def append_history(path, pulse):
                 return "ALREADY_RECORDED"
             prev = "GENESIS"
             if path.exists():
-                lines = [l for l in path.read_text().splitlines() if l]
+                lines = [line for line in path.read_text().splitlines() if line]
                 if lines:
                     prev = json.loads(lines[-1])["hash"]
             row = {
