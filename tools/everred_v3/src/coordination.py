@@ -44,10 +44,12 @@ def registry(repo):
     }
 
 
+def require(condition, message):
+    if not condition:
+        raise InvalidEvidence(message)
+
+
 def apply_operation(state, op):
-    require = lambda pred, msg: (
-        (_ for _ in ()).throw(InvalidEvidence(msg)) if not pred else None
-    )
     require(
         isinstance(state, dict) and state.get("schema") == "abacus.everred.leases.v1",
         "wrong lease registry schema",
@@ -152,9 +154,6 @@ class GitCASStore:
         lines = self.git(
             "ls-remote", "--refs", self.remote, self.ref
         ).stdout.splitlines()
-        require = lambda c, m: (
-            (_ for _ in ()).throw(InvalidEvidence(m)) if not c else None
-        )
         require(len(lines) <= 1, "ambiguous lease ref")
         if not lines:
             return ZERO, registry(repo)
