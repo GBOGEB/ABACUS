@@ -1,9 +1,14 @@
 """Synthetic receipt canaries, not live advisory qualification."""
 
+import contextlib
+import hashlib
 import importlib.util
+import io
 import json
+import tempfile
 import unittest
 from pathlib import Path
+from unittest import mock
 
 PATH = Path(__file__).resolve().parents[1] / "scripts/ci/safety_report_guard.py"
 SPEC = importlib.util.spec_from_file_location("safety_report_guard", PATH)
@@ -115,6 +120,68 @@ class SafetyReceiptTests(unittest.TestCase):
             "mimic the deprecated command if required.\n\n+=====+"
         )
         self.assert_status(notice + "\n" + json.dumps(receipt()) + "\n" + notice, 0, 0)
+
+    def test_malformed_report_shapes_are_unknown(self):
+        no_meta = receipt()
+        del no_meta["report_meta"]
+        no_id = receipt(found=1)
+        no_id["vulnerabilities"] = [{"advisory": "x"}]
+        for data in ([], no_meta, no_id):
+            with self.subTest(data=data):
+                self.assert_status(json.dumps(data), 0, 2)
+
+    def test_blank_inventory_lines_are_skipped(self):
+        self.assertEqual(GUARD.parse_inventory("\ndemo==1.0\n\n"), {"demo": "1.0"})
+
+
+class CommandLineTests(unittest.TestCase):
+    """The workflow gates on this exit code, so run the real entrypoint."""
+
+    INVENTORY = "demo==1.0\n"
+
+    def run_main(self, report, scanner_exit="0", inventory=INVENTORY):
+        with tempfile.TemporaryDirectory() as tmp:
+            report_path = Path(tmp) / "report.json"
+            inventory_path = Path(tmp) / "inventory.txt"
+            if report is not None:
+                report_path.write_text(report, encoding="utf-8", newline="\n")
+            if inventory is not None:
+                inventory_path.write_text(inventory, encoding="utf-8", newline="\n")
+            argv = [
+                "safety_report_guard.py",
+                str(report_path),
+                "--scanner-exit",
+                scanner_exit,
+                "--inventory",
+                str(inventory_path),
+            ]
+            out = io.StringIO()
+            with mock.patch("sys.argv", argv), contextlib.redirect_stdout(out):
+                status = GUARD.main()
+        return status, out.getvalue()
+
+    def test_clean_receipt_exits_zero_and_records_the_inventory_hash(self):
+        status, out = self.run_main(json.dumps(receipt()))
+        self.assertEqual(status, 0)
+        self.assertIn(hashlib.sha256(self.INVENTORY.encode()).hexdigest(), out)
+
+    def test_findings_exit_one_without_naming_packages(self):
+        status, out = self.run_main(json.dumps(receipt(found=1)), "64")
+        self.assertEqual(status, 1)
+        self.assertNotIn("demo", out)
+
+    def test_scanner_failure_and_inventory_mismatch_exit_two(self):
+        clean = json.dumps(receipt())
+        self.assertEqual(self.run_main(clean, "1")[0], 2)
+        self.assertEqual(self.run_main(clean, inventory="demo==2.0\n")[0], 2)
+
+    def test_missing_or_invalid_files_exit_two(self):
+        clean = json.dumps(receipt())
+        for report, inventory in ((None, self.INVENTORY), (clean, None), (clean, "")):
+            with self.subTest(report=report, inventory=inventory):
+                status, out = self.run_main(report, inventory=inventory)
+                self.assertEqual(status, 2)
+                self.assertIn("UNKNOWN", out)
 
 
 if __name__ == "__main__":
