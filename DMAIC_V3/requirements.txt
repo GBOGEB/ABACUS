@@ -55,7 +55,7 @@ jinja2>=3.1.6,<4.0.0
 # ============================================================================
 
 # YAML support
-pyyaml>=6.0.3,<7.0
+pyyaml>=6.0.5,<7.0
 
 # JSON schema validation
 jsonschema>=4.25.1,<5.0.0; python_version < '3.11'
