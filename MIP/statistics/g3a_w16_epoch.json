@@ -64,21 +64,21 @@
     "cicd_github_orchestrator.py": {
       "blob": "1161a86cd96b84b604f1ccfc5cf511df255fe217",
       "branches": {
-        "3.11": null,
-        "3.12": null,
-        "3.13": null,
-        "3.14": null,
-        "3.15": null
+        "3.11": 100,
+        "3.12": 100,
+        "3.13": 100,
+        "3.14": 100,
+        "3.15": 100
       },
       "category": "main_drift_repinned",
       "covered": {
-        "3.11": null,
-        "3.12": null,
-        "3.13": null,
-        "3.14": null,
-        "3.15": null
+        "3.11": 23,
+        "3.12": 23,
+        "3.13": 23,
+        "3.14": 23,
+        "3.15": 23
       },
-      "floor": null,
+      "floor": 23,
       "previous_blob": "82a9a707115c58721a2c13c41a7b7baebde6b2c1",
       "role": "kpi"
     },
@@ -121,7 +121,7 @@
   ],
   "schema": "code-purple.g3a.w16.epoch.v1",
   "source_epoch": "G3A_W16_V6_MAIN_F745F272",
-  "status": "PENDING_NATIVE_MEASUREMENT",
+  "status": "PINNED",
   "workflows": {
     "by_cluster": {
       "automation": 13,
