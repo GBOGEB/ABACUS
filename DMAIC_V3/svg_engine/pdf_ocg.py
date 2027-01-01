@@ -12,6 +12,9 @@ silently degrades to flat switches in that viewer.
 ``build_flat_ocg_pdf`` (W1) is the flat baseline (one OCG per layer, default = ancestor-combined visibility,
 no cascade). It is kept as the regression reference for "no default-visibility leakage".
 
+Opacity on a layer or group that spans several paint runs is applied once: those runs are drawn into one isolated
+transparency group (ISO 32000 11.6.6), which is then painted with the group's opacity.
+
 Page presets reproduce authored multi-page exports of one SVG: per page, ``skip_subtrees`` are not drawn and
 ``force_on`` roots are drawn without their switch. Every other switch stays live on every page.
 """
@@ -92,6 +95,66 @@ def _page_size(root):
         return r[0].rect.width, r[0].rect.height, base
 
 
+def _object_stream(pdf, dictionary, content):
+    xref = pdf.get_new_xref()
+    pdf.update_object(xref, dictionary)
+    pdf.update_stream(xref, content.encode("ascii"))
+    return xref
+
+
+def _compose(pdf, page, segments, ocg):
+    """Draw ``segments`` in order. A segment is ``(name, xobject xref, layer chain, opacity groups)``.
+
+    Returns ``(content, resources)``. Each paint run gets one nested BDC stack; runs that share an opacity group
+    become one transparency-group form, recursively.
+    """
+    lines, xobjs, states, props = [], [], [], set()
+    i = 0
+    while i < len(segments):
+        name, xref, chain, groups = segments[i]
+        if groups:
+            j = i
+            while j < len(segments) and segments[j][3][:1] == groups[:1]:
+                j += 1
+            content, resources = _compose(
+                pdf, page, [(n, x, c, g[1:]) for n, x, c, g in segments[i:j]], ocg
+            )
+            w, h = page.rect.width, page.rect.height
+            xref = _object_stream(
+                pdf,
+                f"<< /Type /XObject /Subtype /Form /BBox [0 0 {w:g} {h:g}] "
+                "/Group << /S /Transparency /CS /DeviceRGB /I true >> "
+                f"/Resources << {resources} >> >>",
+                content,
+            )
+            name, alpha = f"G{i}", groups[0][1]
+            states.append(f"/A{i} << /ca {alpha:g} /CA {alpha:g} >>")
+            lines += ["q", f"/A{i} gs", f"/{name} Do", "Q"]
+            i = j
+        else:
+            lines += [f"/OC /L_{c} BDC" for c in chain]
+            lines += ["q", f"/{name} Do", "Q"]
+            lines += ["EMC"] * len(chain)
+            props.update(chain)
+            i += 1
+        xobjs.append(f"/{name} {xref} 0 R")
+    resources = f"/XObject << {' '.join(xobjs)} >> /Properties << "
+    resources += " ".join(f"/L_{c} {ocg[c]} 0 R" for c in sorted(props)) + " >>"
+    if states:
+        resources += f" /ExtGState << {' '.join(states)} >>"
+    return "\n".join(lines) + "\n", resources
+
+
+def _write_page(pdf, page, segments, ocg):
+    """Replace the page content with the composed segments."""
+    content, resources = _compose(pdf, page, segments, ocg)
+    res_xref = pdf.get_new_xref()
+    pdf.update_object(res_xref, f"<< {resources} >>")
+    pdf.xref_set_key(page.xref, "Resources", f"{res_xref} 0 R")
+    cx = _object_stream(pdf, "<< >>", content)
+    pdf.xref_set_key(page.xref, "Contents", f"{cx} 0 R")
+
+
 def save_previews(pdf_path, out_dir, stem=None, dpi=50):
     """Write one PNG preview per page; returns the file names."""
     _, fitz, _ = _deps()
@@ -146,7 +209,7 @@ def build_nested_ocg_pdf(
     for pno in sorted(presets):
         preset = presets[pno]
         page = pdf.new_page(width=w, height=h)
-        segments, props = [], {}
+        segments = []
         drawn = skipped = 0
         for i, run in enumerate(runs):
             chain = chain_of(run["owner"], byid)
@@ -158,32 +221,14 @@ def build_nested_ocg_pdf(
                 xo = page.show_pdf_page(
                     page.rect, src, 0, keep_proportion=False, overlay=True
                 )
-            segments.append((f"R{i}", xo, chain))
-            for c in chain:
-                props[f"L_{c}"] = ocg[c]
+            segments.append((f"R{i}", xo, chain, run["groups"]))
             drawn += 1
-        # Rewrite the page content: one nested BDC stack per paint run, in exact source paint order.
-        lines = []
-        for name, _xo, chain in segments:
-            lines += [f"/OC /L_{c} BDC" for c in chain]
-            lines += ["q", f"/{name} Do", "Q"]
-            lines += ["EMC"] * len(chain)
-        xobjs = " ".join(f"/{n} {x} 0 R" for n, x, _ in segments)
-        propd = " ".join(f"/{k} {v} 0 R" for k, v in sorted(props.items()))
-        res_xref = pdf.get_new_xref()
-        pdf.update_object(
-            res_xref, f"<< /XObject << {xobjs} >> /Properties << {propd} >> >>"
-        )
-        pdf.xref_set_key(page.xref, "Resources", f"{res_xref} 0 R")
-        cx = pdf.get_new_xref()
-        pdf.update_object(cx, "<< >>")
-        pdf.update_stream(cx, ("\n".join(lines) + "\n").encode("ascii"))
-        pdf.xref_set_key(page.xref, "Contents", f"{cx} 0 R")
+        _write_page(pdf, page, segments, ocg)
         page_report[pno] = {
             "preset": preset,
             "runs_drawn": drawn,
             "runs_skipped": skipped,
-            "max_nesting_depth": max((len(c) for _, _, c in segments), default=0),
+            "max_nesting_depth": max((len(c) for _, _, c, _ in segments), default=0),
         }
 
     cat = pdf.pdf_catalog()
@@ -237,18 +282,23 @@ def build_flat_ocg_pdf(root, dest, *, source_bytes=None):
         groups[layer["id"]] = pdf.add_ocg(
             "/".join(layer["path"]) + " [" + layer["id"] + "]", on=effective
         )
-    for run in runs:
+    segments = []
+    translucent = any(run["groups"] for run in runs)
+    for i, run in enumerate(runs):
         with fitz.open(
             stream=cairosvg.svg2pdf(bytestring=isolated_svg(root, run)), filetype="pdf"
         ) as src:
-            page.show_pdf_page(
+            xo = page.show_pdf_page(
                 page.rect,
                 src,
                 0,
                 keep_proportion=False,
                 overlay=True,
-                oc=groups[run["owner"]],
+                oc=0 if translucent else groups[run["owner"]],
             )
+        segments.append((f"R{i}", xo, [run["owner"]], run["groups"]))
+    if translucent:
+        _write_page(pdf, page, segments, groups)
     pdf.xref_set_key(pdf.pdf_catalog(), "PageMode", "/UseOC")
     dest.parent.mkdir(parents=True, exist_ok=True)
     pdf.save(dest, garbage=3, deflate=True, no_new_id=True)

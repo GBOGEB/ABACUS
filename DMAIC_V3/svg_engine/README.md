@@ -20,6 +20,9 @@ checkout on `sys.path`. The `abacus-dow` wheel packages only the top-level
   unsafe content, native layer tree, operating-state guard.
 - `paint_runs` (W1): split paint order at nested-layer boundaries, so each
   contiguous paint run has one owner layer.
+  Clones, gradients and clips that point into another run are kept. Opacity
+  shared by several runs is applied once, by the PDF builder. A mask or
+  stylesheet opacity on such a group, and a clone of a layer, are refused.
 - `pdf_ocg.build_nested_ocg_pdf` (W2): layered PDF with true parent
   semantics (nested `/OC BDC`), nested Layers panel, multi-page presets.
 - `pdf_ocg.build_flat_ocg_pdf` (W1): flat-OCG baseline, kept as the

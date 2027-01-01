@@ -3,6 +3,14 @@
 Collects paint atoms in exact XML traversal order and splits subtrees at nested layer boundaries, so each
 contiguous run of atoms has exactly one owning native layer. Re-assembling the runs in order reproduces the
 source paint order; wrapping each run in its owner's optional-content group gives per-layer switches.
+
+Two things cross run boundaries and need care:
+
+* Opacity on a group that spans several runs applies once to the combined group. Such runs carry ``groups``
+  (outermost first); ``isolated_svg`` leaves that opacity out and the PDF builder applies it to the whole group.
+* A clone, gradient or clip may reference content of another run. ``isolated_svg`` copies it into ``defs``.
+
+What cannot be split faithfully raises ``ValueError`` instead of drawing something else.
 """
 
 from __future__ import annotations
@@ -12,15 +20,70 @@ import re
 
 from lxml import etree
 
-from .ingress import XINK, simple
+from .ingress import CSS_URL, XINK, simple
 
 _SKIP = ("defs", "metadata", "namedview", "title", "desc")
 ROOT_OWNER = "__ROOT__"
+_OPACITY = re.compile(r"(?<![-\w])opacity\s*:\s*([^;]+);?", re.IGNORECASE)
+_MASK = re.compile(r"(?<![-\w])mask\s*:\s*([^;]+)", re.IGNORECASE)
+_CSS_RULE = re.compile(r"([^{}]+)\{([^{}]*)\}")
+
+
+def _opacity(e) -> float:
+    """Group opacity of an element; a ``style`` declaration overrides the presentation attribute."""
+    m = _OPACITY.search(e.get("style") or "")
+    raw = (m.group(1) if m else e.get("opacity") or "1").replace("!important", "")
+    raw = raw.strip()
+    value = float(raw[:-1]) / 100 if raw.endswith("%") else float(raw)
+    return min(1.0, max(0.0, value))
+
+
+def _has_mask(e) -> bool:
+    m = _MASK.search(e.get("style") or "")
+    return (m.group(1) if m else e.get("mask") or "none").strip().lower() != "none"
+
+
+def _stylesheet_targets(root):
+    """Simple selectors (``g``, ``.class``, ``#id``) whose rules set opacity or a mask."""
+    found = set()
+    for e in root.iter():
+        if simple(e) == "style":
+            css = re.sub(r"/\*.*?\*/", "", "".join(e.itertext()), flags=re.DOTALL)
+            for selector, body in _CSS_RULE.findall(css):
+                if _OPACITY.search(body) or _MASK.search(body):
+                    found.update(re.findall(r"[.#]?[\w-]+|\*", selector))
+    return found
+
+
+def _at(root, path):
+    for i in path:
+        root = root[i]
+    return root
+
+
+def _check_splittable(root, runs):
+    """Refuse compositing that changes when a group is drawn in parts."""
+    parts = {}
+    for run in runs:
+        for path in {p[:i] for p in run["atoms"] for i in range(1, len(p))}:
+            parts[path] = parts.get(path, 0) + 1
+    css = _stylesheet_targets(root)
+    for path in sorted(p for p, n in parts.items() if n > 1):
+        e = _at(root, path)
+        name = e.get("id") or "/".join(map(str, path))
+        if _has_mask(e):
+            raise ValueError("UNSPLITTABLE_COMPOSITING:mask:" + name)
+        own = {"*", simple(e), "#" + (e.get("id") or "")}
+        own.update("." + c for c in (e.get("class") or "").split())
+        if css & own:
+            raise ValueError("UNSPLITTABLE_COMPOSITING:stylesheet:" + name)
 
 
 def paint_atoms(root):
     """Return ``(atoms, runs)``. An atom is a paint subtree with no nested layer inside; a run is a maximal
-    sequence of consecutive atoms with the same owner layer. Content outside any layer is owned by ``__ROOT__``.
+    sequence of consecutive atoms with the same owner layer and the same opacity groups. Content outside any
+    layer is owned by ``__ROOT__``. ``run["groups"]`` lists ``(path, opacity)`` of each translucent group that
+    spans more than one run; opacity that stays inside one run is left to the SVG renderer.
     """
     atoms = []
     layerids = {
@@ -35,42 +98,108 @@ def paint_atoms(root):
             for z in e.iter()
         )
 
-    def walk(e, path, owner, ancestor_ids):
+    def walk(e, path, owner, ancestor_ids, groups=()):
         tag = simple(e)
         if tag in _SKIP or not tag:
             return
+        within = groups
+        if tag == "g" and _opacity(e) < 1:
+            within = groups + ((path, _opacity(e)),)
         if tag == "g" and e.get(XINK + "groupmode") == "layer":
             owner = e.get("id")
             ancestor_ids = ancestor_ids + [owner]
             for i, child in enumerate(e):
-                walk(child, path + (i,), owner, ancestor_ids)
+                walk(child, path + (i,), owner, ancestor_ids, within)
             return
         if tag == "svg" or (tag == "g" and has_nested_layer(e)):
             for i, child in enumerate(e):
-                walk(child, path + (i,), owner, ancestor_ids)
+                walk(child, path + (i,), owner, ancestor_ids, within)
             return
         atoms.append(
             {
                 "owner": owner if owner is not None else ROOT_OWNER,
                 "path": path,
                 "ancestors": ancestor_ids,
+                "groups": groups,
             }
         )
 
     walk(root, (), None, [])
     runs = []
     for atom in atoms:
-        if not runs or atom["owner"] != runs[-1]["owner"]:
+        key = (atom["owner"], atom["groups"])
+        if not runs or key != (runs[-1]["owner"], runs[-1]["groups"]):
             runs.append(
-                {"owner": atom["owner"], "atoms": [], "ancestors": atom["ancestors"]}
+                {
+                    "owner": atom["owner"],
+                    "atoms": [],
+                    "ancestors": atom["ancestors"],
+                    "groups": atom["groups"],
+                }
             )
         runs[-1]["atoms"].append(atom["path"])
+    uses = [g for run in runs for g in run["groups"]]
+    for run in runs:
+        run["groups"] = tuple(g for g in run["groups"] if uses.count(g) > 1)
+    _check_splittable(root, runs)
     return atoms, runs
+
+
+def _references(e):
+    """Ids this element points at through ``href`` or ``url(#id)``."""
+    for attr, value in e.attrib.items():
+        if etree.QName(attr).localname == "href" and value.strip().startswith("#"):
+            yield value.strip()[1:]
+        for m in CSS_URL.finditer(value):
+            if m.group(2).strip().startswith("#"):
+                yield m.group(2).strip()[1:]
+
+
+def _restore_references(root, target, split):
+    """Copy content of other runs that this run references into ``defs`` of ``target``.
+
+    ``split``: ids of groups that are only partly present in ``target``.
+    """
+    source = {e.get("id"): e for e in root.iter() if simple(e) and e.get("id")}
+    present = {e.get("id") for e in target.iter() if simple(e)}
+    queue = [
+        e
+        for e in target.iter()
+        if simple(e) and not any(simple(a) in _SKIP for a in e.iterancestors())
+    ]
+    seen, missing = set(), {}
+    while queue:
+        for rid in _references(queue.pop()):
+            if rid in seen or rid not in source:
+                continue
+            seen.add(rid)
+            found = source[rid]
+            if any(x.get(XINK + "groupmode") == "layer" for x in found.iter()):
+                # A clone of a layer would have to follow that layer's switch.
+                raise ValueError("REFERENCE_TO_LAYER:" + rid)
+            if rid in split:
+                raise ValueError("REFERENCE_TO_SPLIT_GROUP:" + rid)
+            if rid not in present:
+                missing[rid] = found
+            queue += [e for e in found.iter() if simple(e)]
+    outer = [
+        e
+        for e in missing.values()
+        if not any(a.get("id") in missing for a in e.iterancestors())
+    ]
+    if outer:
+        defs = etree.Element(etree.QName(etree.QName(target).namespace, "defs"))
+        for e in outer:
+            clone = copy.deepcopy(e)
+            clone.tail = None
+            defs.append(clone)
+        target.insert(0, defs)
 
 
 def isolated_svg(root, run) -> bytes:
     """SVG bytes containing only this run's paint atoms plus their ancestor context (groups, transforms,
-    styles, ``defs``). Layers on the path are forced visible: visibility is applied later by optional content.
+    styles, ``defs``) and whatever they reference. Layers on the path are forced visible: visibility is applied
+    later by optional content. Opacity of ``run["groups"]`` is left out: the PDF builder applies it once.
     """
     keep = set(run["atoms"])
     ancestors = set()
@@ -78,6 +207,12 @@ def isolated_svg(root, run) -> bytes:
         for i in range(len(p) + 1):
             ancestors.add(p[:i])
     target = copy.deepcopy(root)
+    for path, _alpha in run.get("groups", ()):
+        e = _at(target, path)
+        e.attrib.pop("opacity", None)
+        if e.get("style"):
+            e.set("style", _OPACITY.sub("", e.get("style")))
+    split = {_at(root, p).get("id") for p in ancestors - keep} - {None}
 
     def prune(e, p=()):
         if p in keep:
@@ -103,4 +238,5 @@ def isolated_svg(root, run) -> bytes:
                 del e.attrib["display"]
 
     prune(target)
+    _restore_references(root, target, split)
     return etree.tostring(target, encoding="utf-8")
