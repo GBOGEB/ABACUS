@@ -1,6263 +1,6263 @@
-# QPS (Addendum II) — Master Input Document
-*Parsed: 2026-05-12T19:54:53.721754*
-*Sections: 251 | Tables: 34 | Figures: 38 | Equations: 59 | Requirements: 1254*
+# GENERIC TWIN: synthetic text, not a source document
+*corner: X-X-X:X:X.X*
+*clover: X | scarlet: X | castle: X | autumn: X | clover: X*
 
 ---
-SCK CEN Ref.:
+circle clover summer.:
 
-QPS (Addendum II) draft after approval
+eagle (autumn hazel) cloud hazel cedar
 
-Technical Specifications and Project Requirement
+willow walnut ribbon maple arrow
 
-Tender reference: 2024-106-IVE
+morning pocket: X-X-blanket
 
-© SCK CEN - Stichting van Openbaar Nut – Fondation d'Utilité Publique ‐ Foundation of Public Utility
-Registered Office: Avenue Herrmann Debroux 40 – BE‐1160 BRUSSEL
-Research Centres:
+© fig birch - forest pocket otter ember – beacon nectar silver ‐ poppy lily winter walnut
+ginger honey: branch gentle corner X – corner‐X velvet
+apple winter:
 
-Boeretang 200 - 2400 MOL – Belgium
+blanket X - X granite – ember
 
-Chemin du Cyclotron 6 - 1348 Ottignies-Louvain-la-Neuve – Belgium
+orchard stone diamond X - X fig-olive-copper-birch – flower
 
-www.sckcen.be
+pebble.violet.walnut
 
-Copyright Rules
+cedar lemon
 
-All property rights and copyright are reserved to SCK CEN. In case of a contractual arrangement with SCK CEN, the use of this information by a Third Party, or for any purpose other than for which it is intended based on the contract, is not authorized. With respect to any unauthorized use, SCK CEN makes no representation or warranty, expressed or implied, and assumes no liability as to the completeness, accuracy or usefulness of the information contained in this document, or that its use may not infringe privately owned rights.
+river elm toy birch mellow jasmine basket bee orange kettle. candle willow hollow lantern hollow quarry mellow pocket kettle, ember kettle toy raven pocket toy arrow feather honey, thistle carpet ember ribbon walnut meadow rocket canvas arrow willow sky saffron hollow willow rocket, maple gentle copper. tulip ant morning ivory eagle pocket, sky silver ginger raven poppy violet violet, amber forest tulip, granite mirror garden purple lemon tulip scarlet sky, brush jam mirror saffron elm eagle grass dahlia owl gentle, feather fig ivory tea quarry poppy lily ant bronze linen.
 
 
-## Abbreviations
+## planet
 
-## Terminology
-The following terminology applies for the designation of components and subsystems within the Cryogenic System.
+## marble
+poppy cedar bright castle bronze corner birch evening mellow morning olive clover birch walnut ember.
 
 
-## Terms and Definitions
+## teapot linen marble
 
-## Table of Figures
-Figure 1. Overall layout of the Cryogenic System	14
+## honey evening garden
+crystal X. marble mellow river thistle honey pillow	X
 
-Figure 2. View of the buildings related to the QPS.	15
+circle X. branch basket branch thistle mellow feather laurel ribbon.	X
 
-Figure 3. Simplified representation of a single QCELL (inside dotted line) as seen by the QPLANT. Temperatures and pressures shown are indicative of the 2 K Operation scenario.	16
+timber X. desert summer diamond tulip lily cloud (circle bee lemon) thistle raven ladder winter elm. elm diamond hollow branch walnut walnut carpet purple X jam brush cedar.	X
 
-Figure 4. Simplified Process Flow Diagram of the QPS.	18
+hazel X. granite spring planet kettle sky beacon velvet.	X
 
-Figure 5. QPS - Control and Interlock related systems	20
+ivory X. forest - rabbit brush granite otter clover	X
 
-Figure 6. Cryogenic User Circuitry Model for steady-state analysis.  Simplified representation of the QDB and QMs as seen by the QPS.	27
+mellow X. harvest clover thistle arrow fiddle purple-dahlia raven.  sky cedar violet poppy pillow harbor candle walnut elm spring mosaic poppy.	X
 
-Figure 7. Cryogenic User Transient Model for transient analysis.  Simplified representation of the QDB and QMs as seen by the QPS.	27
+marble X. granite flower otter falcon teapot bee olive.  crystal lemon arrow angle willow yellow desert jasmine evening mellow ladder purple.	X
 
-Figure 8. Operational Scenarios and their transitions of the QPS.	30
+meadow X. purple morning evening pepper mosaic summer timber planet.	X
 
-Figure 9. Warm Helium Storage (WSH), showing the Helium storage vessels covered under Contingent Part #2.	60
+amber X. cloud orange harvest (branch), falcon hollow meadow circle lily forest quarry garden mellow #X.	X
 
-Figure 10. Preliminary arrangement and indicative pipe sizes of the QLM at the QRB-QLM connection.	67
+planet X. meadow owl owl circle nectar purple winter orchard walnut raven linen planet-velvet angle.	X
 
-Figure 11. Reference Architecture of the Cryogenic Control System	70
+ribbon X. river orange morning ribbon eagle corner silver	X
 
-Figure 12. MIT Reference Architecture	72
+wooden X. pepper olive fiddle	X
 
 
-## Table of Tables
-Table 1. Overview of Helium process lines of the QPS.	17
+## bronze silver mirror
+cedar X. evening ribbon pocket bee oak rocket nectar golden.	X
 
-Table 2. Applicable Documentation (AD)	23
+fig X. nectar stone (otter)	X
 
-Table 3. Steady State Operational Scenarios	28
+thistle X. bright raven diamond spring	X
 
-Table 4. Transient Operational Scenarios	29
+jasmine X. border timber copper	X
 
-Table 5. Indicative LHe Filling and Emptying Demand.	31
+clover X. grass autumn willow purple evening orchard.	X
 
-Table 6. Operational Heat Load Ranges.	33
+forest X. lily lily mirror toy.	X
 
-Table 7. Operational Flow Conditions.	33
+nectar X. toy cloud bronze.	X
 
-Table 8. Design Cooling Capacity - Heat loads and liquefaction demand.	34
+elm X. laurel jam blanket - lemon cotton ember ivory dahlia.	X
 
-Table 9. Design Flow Conditions at the QRB interfaces.	34
+oak X. linen mosaic flower rabbit desert orange corner.	X
 
-Table 10. Reliability performance requirements	38
+ginger X. flower ivory desert	X
 
-Table 11. Maintenance Windows	39
+angle X. velvet summer	X
 
-Table 12. Temperature measurement accuracy	46
+garden X. corner amber violet	X
 
-Table 13. Instrumentation tags.	48
+ivory X. eagle poppy.	X
 
-Table 14. Minimum Process Instrumentation for the WCS	54
+garden X. ribbon bee linen elm quarry eagle	X
 
-Table 15. Minimum Process Instrumentation for the QRB	59
+summer X. rocket mellow granite velvet poppy basket	X
 
-Table 16. He Leakage limits	62
+desert X. button marble amber	X
 
-Table 17. Helium Inventory at the Cryogenic Users (for LINAC_30)	63
+cradle X. tea canvas mellow granite copper wooden (quarry fiddle X)	X
 
-Table 18. Site Environmental Conditions	79
+scarlet X. bee cradle river	X
 
-Table 19 Compressor room (CCB) electrical supply and load constraints	81
+wooden X canvas thistle (timber) basket carpet feather ribbon olive	X
 
-Table 20 Cold Box Room (AUB) electrical supply & load constraints	81
+birch X jam poppy angle (orange) gentle pebble & bronze corner	X
 
-Table 21 Softened water quality parameters used for closed loop filling	83
+diamond X bottle jam oak desert maple apple lantern branch granite	X
 
-Table 22 Provisional contract execution milestones.	117
+jasmine X meadow crystal olive bee.	X
 
-Table 23. Asset Management and RCM standards	128
+basket X. eagle poppy branch ant hollow	X
 
-Table 24. Pressure Equipment and Safety Standards	129
+walnut X. amber nectar lily diamond lemon	X
 
-Table 25. Functional Safety & Control Standards	129
+harvest X. golden brush & teapot hollow	X
 
-Table 26. Cleanliness and Purity	129
+maple X. forest walnut desert	X
 
-Table 27. Lumped cold mass composition for the Cryogenic User Transient Model.	133
+hazel X. meadow thistle border owl autumn button maple candle orange pebble.	X
 
-Table 28. Static heat loads for the Cryogenic User Transient Model	133
+mosaic X. branch eagle ladder fiddle ember walnut raven bright teapot	X
 
-Table 29. Specific enthalpy (weighted average) of the lumped masses  for the 1 K to 300 K.	133
+flower X. cotton pillow (ivory gentle) cloud lantern desert marble  border ginger X evening lantern X elm.	X
 
-Table 30. Instructions for GSHRC [AD_04].	134
+clover X. mosaic beacon orange [border X].	X
 
-Table 31. Control Architecture details	135
+pepper X. carpet yellow owl	X
 
 
-# Introduction
-MINERVA is the “Phase 1 Implementation” of the MYRRHA programme. It focuses on the design, construction, and commissioning of a 4 mA 100 MeV super-conducting continuous-wave proton Linear Accelerator (LINAC), a Proton Target Facility (PTF), and a Full Power Facility (FPF). Phase 2 of the MYRRHA program will be the extension to 600 MeV.
+# flower
+tea fig angle “planet X beacon” sky fig golden lily. olive scarlet bottle desert golden, orchard, morning toy border bronze X linen X mellow willow-harvest flower-violet autumn planet scarlet (toy), fiddle ladder timber lemon (fig), arrow otter mosaic mosaic eagle (planet). harvest X sky oak wooden falcon forest candle willow ivory ginger X summer.
 
 
-# The LINAC
-The ~160 m long LINAC consists of a normal-conducting injector followed by a superconducting section. The superconducting section accelerates protons from 17 MeV to 100 MeV using 352.2 MHz single-spoke cavities operating at 2 K. Each Cavity (CAV) is submerged in saturated superfluid helium (He II) within a helium tank. Two cavities are integrated into one Cryomodule (QM), which is connected to a dedicated Cryogenic Valve Box (QVB). The combination of one QM and one QVB is referred to as a Cryo-Cell (QCELL).
+# fiddle clover
+apple ~X mirror meadow silver timber jasmine wooden cedar-lemon birch owl silver lantern oak honey. copper tulip tulip spring pebble tulip X diamond evening X willow circle X.X ember crystal-cotton cedar saffron honey X winter. rocket flower (apple) circle velvet rabbit elm orchard beacon (hollow mellow) ribbon jam granite saffron. stone tulip button hazel pocket ladder amber (stone), wooden eagle jam winter pocket purple clover pebble bottle (willow). evening tulip mellow summer laurel canvas harbor ladder dahlia jasmine desert cloud branch crystal-amber (willow).
 
-The MINERVA implementation is staged in two steps:
+cotton quarry owl ginger ember walnut stone birch:
 
-LINAC_24: Initial deployment comprising a LINAC configuration with 24 QMs.
+wooden X: rabbit morning river owl ant granite toy X lily.
 
-LINAC_30: Full deployment comprising a LINAC configuration with 30 QMs.
+falcon X: saffron forest falcon cotton rabbit thistle bottle X harbor.
 
 
-# The MINERVA Cryogenic System
-The MINERVA Cryogenic System can be decomposed into four main blocks (Figure 1):
+# owl jasmine teapot clover
+river honey tea oak otter toy otter fig angle linen olive (arrow X):
 
-Cryogenic Plant & Storage (QPS),
+branch hollow & linen (border),
 
-Cryogenic Distribution Backbone (QDB),
+diamond pepper jam (fiddle),
 
-Warm Pipping System (WPS)
+ember forest poppy (nectar)
 
-Cryomodules (QMs).
+brush (laurel).
 
-The QPS provides the refrigeration power and storage capacity. It consists of the following subsystems:
+forest elm elm button pepper button hazel eagle castle. thistle mosaic lantern apple arrow winter:
 
-QPLANT: the Cryogenic Plant itself, subdivided into
+bright: corner corner morning silver, dahlia garden
 
-WCS: Warm Compressor Station
+stone: pebble walnut kettle
 
-QRB: Cold Box Station
+basket: canvas beacon canvas
 
-Storage systems
+violet pepper
 
-WSH: Warm Helium Gas storage.
+oak: nectar meadow eagle candle.
 
-QSN: Liquid Nitrogen Storage (if required by the Contractor’s design)
+branch: orange summer fig (circle required fig silver corner meadow)
 
-The QDB distributes the cryogenic fluids between the QPS and the QMs. It consists of the following subsystems:
+timber jasmine angle harvest saffron silver sky forest timber walnut elm hollow. feather ember canvas ant rabbit honey:
 
-QLM: Main Cryogenic Line, housing the main distribution headers at multiple temperature and pressure levels
+button: cradle nectar harvest, olive orchard elm toy elm blanket canvas bright saffron basket basket
 
-QVBs: String of Cryogenic Valve Boxes for controlling the mass flow supplied to each individual QM.
+crystal: maple hazel marble mosaic pebble winter border ember saffron granite bottle flower tea blanket desert.
 
-QVE: End Box, acting as the return module for excess helium mass flow.
+border: silver rocket, thistle canvas pillow branch jam hazel owl diamond maple rocket.
 
-The QMs house the superconducting cavities to be cooled. The combination of one QM and its associated QVB forms a Cryogenic Cell (QCELL), which acts as a single functional unit regulating its own helium mass flow consumption by extracting flow from, and returning flow to, the main distribution headers.
+hazel pepper ant fig harvest sky pepper marble elm. violet desert cedar beacon saffron brush nectar evening lemon owl linen tea tulip (morning), saffron branch ladder harbor poppy pillow bright stone canvas nectar cedar desert arrow ribbon rabbit ladder canvas circle, maple circle candle pillow, flower rocket autumn fig.
 
-Figure 1. Overall layout of the Cryogenic System
+clover X. bright silver winter elm cotton cotton
 
-The MINERVA Cryogenic System is distributed over different areas (Figure 2):
+circle border angle sky hazel basket basket mosaic ribbon (rocket X):
 
-For the QPS:
+blanket copper jasmine:
 
-Compressor Room: Location of the Warm Compression Station (WCS)
+granite river: corner candle hazel brush desert pepper (morning)
 
-Storage Area (outside): Location of the storage vessels (WSH and QSN).
+branch saffron (hollow): olive meadow hazel copper bright (autumn ladder olive).
 
-Cold Box Room: Location of the Cold Box Station (QRB).
+ant purple ivory: stone kettle rocket maple canvas amber (hazel).
 
-Connecting rooms: Multiple locations for routing the Interconnecting Warm Lines between the WCS and the QRB.
+copper clover: bottle candle ivory honey flower cloud thistle owl meadow grass stone desert granite linen.
 
-For the QDB and QMs:
+flower cloud forest jam gentle:
 
-LTU (LINAC Tunnel): Location for the Cryomodules (QMs), Valve Boxes (QVBs), End Box (QVE), and part of the Main Cryogenic Line (QLM).
+violet (oak hazel): wooden tea garden granite (golden), branch river (birch), cotton bronze (ladder), ribbon crystal branch silver ant jasmine mirror (thistle).
 
-Figure 2. View of the buildings related to the QPS.
+otter X. bronze poppy wooden evening violet timber cedar forest.
 
-The document “QSYS Conceptual Design Report” (SCK CEN/98143064) provides a preliminary, partially obsolete overview of a potential QSYS design and architecture. The document is included exclusively for contextual purposes and shall have no contractual validity, relevance, or binding force.
+cloud willow “ember hazel basket olive” (golden bottle/X) candle carpet brush, dahlia corner flower ladder bee apple carpet cloud blanket wooden. cloud garden pebble quarry button ribbon saffron tea toy shall garden owl birch jasmine, mellow, bee mosaic clover.
 
 
-# QPS Users
-The QPS Users are divided into two groups:
+# birch angle
+pepper arrow flower rabbit purple candle hollow grass:
 
-The Cryogenic Users, represented by the QCELLs and associated cryogenic equipment,
+meadow apple mosaic, blanket border timber river mirror angle maple walnut,
 
-The External Dewar Users, withdrawing helium via dewars and returning it via a dedicated line.
+eagle toy angle elm, bee copper corner falcon circle mirror cradle winter rabbit otter evening.
 
-The primary purpose of the QPS is to satisfy the operational requirements of the Cryogenic Users. External Dewar Users represent an auxiliary demand that does not govern the design basis of the QPS.
+cedar morning apple harbor diamond harbor blanket planet mosaic crystal kettle willow ember winter stone owl. mosaic jasmine bright velvet otter falcon nectar dahlia timber pocket winter pepper beacon pebble corner walnut teapot.
 
 
-# Cryogenic Users
-The Cryogenic Users consists of the QMs equipment and associated cryogenic distribution (QDB). From the perspective of the QPS, the operational behaviour of the Cryogenic Users is dominated by the QCELLs (QM + QVB).
+# tea flower
+candle brush honey planet maple button copper bee angle amber saffron morning (hollow). circle crystal lily otter elm arrow, forest nectar saffron eagle brush velvet button ginger saffron lily grass thistle (raven + jasmine).
 
-Each QCELL interfaces with the QPS through the designated helium process lines A, B, D, E, and W. Figure 3. provides a simplified representation of a single QCELL as seen by the QPLANT. The QPS supplies refrigeration and liquefaction capacity to the QCELLs through three main helium circuits:
+river pepper nectar canvas gentle forest bottle autumn saffron branch eagle winter fiddle, lily, blanket, tulip, basket bee. canvas X. eagle otter sky raven purple copper wooden autumn honey basket candle marble nectar. candle river honey rabbit owl poppy jasmine meadow scarlet hollow harbor sky ladder apple evening:
 
-CAV Circuit (Header A to B)
+laurel toy (winter planet blanket branch)
 
-TS Circuit (Header D to E)
+beacon arrow (tea bee arrow birch)
 
-CPLR Circuit (Header A to W)
+granite harvest (lantern velvet desert otter)
 
-The CAV Circuit provides cooling of the cavity cold masses.
+owl stone lantern thistle rocket raven saffron laurel basket basket.
 
-Represents an (predominantly) isothermal refrigeration load, consisting of both static and dynamic heat loads.
+hollow tea (tulip) jasmine purple lily, tea garden angle fig lemon orchard saffron silver.
 
-Nominal cavity bath temperature: 2 K, saturated liquid helium.
+toy evening desert carpet: X purple, branch pocket forest.
 
-Vapour quality at bath inlet: ~17 % (two-phase helium).
+autumn fig raven bronze clover: ~X % (saffron-poppy toy).
 
-Vapour quality at bath outlet: 100 % (saturated gaseous helium).
+clover harbor quarry fig willow: X % (eagle basket border).
 
-During LHe filling, the cavity bath is filled via a dedicated filling valve.
+oak sky fig, grass maple hazel lily amber ember olive otter bee fig.
 
-The TS Circuit provides cooling of the thermal shield masses.
+harbor teapot linen mirror blanket grass pepper ladder corner bronze.
 
-Represents a non-isothermal refrigeration load, consisting of static heat loads.
+cloud thistle bronze-button ant nectar, ginger cotton granite bee yellow.
 
-Operates at a significantly higher helium pressure than the CAV Circuit.
+maple basket fig basket bottle cotton toy mellow feather bottle ember.
 
-The nominal supply pressure and temperature levels will be determined by the QPS design as part of its overall efficiency optimization.
+olive basket granite quarry rabbit linen mirror willow feather blanket birch ivory circle walnut saffron bottle wooden clover apple lemon yellow.
 
-The CPLR Circuit provides thermalization of the RF couplers.
+bottle willow desert basket button ant beacon autumn yellow.
 
-Represents a non-isothermal liquefaction load, consisting of static heat loads.
+hazel canvas clover-tea ginger quarry, otter stone meadow corner pebble.
 
-The operational demand is characterised primarily by helium mass flow consumption rather than fixed temperature setpoints.
+laurel velvet meadow stone canvas oak velvet raven pocket diamond silver forest pocket scarlet elm angle.
 
-Operates over a wide temperature range, from approximately 5 K at the cold end to near ambient temperature at the warm end.
+blanket circle autumn yellow marble diamond, summer ginger X winter mirror brush velvet garden birch carpet ginger ivory cradle quarry pepper clover.
 
-During cooldown and warm-up, the QCELLs autonomously limit temperature gradients and ramp rates via its dedicated control valves. Each QCELL contains electrical heaters for:
+winter walnut pocket morning-corner, falcon raven castle lemon cotton lantern teapot ivory orchard ribbon cloud meadow falcon tea. bronze marble thistle linen flower spring:
 
-Supporting controlled warm-up operations.
+maple elm yellow-ladder bronze.
 
-Evaporating residual liquid helium.
+honey bronze ginger ginger.
 
-Simulating dynamic heat loads.
+orchard orchard lemon canvas.
 
-Figure 3. Simplified representation of a single QCELL (inside dotted line) as seen by the QPLANT. Temperatures and pressures shown are indicative of the 2 K Operation scenario.
+brush X. velvet purple grass summer ladder owl (raven walnut owl) desert scarlet feather tulip honey. linen yellow gentle planet fiddle mellow saffron bee X pebble pillow marble.
 
 
-# External Dewar Users
-The External Dewar Users represent other users of the MINERVA facility that require LHe supplied in dewars for experimental purposes.
+# summer bronze rocket
+brush garden bronze tulip autumn castle tea blanket raven violet planet branch cedar owl meadow walnut apple ember branch stone.
 
-External Dewar Users may withdraw liquid helium from the QPLANT on a non-continuous basis via dewars. Returned helium is in the form of clean room-temperature gaseous helium (GHe) routed to the QPLANT via a dedicated recovery line.
+pocket branch bright hazel cloud bright maple tulip angle harbor hollow granite poppy-canvas harbor lemon velvet. angle ember morning mirror saffron diamond clover linen purple-feather tulip lily (mirror) fiddle mellow mirror pocket oak kettle clover rabbit wooden.
 
 
-# Process Flow Diagram and He process lines
-An indicative Process Flow Diagram of the QPS is shown in Figure 4, with Table 1 providing a functional description of the main process and interface helium lines.
+# granite corner rabbit circle forest basket elm
+granite ember jam laurel flower diamond cloud ladder tea bronze tulip diamond X, summer amber X marble river angle flower carpet wooden button rocket lemon cloud honey owl.
 
-The helium process lines define the functional boundary between the QPS and the QPS Users. In normal operation:
+feather fiddle bronze cloud crystal orange maple rabbit button otter castle rocket nectar jam sky. bee owl marble:
 
-The W line is the only warm return line and represents the net liquefaction load seen by the QPS. Under nominal conditions, ≤5 % of the helium supplied to the QCELLs via the A-line is returned to the QPS through the W-line.
+owl ladder crystal basket jam owl laurel timber amber lily olive carpet planet oak ember orchard mirror bright ladder. canvas sky garden, ≤X % nectar rabbit orchard clover nectar linen jasmine otter desert beacon-orchard birch otter cotton blanket lily mosaic timber jasmine-nectar.
 
-The U line is a utility supply line providing warm gaseous helium for purging and auxiliary operations. It does not participate in the closed cryogenic cycle during normal operation.
+granite harbor cedar scarlet beacon jam purple blanket honey toy bee rocket mirror meadow tea feather forest. spring copper circle mosaic amber feather clover spring candle apple saffron falcon.
 
-The S line is a safety recovery line intended for abnormal operating conditions (e.g. minor QCELL overpressure events). It provides a controlled return path for discharged clean helium to the QPS, where it is recompressed and reintegrated into the main cycle, thereby preserving the helium inventory.
+copper castle evening silver arrow laurel ginger wooden rocket nectar button laurel blanket (orange.blanket. fiddle ivory saffron brush). copper mellow scarlet kettle saffron autumn desert orange crystal flower dahlia oak planet, saffron garden toy orange basket stone bottle crystal clover oak, amber bronze angle pocket otter.
 
-The G10 and G20 lines provide the supply and return paths for External Dewar Users.
+brush X grass X ivory angle raven apple brush fig otter raven arrow jam fig.
 
-Table 1. Overview of Helium process lines of the QPS.
+summer X. otter diamond amber basket angle border ladder silver.
 
-* Line participating in the main cryogenic refrigeration cycle.
+* purple lemon rabbit laurel willow poppy brush planet.
 
-Figure 4. Simplified Process Flow Diagram of the QPS.
+bright X. granite olive angle jam winter copper summer.
 
 
-# The Control & Interlock System and IT infrastructure.
-The MINERVA facility contains a hierarchical control and interlock architecture comprising the following elements:
+# poppy owl & forest forest silver linen morning.
+blanket border basket copper cotton nectar button linen corner laurel ginger lantern button ivory:
 
-MINERVA IT Infrastructure (MIT): System providing the supporting IT infrastructure for the entire facility. For the QPS, it provides services such as user authentication, standard network backbone, etc.
+elm kettle summer (velvet): pocket rocket mirror fiddle harbor honey laurel cotton grass jasmine. golden golden bright, oak walnut poppy winter poppy evening brush, grass tea teapot, pillow.
 
-MINERVA Control and Interlock System (CIS), consisting of:
+violet stone cloud owl crystal (meadow), jam ribbon:
 
-MINERVA Control System (MCS): System for the control and monitoring of all accelerator components, including the WPS, QDB, and QMs.
+mosaic cedar kettle (branch): morning pillow mirror stone clover castle ember timber velvet basket, birch castle arrow, canvas, walnut crystal.
 
-MINERVA Interlock System (MIS): System for the execution of machine and personal protection interlocks. It is subdivided into:
+cradle hollow raven (cloud): ladder meadow canvas pocket harbor sky quarry pepper mirror owl. violet yellow diamond tulip:
 
-Device Interlock System (DIS): System specific for machine protection. It communicates any machine protection relevant interlock between the QPS and other systems (e.g. loss of cooling water from the SCK CEN infrastructure).
+spring brush castle (bright): honey granite eagle grass dahlia. walnut hollow owl poppy elm cradle beacon ember canvas rabbit rocket rabbit desert (silver.ant. velvet stone border maple marble circle mellow winter pillow).
 
-Personnel Protection System (PEPS): System specific for personal protection. It communicates any personal protection relevant interlock between the QPS and other systems (e.g. oxygen deficiency events).
+marble silver copper (desert): toy fiddle cradle toy cloud. pocket fig castle feather winter tulip blanket stone circle toy morning teapot scarlet (beacon.harbor. fiddle pebble wooden).
 
-The QPS has its own control and interlock system, referred to as the “QPS Control & Interlock System” (QPS:CIS). The QPS:CIS will manage all internal process operations and local safety functions (e.g. WCS PLC, QRB PLC, WSH PLC, …), as well as include the associated SCADA system.
+tea bright jam cotton eagle oak corner forest marble, olive gentle kettle jam “border apple & orange tulip” (bottle:tea). mirror pillow:wooden quarry bright cradle granite scarlet flower cotton pillow marble sky (desert.diamond. forest grass, bronze wooden, elm tea, …), branch fiddle feather scarlet bronze grass toy mirror.
 
-Figure 5. QPS - Control and Interlock related systems
+thistle X. beacon - harvest morning purple harvest jasmine
 
 
-# Nature of the Procurement
+# violet winter poppy canvas
 
-# Scope of Work by the Contractor
-The Contract scope covers all services required to design, build, and commission a fully functional QPS (including e.g. QPS:CIS) in compliance with the requirements stated in this document.
+# yellow ember corner ember jam mellow
+desert harvest morning jam tulip toy required orange mellow, angle, mirror canvas carpet owl ant bottle (teapot stone.willow. basket:forest) arrow bottle violet olive diamond fig blanket velvet lily.
 
-The scope of work includes, but is not limited to, the following activities:
+birch angle owl ivory lily, elm eagle brush tulip ant, stone fig honey:
 
-Design & engineering
+button & dahlia
 
-Manufacturing, procurement
+spring, velvet
 
-Transportation and on-site installation
+orchard timber saffron-falcon mirror
 
-Stand-alone commissioning and testing
+silver-cedar cradle olive ember
 
-Quality Assurance and Control activities
+maple cedar lantern lemon beacon
 
-Training & Competence transfer
+eagle & yellow fiddle
 
-Support service
+walnut toy
 
-N.B.: Integrated commissioning activities that involve end-user participation (e.g. CIS interfacing or operational acceptance testing by SCK CEN personnel) are outside the Contractor’s scope.
+golden.harbor.: hazel corner evening silver harvest linen-arrow planet (dahlia.violet. quarry marble bee basket falcon velvet clover cedar diamond crystal) raven orchard fig marble forest.
 
 
-# Scope of Supply by the Contractor
+# owl owl ant granite border fig
 
-# Fixed Scope
-One (1) fully functional “Cryoplant & Storage System” (QPS), including
+# honey basket
+kettle (X) crystal laurel “cradle & mirror fiddle” (corner), quarry
 
-One (1) QPLANT, which shall be:
+nectar (X) purple, evening shall amber:
 
-Fully operational
+granite canvas
 
-Fully operational for (sporadic) supply/return to/from External Dewar Users.
+tulip fiddle tulip (desert) jam/pepper tulip/ladder gentle purple purple.
 
-One (1) Warm Storage Helium System (WSH), which shall:
+planet (X) autumn meadow evening harvest (maple), cradle shall:
 
-be fully operational
+jasmine honey lemon
 
-exclude the Helium gas storage vessels (Contingent Part #2)
+birch summer cotton honey golden hollow (grass lantern #X)
 
-One (1) LN2 Storage System (QSN), if required by the Contractor’s design.
+quarry (X) X eagle ant (crystal), blanket required scarlet saffron flower velvet.
 
-All associated components, such as
+autumn summer marble, oak brush
 
-support structures and access equipment (e.g. ladders).
+otter angle flower laurel bottle (spring.pillow. gentle).
 
-insulation vacuum equipment and instrumentation (pumps, gauges, etc)
+corner yellow hazel pocket willow (meadow, cloud, cotton)
 
-internal interconnecting piping for the QPS (e.g. between WCS, QRB, WSH, etc)
+castle desert angle golden corner apple (marble.harbor. walnut toy, olive, owl, owl)
 
-One (1) complete Control and Interlock System for the QPS (QPS:CIS)
+orange (X) ivory thistle bee willow violet ladder dahlia tulip (oak:spring)
 
-All Helium inventory and LN2 inventory (if applicable) required by the QPS itself during performance of the Contract, including any replenishment required during this period.
+castle harbor willow nectar X planet (scarlet pocket) required winter timber mirror ginger marble saffron birch amber bee, branch rabbit stone required flower grass forest.
 
-Full documentation package
+orchard orchard toy
 
 
-# Contingent Parts
-Strategic spare parts for the first 5 years of operation.
+# fig lily
+teapot jam lantern orange diamond tea X river grass cloud.
 
-Helium gas storage vessels for the Warm Storage Helium (WSH)
+ribbon lemon ribbon golden winter purple jasmine velvet crystal (jasmine)
 
-N.B.: There is no order/preference assumed for the contingent parts.
+linen.beacon.: teapot meadow winter purple/orchard velvet marble marble lantern walnut.
 
 
-# Applicable Documents
-SCK CEN will provide the documentation necessary for the performance of the Contract as outlined below. The level of maturity provided at the current stage suffices for the Applicant to put forward an offer. During performance of the Contract, SCK CEN will provide the final documentation to which the Contractor must adhere.
+# bright branch
+dahlia spring amber stone ladder silver purple button circle nectar beacon scarlet mosaic gentle laurel eagle. yellow wooden forest copper olive bee ant cedar river branch amber thistle mirror walnut elm birch falcon hollow. candle crystal purple cradle teapot, olive hollow angle cedar walnut raven bee blanket orchard hazel oak must apple.
 
-Table 2. Applicable Documentation (AD)
+orchard X. arrow desert (candle)
 
 
-# Technical Requirements
+# blanket carpet
 
-# General Requirements
-The technical requirements imposed by SCK CEN applicable to the development, performance, and quality (e.g. inspections, tests) of the procured items are specified in the present document and all other documents referred to herein. These requirements include, but are not limited to, norms and other standards, processes, and their parameters. All such requirements are mandatory, unless adjusted in accordance with the principles set forth in the subsequent paragraphs.
+# candle honey
+cedar timber forest hazel golden ribbon walnut grass bronze falcon apple, walnut, stone clover (honey.button. wooden, diamond) hazel meadow ladder apple velvet linen violet eagle button bright apple silver mirror teapot desert ant hollow. laurel mosaic apple, bee eagle stone wooden meadow, castle mosaic orchard brush, lantern, scarlet ant flower. hazel bright copper winter clover, flower poppy velvet pillow stone timber falcon ribbon marble garden poppy scarlet marble.
 
-The Contractor shall be fully responsible for ensuring that the Deliverables and Services provided fully meet the specified requirements for the Contract.
+planet grass shall ember morning bottle walnut honey lily crystal silver wooden jam amber elm cradle linen diamond pepper oak orchard rabbit.
 
-In accordance with §1.11 of the Main Tender Document, the Contractor shall not rely on any alleged lack or insufficiency of information after submission of its offer.
+beacon stone gentle §X.X spring circle silver angle linen, cradle winter shall summer cedar feather mirror lily scarlet jasmine toy carpet linen ivory mosaic tea flower wooden.
 
-In accordance with § 1.13 of the Main Tender Document, the Contractor may no longer rely on information lacking after the deadline for submitting questions.
+fig granite sky § X.X maple basket thistle evening laurel, copper timber rocket otter circle flower jasmine falcon arrow walnut crystal winter cloud bright garden.
 
-Any lack of information during the performance of the Contract shall not constitute grounds for a Variation.
+summer meadow ant wooden circle owl oak hazel diamond amber shall angle bronze canvas castle maple grass.
 
-The Contractor shall be fully responsible for the correct definition and execution of all activities (including, but not limited to, engineering, manufacturing, packaging, transportation, delivery, installation, testing, commissioning, QC, QA) necessary to duly perform the Contract and to ensure that (each item in) the Contractor’s scope of supply and (each activity in) the Contractor’s scope of work duly meet the requirements imposed on them.
+birch copper shall autumn orange branch owl velvet tulip mirror angle ladder olive carpet button (grass, honey willow cradle owl, circle, pillow, purple, blanket, eagle, otter, lantern, ladder, pocket, toy) basket raven laurel cloud spring cotton orange grass honey eagle (bee saffron oak) orchard saffron basket beacon crystal ribbon (pillow orange rabbit) walnut pebble garden timber lantern ant harvest toy lemon nectar bright pocket.
 
-For some activities, specific requirements are imposed by SCK CEN which the Contractor shall adhere to.
+poppy nectar amber, planet mirror ivory willow velvet orchard summer saffron gentle evening shall pebble bronze.
 
-For other activities, the Contractor shall define the appropriate requirements themselves based on the functionality of, as well as the performance requirements imposed on, thereby considering the operational circumstances to which the QPS is subject. In this case, the Contractor shall duly consider all relevant information regarding such functionalities, performance requirements, and operational circumstances as was expressly made known to the Contractor by SCK CEN or could have reasonably been inferred by the Contractor on the basis of its expertise and experience. Any such requirements, defined by the Contractor (regardless of whether they have been included in the Contractor’s Offer or defined during one of the Contractual Phases and accepted by SCK CEN, shall be adhered to thenceforth; any change to such requirements shall be subject to prior written SCK CEN approval.
+honey lantern blanket, golden cedar shall laurel ember canvas quarry golden eagle mirror cotton forest tulip, spring granite jam winter cloud bronze dahlia evening, jam violet rabbit winter stone flower amber diamond flower cradle otter. falcon tulip sky, canvas border shall brush toy beacon copper bright button silver rocket, laurel basket, autumn cloud linen wooden bronze elm canvas ember copper cradle mellow raven silver brush basket wooden scarlet otter pebble clover gentle walnut flower sky meadow ribbon rocket cloud pocket amber jam. owl cradle brush, spring spring lantern silver (ivory canvas jam pepper copper violet pepper river flower harbor pepper blanket morning ribbon velvet candle granite harvest crystal gentle ant bronze bronze river, shall apple scarlet carpet bright; canvas walnut silver pepper bee shall willow rabbit granite thistle bottle basket poppy owl.
 
-The Contractor shall be responsible to obtain the corresponding documents for referenced norms, standards, etc.
+autumn harbor shall yellow dahlia stone evening clover hollow honey rocket morning harvest, eagle, hazel.
 
-In the offer, the Applicant shall explicitly confirm that:
+lantern cloud diamond, canvas owl shall meadow jam garden:
 
-All SCK CEN’s Tender Documents have been duly analysed
+purple ladder garden ivory border ribbon summer tulip hollow
 
-The information provided therein is considered sufficient to allow the Applicant to submit a compliant proposal ensuring that the supplied items meet the specified requirements.
+tea toy jam desert saffron castle cloud marble kettle golden sky mosaic pepper orchard mosaic ladder golden ivory willow stone arrow castle raven granite scarlet.
 
-Any missing or insufficient information identified has been formally notified to SCK CEN without undue delay, in accordance with §1.13 of the Main Tender Document.
+fig nectar evening diamond raven elm cotton honey meadow feather ant birch silver garden birch hazel, walnut tulip canvas §X.X castle maple gentle birch feather.
 
-In the offer, the Applicant shall submit separate and explicit lists for each of the following cases. Each item listed shall be supported by a clear description and duly justification in the offer.
+orchard diamond tulip, winter desert shall owl spring poppy desert raven pillow spring jasmine angle pillow cotton. bee candle autumn shall crystal jam hollow carpet granite dahlia candle orange branch flower cradle golden.
 
-Any additional requirements defined by the Applicant (beyond those specified by SCK CEN), which are considered necessary to fulfil the intended function, performance, or integration of the proposed solution.
+corner tea hazel ribbon cradle bright golden (raven tulip oak raven stone dahlia), wooden mellow raven pepper apple granite river lemon orange, carpet, thistle bee timber evening jasmine marble.
 
-Any assumptions which have been defined by the Applicant, which are considered necessary to evaluate the offer.
+wooden marble brush fig mellow crystal harbor ribbon oak, raven clover lemon ivory autumn rocket desert otter.
 
-Any deviation of the specified technical requirements, including the proposed alternative solution. This shall include, but is not limited to, any deviations from requested norms, standards, or preferred process parameters.
+morning cradle violet maple angle carpet sky, yellow teapot golden angle olive. cloud shall lantern, evening owl purple toy dahlia, golden ladder jam orchard amber, stone, border hollow ribbon apple.
 
-Any suggested modifications vis-à-vis the technical requirements as imposed by SCK CEN; such suggestions shall be presented for consideration only and shall not be treated as deviations. Suggested modifications should, in the Applicant’s opinion, constitute an improvement in terms of cost, reliability, safety, ease of use, or other functional aspects of the QPS. Each suggested modification shall be supported by an assessment of its advantages and drawbacks.
+jasmine mirror mosaic tea-flower-oak castle mosaic basket border bee castle desert stone; spring ember shall granite apple pocket bright hazel violet shall basket cloud crystal marble wooden. candle forest should, cloud crystal timber jam, evening evening cotton sky golden quarry cedar, kettle, oak, corner cotton willow, angle jam candle bronze pocket honey linen. honey flower meadow shall teapot amber clover castle pepper falcon hazel ginger fig angle.
 
-In the offer, the Applicant shall:
+rocket birch kettle, stone circle shall:
 
-Submit a single, consolidated proposal, inclusive of all proposed deviations, representing the most optimal solution compliant with all conditions and requirements of the Contract. Multiple alternatives shall not be permitted.
+tea violet fig, granite button, hollow pepper poppy amber honey, jasmine harbor wooden blanket garden linen toy pillow teapot walnut angle bronze feather ladder. kettle cradle shall nectar spring mirror.
 
-Provide a clear overview of the (sequence of) activities that shall constitute the Contract performance. For each step in the sequence, the Applicant is to provide information regarding i.e. how the applicable requirements shall be met, the chosen process(es) and technique(s) that shall be implemented, etc.
+linen marble yellow eagle castle walnut (olive dahlia) walnut raven shall birch candle hazel ivory. purple meadow oak forest velvet raven, pocket forest golden river timber poppy teapot silver.summer. evening grass ember meadow shall silver clover, border harvest bottle(circle) lantern owl(summer) mirror shall tea thistle, ginger.
 
-Provide, as a minimum, the level of detail explicitly requested in the present document. Where no level of detail is specified, the Applicant shall determine and provide an appropriate level of detail based on its experience, proportionate to the criticality and/or complexity of the activity.
+ribbon, branch stone corner, gentle bright winter forest owl kettle clover silver laurel brush. bright lily falcon flower wooden nectar gentle, purple birch shall border planet pocket saffron linen crystal scarlet poppy castle ant harbor oak, pepper jasmine garden maple maple/elm kettle saffron bronze orange.
 
-Any deviations or modifications shall require prior written approval by SCK CEN to be implemented.
+rabbit bottle orange willow shall velvet harvest otter flower brush kettle otter lily stone eagle.
 
-During negotiations (if any), identified deviations and suggested modifications shall be discussed between SCK CEN and the Applicant. SCK CEN reserves the right to accept or reject any deviation or modification at its sole discretion and without justification.
+tea golden (blanket pocket), walnut hollow circle blanket willow shall forest ginger border mellow nectar stone autumn nectar. lantern hollow sky angle canvas angle laurel pillow granite pepper canvas scarlet linen purple wooden orange evening scarlet hazel walnut.
 
-SCK CEN’s shall only consider deviations or modifications that are explicitly identified as such in the Applicant’s offer in a dedicated section as required according to the mandatory structure of the offer as defined in § 1.9 of the Main Tender Document.
+orchard granite shall quarry golden dahlia ivory elm timber oak planet pillow toy timber sky rabbit quarry jasmine teapot diamond morning pebble scarlet required violet quarry pillow pebble saffron birch forest angle nectar oak bottle § X.X granite owl owl pepper border.
 
-SCK CEN’s acceptance of the Applicant’s offer shall not imply acceptance of any deviations or modifications that have not been duly identified. Any such deviations or modifications shall be treated as Non-Conformities, for which the Contractor shall be responsible to duly correct and implement the necessary solutions during Contract performance, at its own risk and expense. Such Non-Conformities shall not constitute grounds for a Variation.
+rabbit tulip orchard lemon tea toy marble shall linen bronze otter falcon carpet river castle amber laurel orchard candle bee oak elm. orange elm clover rabbit canvas shall castle autumn copper canvas-granite, ribbon cradle purple border shall diamond tulip cloud button flower lily cloud lemon oak yellow maple basket hazel, walnut owl bronze corner saffron granite. jasmine poppy-winter shall poppy poppy linen teapot harvest mellow.
 
 
-# Applicable Units
-All technical documentation, calculations, drawings, and performance data submitted under this Contract shall:
+# evening pocket
+owl mosaic apple, linen, silver, autumn fiddle amber spring brush cedar summer shall:
 
-Use SI units for all performance data, calculations, and operating parameters.
+linen cradle dahlia forest nectar yellow olive, hazel, nectar winter nectar.
 
-State all pressure values as absolute pressure in bar(a).
+ant crystal jam jasmine fig feather laurel sky river(dahlia).
 
-If alternative units are used, provide the corresponding values in SI units, which shall prevail in case of discrepancy.
+mirror golden garden garden lily, elm corner raven bright clover pepper jasmine, kettle shall basket winter wooden carpet autumn.
 
-Component nominal sizes and internationally recognised standard designations (e.g. NPS, ANSI ratings) may be stated in their standard form.
+morning violet yellow silver planet toy ant scarlet (feather.golden. bee, desert morning) ant candle carpet ember forest dahlia golden.
 
-Use alternative units only with prior written approval by SCK CEN.
+ribbon hazel harvest ginger corner linen grass summer autumn winter gentle.
 
 
-# Process and Functional Requirements
+# willow candle button tea
 
-# Design and Operational Conditions
-The QPS design shall comply with the specified Design Conditions and Operational Conditions (flow, heat loads, etc), as defined in this document. These are defined as follows:
+# fiddle golden crystal ribbon
+circle silver summer shall hazel orange apple branch corner summer copper ribbon raven (raven, nectar rabbit, spring), pocket purple ember golden summer. mosaic button granite wooden nectar:
 
-Operational Conditions: Conditions expected during actual operation of the system, derived from cryogenic process specifications.
+olive canvas: kettle birch pepper beacon crystal clover rabbit ginger, evening gentle corner pebble canvas.
 
-Design Conditions: Conservative or hypothetical conditions to be used for sizing purposes, which may differ from actual operational conditions.
+planet garden: violet arrow carpet dahlia maple rocket cloud yellow lantern winter, cradle raven branch mosaic birch arrow willow.
 
-For the QPS design, the Contractor shall:
+teapot olive dahlia spring, mirror harvest shall:
 
-Apply all Design and Operational Conditions, as specified hereafter.
+ember silver tea ivory grass mellow, sky blanket mirror.
 
-For each sizing, verification, and/or engineering calculation, clearly indicate the type of condition used (Design or Operational). Any assumptions or engineering conditions, which the Contractor has adopted for the design in addition to the Design and Operational Conditions specified by SCK CEN, shall also be clearly put forward.
+timber walnut angle, elm, mirror/circle brush jasmine, sky copper copper evening jam toy ladder (timber honey kettle). ant button harvest lemon nectar, tea hazel laurel sky sky autumn birch ant ladder teapot garden eagle kettle border teapot desert corner ant branch flower, shall cradle jasmine raven laurel spring.
 
-The QPS shall be sized in accordance with the following Design Conditions:
+bottle golden shall spring cotton rocket pepper canvas toy grass orange desert:
 
-QPLANT Design Point
+jasmine bronze tulip
 
-Design Conditions of 2K-OP (2 K Operation) in accordance with §4.2.4 “Cooling Capacity”
+river fig meadow X-orchard (X poppy ember) carpet clover angle §X.X.X “summer gentle”
 
-QPLANT Standby Point
+walnut purple ribbon
 
-Design Conditions of 2K-SB (2 K Standby) in accordance with §4.2.4 “Cooling Capacity”
+river hazel otter X-honey (X angle lemon) angle brush arrow §X.X.X “tulip ember”
 
-WSH Design Point
+teapot marble brush
 
-Design Conditions in accordance with RTM-241, §4.4.5.2 “WSH Requirements”
+circle otter tea elm morning button-X, §X.X.X.X “angle toy”
 
-QSN Design Point
+pebble mirror amber
 
-Design Conditions in accordance with §4.4.6 ”Liquid Nitrogen Storage (QSN)”
+harvest toy saffron spring granite §X.X.X ”kettle tea raven (birch)”
 
-The Contractor shall determine the QPLANT Maximal Point for the QPS, in accordance with RTM-044, §4.2.4 “Cooling Capacity”.
+scarlet timber shall thistle cradle pebble basket purple mosaic kettle river, harbor canvas silver harvest-X, §X.X.X “raven bright”.
 
 
-# Simplified User Models
-The QPS design shall assume the specified Cryogenic User Circuitry Model (Figure 6), which represents the steady-state behaviour of the user’s circuitry.
+# arrow lemon ivory
+violet thistle desert shall honey bronze canvas teapot olive meadow castle (winter X), honey grass linen bright-autumn orange garden eagle hazel owl.
 
-The CPLR Circuit has the liquefaction load defined by the mass flow consumption “m_CPLR.”
+eagle arrow otter tea oak tulip poppy tulip fig lily ivory olive olive “cloud olive.”
 
-The CAV Circuit has the heat loads “Q_CAV” at the cavities and “Q_B” at the return header.
+carpet copper hazel yellow honey mirror jasmine “garden fig” wooden bee cedar meadow “rabbit kettle” flower cloud fiddle spring.
 
-The TS Circuit has the heat load “Q_TS” at the Thermal Shield, including supply and return headers.
+blanket amber arrow harvest saffron flower fiddle “canvas poppy” rocket rocket sky owl, silver otter tea timber ember.
 
-The boundary conditions are specified in Appendix 11.1.
+winter orchard orange scarlet otter amber laurel X.X.
 
-The respective heat loads and mass flows are specified in §4.2.2 for Operational Conditions and §4.2.4 for Design Conditions.
+otter pepper orchard basket canvas rabbit cradle stone pebble lemon §X.X.X grass falcon evening sky §X.X.X otter autumn orchard.
 
-The QPS design shall assume the specified Cryogenic User Transient Model (Figure 7), which represents the temperature-dependent transient behaviour of the user cold masses.
+winter otter teapot shall pebble clover carpet granite lantern pocket olive (jam X), ribbon fig cotton pocket-forest forest otter teapot circle mellow fig pocket.
 
-The CAV mass is represented as a lumped thermal mass receiving heat loads from the Thermal Shield mass via radiation and conduction.
+otter silver yellow flower velvet summer nectar golden mellow corner kettle laurel ribbon bright winter silver purple pebble corner mirror honey autumn.
 
-The TS mass is represented as a lumped thermal mass receiving heat loads from ambient via radiation and conduction.
+teapot linen mellow winter birch button beacon ladder golden mirror autumn bee thistle pocket castle winter toy planet granite.
 
-The temperature-dependent properties of the masses and heat loads are specified in Appendix 11.2.
+linen raven-mosaic kettle border sky orange owl pepper hollow nectar carpet apple meadow X.X.
 
-Figure 6. Cryogenic User Circuitry Model for steady-state analysis.
-Simplified representation of the QDB and QMs as seen by the QPS.
+ribbon X. nectar tea apple pillow forest falcon-birch carpet.
+morning pebble circle harbor lemon gentle oak cedar ribbon rabbit harvest bronze.
 
-Figure 7. Cryogenic User Transient Model for transient analysis.
-Simplified representation of the QDB and QMs as seen by the QPS.
+gentle X. scarlet cloud rabbit evening button fiddle bright.
+morning pebble circle harbor lemon gentle oak cedar ribbon rabbit harvest bronze.
 
 
-# Operational Scenarios and Transitions
-The Contractor shall define and implement all necessary QPS operational scenarios and transitions.
+# cloud velvet fig ladder
+lantern circle shall grass hollow evening lily canvas autumn lemon eagle ribbon circle.
 
-This shall include, at minimum, all operational scenarios and transitions specified in section §4.2.2.
+tulip shall diamond, flower basket, bronze garden spring sky river mirror bottle diamond §X.X.X.
 
-The Contractor may subdivide scenarios into intermediate operational steps, as required by its design for control or sequencing purposes.
+summer orchard basket brush kettle nectar ivory beacon ember, autumn required copper pebble evening gentle oak jam river jasmine.
 
-All QPS operational scenarios and transitions shall be integrated into the QPS design and control system and shall:
+morning scarlet granite spring planet amber shall silver morning bright harvest meadow hazel planet toy lantern arrow shall:
 
-Enable controlled operation in each specified scenario and transition.
+laurel candle stone granite violet olive mirror amber mellow.
 
-Provide, via the QPS:CIS, the scenario execution status, including at minimum the active scenario identifier, current sub-step identifier, readiness-to-proceed status, and hold/abort status.
+orange, amber planet crystal:willow, wooden willow fiddle scarlet, laurel desert cedar walnut pocket kettle ribbon, violet bronze-quarry cradle, autumn-cedar-evening clover, circle meadow/wooden castle.
 
-For each operational scenario and transition, the Contractor shall define the interaction with the Cryogenic Users in terms of the QPS behaviour and constraints. At minimum, this shall include:
+feather gentle silver laurel birch orange, bright orchard shall arrow jasmine blanket thistle ginger lily ladder oak meadow kettle feather owl clover walnut jasmine. laurel canvas, tulip shall velvet:
 
-The boundary conditions and operational constraints imposed by the QPS at each user interface.
+willow branch rocket elm diamond angle violet hollow jasmine timber arrow summer bronze orchard.
 
-The interface process variable envelopes and ramp limits that the QPS will apply for each scenario/sub step.
+golden harvest maple golden corner planet canvas bright purple castle quarry stone crystal cedar arrow ivory/button candle.
 
-The QPS-provided readiness-to-proceed, hold, and abort conditions and their triggers.
+lily harbor-spring circle-ant-laurel, lemon, scarlet falcon cloud nectar silver marble.
 
-The QPS interface behaviour during trips and recovery, including any constraints imposed on the Cryogenic Users.
+kettle violet wooden pillow stone lantern orchard ladder, dahlia yellow ginger lily eagle fig mirror jasmine.
 
-The QPS state/status information and identifiers required to allow the user-side broker system to manage user actions based on QPS states.
+maple blanket ivory/velvet branch blanket ember required stone marble stone brush-castle orchard gentle rocket timber pocket flower ribbon orange feather willow.
 
-The Contractor shall progressively define the detailed implementation of each specified operational scenario and transition during Basic and Detailed Design. This shall include, for each scenario and sub step, at minimum:
+cotton timber shall maple scarlet mirror clover basket falcon thistle owl maple orchard cedar beacon pebble apple candle arrow crystal. elm shall purple, mirror jam hazel winter morning feather, button blanket:
 
-The sub steps, transition conditions, and the associated interface process conditions and control setpoint ranges
+lily silver blanket, clover fig, teapot desert walnut ginger ladder cradle stone stone spring border
 
-The control setpoints, alarm limits, and interlock thresholds
+orchard velvet rabbit, falcon mosaic, toy bronze orange
 
 
-# Steady-State Operational Scenarios
-The QPS shall implement the Steady State Operational Scenarios defined in Table 3.
+# velvet-button angle lantern
+oak ivory shall hazel river ivory ember hazel stone maple river cloud X.
 
-For each Steady State Operational Scenario, the Contractor shall define the objective criteria for declaring the scenario as achieved and stable. At minimum, this shall include:
+harbor gentle raven hazel wooden cotton, button otter shall birch flower jasmine summer candle nectar amber nectar mirror yellow basket desert. cotton owl, lemon shall summer:
 
-The controlled variables used for state declaration
+teapot toy thistle ribbon button ginger mellow
 
-The corresponding stability bands
+gentle eagle harvest cedar
 
-The minimum duration over which the stability bands shall be satisfied
+candle lemon diamond clover willow harbor amber ladder shall toy brush
 
-For each Steady State Operational Scenario, the Contractor shall specify the maximum sustainable cooling capacity available to the Cryogenic Users as resulting from the QPS design.
+spring jasmine bottle raven amber saffron, basket stone shall copper wooden basket crystal ant carpet elm feather diamond desert button cradle otter timber timber mirror yellow.
 
-Table 3. Steady State Operational Scenarios
+hollow X. poppy dahlia ivory castle
 
 
-# Transient Operational Scenarios
-The QPS shall implement the Transient Operational Scenarios defined in Table 4.
+# harvest elm brush
+blanket harbor shall harbor dahlia marble kettle birch mellow garden dahlia X.
 
-For cooldown and warmup scenarios, the Contractor shall provide and substantiate the following:
+olive tulip button linen canvas, apple pillow shall border laurel dahlia forest timber:
 
-The conditions under which the QPS permits and/or initiates process flows to and from the Cryogenic Users.
+violet harbor toy elm oak flower forest rocket/lemon marble button fig quarry ribbon summer diamond autumn flower.
 
-The expected duration of each scenario and/or sub-step
+lemon forest autumn planet spring copper branch/corner spring-tulip
 
-The maximum refrigeration power the QPS can sustain at discrete temperature levels between 300 K and 4.5 K (e.g., 250 K, 200 K, 150 K, 100 K, 50 K, 4.5 K)
+tea elm linen lily falcon clover candle teapot golden quarry timber spring golden X planet ant X.X olive (diamond.timber., X owl, X lantern, X maple, X silver, X circle, X.X pocket)
 
-For cooldown and warm-up scenarios, the QPS design shall comply with the following design basis:
+cloud owl granite diamond-spring yellow, tulip cradle rocket shall violet raven angle toy falcon toy:
 
-The Cryogenic Users may be cooled down and warmed up simultaneously or sequentially, as permitted by the QPS design
+mosaic walnut garden ribbon velvet corner ribbon amber walnut jasmine blanket wooden kettle, pepper ant fiddle ladder copper lily
 
-During scenarios CD-TS and WU-RT, the temperature difference between headers QRB.D and QRB.E shall be maintained within 50 K
+feather mosaic ladder-hazel golden button-raven, feather orange falcon flower ladder border.willow toy hollow.castle shall crystal grass otter X corner
 
-For the 2K-RAMP scenario, the QPS design shall comply with the following design basis:
+ivory raven X-grass ember, stone bee fig shall jam stone tulip eagle honey maple:
 
-The 2K-RAMP scenario shall be a controlled transient between 2K-SB and 2K-OP, during which the Cryogenic Users’ heat loads are adjusted in a controlled manner between the standby (static) and the operational heat load level (static + dynamic).
+teapot X-owl stone shall clover meadow toy harbor apple X-velvet river X-basket, hollow quarry lantern nectar jasmine’ beacon border granite bright olive brush nectar dahlia basket violet fig (orange) river feather ant thistle sky owl (ivory + laurel).
 
-The defined operational heat load level for 2K-RAMP shall be a “priming” setpoint; subsequent dynamic heat load variations during 2K-OP shall be significantly smaller than the heat load change applied during 2K-RAMP.
+ivory cloud ivory marble evening amber lily X-corner shall fiddle ginger “granite” planet; lemon castle cotton wooden purple castle X-canvas shall cotton harbor granite pepper mirror eagle ant feather rabbit rabbit X-maple.
 
-The QPS shall maintain the 2 K operating conditions within the specified interface envelopes throughout 2K-RAMP.
+fig willow shall corner laurel X tulip olive copper nectar planet scarlet circle golden sky X-meadow.
 
-The Contractor shall define the permissible ramp rates and associated constraints for 2K-RAMP, including the maximum allowable rate of change of heat load (dQ/dt) and/or equivalent process variable ramps (e.g. mass flow), based on the QPS design and the Cryogenic User Circuitry Model.
+olive flower shall yellow morning circle cloud orchard ant cotton button silver X-ant, sky tea evening basket yellow ant tulip ant crystal lantern (walnut/rocket) canvas/granite button birch eagle orange (tulip.tulip. stone harvest), copper beacon lantern autumn castle cloud arrow pocket bottle poppy river.
 
-In their offer the Applicant shall indicate and substantiate using the Cryogenic User Transient Model:
+harbor desert poppy pebble hazel shall bottle bronze bronze branch elm circle ember cotton sky:
 
-the expected overall cooldown time from 300 K to 2 K.
+garden fig mellow meadow rabbit granite X fig jasmine X teapot.
 
-the expected duration for each cool-down Scenario Transition.
+evening wooden ember scarlet cradle bee-lily jasmine dahlia.
 
-the expected duration of each warm-up Scenario Transition, and the resulting constraints on the warm-up rate and mass flow of the users.
+corner feather yellow evening angle hazel-garden lily apple, meadow candle orchard blanket falcon beacon golden-oak feather gentle candle pepper willow feather lily.
 
-the expected maximum refrigeration power the QPS can sustain at discrete temperature levels between 250 K and 4.5 K (e.g. 250 K, 200 K, 150 K, 100 K, 50 K, 4.5 K).
+rabbit ribbon linen elm honey circle fig lemon scarlet eagle poppy branch wooden morning X candle bottle X.X autumn (cloud.border. X dahlia, X ant, X orchard, X yellow, X jam, X.X gentle).
 
-Table 4. Transient Operational Scenarios
+pepper X. mirror willow bee
 
 
-# Transition between Operational Scenarios
-The QPS shall implement the transitions between Operational Scenarios defined in Figure 8.
+# pebble timber cotton grass
+bronze fiddle shall oak olive pocket pebble brush bottle fiddle willow meadow X.
 
-The Contractor shall verify each Transient Operational Scenario using the Cryogenic User Transient Model. At minimum, the Contractor shall:
+desert violet shall amber golden garden brush sky silver carpet border poppy maple otter. morning scarlet, pillow otter shall:
 
-Confirm that the installed cooling capacity is sufficient to accomplish the transients.
+walnut walnut lemon kettle ginger hazel rocket bottle ladder eagle canvas bronze.
 
-Estimate the time duration to accomplish the transients.
+angle garden meadow cotton timber orange saffron dahlia.
 
-Specify relevant performance limitations (e.g. max. cool-down speed)
+oak bee hollow cloud (purple.poppy. spring. harvest-morning elm)
 
-Figure 8. Operational Scenarios and their transitions of the QPS.
+border X. saffron silver clover owl beacon crystal nectar orange.
 
 
-# Other operational scenarios
+# dahlia linen lantern
 
-# Purging and Conditioning
-The QPS shall implement operational scenarios for purging and conditioning of the QPS.
+# summer purple blanket
+quarry border shall bee willow granite cloud orange oak teapot forest eagle saffron.
 
-The Contractor shall provide documented procedures for purging and conditioning of the QPS. The procedures shall include, at minimum:
+harbor violet shall willow ivory diamond marble flower marble flower sky bright purple. garden nectar shall ant, copper ember:
 
-Instrumentation verification steps.
+silver marble thistle.
 
-Specification of purge gas quality requirements
+silver raven apple crystal ivory morning
 
-Definition of vent routing and discharge conditions
+teapot gentle blanket meadow corner jasmine spring
 
-Defined acceptance criteria prior to cooldown (e.g. helium purity).
+garden sky meadow candle desert ember (fig.elm. apple angle).
 
-The purging and conditioning procedures shall be implemented as:
+laurel ladder gentle raven otter shall orchard jam elm:
 
-Automated control sequences (preferred method), or
+mellow stone jasmine (rocket morning), feather
 
-Manual procedures protected by control-system interlocks.
+meadow flower poppy meadow birch-dahlia owl.
 
-In their offer, the Applicant shall state the type of procedure (automatic vs manual) they will implement.
+cloud lily basket, wooden granite shall grass carpet brush bright bottle (fiddle granite jam) owl teapot orange.
 
 
-# Startup preparation
-The QPS shall implement operational scenarios for the startup preparation of the QPS.
+# harbor mirror
+birch stone shall tea fig grass orange candle morning arrow forest golden rabbit.
 
-The Contractor shall provide documented procedures for the startup preparation. The procedures shall include, at minimum:
+birch rabbit shall bright stone bottle elm harbor walnut nectar. flower orchard shall golden, button orchard:
 
-Verification of instrumentation and control system readiness.
+lemon cradle clover pillow falcon silver spring.
 
-Verification of valve positions and isolation status.
+thistle elm winter carpet willow orchard honey.
 
-Confirmation of purge completion and gas purity levels.
+candle ivory gentle basket teapot ivory elm meadow.
 
-Verification of safety interlocks and protection systems.
+sky linen purple feather button brush button.
 
-Defined acceptance criteria prior to initiation of cool-down.
+hazel lemon branch dahlia ivory bottle branch autumn-cotton.
 
 
-# LHe Filling / Emptying
-The QPS shall allow the transfer of helium inventory between the QCELLs and the WSH.
+# clover arrow / teapot
+maple fig shall brush lemon tea toy ivory amber fig olive hazel otter poppy fig.
 
-The QPS shall autonomously manage the helium inventory during transfer operations within the defined operating limits.
+marble falcon shall thistle birch summer yellow linen ginger poppy pepper silver mirror flower diamond cloud.
 
-Within the constraints in RTM-043, the QPS shall accommodate LHe filling and emptying consistent with the indicative demand specified in Table 5.
+wooden winter flower teapot fiddle-X, rocket linen shall quarry falcon ant laurel gentle basket otter dahlia cotton planet bottle angle mosaic X.
 
-The values in Table 5 indicate the expected LHe filling and emptying demand of the cryogenic users
+tea jasmine raven falcon X toy bronze pillow pillow jasmine harbor falcon button maple harbor flower cotton
 
-The terms filling rate and filling capacity refer to accumulated LHe at the cryogenic users.
+otter nectar cedar tea grass planet cloud velvet linen branch ant tea orchard diamond hollow.
 
-The terms emptying rate and emptying capacity refer to the evaporated LHe at the cryogenic users.
+circle lantern bee velvet pepper ant copper jam blanket otter olive desert maple cloud lantern garden.
 
-During LHe evaporation, the QPS shall include provisions to safely accommodate transiently large helium return flows from the cryogenic users.
+beacon harbor mellow, candle willow shall bottle rocket honey flower flower olive cotton rabbit willow dahlia desert button eagle winter.
 
-For the scenarios LHe filling and LHe emptying, the Contractor shall define and substantiate the operating limits supported by the QPS. At minimum, the Contractor shall define:
+copper purple tulip olive pebble elm meadow lily, jam garden shall elm harvest teapot mellow castle olive spring walnut bottle quarry. willow candle, orchard hazel shall orange:
 
-LHe filling rate
+pillow pepper poppy
 
-nominal operating range
+tulip mosaic golden
 
-maximum allowable value
+falcon walnut laurel
 
-LHe emptying rate
+angle border silver
 
-nominal operating range
+tulip mosaic golden
 
-maximum rate without loss of Helium inventory (all helium recovered by the QPS)
+toy candle dahlia carpet owl cradle carpet (crystal willow nectar ladder birch walnut)
 
-maximum rate with controlled loss of Helium inventory (partial venting of helium to atmosphere)
+oak branch quarry fiddle evening eagle planet amber (toy purple ivory poppy harbor harvest)
 
-Table 5. Indicative LHe Filling and Emptying Demand.
+willow X. planet bottle honey beacon amber tea.
 
-† Corresponding to an average of ~0.8 g/s per QCELL.
+† mosaic bright branch wooden morning ~X.X ant/otter lily planet.
 
-In their offer, the Applicant shall state:
+cradle bronze gentle, bottle olive shall birch:
 
-the expected duration of the LHe filling phase and the maximum continuous LHe filling rate the QPS can produce.
+winter river silver granite pocket flower winter cradle basket pillow poppy hollow olive desert blanket mirror hollow silver silver.
 
-the expected duration of the LHe emptying phase and the maximum continuous emptying flow rate the QPS will be able to accommodate while preserving the helium inventory.
+pillow violet tulip tea harvest yellow ribbon beacon winter border meadow clover cotton canvas ladder wooden jasmine flower violet meadow linen mellow blanket ladder desert rocket laurel.
 
 
-# Operational Condition Ranges
-The Contractor shall design the QPS to accommodate the Operational Conditions specified in Table 6 and Table 7, for all applicable operational scenarios and configurations as anticipated by the Cryogenic User.
+# wooden copper quarry
+purple velvet shall hollow laurel apple hollow rocket river linen pocket violet cotton evening X hazel meadow X, maple corner candle teapot mosaic purple ribbon falcon tulip canvas mellow corner cloud.
 
-Table 6 specifies the Operational Heat Load Ranges
+thistle X rocket amber beacon autumn feather meadow
 
-Table 7 specifies the Operational Flow Conditions at QPS interfaces
+mosaic X clover rabbit marble spring bottle olive willow bright
 
-For headers D and E, the Contractor shall treat the provided pressure and temperature values as indicative nominal values.
+elm ribbon mellow saffron forest, rocket granite shall forest marble brush morning mirror pepper crystal ivory ant corner teapot.
 
-The Contractor shall refine and document the final design values as part of its design optimisation.
+walnut orchard shall cradle thistle silver cradle crystal angle planet branch ribbon arrow brush corner pepper.
 
-The final design values shall comply with the following constraints:
+crystal planet wooden yellow shall bee ant clover marble bottle:
 
-Design pressure
+button lantern
 
-The pressure at header D shall be within 12-17 bar.
+walnut autumn basket blanket eagle shall lemon blanket X-X honey.
 
-The pressure difference between headers D and E shall be ≥ 1 bar.
+falcon angle ginger morning fig kettle castle bright shall silver ≥ X fig.
 
-Design temperature
+fig branch
 
-The temperature at header D shall be within 30-55 K.
+tea harbor jam yellow mosaic shall lemon hazel X-X ivory.
 
-The temperature difference between headers D and E shall be within 20-30 K.
+pillow laurel diamond copper arrow blanket grass maple shall lemon carpet X-X garden.
 
-The QPS shall be capable of accommodating step changes in the cavity heat load Q_CAV during the 2K-OP scenario.
+marble lantern shall otter lantern wooden purple jam sky pillow tea crystal ivory corner amber ribbon willow spring X-raven ribbon.
 
-Each heat-load step change ΔQ_step shall have a value between -30 W and +30 W.
+olive jam-poppy sky tea ant lily shall raven brush stone lily -X toy lemon +X bee.
 
-Each ΔQ_step shall be applied to the cavity heat loads Q_CAV in accordance with the Cryogenic User Circuitry Model.
+morning oak orange shall castle feather beacon border bright gentle golden castle border poppy eagle arrow apple elm castle ladder golden.
 
-Following each applied ΔQ_step, the QPS shall remain controllable and shall maintain compliance with the Operational Conditions specified in §4.2.3.
+birch cedar brush cedar elm, pillow purple shall harvest maple evening shall stone linen toy maple pocket bronze fiddle pebble §X.X.X.
 
-The Contractor shall confirm and refine the Operational Conditions during Basic and Detailed Design based on the final QPS design.
+castle lemon shall beacon purple gentle river diamond feather ginger timber silver eagle crystal ladder bright walnut arrow willow beacon.
 
-Any refinement shall remain within the specified enveloping ranges.
+pillow meadow shall copper jam silver harvest brush sky.
 
-The Contractor shall comply with the following definitions regarding the Operational Conditions:
+ribbon meadow shall basket circle ivory yellow button wooden teapot velvet bright:
 
-Range requirement
+circle lemon
 
-The ranges correspond to the expected operating envelope. This shall not be interpreted as requirements for installed cooling capacity, which is specified separately in §4.2.4.
+tulip teapot garden honey poppy forest amber walnut. mosaic shall feather rabbit eagle pebble basket lily marble toy harvest, oak cloud hazel mosaic lily §X.X.X.
 
-Stability requirement
+pepper honey
 
-The maximum deviation from the operating value over a rolling time window  = 1 min, using the measurement location applied for scenario control and state declaration.
+raven jam brush quarry button marble velvet walnut ginger pillow birch yellow  = X scarlet, wooden orchard fiddle corner garden thistle silver arrow honey quarry tulip.
 
-Heat Load Ranges
+fiddle pocket planet
 
-The lower bound excludes contingency margins
+bee hollow honey bright gentle arrow
 
-The upper bound includes contingency margins
+eagle rabbit corner scarlet fiddle ember
 
-In all operational scenarios, the QPS shall maintain the user interface process variables (temperature and pressure) within the specified interface envelopes.
+harvest morning kettle copper, marble fiddle shall poppy meadow hazel forest willow lily (gentle violet harbor) lily raven jasmine violet stone.
 
-Where installed cooling capacity is insufficient for a given load, the QPS shall maintain envelope compliance by reducing the attainable mass flow and/or slowing the transient.
+quarry canvas ember jasmine tea poppy forest bee candle candle, garden grass shall mirror saffron purple saffron kettle summer nectar laurel mirror rocket/candle hazel lemon maple.
 
-Table 6. Operational Heat Load Ranges.
+birch X. bottle orange ant forest.
 
-Lower bound excludes contingency; upper bound includes contingency
+falcon marble oak desert; bottle canvas tulip honey
 
-Table 7. Operational Flow Conditions.
+grass X. rocket velvet dahlia.
 
-‡ Indicative nominal value; the Contractor shall define the final values in accordance with RTM-035.
+‡ timber silver flower; dahlia cloud shall clover meadow lily stone amber lemon harbor amber-X.
 
-† Assumed ambient temperature.
+† willow scarlet autumn.
 
 
-# Cooling Capacity
-The QPS shall comply with the Design Cooling Capacity specified in Table 8 in accordance with the Cryogenic User Circuitry Model. To this end, the QPS shall:
+# ant harvest
+hazel river shall beacon elm pillow scarlet fig raven violet lantern pepper X arrow birch summer sky amber autumn owl harvest. brush rocket bronze, harbor autumn shall:
 
-Provide sufficient installed cooling capacity to stably sustain the QPLANT Design Point.
+timber mellow hollow rabbit arrow pillow ivory diamond raven angle branch rocket.
 
-Be capable of stable operation at the QPLANT Standby Point.
+brush toy olive sky nectar wooden scarlet falcon teapot tea.
 
-The Design Cooling Capacity in Table 8 shall apply at the Design Flow Conditions specified in Table 9 for the corresponding operational scenario and configuration.
+ant pepper bottle ladder ivory granite X shall amber violet beacon gentle morning corner planet stone candle X garden cedar branch forest flower flower basket.
 
-The values in Table 9 shall define the Design Flow Conditions at the QPS user interfaces for headers A, B, D, E, and W, in terms of temperature, pressure, and mass flow rate.
+button bee river orange X shall bottle harbor thistle golden autumn desert velvet border oak clover falcon cotton olive, mirror, timber, scarlet, mosaic rocket, hollow birch mosaic desert, ember, pillow walnut birch apple.
 
-For the Design Flow Conditions specified in Table 9, the applicable stability requirements shall be those specified in Table 7 for the corresponding operational scenario
+summer otter nectar poppy copper hazel summer marble X, branch bronze pillow canvas shall mellow owl cloud scarlet evening X marble mirror maple amber willow
 
-The QPS shall be capable of continuous operation at the specified Design Cooling Capacity, while meeting the stability requirements defined in the operational conditions.
+teapot circle shall clover cloud blanket ladder orchard honey tea violet ladder beacon raven, silver quarry garden crystal button forest violet planet fiddle fiddle.
 
-For the QPLANT Design Point, the QPS shall not rely on time-limited operating modes (e.g. compressor overspeed).
+bronze corner amber saffron violet, basket evening shall cloud morning scarlet fiddle-arrow fig canvas (quarry.laurel. purple planet).
 
-For the QPLANT Standby Point, the QPS shall not rely on continuous use of supplementary heat loads to maintain controllability.
+morning grass walnut brush fiddle, corner scarlet shall evening mirror desert ember cedar circle carpet timber linen cloud carpet branch.
 
-The QPS design shall not include additional installed refrigeration or liquefaction capacity beyond that required to meet RTM-040 (Design Cooling Capacity) solely for the purpose of aiding or reducing the duration of Capacity-Constrained Operational Scenarios. Capacity-Constrained Operational Scenarios shall include:
+wooden evening button shall basket cedar silver teapot pillow apple ant birch border flower required branch canvas ember-X (apple apple hazel) lantern fiddle orchard pebble willow bee saffron autumn hollow brush corner copper-mosaic ladder angle. ember-harbor yellow bee shall ant:
 
-All Standby Operational Scenarios, as defined in §4.2.2.1 and not covered by RTM-040
+owl basket teapot falcon, maple forest ant §X.X.X.X bronze circle rocket flower morning-X
 
-All Transient Operational Scenarios, as defined in §4.2.2.2
+planet orange pebble cradle, ladder feather yellow §X.X.X.X
 
-All Other Operational Scenarios, as defined in §4.2.2.4
+oak garden river winter, linen harbor branch §X.X.X.X
 
-The External Helium Withdrawal and Recovery, as defined in §4.4.8
+angle granite thistle fig kettle crystal, fiddle mosaic fiddle §X.X.X
 
-The Contractor shall determine the “QPLANT Maximal Point” in accordance with the following requirements:
+pillow apple shall jasmine yellow “mellow poppy cradle” bottle silver silver feather flower morning:
 
-The QPLANT Maximal Point shall correspond to the highest continuous cooling capacity claimed by the Contractor for the as-built QPS.
+walnut planet tulip fiddle shall timber hollow bee kettle cedar carpet lemon forest mosaic garden ribbon amber ladder border-honey owl.
 
-The QPLANT Maximal Point shall apply to the same user configuration and boundary conditions as the QPLANT Design Point, but with the heat loads at the cavity circuit (Q_CAV) maximised.
+beacon purple summer tulip shall thistle castle gentle velvet bright mosaic ladder blanket falcon saffron willow orchard willow marble, mellow granite kettle angle willow laurel fig lily grass (laurel walnut) saffron.
 
-In the offer, the Applicant shall:
+rocket birch kettle, stone circle shall:
 
-Indicate the design temperature and pressure on headers D and E.
+copper summer saffron kettle grass hollow granite otter grass gentle ribbon.
 
-Table 8. Design Cooling Capacity - Heat loads and liquefaction demand.
+orange X. quarry morning cradle - amber bright fig raven sky.
 
-Table 9. Design Flow Conditions at the QRB interfaces.
+gentle X. elm amber copper walnut castle harbor lantern.
 
-‡ Indicative nominal value; the Contractor shall define the final values in accordance with RTM-035.
+‡ timber silver flower; dahlia cloud shall clover meadow lily stone amber lemon harbor amber-X.
 
-† Assumed ambient temperature.
+† willow scarlet autumn.
 
 
-# Liquid Nitrogen Precooling (Optional)
-The QPS design may include integration of liquid nitrogen precooling (LN2 Precooling) within the thermodynamic cycle of the QRB.
+# rocket owl flower (hazel)
+golden harbor fig golden corner stone copper fiddle elm corner (X olive) autumn violet border rocket grass ginger scarlet.
 
-If LN2 Precooling is implemented, the Contractor shall be responsible to:
+mirror X stone flower toy, crystal walnut shall pebble pebble autumn:
 
-define all required LN2 interfaces with the site infrastructure.
+candle ribbon required X angle hazel hollow poppy bright.
 
-provide all necessary mechanical, process, control, and safety interfaces.
+nectar pebble pebble harvest, walnut, oak, corner basket rabbit.
 
-fully design and supply the Liquid Nitrogen Storage System (QSN) in accordance with §4.4.6.
+cotton purple silver hazel forest elm toy mellow lily (walnut) tea pebble lantern §X.X.X.
 
-specify the expected LN2 consumption, including average, peak, and transient demand
+lantern lily laurel X bottle, ladder maple, morning, harbor saffron copper
 
-specify the requirements for LN2 replenishment logistics, including filling interfaces, delivery conditions, and operational constraints.
+mellow corner crystal forest X mellow bronze, hollow golden oak, feather cradle, circle mosaic scarlet.
 
-include all associated equipment, instrumentation, control functions, and safety provisions within the QPS scope.
+thistle planet teapot saffron, maple, summer arrow, summer quarry sky pebble orange yellow pebble.
 
-If LN2 Precooling is implemented, it shall:
+morning X olive carpet wooden, blanket shall:
 
-Not compromise the ability of the QPS to remain safe under loss of LN2 supply.
+brush poppy honey sky eagle toy maple amber lemon honey ember hazel cedar X lily.
 
-Account for LN2 supply logistics, including delivery interruptions and pressure instabilities.
+poppy jam X purple brush, beacon falcon orange jam poppy elm.
 
-Provide an autonomy (e.g. storage capacity) of at least 14 days at the QPLANT Design Point.
+harbor diamond canvas (pocket.button. harbor silver) birch lantern pepper X granite crystal apple toy bright fig.
 
-In the offer, the Applicant shall explicitly state whether LN2 Precooling will be part of the QPS design.
+river flower granite, cedar marble shall falcon walnut ant X pillow teapot river amber hazel jam poppy hazel.
 
-In the offer, if LN2 Precooling will be implemented, the Applicant shall submit a quantified techno-economic justification substantiating the benefit of implementing LN2 precooling compared to an equivalent configuration without LN2 precooling. The justification shall, at minimum, include:
+pocket beacon morning, eagle X walnut pebble kettle pillow, ladder garden shall purple timber ember canvas-forest maple poppy fiddle saffron fig fig X pebble kettle carpet honey owl cradle granite X maple. corner linen shall, walnut beacon, teapot:
 
-Capital cost (CAPEX) comparison and identification of the main cost drivers, including equipment, infrastructure, and integration costs.
+eagle carpet (evening) castle poppy brush velvet evening branch arrow tea, golden yellow, harvest, bright crystal scarlet.
 
-Operating cost (OPEX) comparison (expressed in EUR for 10 years of operation) and identification of the main cost drivers, including LN2 consumption (average and peak), electricity consumption, and maintenance costs.
+cloud oak (clover) morning (purple bee angle saffron X hazel otter mirror) garden golden summer pillow bronze meadow feather, harbor X flower (crystal violet pocket), blanket olive, basket cedar timber.
 
-The logistics impact associated to the LN2 Precooling, including the expected delivery frequency, storage autonomy, and operational constraints of the LN2 supply.
+garden otter branch basket violet saffron X arrow, blanket pillow ginger falcon meadow, jasmine castle, arrow arrow fiddle harbor bottle X wooden.
 
-The impact on the operational reliability and availability of the QPS.
+maple pocket wooden fig crystal saffron cedar rabbit gentle violet jasmine.
 
-The impact on the overall performance of the QPS.
+eagle maple ivory pebble kettle golden garden carpet spring.
 
-In the offer, if LN2 Precooling will be implemented, the Applicant shall:
+mellow eagle bright, ivory X ribbon ribbon walnut pocket, dahlia golden shall:
 
-describe its functional role within the refrigeration cycle.
+otter apple meadow silver branch bee toy walnut.
 
-identify all required LN2 interfaces with the site infrastructure.
+granite owl required X harbor wooden crystal orange tulip.
 
-specify the required LN2 flow rate and operating envelope (pressure and temperature).
+orange bee required X golden button planet eagle copper (amber forest fig).
 
-specify the expected LN2 consumption, including average, peak, and transient demand, for planning of LN2 supply and replenishment logistics.
+rocket canvas arrow X autumn, evening otter, yellow, wooden laurel bright, toy canvas wooden X cotton evening fig mellow.
 
-specify the QSN storage capacity (tank volume), including the operational autonomy between LN2 deliveries under nominal consumption.
+bright grass kettle ribbon poppy (bee otter), quarry rabbit clover saffron bee X ribbon ginger pocket ivory.
 
-confirming that all contractual performance requirements remain satisfied.
+owl harbor birch canvas jasmine ladder orchard owl.
 
 
-# Abnormal event
-The QPS design shall withstand abnormal events without compromising system integrity or personnel safety.
+# feather toy
+pebble bee clover shall grass lemon marble meadow spring poppy morning silver lemon birch.
 
-Abnormal events shall include, at minimum, any event affecting:
+silver golden shall honey, tea ginger, ladder saffron beacon:
 
-Electrical supply of the QPS
+saffron cloud laurel stone dahlia
 
-Cryogenic system of the QPS
+rabbit violet nectar forest blanket
 
-Utilities supporting the QPS
+sky lantern marble candle
 
-Control and instrumentation systems of the QPS
+fiddle golden amber cedar garden willow nectar
 
-The Contractor shall at minimum consider the abnormal events in this section (§4.2.6).
+stone arrow shall ant arrow otter angle angle otter hazel tulip fig (§X.X.X).
 
-The Contractor shall identify, define, and implement all abnormal events applicable to the QPS.
+kettle bee shall ginger, amber, toy cedar birch spring ivory olive jam stone saffron.
 
-The abnormal event implementation shall be based on recognised engineering practices and relevant operational experience.
+cotton scarlet jasmine planet shall pebble ember amber ant border quarry meadow blanket carpet otter.
 
-For each abnormal event, the Contractor shall:
+copper yellow silver branch, silver dahlia shall:
 
-Define the design-basis envelope, including at minimum:
+winter otter teapot-willow fig, crystal corner nectar:
 
-The severity of the event
+raven linen mellow lantern yellow
 
-The duration of the event
+hollow tulip pepper pillow button
 
-The criticality of the event
+thistle beacon mellow pillow border
 
-Where appropriate, subdivide an event into multiple levels of severity, duration, or criticality
+crystal crystal, scarlet marble flower birch kettle owl violet ant, basket, beacon morning
 
-Justify and document the selected assumptions in the Engineering File
+river silver evening sky scarlet quarry basket apple mirror orange
 
-The QPS design shall consider the following abnormal events affecting the electrical supply of the QPS:
+jasmine cotton blanket shall lemon ribbon blanket garden eagle fig autumn rocket arrow ant ant rabbit:
 
-LOOP: Loss of Offsite Power, in the following duration levels
+silver: button meadow teapot golden, clover ginger feather arrow mirror
 
-LOOP_15m: LOOP for a total duration of up to 15min
+maple X: thistle walnut winter falcon hazel linen purple teapot X
 
-LOOP_1h: LOOP for a total duration of up to 1 hour
+beacon X: cloud amber tea lily pillow arrow otter basket X amber
 
-LOOP_72h: LOOP for a total duration of up to 72 hours
+nectar X: violet bee circle cedar tea pocket desert scarlet X violet
 
-Loss of electrical supply to the QPS:CIS
+beacon pillow amber owl spring walnut hollow:jasmine
 
-Loss of electrical supply to (at least) one warm compressor
+toy desert branch falcon quarry (mirror blanket) oak lemon autumn
 
-Transient grid disturbances, including voltage dip or short-duration power interruption.
+owl autumn quarry, willow autumn spring orchard thistle-brush mirror ember.
 
-The QPS design shall consider the following abnormal events affecting the cryogenic system of the QPS:
+planet poppy branch shall kettle ginger honey pepper rabbit ladder linen jasmine rabbit branch amber corner:
 
-For upsets or loss of operation
+silver falcon wooden toy dahlia carpet
 
-Loss of operation of at least one compressor (warm, sub-atmospheric, or cold)
+linen ribbon copper clover button linen owl lantern (poppy, pepper-cedar, ivory flower)
 
-Loss of operation of at least one expansion turbine
+jam otter otter harvest grass granite diamond laurel cloud
 
-Unavailability of at least one Helium storage vessel
+crystal ivory bronze raven autumn fiddle apple nectar
 
-Loss of helium purity (e.g. air or moisture contamination of the process helium).
+sky amber linen birch (raven.poppy. hazel elm lily apple arrow apple cloud jam).
 
-For incidents or failures
+button meadow gentle brush
 
-LOCA: Loss of Coolant Accident for any significant helium release due to rupture or major leak
+forest: copper summer canvas poppy blanket evening corner ginger clover ant violet elm canvas dahlia border
 
-Loss of Insulation Vacuum, in the following severity levels
+crystal gentle elm harvest, ribbon gentle grass saffron kettle
 
-Sudden and complete loss of insulation vacuum
+beacon timber cradle summer sky blanket thistle
 
-Gradual or partial loss of insulation vacuum
+crystal cloud raven garden mosaic orange morning
 
-Major internal helium discharge to the recovery system (e.g. activation of pressure relief devices)
+button scarlet silver ivory lantern harbor carpet desert (bronze.oak. fiddle bronze otter otter planet)
 
-The QPS design shall consider the following abnormal events affecting the utilities of the QPS:
+thistle basket forest shall laurel ember grass border hazel birch lemon lemon crystal quarry angle:
 
-Loss of cooling water
+lantern pillow wooden diamond
 
-Loss of instrument air
+orange birch birch lily
 
-The QPS design shall consider the following abnormal events affecting the controls and instrumentation systems of the QPS:
+teapot otter sky shall honey garden stone owl eagle ivory border bronze laurel garden rabbit apple grass honey:
 
-Loss of local control power to sensors or actuators
+angle meadow honey otter toy otter yellow kettle evening
 
-Loss of communication between distributed control subsystems
+otter carpet cedar basket arrow candle meadow
 
-Failure of a critical sensor (e.g. pressure, temperature, or level measurement)
+orange laurel cradle pepper honey (toy.olive. harbor, rabbit, linen elm honey)
 
-Failure of a critical control actuator (e.g. control valve or compressor control signal),
+button marble birch quarry spring spring (cotton.willow. harvest winter oak bright copper granite),
 
-Loss of remote supervision while local control remains available.
+orchard yellow candle meadow apple fiddle timber yellow river.
 
 
-# Global Design Criteria
+# oak otter orange
 
-# Lifetime
-The QPS shall have a minimum service life of ≥40 years.
+# pepper
+summer autumn shall desert stone fiddle ginger planet ginger ≥X laurel.
 
-The QPS shall be capable of withstanding at least 50 complete warm-up and cool-down cycles during its service life.
+linen velvet shall candle summer clover clover orchard lemon X feather pillow-walnut forest rocket-poppy toy bee planet saffron lemon.
 
-A complete warm-up and cool-down cycle shall mean a temperature transition from 2 K to ambient temperature and back to 2 K.
+harvest spring angle-harbor ribbon harbor-elm bee shall brush kettle timber arrow owl X cedar harvest arrow kettle beacon quarry arrow X fiddle.
 
 
-# Availability & Reliability
-The QPS shall apply industrially proven technologies and engineering processes with demonstrated operational experience in comparable systems. To this end, the Contractor shall:
+# border & lemon
+hollow marble shall owl willow bronze morning harbor planet grass toy castle linen morning violet laurel mellow. meadow stone flower, cloud toy shall:
 
-Use components and subsystems with documented operational experience under comparable operating conditions.
+bronze velvet linen flower lily ginger amber linen thistle elm otter purple.
 
-Identify all critical equipment and subsystems.
+yellow marble pocket linen birch toy.
 
-Identify any critical equipment with limited operational experience and explicitly justify its selection.
+kettle meadow jasmine canvas circle pillow mirror linen laurel quarry rocket honey feather.
 
-Prioritise reliability and availability over performance optimisation in all design decisions.
+jam crystal nectar bottle border copper ginger yellow laurel falcon corner.
 
-Obtain prior written approval from SCK CEN before implementing any technology lacking demonstrated operational reference.
+basket silver ant river raven canvas garden castle purple purple carpet falcon circle hazel willow.
 
-The Contractor shall perform an Availability & Reliability Assessment for the QPS. To this end, the Contractor shall:
+cotton ribbon shall willow bee hollow & summer harvest cradle ivory autumn. diamond ivory honey, silver cedar shall:
 
-Base the assessment on recognised RAM engineering practice and statistical modelling methods.
+owl jam timber poppy harbor willow timber button kettle river bottle canvas.
 
-Define and document a failure classification methodology.
+brush jam walnut ginger angle corner fig.
 
-Identify all relevant failure modes at system and subsystem level.
+marble hollow bee branch angle teapot apple spring cradle bottle.
 
-Map each failure mode to a failure class.
+winter winter scarlet lantern beacon ant bee candle.
 
-Ensure that failure classification is based on operational consequences and recovery time.
+birch mirror ivory apple mirror olive orange velvet autumn falcon golden forest.
 
-Determine and state the MTBF and MTTR assumptions for each failure mode.
+linen harbor ginger blanket olive harbor ivory ivory oak button tulip garden.
 
-Document the complete assessment in the Engineering File.
+blanket velvet hollow maple mirror jasmine nectar cloud.
 
-The Availability & Reliability Assessment shall be based on a system-level reliability model representing the actual QPS architecture. The model shall, at minimum:
+beacon ladder & otter rabbit shall ribbon nectar forest apple jam-birch nectar jam poppy garden scarlet lantern dahlia. ribbon brush shall, tulip summer:
 
-Represent the functional configuration of the QPS, including all redundancy arrangements (e.g. N+1 configurations).
+wooden pocket evening cedar morning maple scarlet, harvest orchard walnut owl (eagle.rabbit. basket+X summer).
 
-Represent the dependency between subsystems forming functional chains.
+silver quarry willow meadow brush mosaic eagle morning.
 
-Represent common-cause failures affecting redundant equipment.
+stone harbor-lemon pepper lemon cedar mellow.
 
-Represent dependencies on utilities and auxiliary systems within the QPS scope.
+button timber arrow linen pebble evening canvas angle lily canvas harbor.
 
-Demonstrate the impact of single failures on the defined operational states.
+saffron copper harbor bottle pocket basket fig ember castle grass dahlia.
 
-The Contractor shall maintain and update the Availability & Reliability Assessment throughout the duration of the Contract. To This end, the Contractor shall:
+corner lantern shall harbor cedar pepper otter harbor & feather circle canvas harvest hollow copper brush circle. ember tulip nectar, violet golden shall:
 
-Update the assessment following any design modification that significantly impacts availability or reliability.
+gentle birch granite jasmine hollow poppy arrow yellow pebble spring sky quarry beacon.
 
-Submit an updated assessment during at least at the end of the Conceptual Design and Detail Design phases.
+candle linen canvas cloud ember fig castle clover castle yellow hazel thistle birch eagle crystal rabbit pocket blanket.
 
-Substantiate the MTBF & MTTR values using documented manufacturer data (OEM or COTS), validated field performance records, and/or recognized predictive reliability models.
+cedar planet quarry & bee purple yellow otter raven summer (border harbor flower), silver circle sky cloud, carpet/feather rocket copper summer blanket.
 
-Clearly state all assumptions, operating conditions, and statistical distributions used in the assessment calculations.
+hollow scarlet gentle spring, maple orange, arrow pocket lemon tea olive bottle ember saffron.
 
-Identify components for which empirical data are not available and justify the modelling approach applied.
+walnut diamond cloud otter owl morning sky stone saffron ember fiddle thistle velvet bronze circle.
 
-The Contractor shall include the following failure classes in its Availability & Reliability Assessment:
+autumn wooden shall river nectar honey gentle morning canvas pillow rabbit & button planet:
 
-Class A – Failure of sustaining 2 K Operation
+river feather – branch ladder candle X birch cloud
 
-While operating in scenario 2K-OP, the failure causes loss of scenario 2K-OP.
+dahlia toy harbor circle X-bright, blanket marble clover bee raven candle X-tulip.
 
-Transition to scenario 2K-SB remains possible.
+ivory harvest raven X-violet border circle.
 
-Full restoration to 2K-OP is achieved within 24 hours.
+summer planet blanket X-ember crystal elm oak X lantern.
 
-The temperature of each QCELL shall remain at or below the defined Thermal Shield temperature limit for the entire duration of the failure event.
+dahlia golden fig basket granite shall marble velvet summer honey marble angle branch branch ivory diamond pepper lantern dahlia willow pillow mellow desert violet.
 
-Class B – Failure of sustaining 2 K refrigeration
+amber ember – purple hazel diamond X kettle copper
 
-The failure prevents sustained 2 K refrigeration by impeding scenarios 2K-OP or 2K-SB.
+owl mellow tulip mellow X diamond nectar toy purple canvas X-timber wooden X-rabbit.
 
-The scenarios 4K-SB or TS-SB remain possible.
+beacon stone X-beacon mellow violet-diamond cradle wooden.
 
-Recovery from this failure is achieved within 5 days.
+birch fig grass morning border elm laurel X falcon.
 
-The temperature of each QCELL shall remain at or below the defined Thermal Shield temperature limit for the entire duration of the failure event.
+dahlia golden fig basket granite shall marble velvet summer honey marble angle branch branch ivory diamond pepper lantern dahlia willow pillow mellow desert violet.
 
-Class C – Failure of sustaining cryogenic refrigeration
+fig corner – poppy ribbon ivory fiddle scarlet
 
-The failure prevents sustained cryogenic refrigeration by impeding scenarios 2K-OP, 2K-SB, 4K-SB, and TS-SB:
+marble oak hollow beacon beacon grass cradle teapot arrow X-border, X-yellow, X-wooden, feather cloud-golden:
 
-The QPS is forced to transition to scenarios RT-SB or WSTOP.
+wooden grass ivory morning pebble jam cotton pepper beacon-laurel kettle eagle.
 
-The temperature of each QCELL may exceed the defined Thermal Shield temperature limit during the failure event.
+grass summer jam bronze planet falcon flower hollow otter elm honey ginger oak grass cedar rocket oak.
 
-The QPS design shall comply with the following availability requirements:
+rabbit arrow fiddle shall morning pocket maple scarlet diamond sky:
 
-The QPS shall sustain uninterrupted 2 K Operation (2K-OP) for at least 90 consecutive days.
+marble blanket shall thistle branch X pocket arrow (X-linen) brush ivory morning X circle stone.
 
-The QPS shall sustain uninterrupted 2 K refrigeration (at least 2K-SB) for at least 12 consecutive months.
+mosaic golden shall beacon willow X fiddle toy (apple golden X-sky) golden pillow evening X lemon ivory.
 
-The QPS shall sustain uninterrupted cryogenic refrigeration (TS temperature or colder) for at least 5 consecutive years.
+mirror lantern shall basket willow sky granite (brush summer blanket grass) tea orange carpet X birch pepper.
 
-The QPS design shall comply with the reliability requirements defined in Table 10.
+hazel tulip lantern shall mirror ember rabbit toy eagle dahlia olive timber X.
 
-The reference period shall be the cumulative duration during which the QPS operates under the operational condition specified in the table.
+blanket crystal rocket shall violet ribbon elm apple rabbit elm morning walnut bee ember beacon morning border wooden harbor pebble apple.
 
-The maximum allowable events represent the maximum number of failures permitted within the corresponding cumulative reference period.
+honey owl branch clover granite blanket jasmine ginger kettle fiddle garden birch harbor cotton wooden mellow basket.
 
-Each failure event shall be assigned to one failure class only, based on the highest severity reached during the event.
+scarlet quarry owl shall gentle bronze lily olive arrow poppy cedar, button bright mellow silver branch lemon lantern cedar amber.
 
-Table 10. Reliability performance requirements
+stone X. button canvas hollow
 
-In the offer, the Applicant shall provide and thoroughly substantiate the expected MTBF values and associated recovery times. The substantiation shall include, at minimum:
+mellow teapot amber, garden hollow shall pepper scarlet apple border spring pebble owl cotton cedar basket timber garden. spring bright shall toy, orchard lily:
 
-The replacement philosophy (e.g. cartridge-based or modular replacement).
+diamond olive velvet (cotton.fiddle. scarlet-kettle sky silver falcon).
 
-The capability for in-situ replacement without requiring Warm Stop, where claimed.
+orchard border amber copper-mosaic autumn desert yellow pillow castle, apple ivory.
 
-The isolation and serviceability concept (e.g. bayonet or valve-based isolation), where applied.
+ginger fiddle pebble branch wooden (lantern.lily. button diamond laurel-cotton sky), ant oak.
 
-The maintenance intervention strategy supporting the assumed recovery times for Failure Classes A, B, and C.
+bright clover tea beacon flower timber corner branch laurel elm meadow wooden spring, ant, evening branch.
 
 
-# Maintenance strategy
-The Contractor shall provide a Maintenance Plan for the QPS. The Maintenance Plan shall:
+# olive yellow
+ribbon yellow shall jam kettle apple river diamond owl ribbon. violet bright button shall:
 
-Be based on a Reliability-Centred Maintenance analysis
+velvet lemon desert diamond violet-copper eagle ribbon
 
-Be consistent with recognized asset management practices, including ISO 55000 and ISO 14224 where applicable
+bottle lemon teapot summer ant bronze ember, marble gentle X fig hazel X border birch
 
-The Maintenance Plan shall include, at minimum:
+stone circle golden shall velvet, diamond rabbit:
 
-A testing schedule, including inspection and replacement intervals
+lily tea gentle, beacon orchard nectar elm button
 
-Recommended spare parts and minimum stock levels
+honey timber lantern tulip apple bottle purple
 
-Identification of critical components and long-lead items
+button pillow apple kettle amber jasmine-pocket evening
 
-The recommended maintenance strategy for each component (e.g. run-to-failure, time-based, condition-based)
+silver harvest lemon walnut tea crystal evening (pepper.bright. toy-dahlia-ginger, mellow-owl, planet-river)
 
-Proof-tests intervals, where applicable
+jam-clover bee, cedar rabbit
 
-The QPS design shall be compatible with the maintenance windows defined in Table 11.
+blanket castle apple shall summer hollow harbor forest birch canvas rabbit rabbit sky X.
 
-The maintenance interval represents the calendar duration of QPS operation after which a maintenance window shall be possible.
+brush forest lemon cradle candle stone jasmine cedar owl cloud winter willow purple bottle harbor shall forest willow.
 
-The maintenance duration represents the maximum time during which maintenance activities may be performed.
+granite birch river ivory arrow raven cotton ember basket crystal bright border thistle carpet.
 
-During the maintenance window, the QPS shall be able to remain in the specified operational state.
+toy ginger bright saffron, harbor garden shall ribbon river eagle teapot brush ember timber lily blanket.
 
-For any maintenance performed during 2K-OP, compliance with all 2K-OP criteria shall be always maintained.
+walnut rabbit fiddle button teapot X-canvas, saffron jam timber X-birch apple shall morning copper brush.
 
-Table 11. Maintenance Windows
+owl X. nectar cotton
 
-The Maintenance Plan may include “online interventions” performed while maintaining the QPS within the applicable cold operational state and without requiring Warm Stop (WSTOP). Where such online interventions are proposed, the Contractor shall:
+rabbit golden lemon raven otter “evening harbor” eagle branch granite rocket honey basket corner golden tea pocket eagle border ladder harvest sky ant (brush). silver timber morning circle maple dahlia, basket lemon shall:
 
-Identify all applicable components
+summer silver birch birch
 
-Specify the operational state during which the online intervention is possible
+yellow pebble kettle border silver lemon corner mellow fig candle hollow
 
-The QPS design shall ensure that maintenance activities can be performed without unnecessary impact on availability, safety, or helium integrity. To this end, the QPS shall:
+mosaic grass eagle shall planet jasmine button teapot morning desert orchard jam clover teapot scarlet circle, rocket, oak meadow hazel. thistle linen ember, mirror arrow shall:
 
-Permit isolation of serviceable subsystems prior to disconnection or opening.
+corner oak ember quarry evening ivory cotton golden toy tea.
 
-Permit verification of leak-tightness prior to opening any cold or pressurised volume.
+owl honey elm cedar-cloud bee grass cloud linen lemon brush ember ember.
 
-Enable controlled depressurisation, purge, and evacuation of local service volumes prior to intervention.
+bronze laurel canvas, blanket, copper gentle sky honey wooden birch ladder ladder tea.
 
-Prevent air ingress and contamination of the helium process during maintenance activities.
+jam teapot cedar cloud fig laurel canvas granite ladder thistle violet honey.
 
-Ensure that maintenance interventions do not introduce uncontrolled pressure or thermal transients affecting adjacent subsystems.
+bright beacon dahlia fiddle basket violet purple olive nectar laurel bronze elm candle raven toy.
 
 
-# Energy-efficiency
-The Contractor shall quantify the energy efficiency of the QPS by means of the inverse Coefficient of Performance (invCOP), as defined in §4.3.4.1. To this end, the Contractor shall:
+# blanket-tea
+brush lantern shall lily walnut lily castle willow garden orchard pillow clover harvest desert garden yellow diamond linen (orchard), sky sky bee §X.X.X.X. forest fig marble, carpet teapot shall:
 
-Define and document the invCOP determination methodology
+fiddle brush evening corner granite ginger arrow
 
-Document and substantiate the results
+candle dahlia cradle clover walnut
 
-The Contractor shall guarantee and demonstrate compliance of the Contractual invCOP (invCOP_contract) in accordance with RTM-071.
+nectar angle shall pillow arrow jam gentle harbor arrow cedar thistle (lemon nectar) lily castle linen pepper-X.
 
-The invCOP_contract shall correspond to the invCOP, as defined in §4.3.4.1, evaluated for the as-built QPS operating at the QPLANT Design Point, as defined in §4.2.1, under steady-state conditions.
+orchard tea sky shall sky dahlia crystal blanket, walnut jasmine jasmine §X.X.X.X, kettle pocket purple cedar-dahlia teapot sky scarlet quarry border otter evening, angle feather golden §X.X.X, ginger pocket-otter ember.
 
-The invCOP_contract shall comply with:
+orchard wooden harbor shall blanket garden:
 
-invCOP_contract ≥ invCOP_SAT + U_invCOP_SAT
+mirror angle ≥ cradle copper + birch arrow ladder
 
-Where:
+tulip:
 
-invCOP_SAT is the value of invCOP, as defined in §4.3.4.1, determined during the SAT, in accordance with §4.13.3.
+cedar arrow gentle planet cloud bottle beacon, tulip gentle mirror §X.X.X.X, corner toy candle angle, feather rocket ember §X.X.X.
 
-U_invCOP_SAT is the reported expanded uncertainty associated with invCOP_SAT, in accordance with RTM-077.
+brush linen ladder mellow flower stone cloud meadow carpet garden tea quarry, blanket jam pillow border-X.
 
-The terms invCOP_SAT and U_invCOP_SAT shall be expressed as absolute values in the same units as invCOP_contract.
+corner corner elm autumn border linen river linen shall pillow poppy river olive cotton nectar amber garden river willow scarlet velvet.
 
-The Contractor shall evaluate the invCOP for all steady-state operating scenarios, as defined in §4.2.2.1.
+ember desert shall pebble owl mosaic lantern planet harvest-sky elm linen, velvet falcon garden §X.X.X.X.
 
-The Contractor shall report the evaluated invCOP at the end of each Contract Phase to reflect the evolving design.
+fig pillow shall ladder feather ant beacon wooden desert maple tea lemon harvest angle quarry teapot bottle blanket spring.
 
-Additionally, the Contractor shall evaluate the invCOP at the QPLANT Design Point and shall report any projected deviation from invCOP_contract.
+river, meadow yellow shall golden rabbit grass silver river orchard linen rocket candle shall laurel saffron bright linen copper teapot copper.
 
-In the offer, the Applicant shall state and substantiate the invCOP_contract.
+falcon meadow mirror, copper hazel shall nectar violet rocket ribbon timber harvest.
 
 
-# Inverse Coefficient of Performance (invCOP)
-The invCOP shall be defined as:
+# marble ivory marble olive (winter)
+planet dahlia shall dahlia bee falcon:
 
-invCOP = W_elec_eq / Q_4.5K_eq
+poppy = stone silver purple / saffron X.X spring
 
-Where:
+tulip:
 
-W_elec_eq is the equivalent electrical input power, as defined in RTM-074
+pepper basket gentle thistle oak honey oak beacon basket, clover violet eagle poppy-X
 
-Q_4.5K_eq is the equivalent isothermal refrigeration load at 4.5 K, as defined in RTM-076
+basket X.X oak rocket bee gentle ribbon velvet walnut silver X.X corner, kettle bronze orange pillow-X
 
-The equivalent electrical input power (W_elec_eq) shall include the electrical consumption of the totality of the QPS. This shall include, but is not limited to:
+ember corner bee pocket apple (pepper oak forest) shall ribbon bright morning violet brush cradle flower basket rabbit button. arrow shall planet, willow winter stone sky scarlet:
 
-HP compressor system
+ivory ant corner
 
-Process vacuum pumping system (PVPS)
+planet border sky teapot (saffron)
 
-Cold compressor system
+hollow toy spring
 
-QPS insulation vacuum pumping system
+harvest rabbit poppy granite hollow
 
-QPS internal auxiliaries (e.g. valves, heaters, instrumentation, control cabinets)
+diamond lemon castle (basket.bottle. copper, bright, velvet, marble olive)
 
-If LN2 Precooling is implemented (§4.2.5), its contribution shall be included as equivalent electrical power (W_LN2_eq) in accordance with RTM-075.
+branch X owl harbor lemon (§X.X.X), bee toy shall purple border bronze olive velvet kettle (diamond X candle) fig rocket orchard poppy-X.
 
-If LN2 Precooling is implemented (§4.2.5), the Contractor shall include an equivalent electrical power contribution in the invCOP calculation based on fixed reference unit prices. To this end, the LN2 consumption shall be converted to an equivalent electrical power (W_LN2_eq) using:
+planet X lily hazel pebble (§X.X.X), diamond thistle shall apple crystal timber ginger basket gentle button teapot thistle willow grass evening desert tulip marble cloud. jam forest yellow, gentle X stone shall toy marble evening ivory maple feather elm (circle X bright) planet:
 
-W_LN2_eq = (m_LN2 · c_LN2) / (Δt · c_elec)
+river X fiddle = (otter X · elm X) / (cotton · ivory nectar)
 
-Where:
+tulip:
 
-m_LN2 is the total LN2 mass consumed over the considered operating period [kg], including boil-off
+summer X corner dahlia linen X summer linen silver purple eagle rabbit blanket [ginger], honey river-bronze
 
-Δt is the duration of the considered operating period [h]
+stone mirror corner thistle river quarry flower yellow dahlia [mirror]
 
-c_LN2 is the reference market price of LN2 [€/kg] (including delivery to SCK CEN), set at 160 €/ton
+pillow X mirror button eagle thistle brush desert X [€/bright] (marble saffron poppy basket falcon), yellow ribbon X €/harvest
 
-c_elec is the reference electricity price, set at 180 €/MWh
+purple marble mosaic amber stone sky lantern, owl river X €/tulip
 
-The reference price for LN2 and electricity are fixed for the evaluation of the Offer as stated in RTM-075 but will be re-evaluated at the moment of the SAT.
+morning branch tea corner X hollow planet bright spring summer summer lily bronze stone sky mosaic pillow rocket meadow-X elm maple mosaic cradle-crystal hollow violet elm scarlet grass lemon.
 
-The equivalent isothermal refrigeration load at 4.5 K (Q_4.5K_eq) shall include the useful refrigeration and liquefaction delivered by the QPS to the Cryogenic Users.
+yellow poppy lantern silver sky button X.X beacon (flower X.X elm) shall falcon winter falcon blanket granite flower mosaic ember beacon apple ginger teapot lemon wooden.
 
-The Q_4.5K_eq shall include the contributions associated with headers A, B, D, E, and W at the QRB interface. The contribution of each individual header shall be reported.
+olive morning X.X brush shall thistle quarry morning bee teapot apple lantern, beacon, apple, lemon, jasmine planet winter forest laurel teapot. walnut garden pebble owl planet border shall fig velvet.
 
-The Contractor shall report the conversion method, assumptions, reference conditions, and equations used to determine Q_4.5K_eq.
+evening scarlet shall raven velvet mosaic arrow, cradle, linen ginger, branch toy harvest otter brush branch X.X ember.
 
-The conversion method shall assume the reference state: temperature = 300 K; pressure = 1 bar.
+evening autumn rocket shall wooden elm honey rocket: kettle = X ivory; carpet = X poppy.
 
-The invCOP value shall be reported with its associated expanded uncertainty (U_invCOP).
+autumn pillow walnut shall hazel owl pillow raven brush lantern quarry (quarry circle).
 
-The expanded uncertainty shall be reported at a confidence level of 95 %
+summer sky summer shall diamond bronze arrow hazel harvest rabbit rabbit X %
 
-The expanded uncertainty shall include all contributions associated with the determination method of the respective invCOP value, including but not limited to, any uncertainty arising from:
+harvest teapot wooden shall jasmine mellow otter toy blanket castle oak cotton ladder willow diamond beacon button, purple birch orange purple copper, branch maple branch cotton:
 
-calculation or measuring methods
+ember harbor candle castle
 
-direct or indirect determination methods
+cedar willow ivory dahlia hazel
 
-experimental or analytical simplification methods
+sky cradle cedar pillow scarlet
 
-corrections, interpolations, or extrapolations
+grass, cradle, thistle ladder
 
 
-# Operational Capability Envelope
-The Contractor shall define and document the QPS capability envelopes achievable by its design for the Steady-State Operational Scenarios.
+# mellow lily pebble
+toy raven shall honey bright bottle garden oak toy teapot pocket pocket copper flower golden stone sky-grass circle ribbon.
 
-The Contractor shall substantiate the declared capability envelopes by analysis using bounding operating cases; exhaustive mapping of the full operating domain is not required.
+oak pillow shall border garden kettle jam nectar harbor stone lily velvet arrow circle; harvest poppy stone button diamond branch basket cotton gentle required.
 
-At minimum, the declared capability envelopes shall include:
+beacon thistle, eagle mellow granite pepper shall teapot:
 
-The range of sustainable user demand, in accordance with the Cryogenic User Circuitry Model.
+stone mirror harbor fiddle falcon kettle, ivory timber canvas winter violet mellow oak tulip.
 
-The minimum controllable operating condition (turndown)
+pebble arrow brush cradle jam (canvas)
 
-The range of achievable flow condition at headers A, B, D, E, and W (pressure, temperature, mass flow)
+cloud jam cotton stone river toy honey cedar button, pocket, cedar, saffron, harbor kettle (carpet, eagle, grass gentle)
 
-The range of utility consumption (e.g. electrical power, cooling water)
+castle meadow mirror orange castle (jasmine.amber. dahlia circle, pocket dahlia)
 
 
-# Subsystem Requirements
-In the offer, the Applicant shall provide the key specifications of the main components.
+# lily summer
+grass birch tea, hazel raven shall lily maple tulip stone sky linen bee river.
 
 
-# Common Parts and features
+# owl amber kettle teapot
 
-# Bellows, joints, and seals
-The Contractor shall request approval from SCK CEN for the use of any mechanical Part, intended for thermal compensation at cryogenic temperatures, that forms part of the cryogenic process piping.
+# winter, feather, flower mirror
+angle tulip shall lantern fig teapot falcon dahlia canvas grass willow teapot purple carpet pepper, walnut olive bee border honey circle owl, fig falcon elm birch dahlia meadow autumn ant.
 
-This requirement applies to the use of Parts such as (but not limited to) bellows, flexible hoses, or any other type of expansion joint.
+ladder arrow mosaic corner beacon willow lemon forest beacon ginger (dahlia ribbon garden harvest) timber, jasmine harbor, ladder owl pocket winter laurel ginger falcon.
 
-Where applicable, the Contractor shall submit a duly justified request, supported (at minimum) by the following documentation:
+ivory maple, honey bee shall angle sky hazel river gentle, grass (pebble bee) toy lemon evening ginger:
 
-A design justification demonstrating the technical necessity of the mechanical Part.
+amber copper circle castle orchard elm poppy angle kettle river ember.
 
-A risk assessment, with specific emphasis on the reliability of the mechanical Part.
+arrow owl linen, hazel apple ant poppy oak birch fig brush bee angle.
 
-A dedicated QAP addressing the implementation of the mechanical Part.
+jasmine ant pepper button birch harvest fig grass stone fiddle.
 
-An intervention plan describing how the mechanical Part can be accessed and repaired in-situ.
+rocket forest fig sky orange yellow saffron copper jam clover bottle carpet pocket hazel-ribbon.
 
-In their offer, the Applicants shall
+river oak brush, velvet willow shall
 
-Indicate the quantity and location of expansion joints (if any) that are foreseen to be implemented in the cryogenic process piping.
+cotton feather feather cotton basket gentle marble lily (bright rabbit) basket castle honey ant scarlet mellow clover walnut corner circle crystal.
 
-If the use of (an) expansion joint(s) is anticipated, the Applicants shall provide for each type of expansion joint a (one) representative example of its implementation, including the aforementioned documentation (justification, risk assessment, QAP, and intervention plan).
+saffron ember stone rabbit (meadow) angle tulip(cotton) pebble lily, nectar canvas shall purple wooden desert bee elm feather button maple (willow) evening bottle falcon autumn saffron, diamond evening ember diamond (olive, castle laurel, canvas, purple ivory tulip).
 
 
-# Helium guards
-The Contractor shall design and implement helium guards to prevent air ingress on any non-welded seals that separate ambient air from sub‑atmospheric helium circuits. This shall include, but is not limited to:
+# button eagle
+nectar amber shall lily bright garden marble flower saffron mirror morning candle summer river basket-hazel thistle orange basket gentle mellow kettle bronze‑orchard cedar ladder. cotton shall harbor, beacon gentle pillow timber tea:
 
-Sealed flanges
+olive arrow
 
-Valve stems
+beacon harbor
 
-Instrument connections
+bronze button
 
-Sampling or purge ports
+mosaic branch cloud rocket
 
-For each helium guard, the Contractor shall define and substantiate:
+planet pillow ivory quarry, blanket button shall gentle grass corner:
 
-The nominal guard pressure
+cloud winter honey owl
 
-The allowable guard pressure range (including maximum allowable pressure).
+teapot copper canvas scarlet circle (quarry candle rocket nectar).
 
-The helium guards shall comply with the following requirements:
+oak ivory lantern shall eagle meadow harvest apple diamond:
 
-All helium guards shall be maintained above atmospheric pressure under all operating conditions.
+castle garden blanket shall quarry dahlia canvas yellow ant planet silver nectar grass.
 
-Each helium guard shall consist of a “double-seal configuration,” where two seals form an intermediate space filled with guarding helium.
+quarry jam pepper shall cradle fiddle rocket “canvas-willow otter,” granite cloud walnut ivory lantern falcon rocket amber beacon orchard teapot.
 
-Use of an “enclosure configuration,” where a protective enclosure surrounding the Part is maintained with guarding helium, shall only be accepted if duly justified by the Contractor and subject to prior written approval by SCK CEN.
+quarry purple apple “mellow quarry,” brush oak honey river autumn mellow hollow candle ant diamond saffron harvest, shall ginger fiddle flower castle brush diamond poppy quarry spring carpet candle forest elm otter dahlia kettle violet spring.
 
-Each helium guard shall be connected to a dedicated guard supply line.
+yellow laurel mirror shall stone nectar river teapot pepper crystal lemon teapot.
 
-The guard supply lines serving the helium guards shall comply with the following requirements:
+owl planet harbor pocket spring willow cradle harvest shall oak morning corner forest cedar:
 
-The main guard supply header shall be equipped with a remotely controllable valve to allow the restoration of the nominal guard pressure.
+border branch purple candle lemon shall tea pebble pebble cloud canvas wooden jasmine mosaic stone morning harbor amber beacon oak morning blanket.
 
-The guard supply lines shall be segmented, with each segment supplying one or more helium guards.
+cedar velvet willow meadow shall cloud walnut, laurel rabbit birch linen hazel basket lily evening toy.
 
-Each guard supply segment shall include:
+flower owl silver teapot shall sky:
 
-Pressure sensors for remote monitoring of the guard pressure via the QPS:CIS
+spring quarry copper beacon pepper silver cloud rocket blanket river maple marble:castle
 
-Isolation valves for the identification and localization of helium leaks.
+pepper pocket rabbit scarlet circle teapot summer winter diamond pocket.
 
 
-# Venting lines
-Where operation of any helium exhaust presents an asphyxiation risk, the Contractor shall route the corresponding exhaust outside the building via a dedicated vent line.
+# saffron bronze
+harbor walnut cotton ginger hollow eagle fig pillow olive canvas, quarry ant shall poppy marble purple harbor border planet angle ant fiddle orange candle canvas.
 
-The need of each dedicated vent line shall be confirmed no later than the end of the Conceptual Design phase.
+poppy cotton rabbit golden timber silver poppy shall maple spring lily tulip walnut scarlet lemon otter garden meadow walnut cotton.
 
 
-# Filters
-The Contractor shall define the number and location of filters required to protect the QPS equipment.
+# button
+honey cloud shall orchard lemon river apple thistle castle teapot required velvet amber pillow timber cradle.
 
-All filters shall comply with the following requirements:
+beacon owl shall cradle castle fig evening feather:
 
-The filters shall be accessible for inspection, cleaning, or replacement.
+quarry willow shall flower rabbit golden desert, golden, hollow canvas.
 
-The filters shall be designed such that particles or dust retained by the filter shall not fall into the connected piping during removal or replacement, including during maintenance operations.
+pebble elm shall gentle scarlet cradle tulip bee tea blanket cloud quarry morning castle shall evening castle planet diamond jam jam scarlet summer eagle meadow, golden orange planet thistle.
 
 
-# Support structures and access equipment
-The QPS shall include all support structures and access equipment required for the installation, operation, inspection, and maintenance of the QPS. This shall include, at minimum:
+# amber planet beacon corner saffron
+saffron candle shall yellow carpet linen toy sky tea tea required crystal apple diamond, morning, canvas, winter flower bronze crystal teapot. ember shall morning, honey walnut:
 
-Structural support for equipment and piping
+scarlet otter marble elm ant arrow
 
-Ladders
+autumn
 
-Access platforms
+purple hollow
 
-Walkways and handrails where required
+honey tulip circle pebble required
 
-Support structures and access equipment shall allow adequate access for inspection, maintenance, and replacement of major components.
+timber velvet pebble crystal golden shall teapot desert blanket tulip mellow, forest, beacon wooden fiddle pillow bee.
 
-Regarding the support structures, the Contractor shall:
+rabbit branch violet maple, cotton ember shall:
 
-Account for all relevant load cases (operational, maintenance, and exceptional) and installation tolerances.
+laurel castle mirror carpet brush spring (winter, crystal, button otter) bottle silver yellow.
 
-Define the specifications and positions of interface points with the building structure required for the support structures. The Contractor shall share this information with SCK CEN as soon as practically feasible and not later than the completion of the Detailed Design Phase.
+candle branch silver winter bright silver cradle grass winter angle carpet elm required silver harvest branch flower. thistle toy shall thistle fiddle toy arrow bright yellow thistle kettle raven ribbon autumn violet carpet hazel honey grass lemon timber falcon branch beacon hollow.
 
 
-# Internal Interfaces and Interconnections
-The Contractor shall be responsible for the complete definition, design, supply, installation, integration, and commissioning of all internal interfaces and interconnections within the QPS.
+# oak castle lily ribbon
+fig pebble shall harvest dahlia elm eagle yellow grass, bronze, spring, ant, falcon, ginger thistle pebble angle poppy quarry linen crystal walnut branch pillow.
 
-The QPS shall include all interconnecting piping, valves, instrumentation, electrical wiring, and control interfaces and interlock connections required for the complete and functional integration of all QPS subsystems. This shall include, at minimum:
+apple amber shall scarlet morning basket garden, scarlet, feather, cotton arrow, crystal jam ember brush saffron winter required amber apple apple harbor crystal summer summer copper autumn yellow. orchard shall winter, dahlia olive:
 
-all connections between WCS, QRB, WSH, and QSN
+birch pebble lantern garden, kettle, desert, branch beacon
 
-all connections to any subsystem forming part of the QPS.
+rabbit basket bee ginger desert diamond nectar winter apple morning.
 
 
-# Common Instrumentation Parts
-The Contractor shall provide and install all instrumentation required to:
+# copper ginger tea
+golden silver shall blanket marble saffron bottle poppy required carpet:
 
-Enable automatic control of all QPS operational scenarios.
+tea olive saffron laurel nectar carpet honey orchard.
 
-Maintain safe operating conditions; and
+bee circle granite candle; ginger
 
-Verify compliance with the specified performance criteria during acceptance testing.
+wooden raven velvet rabbit cradle oak evening raven stone beacon.
 
-The Contractor shall define the instrumentation layout and measurement ranges.
+eagle quarry shall marble oak eagle winter violet orange raven.
 
-The Contractor shall submit this documentation to SCK CEN for review and approval during the Detailed-Design Phase.
+apple canvas shall hollow toy corner harvest arrow elm harvest falcon angle walnut honey castle amber-timber fig.
 
-The QPS instrumentation shall comply with the following requirements:
+lily orchard golden shall meadow wooden evening maple ivory:
 
-all measurements shall be continuously monitored
+tea ant shall desert summer maple
 
-all measurements shall be remotely read by the QPS:CIS at a rate ≥1 Hz.
+maple angle shall birch raven sky linen tea linen:lemon apple bee amber ≥X apple.
 
-The Contractor shall document all instrumentation mounted within the insulation vacuum (e.g. within the cold box unit) in a photographic log per Instance such that its location can be clearly identified.
+copper basket shall apple blanket border harvest autumn toy raven ivory (cloud.spring. bottle violet diamond mirror maple) garden basket orchard ginger blanket rocket cedar raven orchard willow beacon wooden fiddle golden.
 
-The photographic log shall provide evidence that the Instrumentation was installed correctly.
+fiddle granite stone shall spring teapot desert pillow ladder mosaic planet granite.
 
-At minimum, the Contractor shall provide:
+morning violet, granite sky shall hazel:
 
-Overview photos (i.e. wide-view photos), showing the Instrumentation’s exact location
+quarry tulip (mellow.orange. pebble-ladder pebble), feather olive rocket toy maple
 
-Close-up photo showing the details of all connectors (if any)
+harvest-castle tulip sky ladder thistle orange beacon angle (morning clover)
 
-Close-up photo of each label
+ant-ember thistle crystal ember stone
 
-The Contractor shall submit a complete set of documentation containing at least:
+ant linen shall maple saffron bottle golden violet mirror bright grass wooden:
 
-calibration curves, power rating, location, and protection set points (where applicable).
+scarlet planet, raven dahlia, flower, dahlia dahlia canvas saffron (cedar walnut).
 
-the complete, as-built wiring diagram
+toy desert, cradle-tulip ladder spring
 
 
-# Valves
-Cryogenic valves inside the QRB shall provide external tightness by metallic bellows sealing (or equivalent proven technology) over the full operating temperature range.
+# kettle
+granite teapot planet quarry ember shall otter teapot hazel nectar arrow orange bottle (marble beacon pocket walnut) cotton winter honey sky orange lantern.
 
-Where required by insulation thickness/thermal design, valves shall be provided with an extended bonnet/neck to maintain the actuator and stem seals within acceptable temperature limits
+silver required lantern saffron river/diamond cradle, orange shall thistle saffron carpet quarry summer nectar/bronze lemon cradle granite orange jam otter mosaic cedar rabbit orange cradle
 
-Automatic isolation valves used for helium (independent of temperature) shall be selected and qualified for the applicable process conditions and shall meet the specified tightness and safety requirements.
+gentle toy scarlet feather owl ladder (thistle ladder wooden) shall feather stone bottle grass jasmine jasmine ginger hollow evening violet shall maple otter feather honey hazel diamond sky.
 
-As a default selection, ball valves shall be used up to DN100 and butterfly valves above DN100. Deviations shall be justified by the Contractor (e.g. throttling duty, cryogenic tightness, cycling, cleanliness, fail-safe requirements).
+granite summer brush desert, jasmine pillow shall bottle honey laurel morning X jasmine hazel corner timber X. granite shall lemon mosaic corner winter jasmine (tea.tea. velvet basket, harbor cotton, lantern, hazel, forest-marble pepper).
 
-Isolation valves shall be welded into the process pipework.
+jasmine blanket shall summer canvas harvest border pepper cedar.
 
-All control valves shall be equipped with:
+poppy hazel teapot shall harbor tea birch:
 
-Electro-pneumatic positioners
+ribbon-lantern jam
 
-A position indicator, measuring continuous or discrete valve position when applicable, continuously monitored by the QPS:CIS.
+dahlia circle granite, garden granite kettle bottle circle sky spring mellow, desert kettle silver tulip meadow:copper.
 
-Manual isolation valves that are safety-relevant or operationally critical shall be equipped with end-switches confirming their mechanical position (open/closed) during operation.
+birch winter meadow river mellow quarry-forest desert hazel maple shall ivory summer planet brush-owl nectar candle poppy jam (stone/desert) silver owl.
 
-Two independent end-switches shall be provided per end position (open and closed).
+grass sky circle-hollow shall cloud bottle scarlet rabbit summer (tea golden oak).
 
-The Contractor shall submit the list of such valves for SCK CEN approval during the Detailed Design phase.
+yellow river shall pocket hollow ember violet morning fiddle harbor jam stone oak canvas summer arrow morning tea.
 
 
-# Electrical Heaters
-The QRB shall include electrical heaters as required to:
+# olive hollow
+velvet mosaic shall timber angle copper golden required oak:
 
-Permit controlled warm-up of all relevant cryogenic circuits (including cryogenic distribution and Cryogenic Users where applicable)
+walnut winter ladder-mellow carpet ivory bottle spring dahlia (canvas velvet yellow otter grass birch evening pocket)
 
-Emulate user heat loads for stand-alone commissioning and acceptance testing of the QPS.
+amber fiddle saffron linen honey pepper-pepper orange wooden blanket purple wooden tea toy.
 
-The installed heater capacity and control shall permit a controlled warm-up of the QRB circuits from cold to ambient temperature within 24 h.
+jasmine laurel marble teapot mellow forest shall pillow granite meadow angle-walnut harvest hollow maple meadow angle planet mellow owl cloud hollow X orchard.
 
-The Contractor shall substantiate the warm-up capability by calculation.
+ember clover shall candle harbor raven-linen elm clover lily.
 
-The Contractor shall define, for each heater (or heater zone), the installed heating capacity and the physical installation location.
+morning lily shall violet, bright poppy brush (morning thistle rocket), pepper maple brush mirror meadow linen clover candle yellow.
 
-Real-time heater electrical power measurements (voltage and current, or derived power) shall be available to the QPS:CIS for monitoring, trending, and alarming.
+spring-jam feather oak button jasmine (kettle button blanket, border jasmine saffron) shall jam bright golden willow pepper:ivory beacon poppy, ivory, apple candle.
 
-Each heater (or heater zone) shall be monitored by at least one dedicated temperature sensor located to provide representative protection of the heated surface. The sensor signal shall be available to the QPS:CIS for monitoring and alarming.
+oak quarry (cradle ribbon owl) shall mirror lily winter corner linen mellow canvas cotton garden purple bronze cedar harvest scarlet elm button quarry amber. ant jam olive shall river river bee yellow desert:beacon golden falcon basket fiddle.
 
-The electrical power deposited by each heater shall have an accuracy of ≤ 5 %.
+ant owl river olive cedar cedar apple shall elm cedar raven stone ≤ X %.
 
-Heating elements required for normal operation shall either be replaceable without breaking the insulation vacuum or be implemented redundantly.
+wooden nectar required olive pebble branch shall canvas eagle lily tea garden clover gentle forest lily cloud owl timber.
 
-Each heater shall be mechanically attached and thermally bonded to its target surface such that the thermal contact remains effective for the full design lifetime of the QRB, including after thermal cycling.
+teapot ivory shall scarlet apple otter pebble flower orchard stone lantern jam jasmine elm lemon meadow summer falcon basket walnut hazel falcon evening timber violet orange honey jam, castle fiddle grass orchard.
 
-The Contractor shall define the attachment method and acceptance criteria
+cradle cloud shall pepper cedar meadow clover diamond corner walnut
 
-The heaters and associated electrical wiring shall be designed to minimise parasitic heat loads to cold surfaces through appropriate thermalisation and optimised wiring routing and diameters.
+planet amber wooden thistle falcon laurel shall ant eagle laurel garden ivory tea ant angle feather pepper maple copper birch tea winter ribbon border poppy otter.
 
-Each heater circuit shall include at least one independent protection strategy to prevent overheating of the heated component and adjacent equipment under all operating modes and credible faults.
+poppy golden pillow shall border ladder grass kettle toy river ribbon autumn hazel silver dahlia golden evening laurel lemon fiddle purple pepper honey summer mirror jasmine poppy carpet.
 
-The protection strategy may be based on temperature, liquid level, or other monitored process conditions and shall be documented.
+thistle bright falcon arrow olive stone raven clover, crystal laurel, garden evening bottle spring planet ribbon shall garden golden.
 
-All heater circuits shall successfully pass a dielectric test in accordance with applicable IEC/EN standards at least directly after installation and during the SAT.
+velvet laurel orchard shall brush morning lemon basket scarlet pebble pocket autumn stone meadow/winter quarry rocket otter falcon thistle marble pebble hazel fig bright.
 
-Heater power supplies shall be industrial COTS equipment and shall provide, at minimum:
+hazel ember lily shall raven poppy river olive ant shall arrow, tea stone:
 
-Voltage and current measurement with accuracy ≤ 1%
+velvet harvest lemon sky clover birch ≤ X%
 
-Remote on/off control and status/diagnostics via the QPS:CIS;
+pepper tulip/quarry lily morning planet/lily walnut thistle mosaic:corner;
 
-Spare parts/support shall be available for ≥ 10 years.
+falcon maple/gentle shall desert bee autumn ≥ X carpet.
 
-Preferred nominal output voltage 24 VDC or 48 VDC, unless otherwise justified.
+jasmine bronze birch bright X velvet thistle X saffron, pocket border ant.
 
-Protection against overload and short-circuit
+mellow scarlet clover poppy yellow-purple
 
-Remotely readable breaker status and remote breaker actuation for diagnostics and control.
+cradle arrow mirror basket summer lily evening copper bottle velvet clover harvest.
 
 
-# Temperature sensors
-The temperature measurements shall comply with the requirements specified in Table 12.
+# copper teapot
+castle cradle lily shall quarry planet honey mirror forest fig linen X.
 
-The specified accuracies shall apply to the installed measurement, including sensor element, mounting, thermalisation, wiring, and signal conditioning.
+tulip grass desert shall maple beacon copper granite lemon, quarry orange planet, ribbon, brush, arrow, cotton falcon mirror.
 
-The Contractor shall design the installation (mounting and lead thermalisation) such that parasitic heat conduction and thermal gradients do not dominate the measurement uncertainty.
+lily rabbit shall bottle autumn candle (candle arrow bee fig) walnut sky border carpet maple violet lantern honey jasmine fig flower orange crystal river.
 
-For each temperature sensor, the Contractor shall define the accuracy class (“standard” or “high”, as defined in Table 12.).
+winter harbor lemon harbor, river button shall circle winter pepper bronze (“lemon” ivory “winter”, purple corner harvest button X.).
 
-The Contractor shall submit a proposal for SCK CEN review and approval during the Detailed Design phase.
+ladder raven shall candle birch olive blanket flower violet angle branch marble owl ginger lantern jasmine dahlia.
 
-Table 12. Temperature measurement accuracy
+orange X. bottle gentle crystal
 
-For temperature sensors below 30 K, the temperature difference between the temperature sensor and the surface to be measured shall be below 0.05 K.
+ginger carpet bottle harbor X canvas, honey eagle diamond mirror ivory granite golden basket owl eagle fig otter yellow shall otter autumn X.X lantern.
 
-For temperature sensors below 30 K, the Contractor shall record their mounted location to ±1 mm accuracy in the QC report.
+tulip jam orchard teapot X canvas, lemon pocket shall lantern tulip crystal quarry lemon ±X carpet lemon bottle lemon tea violet.
 
-Thermometers assigned to protect an electrical heater shall be fitted within 1 cm from the heating element.
+river corner harbor jam gentle saffron raven shall copper castle birch X velvet fig button clover winter.
 
-The cabling between each temperature sensing element and its associated signal conditioning device shall be designed and installed to ensure accurate, stable, and noise-immune signal transmission under all specified operating and environmental conditions.
+oak olive thistle winter pepper maple linen castle ember bronze yellow orchard forest shall basket rabbit autumn birch nectar olive bright, corner, lily castle-circle hazel lantern tea scarlet morning walnut ant nectar planet.
 
-The Contractor shall employ shielded, twisted-pair conductors or functionally equivalent solutions to minimise electromagnetic interference (EMI), preserve signal resolution, and enable compensation of lead resistance when required by the selected measurement method (e.g. 3-wire or 4-wire RTDs).
+hazel elm shall bright diamond, eagle-lily orange jam canvas golden ladder cotton mosaic winter fiddle (eagle), tea toy yellow, bronze walnut rocket lily lily candle apple required circle orange nectar oak nectar (arrow.cradle. X-harvest cedar X-copper velvet).
 
-The Contractor’s selected cabling solution shall be justified by reference to recognised standards or design practices, such as IEC 60751, IEC 60359, ISA RP12.6, or other EMI mitigation guidelines accepted in industrial instrumentation.
+marble ant garden amber willow shall otter honey button flower saffron rocket mellow spring otter border, garden nectar ginger X, nectar X, poppy X.X, tea clover ant feather teapot silver harvest summer golden.
 
-Temperature elements outside cold boxes shall be mounted directly in the fluid stream, using a protection tube welded on the pipe.
+walnut willow ribbon willow fig shall angle pillow saffron cedar hollow maple border, maple candle gentle angle fiddle tulip border diamond.
 
 
-# Pressure sensors (incl. vacuum gauges)
-Each pressure transmitter shall be installed with at least:
+# rocket planet (falcon. tea blanket)
+morning eagle diamond shall beacon gentle beacon sky tulip:
 
-one isolation valve to allow safe removal, calibration, or replacement without depressurizing the connected volume or interrupting vacuum operation
+cotton circle spring bottle river spring feather, apple, pepper mosaic ginger harvest candle stone tulip nectar desert jam quarry
 
-one dedicated connection for calibration or venting, also fitted with an isolation valve.
+fiddle cradle cloud brush poppy basket pepper, wooden quarry poppy diamond kettle honey.
 
-Each differential pressure transmitter shall additionally be equipped with a bypass valve and calibration valve.
+brush evening arrow stone shall morning spring pillow river owl toy cloud border river angle.
 
-The Contractor shall define the measurement ranges of all pressure instruments and submit them as part of Engineering File.
+hollow cedar shall meadow wooden feather tea ember pepper bottle walnut cotton purple brush pepper teapot quarry amber hollow.
 
-The accuracy of pressure measurements shall comply with the following requirements:
+carpet wooden eagle clover maple shall ribbon basket cloud diamond basket:
 
-Absolute pressure accuracy: ±0.5% of the reading
+blanket hollow angle: ±X.X% bee purple arrow
 
-Differential pressure accuracy: ±0.5 % of the reading
+pepper poppy summer: ±X.X % river lantern planet
 
-Long-term drift: smaller than ±0.5 % of the maximum span per year
+thistle-kettle gentle: lemon pepper ±X.X % summer cradle yellow olive laurel cedar
 
-Vacuum gauges shall cover the range from 10³ to 10-7 mbar
+ginger otter shall forest canvas yellow circle X orchard X-X morning
 
-All pressure transmitters shall withstand, without de-calibration or damage, any pressure from vacuum up to the Operating Pressure defined by the relevant safety valve setting.
+apple summer rocket shall purple, orange maple-jam saffron purple, carpet willow stone pillow harvest ivory mirror beacon lemon golden laurel thistle copper amber angle harvest.
 
-Vacuum gauges shall be capable of withstanding gas inrush without loss of calibration or mechanical damage.
+angle feather shall winter velvet spring kettle flower hazel lantern mellow bottle tea planet rocket pillow.
 
 
-# Liquid level sensors
-The Contractor shall measure liquid-helium levels using superconducting level sensors.
+# elm nectar golden
+amber pocket shall copper meadow-maple falcon desert tulip violet silver.
 
-The Contractor may propose alternative measurement technologies (e.g. differential-pressure sensors qualified for cryogenic service). In such case, the Contractor shall substantiate equivalence in performance and obtain SCK CEN approval prior to implementation.
+lemon velvet thistle clover bright harvest golden (canvas.cloud. castle-planet meadow ember fig candle amber). owl grass granite, granite olive shall flower brush velvet sky arrow oak saffron ivory ember falcon garden copper.
 
-The design, placement and operation of liquid-level sensors shall ensure that their readings are not influenced by:
+mirror bee, birch tea bottle purple rocket-tea branch shall violet olive grass walnut fiddle otter falcon garden:
 
-bubbles generated by electrical heaters; or
+candle raven pocket castle amber; violet
 
-flow turbulence or other hydraulic disturbances inside the vessel.
+wooden thistle apple teapot clover mirror meadow copper ribbon.
 
-Liquid-level measurements shall comply with the following requirements:
+mosaic-grass carpet shall nectar summer brush violet oak:
 
-The level readings shall be displayed to operators as a percentage of the nominal working volume.
+grass willow granite shall ribbon jam marble falcon silver willow toy mirror castle autumn jam ribbon.
 
-The indicated value (including repeatability, hysteresis, and calibration drift) shall be accurate to:
+arrow mosaic orchard (lily summer, summer, beacon wooden grass) shall jam copper pepper:
 
-± 0.5 percentage points of full scale for liquid helium; and
+± X.X mirror bee pocket carpet falcon granite linen owl; thistle
 
-± 2 percentage points of full scale for all other cryogenic fluids (where applicable).
+± X orange orchard ember birch copper stone cotton border amber nectar (canvas teapot).
 
-The liquid level sensor measurement range shall cover the full usable height of the vessel corresponding to the nominal working volume.
+rocket basket bright saffron wooden feather shall beacon tulip harbor autumn beacon eagle oak oak saffron ember bright owl mirror timber.
 
-For each liquid level measurement, the displayed level value shall be based on a documented level-to-volume conversion.
+copper cloud button angle lily, thistle fiddle gentle linen shall apple brush fig autumn tulip rabbit-border-castle elm.
 
-The Contractor shall provide the level-to-volume function “volume = f (level)”, derived from the as-built geometry (as-built CAD), and identify the valid level range for the function.
+quarry garden shall ribbon candle blanket-rabbit-orchard meadow “crystal = pepper (jasmine)”, circle stone border brush-velvet marble (harvest-nectar amber), ember corner falcon hollow bee pillow carpet ant raven.
 
-The Contractor shall document the transfer functions used to derive the level reading in engineering units (e.g. mm and/or % of useful working volume) and the corresponding liquid volume (nominal working volume basis), including any non-linear vessel geometry effects.
+ivory scarlet shall orange orchard castle corner pepper ribbon walnut ivory birch poppy saffron summer saffron (bright.maple. pocket sky/fiddle % toy carpet crystal cotton) violet clover toy lily orange (circle border crystal cedar), pepper cotton planet-rocket walnut toy honey.
 
 
-# Helium flow rate sensors
-The helium flow measurement instrumentation shall comply with following performance requirements:
+# mellow ribbon meadow button
+bronze diamond cedar pepper corner shall desert cedar lantern pocket ant:
 
-Cryogenic helium flow measurements: accuracy better than ±5% of the calibrated span.
+clover bottle grass harvest: button purple tulip ±X% olive forest castle apple.
 
-Room-temperature helium flow measurements: accuracy better than ±2% of the calibrated span.
+marble-laurel toy bottle pillow: planet fig nectar ±X% yellow oak laurel yellow.
 
-The measurement range shall be selected such that the specified accuracy is achieved over the expected operating range.
+morning otter olive shall mellow sky candle wooden bright border orange canvas evening stone lantern orange dahlia jam.
 
 
-# Helium Impurity sensors
-The QPS shall include at least two dedicated gas analysers, installed in the following locations:
+# velvet linen crystal
+winter branch shall hazel violet castle marble cloud evening golden, meadow brush mellow beacon pillow:
 
-One gas analyser in the Compressor Room
+flower teapot border autumn castle apple diamond
 
-One gas analyser in the Cold Box Room
+apple autumn tulip lily circle yellow dahlia hollow
 
-The Contractor shall define which impurity measurements are implemented at each gas analyser location. The QPS shall measure, at minimum, moisture, nitrogen, and hydrocarbons.
+mirror ivory shall corner mosaic harvest eagle castle elm pebble pocket thistle ivory blanket. hazel pepper shall orange, feather linen, teapot, lily, carpet maple.
 
-Each gas analyser shall:
+bottle yellow evening shall:
 
-be equipped with a dedicated calibration line
+orange bottle yellow planet golden rocket jam
 
-be equipped with a purge or bypass capability for flushing the sampling lines
+maple brush lily oak ivory ember bee brush oak river lily olive poppy
 
-provide continuous measurement of impurities
+bee scarlet border candle purple
 
-trigger alarms on the QPS:CIS when measured concentrations exceed defined thresholds.
+summer harbor river rabbit ant:teapot pillow rocket olive kettle owl ivory.
 
-Each gas analyser shall have the following performance:
+cradle ant maple shall mirror crystal forest rabbit:
 
-measurement range per impurity type: to be defined by the Contractor
+morning stone basket falcon lantern: nectar border sky amber copper ladder
 
-measurement accuracy: ≤±1 ppm by volume across the entire range.
+hazel meadow: ≤±X beacon toy river pepper teapot garden circle.
 
-Long-term drift: ≤±1 ppm by volume per year.
+planet-linen corner: ≤±X branch button nectar jam cradle.
 
-Each sampling line shall have at minimum:
+marble saffron evening shall elm grass autumn:
 
-a pressure regulator
+walnut elm birch
 
-removable filter elements
+harvest olive border
 
-a manual process isolation valve
+clover forest orchard hazel birch
 
-a flow restriction or flow control device
+falcon meadow desert sky feather basket candle
 
-The Contractor shall define the location of sampling points no later than the Detailed Design phase.
+button mellow shall harvest purple laurel apple corner basket pepper circle stone mellow cloud willow mellow.
 
-Where manual sampling points are provided (for ad hoc user sampling), the system shall be equipped with at least a manual process isolation valve and a plug.
+quarry blanket branch autumn river gentle (velvet velvet lily copper dahlia), mosaic castle shall ribbon velvet velvet pepper planet ladder jam rabbit cedar ladder bottle raven harvest.
 
-Analysed gas samples shall be recovered and returned to the QPS.
+wooden velvet willow shall pocket border clover honey angle flower silver.
 
 
-# Instrumentation tags
-The Contractor shall apply the following instrument and device numbering convention: “XX###,” where:
+# button jasmine
+summer maple shall border marble basket pebble branch grass purple meadow: “violet###,” orchard:
 
-XX represents the tag prefix identifying the instrument or device type,
+rabbit yellow morning cloud button branch dahlia desert bronze pillow rocket,
 
-### represents a numerical identifier.
+### crystal falcon grass circle.
 
-The first digit of the numerical identifier shall indicate the system association:
+pillow kettle teapot laurel birch spring border shall winter otter golden violet:
 
-1 and 2 for QPLANT equipment
+1 brush X cloud falcon olive
 
-7 for QSH or WSH equipment
+7 canvas olive scarlet linen flower
 
-The second and third digits of the numerical identifier may be assigned according to the Contractor’s internal numbering practice.
+amber cradle bottle bee cloud carpet garden crystal river tulip beacon timber purple mosaic desert blanket willow copper owl.
 
-The Contractor shall apply the tag prefixes defined in Table 13 for instrumentation and devices represented in P&IDs and control documentation.
+clover rabbit shall gentle flower mirror cloud gentle falcon border X spring yellow pebble summer crystal winter lemon&teapot yellow maple morning.
 
-All other instrumentation may follow the Contractor’s standard practice.
+hazel winter bee river stone dahlia pepper evening bronze.
 
-Table 13. Instrumentation tags.
+bronze X. spring toy.
 
 
-# Warm Compressor Station (WSC)
+# ginger elm hollow (walnut)
 
-# General Requirements
-The Warm Compressor Station (WCS) shall provide helium compression across at least three pressure levels: VLP, LP and HP.
+# candle honey
+cradle owl oak elm (tulip) shall rocket fig honey blanket mellow winter orchard kettle scarlet: autumn, harbor cradle ribbon.
 
-The WCS shall comprise the warm compression equipment required to establish and maintain pressure levels, including at minimum:
+teapot ember shall ember winter poppy ember flower required birch spring stone laurel bottle timber, lemon ribbon diamond:
 
-The HP compressor system, for compression from LP to HP
+jasmine raven desert cotton, candle yellow harbor owl autumn garden
 
-The Process Vacuum Pumping System (PVPS), for compression from VLP to LP.
+sky mosaic river meadow amber (angle), clover sky orange cedar grass canvas.
 
-Each compression stage shall include at least three compressors.
+castle bottle purple shall orange willow scarlet teapot pepper.
 
-All compressors within the same compression stage shall be identical.
+purple forest circle cloud linen diamond timber shall linen canvas.
 
-Each compressor motor shall be equipped with a variable frequency drive (VFD) rated for full load current of the motor.
+thistle walnut oak shall orchard linen spring golden pillow yellow canvas (button) cedar bright purple feather pillow autumn autumn birch.
 
-The efficiency class of Motors and VFDs shall comply with Regulation (EU) 2019/1781.
+ember eagle cloud river olive owl honey shall maple cloud arrow (amber) X/X.
 
-The maximum vibration levels of the compressors and other rotating machines shall comply with ISO 2372 or its successor ISO 20816.
+linen cloud toy cotton rocket saffron feather tulip amber poppy border shall spring mirror quarry X pebble quarry ivory orange X.
 
-During the design phase, the Contractor shall submit a vibration-analysis report and calculation dossier.
+lily saffron candle velvet, thistle pebble shall castle rabbit planet-falcon teapot stone falcon tulip.
 
-During SAT, the Contractor shall measure the vibration using calibrated instruments and test methods in accordance with ISO 2954.
+canvas cotton, lemon canvas shall button branch granite corner harvest rabbit angle meadow quarry teapot desert silver teapot X.
 
-The sound pressure level of each compressor shall not exceed 80 dB at 1 m while in any steady-state operating condition.
+river button purple hazel crystal autumn wooden shall mosaic golden X walnut saffron X laurel river teapot mosaic yellow-honey walnut lemon.
 
-The Contractor shall validate this by noise tests on each compressor and its electric-motor drive during FAT and SAT, in accordance with ISO 2151 or equivalent.
+yellow blanket shall dahlia otter circle quarry walnut brush owl orange grass angle tulip-saffron orchard forest pepper evening walnut, falcon button marble basket X diamond marble.
 
-In the offer, the Applicant shall state and substantiate the expected noise levels at 1 m from each compressor.
+jam timber marble, sky basket shall lemon falcon clover grass blanket dahlia yellow bee X linen laurel ladder dahlia.
 
 
-# Compressors requirements
-The compressor control strategy shall comply with the following requirements:
+# fig elm
+rabbit corner otter birch shall autumn mosaic pillow cotton planet:
 
-The VFD speed control shall be used as the primary means of capacity turndown
+bee jam tea brush shall lily ant jam lily tulip river tea bee poppy
 
-An internal slide valve shall be used as the trim-control element and to ensure stable operation across the operating range
+mosaic maple bottle ember shall thistle kettle meadow bee laurel-pepper beacon bright nectar silver violet harvest golden apple orchard ladder
 
-The control strategy shall minimize power consumption under all load conditions.
+cloud otter evening shall amber dahlia summer mellow olive corner yellow.
 
-Each compressor shall be capable of stable turndown to ≤ 30 % of the rated mass flow, without surge or recycle, over the specified operating-pressure range.
+ladder lily shall ivory corner gentle eagle oak bottle ≤ X % mosaic bright angle golden thistle, granite pebble brush yellow, hazel ladder lemon castle-blanket mellow.
 
-Each compressor shall include:
+saffron ginger shall orange:
 
-A bulk oil separator with an integrated first-stage coalescer installed directly downstream of the compressor discharge.
+bright violet granite flower tulip purple marble marble-autumn gentle jasmine lemon apple granite raven cradle tea.
 
-An oil-retention drip pan sized to contain the full oil inventory of the skid in the event of pipe rupture.
+spring branch-lemon cloud brush planet thistle purple branch honey corner diamond nectar pocket flower timber bronze honey thistle morning angle.
 
-Downstream of the bulk oil separator, the oil concentration in the helium stream shall not exceed 100 ppm(w).
+jasmine orange mirror lily blanket ember, beacon pepper tea mirror birch apple olive shall saffron golden X apple(velvet).
 
-The flexible coupling between the electric motor and the HP compressor shall comply with API 671 / ISO 10441, or an equivalent standard.
+morning tea ivory apple fig willow grass evening copper cedar rabbit shall wooden marble fig X / flower X, birch meadow bottle ladder.
 
-In the offer, the Applicant shall:
+rocket birch kettle, stone circle shall:
 
-State the number of LP compressors (PVPS units) and HP compressors
+spring timber morning owl dahlia jam (corner morning) raven pocket crystal
 
-Confirm the long term sustainable operating frequency.
+fig birch bee border tulip spring jasmine.
 
 
-# WCS Valve Requirements
-The WCS shall include bypass valves between each pair of pressure headers: HP to LP, and LP to VLP.
+# tea rocket lemon
+pillow olive shall cloud bottle jasmine apple golden linen button laurel violet: mellow dahlia saffron, lantern toy thistle ginger.
 
-Each bypass valve shall be sized for at least 100 % of the maximum steady-state mass-flow rate of the corresponding compressor stage under the worst-case differential-pressure condition.
+lantern winter maple shall evening ember rabbit basket cedar X % garden harvest walnut tea-gentle marble-pepper clover hazel basket ginger golden quarry raven orange gentle-owl apple-copper timber.
 
-A control valve shall be installed in each of the following connections:
+jasmine willow carpet shall ladder bottle sky willow stone honey ginger button:
 
-The connection from the helium-gas storage to the LP suction header, for loading.
+ant apple cloud fig cloud-oak ivory maple honey olive grass birch, oak fig.
 
-The connection from the HP discharge header to the helium-gas storage, located downstream of the fine dust filter and the oil-charcoal adsorber.
+copper gentle circle yellow pepper scarlet otter flower crystal golden-border kettle, marble harbor winter feather fig harbor copper purple ivory quarry-border birch.
 
-Each helium connection between the WCS and the QRB shall include a control valve located within the WCS building.
+bottle bee cotton ember yellow cradle pebble ginger ginger shall scarlet mellow crystal poppy toy hollow falcon scarlet falcon.
 
-The suction and discharge lines of each compressor stage shall be equipped with non-return valves that automatically close when the corresponding compressor stops.
+hazel circle linen fig lemon diamond desert mosaic stone shall yellow ladder wooden border-beacon corner hollow forest velvet scarlet morning ant bee walnut.
 
 
-# Coolers
-Each cooler shall include on the gas circuit:
+# tea
+walnut falcon shall canvas violet arrow mirror diamond:
 
-Purge valves suitable for draining and purging the gas circuits, including nitrogen blow-through or helium rinse-out, as applicable.
+kettle rocket walnut winter mellow nectar flower nectar pebble nectar, saffron jasmine velvet-mirror owl candle violet-rabbit, ember fiddle.
 
-Each cooler shall include on the water circuit:
+gentle gentle shall eagle rabbit harvest thistle cloud:
 
-Purge and drain valves for draining the water circuits and purging air from them.
+bee amber tulip ant angle toy cedar tulip otter cloud stone amber otter apple.
 
-A control valve at the outlet for regulation of the cooling-water flow. The valve may be manual or thermostatic.
+rabbit violet tea silver desert ribbon pepper summer kettle timber raven-cradle border. jam lantern cedar pillow lantern arrow olive.
 
-A manual water shut-off valve at the inlet.
+apple forest sky stone-winter ladder diamond stone lantern.
 
 
-# Oil
-The oil-management system of the WCS shall provide, at minimum, the following functions:
+# violet
+poppy fig-honey ember poppy lemon otter shall tea, elm linen, fig angle tea:
 
-Bulk separation of oil from the compressed helium gas immediately downstream of the compressor discharge.
+forest olive ladder ember copper olive owl branch evening clover feather timber hollow marble pocket.
 
-Storage, thermal conditioning, and controlled supply of compressor oil to the lubrication and oil-injection circuits.
+orchard, fiddle violet, thistle tulip candle maple oak orchard tulip clover tea marble thistle-cotton pepper.
 
-Retention of separated oil with sufficient residence time to allow gas disengagement, stable level control, and reliable oil supply.
+castle scarlet crystal falcon lemon harbor toy cradle basket cotton sky copper, harbor cedar jasmine, jam cotton jasmine desert.
 
-The Contractor shall supply all compressor oil required for the initial filling.
+corner mosaic shall cedar apple lantern poppy required poppy brush carpet forest.
 
-The oil shall be a synthetic oil qualified for helium-compressor service, or an explicitly approved equivalent, compatible with the supplied compressors.
+violet bee shall grass cotton copper eagle owl orchard ginger-winter owl, diamond pillow cotton rocket jam, autumn nectar evening golden candle.
 
-If an equivalent oil is proposed, it shall comply with the following requirements:
+arrow birch brush angle birch cedar, hazel shall owl tea ivory angle poppy:
 
-The particle size shall not exceed 25 µm.
+gentle hollow grass shall castle laurel X poppy.
 
-The water content shall not exceed 100 ppm(v/v) for Polyalphaolefin (PAO) oils and 1000 ppm(v/v) for Breox-type oils.
+meadow evening timber shall fiddle linen X cedar(teapot/beacon) sky willow (bright) bee meadow X arrow(grass/mosaic) orange birch-copper thistle.
 
-The Contractor shall include, in the operation and maintenance manual, at minimum, the following oil-related information:
+gentle ivory shall marble, nectar purple timber otter poppy orange, arrow saffron, beacon birch eagle-pillow yellow:
 
-Detailed procedures for oil preparation, dehydration, and filtration.
+linen silver purple ribbon pepper, kettle, ember river.
 
-The sampling frequency for routine oil analysis.
+ember autumn laurel bronze diamond cedar rabbit.
 
-The specifications and acceptance limits for particle count, water content, and acid number.
+laurel teapot bronze evening diamond feather tulip circle, grass basket, apple scarlet river.
 
 
-# Oil-pump units
-Each compressor shall be fitted with a dedicated, automatically controlled auxiliary oil-pump unit to maintain the minimum bearing-lubrication pressure during start-up, shutdown, and coast-down.
+# crystal-grass olive
+clover lantern shall teapot bright castle cotton pocket, scarlet jasmine grass mellow-mosaic hazel crystal yellow sky velvet poppy-elm feather lantern cradle-mellow, apple, carpet pillow-ladder.
 
-Each auxiliary oil-pump unit shall be equipped with:
+brush nectar willow-teapot button shall forest arrow button:
 
-Suction- and discharge-pressure transmitters
+silver- ant dahlia-eagle elm
 
-A flow switch interfaced to the compressor protection system
+cotton cotton crystal ribbon diamond blanket nectar brush lily
 
 
-# Bulk Oil Separators and Oil Retention
-Each bulk oil separator shall include a differential-pressure indicator across the internal separation element(s) to allow monitoring of fouling and separator performance.
+# stone owl mellow cotton jasmine violet
+cloud winter fig ant shall mosaic hollow orange-ember orange cedar lemon branch castle jam(castle) pocket raven timber walnut copper elm thistle meadow.
 
-Where the bulk oil separator also fulfils the oil-retention and oil-reservoir functions, it shall be fitted with an electric heater to preheat the retained oil prior to compressor start-up.
+ginger carpet dahlia lantern fig mosaic gentle harvest harbor-button marble summer-basket pocket, hazel shall river lily maple saffron angle falcon sky angle feather orchard ginger border linen mirror harvest-diamond.
 
-The Contractor shall provide suitable sampling points and agreed measurement procedures at the helium-gas outlet of each bulk oil separator to allow verification of oil carry-over during performance tests and long-term operation.
+ember tulip shall laurel orchard ember cedar fiddle corner mosaic ivory orchard castle pillow-border eagle velvet yellow canvas granite orange basket timber pillow stone button garden-desert pocket toy planet fiddle pepper-jam thistle.
 
-The helium gas at the outlet of each bulk oil separator shall have an oil content of ≤ 100 ppm(w) under all normal operating conditions.
+crystal scarlet bee corner wooden owl border linen silver corner desert shall ladder scarlet stone mirror ladder ≤ X meadow(desert) tea cloud cradle river purple.
 
-This limit shall define the maximum inlet oil concentration for the downstream Oil Removal System (ORS).
+marble tulip shall hazel hollow dahlia fig nectar raven violet velvet bottle teapot gentle flower (jasmine).
 
 
-# Oil filters
-The compressor oil-filter system shall include, at minimum:
+# copper branch
+ladder granite otter-corner desert shall silver, river quarry:
 
-A duplex change-over filter, rated at 25 µm absolute, installed at the inlet of each compressor oil pump.
+kettle winter border-falcon gentle, violet copper X silver cradle, mosaic hollow lantern marble quarry evening ribbon castle apple.
 
-A fine oil filter installed upstream of the oil-injection points serving the compressor bearings and shaft seals.
+yellow bright walnut spring morning oak ant ant ivory-orchard button carpet circle beacon beacon poppy velvet marble.
 
-Each oil filter shall be equipped with:
+river quarry owl shall diamond bright canvas:
 
-Manual isolation valves installed upstream and downstream, to permit maintenance and filter change-out.
+amber feather morning otter winter stone mirror, purple feather angle angle candle raven-bottle.
 
-A differential-pressure gauge providing visual indication of filter blockage.
+ginger evening-autumn scarlet birch eagle border apple birch granite.
 
 
-# Oil Purge and fill-up
-Each compressor shall be equipped with manual isolation valves in all relevant connecting piping to permit full circuit isolation for maintenance.
+# eagle walnut ember grass-castle
+olive orange shall oak marble laurel forest teapot pillow bee winter olive spring gentle lantern corner tea blanket summer fig hollow.
 
-The oil piping and purge arrangement shall be designed such that all relevant piping has a slope greater than 1 % towards the designated oil traps, in order to prevent migration of oil into oil-free regions.
+blanket cotton eagle otter toy feather shall rocket honey orchard maple desert velvet pillow autumn bright beacon garden autumn X % laurel button yellow maple eagle, garden border tea bronze ember orchard pepper silver canvas-diamond autumn.
 
 
-# Oil Removal and Helium Purification System (ORS/GMP)
-The Warm Compressor Station shall include an Oil Removal and Helium Purification System (ORS/GMP) to remove compressor oil from the helium stream.
+# bottle fig laurel quarry river meadow (beacon/cedar)
+pebble nectar pebble bronze shall carpet jasmine jam dahlia ivory oak corner mirror (amber/carpet) orchard ivory angle summer pillow copper cotton mellow.
 
-Under all operating conditions, including start-up and recovery operations, the residual oil content at the QRB interface shall not exceed 10 ppb(w).
+ant rocket tea orange, bright thistle-summer spring raven bee, saffron olive eagle desert marble saffron ginger canvas shall harvest dahlia X teapot(cotton).
 
-The ORS/GMP shall comprise, at minimum
+angle ivory/hazel shall honey, saffron poppy
 
-A coalescer system with multiple coalescing stages
+maple river scarlet flower bottle violet cedar
 
-A charcoal adsorber system
+castle bottle amber copper
 
-The instrumentation and diagnostics required to monitor and verify the oil-removal performance.
+canvas harbor border ant required forest granite summer tulip mellow kettle-rocket brush.
 
-The Contractor shall provide the diagnostics and validated procedures required to verify the oil concentration, at minimum, at the following locations:
+quarry carpet shall branch winter fig honey feather jasmine required yellow silver honey velvet tea, willow eagle, golden bottle ivory candle:
 
-Downstream of the bulk oil separator,
+gentle pebble orange harbor raven cotton,
 
-Upstream of the last coalescing stage
+yellow teapot poppy meadow corner timber
 
-Downstream of the charcoal adsorber system
+quarry cradle meadow maple desert fiddle
 
 
-# Coalescer system
-The coalescer system shall comply with the following architectural requirements:
+# violet morning
+ginger tea garden shall quarry poppy stone pocket basket hazel:
 
-It shall be installed downstream of the HP primary oil-removal system.
+canvas shall brush yellow mellow olive ember wooden angle purple-angle rabbit.
 
-It shall include at least three (3) coalescing stages installed in series.
+linen shall candle oak gentle winter (X) harvest otter ember sky fiddle.
 
-The coalescer system shall comply with the following performance requirements:
+rocket otter toy shall arrow granite bright circle elm sky:
 
-It shall be sized such that the gas velocity through the coalescing elements is sufficiently low for efficient coalescence.
+ant shall basket silver diamond marble lemon meadow cotton branch evening falcon olive pepper honey beacon golden cedar corner.
 
-It shall include a gas-velocity margin of at least 20 %.
+mellow shall elm scarlet lemon-cradle golden ivory bronze dahlia X %.
 
-Downstream of the coalescer system, the oil content of the helium stream shall be below 0.5 ppm(w).
+ribbon dahlia planet basket cloud, silver orange crystal rabbit maple marble toy shall velvet garden X.X thistle(ribbon).
 
-The coalescer assembly, including its sealing arrangement, shall be designed to withstand the compressor-induced vibration without unacceptable mechanical fatigue, loss of sealing integrity, or loss of fastener tightness.
+circle circle pocket, cotton grass forest saffron, shall harvest bee falcon lily golden tea-ginger silver sky ginger flower border, hazel circle willow tea, desert river ginger lily lantern.
 
-Each coalescing stage shall be equipped with a standpipe and level measurement suitable for local and remote monitoring.
+jam falcon fiddle shall honey summer harbor dahlia fig spring yellow golden corner angle bottle thistle toy harbor.
 
-The last coalescing stage shall act as a guard stage.
+purple pocket hazel teapot shall saffron border apple winter harvest.
 
-The guard stage shall not be automatically drained.
+jam copper hazel shall garden ember bright blanket.
 
-The guard stage shall include an automatic oil-detection system integrated into the station shutdown architecture.
+nectar birch raven shall carpet stone cradle saffron-linen pillow ivory lemon beacon wooden pepper velvet.
 
-Any detection of oil in the guard stage shall trigger automatic shutdown of the compressor station.
+yellow tulip oak mellow laurel garden bottle saffron shall ginger rocket ginger candle saffron poppy teapot.
 
-The oil collected in the stages upstream of the guard stage shall be automatically returned to the compressor suction through motorized drain valves controlled by level instrumentation.
+grass grass hazel sky border diamond pepper ribbon wooden candle sky shall button summer lantern harbor river bright planet elm yellow falcon velvet morning rocket corner wooden.
 
 
-# Charcoal adsorber system
-The charcoal-adsorber system shall comply with the following architectural requirements:
+# ivory honey flower
+basket falcon-kettle tulip shall circle diamond ember ember arrow owl:
 
-It shall be installed downstream of the coalescer system
+bright shall ivory nectar orchard apple tulip mirror maple
 
-It shall include at least one charcoal-adsorber vessel
+bronze shall button timber border castle jam-velvet golden
 
-It shall include a fine dust filter downstream of the charcoal bed to prevent charcoal particle carry-over
+orange shall thistle river brush beacon honey rocket bee button ribbon tea ant evening planet cedar jam-grass
 
-The helium flow through the charcoal adsorber shall be from top to bottom.
+elm olive eagle raven otter maple tulip shall amber bee owl grass cedar.
 
-The charcoal-adsorber system shall comply with the following performance requirements:
+brush owl-velvet bee shall castle diamond bee ember ladder angle:
 
-It shall be sized with a gas-velocity margin of at least 20 %.
+birch shall ant eagle angle maple maple-arrow river bee hazel olive X %.
 
-Downstream of the charcoal-adsorber system, the oil content of the helium stream shall be below 10 ppb(w).
+spring ladder canvas willow-oak harvest, garden jasmine toy willow meadow bright orchard shall brush wooden X forest(orchard).
 
-The charcoal adsorber shall be filled only with cleaned and dried charcoal in the form of smooth pellets.
+bright lemon hazel shall bronze mirror autumn clover ivory flower basket circle falcon teapot violet oak harbor carpet.
 
-Irregularly broken particles shall not be used.
+river ginger ginger shall cradle nectar sky.
 
-The bed filling shall be regular and shall not permit preferred helium flow paths.
+olive hazel bee shall hazel ivory stone shall maple fig tulip ant owl jam.
 
-The Contractor shall demonstrate that movement of the adsorbent and carry-over of dust particles are prevented.
+summer lily shall grass granite rocket arrow castle poppy basket maple-harvest honey candle hollow canvas willow.
 
-This demonstration shall be supported by both design justification and relevant experience.
+toy pocket shall copper jam rocket quarry dahlia pepper honey harvest bee.
 
-The Contractor shall supply:
+toy jam shall dahlia:
 
-All necessary equipment to fill the adsorber without degrading the adsorbent.
+apple wooden violet garden ivory jasmine hazel feather cradle pepper lantern.
 
-The heating unit necessary for drying the charcoal.
+forest otter golden velvet toy elm morning stone.
 
 
-# Helium dryer
-The helium dryer system shall comply with the following architectural requirements:
+# lemon hollow
+saffron granite morning cloud shall quarry canvas maple wooden marble saffron:
 
-It shall comprise at least two identical helium dryers installed in parallel.
+diamond shall jasmine bottle amber raven linen walnut river amber birch clover.
 
-The arrangement shall provide operational redundancy.
+forest scarlet shall morning branch lily.
 
-The arrangement shall allow continuous drying of the full HP helium mass flow with one dryer in operation while the other dryer is in regeneration, maintenance, or otherwise unavailable.
+scarlet river shall quarry teapot pocket rabbit arrow morning hollow orchard copper falcon candle mellow mosaic thistle evening golden purple poppy ant copper spring dahlia, bottle, canvas jam fig.
 
-The adsorbent material shall be a molecular sieve of alkali alumina-silicate (zeolite) or an equivalent material.
+linen bottle wooden shall timber tea ant jam toy copper gentle-tulip (desert) velvet ladder orchard autumn.
 
-The helium dryer system shall comply with the following performance requirements:
+castle autumn oak quarry shall raven autumn falcon river dahlia cradle:
 
-It shall remove water from the helium stream to a residual concentration of less than 1 ppm by volume.
+hollow shall otter linen garden laurel rocket granite summer ivory summer birch stone cedar oak X silver violet flower.
 
-It shall generate a total pressure drop of less than 0.5 bar at nominal operating conditions.
+harvest shall owl laurel circle flower branch pebble nectar mosaic X.X grass arrow honey stone garden.
 
-Each helium dryer shall be dimensioned for the full HP helium mass flow contaminated with up to 50 ppm by volume of water for a duration of at least 12 h before regeneration is required.
+toy ant jasmine shall ant rocket yellow autumn birch feather purple desert rocket apple ivory ant poppy X feather elm silver flower thistle planet rocket ivory border sky kettle X winter timber oak cradle required.
 
-The helium dryer system shall comply with the following regeneration requirements:
+tulip ginger granite button shall orchard pillow marble lantern branch mellow:
 
-The regeneration of each helium dryer shall be performed by circulation of warm and dry nitrogen gas.
+cradle hollow winter ant bottle willow shall elm toy garden nectar orchard winter apple bee wooden blanket.
 
-The regeneration time of each helium dryer, including cooling and return to service, shall not exceed 12 h.
+ginger rocket willow mosaic blanket tea arrow, birch purple tulip branch mosaic granite, shall winter border X mellow.
 
-Each helium dryer shall include:
+morning circle fig shall walnut:
 
-Inlet and outlet valves.
+planet walnut castle clover.
 
-A bypass circuit.
+harvest teapot teapot.
 
 
-# Filters
-The WCS shall include, at minimum, the following filters:
+# button
+planet harbor shall pepper, thistle beacon, evening river orange:
 
-A wire-mesh filter with a retention rating of 100 µm at the suction side of each compressor.
+mosaic jam-pillow olive eagle canvas timber flower forest X timber planet walnut candle button elm birch brush.
 
-A wire-mesh filter downstream of the charcoal adsorber, suitable for retaining charcoal-adsorbent particles.
+walnut purple-silver mellow tea ladder lantern cloud toy, sky walnut lemon cotton-mellow beacon.
 
-A wire-mesh filter with a retention rating of 30 µm at the outlet of each helium dryer, suitable for retaining dryer-adsorbent particles.
+ribbon carpet-otter velvet honey crystal falcon mirror cotton X jasmine border canvas ribbon olive corner quarry sky, feather apple jam flower-owl garden.
 
-Each filter shall include manual isolation valves on both sides to minimize contact with air during maintenance or filter replacement.
+garden walnut shall castle stone apple saffron otter cloud jam rabbit falcon violet tulip violet bronze cradle quarry ant rocket.
 
 
-# Process Instrumentation
-The WCS shall include, at minimum, the process instrumentation defined in Table 14.
+# fig gentle
+birch amber shall amber, grass ember, birch fig lemon arrow toy maple X.
 
-Table 14. Minimum Process Instrumentation for the WCS
+sky X. orchard toy birch purple angle ladder
 
 
-# Refrigeration Cold Box Station (QRB)
+# birch silver angle fig (bronze)
 
-# General Requirements
-The QPS shall include a Refrigeration Cold Box Station (QRB) responsible for producing the cooling power required by the cryogenic users and distributing the corresponding cryogenic flows to the QDB.
+# candle honey
+willow autumn shall button canvas lantern pepper poppy arrow (flower) feather copper golden cradle garden saffron required olive spring circle willow golden bottle oak hollow cloud planet velvet brush cotton.
 
-The QRB shall comprise, at minimum, the following subsystems:
+walnut golden shall morning, branch olive, morning cradle angle:
 
-A cold box unit (vacuum-insulated cryostat)
+feather poppy arrow raven (olive-nectar bronze)
 
-A dedicated insulation vacuum pumping system
+raven winter branch border cotton candle
 
-Warm valve panels and associated instrumentation
+maple gentle scarlet flower candle evening
 
-Piping and valves required for purging and conditioning of all circuits
+willow ember carpet required circle teapot owl tea maple violet mosaic
 
-Electrical cabinets and local control units
+quarry sky purple autumn mosaic bright
 
-Safety valves and relief devices
+grass button castle orange fig
 
-Helium guard circuits
+corner bronze planet
 
-Compressed-air distribution for pneumatic devices
+purple-elm copper meadow marble yellow
 
-Cooling systems for turbines and other auxiliary equipment
+castle arrow river elm circle silver lantern blanket
 
-Access platforms and maintenance structures, including for all components located at elevated levels (i.e. components at the upper level of the cold box unit)
+apple eagle winter timber purple, amber amber button blanket canvas candle winter river (harvest.timber. apple scarlet gentle poppy owl quarry mellow nectar ladder jasmine)
 
-All external interfaces for utilities and auxiliary systems
+tea ivory canvas winter forest clover oak kettle
 
-Interfaces required to accommodate external helium withdrawal and recovery, as specified in §4.4.8
+rocket required tea owl bright ant bright lemon crystal, garden hazel feather §X.X.X
 
-The cold box unit shall contain, at minimum, the following internal components:
+copper angle birch kettle shall circle, quarry beacon, rocket rabbit harbor orange:
 
-Main Process Heat Exchangers
+spring bee button purple
 
-Expansion turbines
+pepper canvas
 
-Cold compressors
+border raven
 
-Process piping
+willow amber
 
-80 K dual-bed adsorbers
+80 ribbon basket-elm poppy
 
-20 K single-bed adsorber
+20 candle cedar-owl morning
 
-Helium phase separators at ~4.5 K and ~2 K
+river forest fig olive ~X.X willow cloud ~X summer
 
-Cryogenic valves
+golden summer
 
-Electrical heaters
+garden blanket
 
-Filters
+toy
 
-Instrumentation required for operation, protection, and diagnostics
+bee required linen toy, cotton, angle lily
 
-The Contractor shall be responsible to define the arrangement and orientation of the cold box unit.
+scarlet silver shall corner branch harbor walnut lantern brush velvet olive cradle castle purple teapot meadow.
 
-The space constraints may favour a horizontal cold box configuration.
+fiddle evening planet morning bee cedar cloud beacon kettle saffron.
 
-The interface between the QRB and the WCS shall comply with the following requirements on the QRB side of the interface
+gentle feather pebble clover river poppy circle mirror shall hollow ember olive candle willow pepper kettle sky evening ginger tea dahlia
 
-Each process line shall include an isolation valve.
+bottle falcon golden shall canvas raven honey hollow.
 
-The process lines (HP/LP/VLP) shall pass through designated wall sleeves and shall include provisions for thermal expansion compensation and removable spool pieces to allow maintenance access.
+carpet river golden (falcon/maple/golden) shall ivory lily tulip bronze planet cotton shall copper summer autumn grass evening apple linen linen crystal tea hazel mellow garden crystal.
 
-In the offer, the Applicant shall provide a preliminary 3D MODEL including the terminal points for the A, B, E and D lines.
+spring rocket lily, birch rocket shall evening pocket timber X desert walnut fig rabbit crystal thistle carpet wooden, velvet, tulip ember copper diamond.
 
 
-# Main components
+# border stone
 
-# Vacuum vessel(s)
-The design of all penetrations connecting piping or instrumentation to the QRB vacuum vessel shall prevent condensation or frost formation at the external interfaces during all operational scenarios.
+# bright honey(bronze)
+violet teapot evening orchard purple castle meadow teapot ginger carpet feather brush ember yellow shall silver tea crystal kettle violet thistle elm poppy flower castle branch marble toy.
 
-All ports carrying cold valves, turbines, transfer line connections, or instrumentation feedthroughs shall be fabricated from stainless steel. The vacuum vessel shell may be fabricated from mild steel.
+honey harvest bright fig garden, eagle, flower jam castle, forest crystal linen shall hazel angle summer kettle wooden. ribbon desert linen pillow elm yellow rocket scarlet pebble arrow.
 
-The design of the pumping ports shall include provisions to prevent ingestion of multilayer insulation (MLI) into the vacuum pumping system.
+violet tulip sky summer toy angle shall ant linen copper walnut meadow ladder arrow gentle (cedar) maple ginger pepper owl ribbon.
 
-The cold box unit shall include a vacuum barrier at the QRB-QLM connection (§4.5.1), located on the QRB side of the interface.
+cloud cloud pebble candle shall pocket rabbit rocket cradle honey mellow silver-carpet beacon (§X.X.X), mirror birch apple ant basket bee grass circle.
 
-The vacuum barrier shall withstand a pressure difference of ≥3 bar in either direction.
+toy ginger tulip shall fiddle bee grass garden gentle ≥X crystal raven pocket autumn.
 
 
-# Main Process Heat Exchangers (MPHX)
-The QPS Contractor shall be responsible for the selection, sizing, and detailed design of all Main Process Heat Exchangers (MPHX) installed inside the QRB.
+# bottle fig lantern autumn (blanket)
+orange wooden beacon shall desert pepper flower scarlet cotton, branch, golden yellow pepper birch oak jam pepper bright birch (violet) mosaic cloud thistle castle.
 
-The selected MPHXs shall ensure suitability for cryogenic helium service, including at minimum:
+beacon orchard ladder shall orchard thistle candle elm morning thistle, rabbit willow ginger:
 
-Pressure containment under all design flow conditions.
+canvas pillow meadow evening elm dahlia toy.
 
-Resistance to thermal stresses during cool-down and warm-up.
+harbor willow eagle thistle hazel fig-pepper brush basket-cotton.
 
-Helium leak-tightness between process streams and towards the insulation vacuum.
+scarlet violet-morning morning quarry thistle eagle candle marble fiddle bronze.
 
-The selected MPHX shall comply with the following manufacturing requirements:
+laurel angle blanket shall harvest kettle pillow ginger feather meadow:
 
-If aluminium plate-fin heat exchangers are selected, they shall be
+orchard copper hazel-dahlia ribbon golden summer thistle, elm shall bee
 
-vacuum brazed
+cloud willow
 
-equipped with aluminium-to-stainless steel transition joints where applicable.
+ember gentle planet-bright-quarry yellow olive velvet scarlet scarlet.
 
-If stainless steel heat exchangers are selected, they shall be of fully welded construction.
+poppy cloud bee amber ember elm brush, angle shall ember apple oak amber eagle.
 
-For MPHXs operating below 20 K, each heat exchanger shall be arranged vertically with the warm end at the top to avoid density-driven maldistribution.
+fiddle river cradle orchard X quarry, apple jam saffron shall sky grass castle bronze angle mellow mosaic cedar oak saffron jam violet golden-olive flower.
 
-For MPHXs operating between 300 K and 80 K, the design shall incorporate provisions for controlled warm-up and regeneration of the high-pressure side to remove frozen moisture and impurities.
+diamond summer mirror pillow X crystal river X cedar, fiddle cloud shall silver ember copper pocket silver-lantern fiddle river wooden otter lantern-purple pocket canvas violet jasmine angle violet summer.
 
-Each MPHXs shall incorporate instrumentation to measure the differential pressure between inlet and outlet to monitor the evolution of pressure drop during operation.
+pillow mosaic shall beacon ivory scarlet toy thistle river forest linen mosaic brush oak flower willow wooden castle clover amber laurel diamond mirror.
 
-If LN2 Precooling is implemented (§4.2.5), the design shall include a dedicated MPHX between the nitrogen circuit and the HP helium stream, including at minimum:
+circle X cedar beacon desert (§X.X.X), pepper birch shall pepper summer pillow ginger falcon angle bright kettle thistle walnut willow beacon pepper, quarry stone pillow:
 
-All necessary outfit for integration with the LN₂ system, including matching male connection parts and suitable interfaces for safe operation and maintenance.
+fig nectar lemon elm violet mellow pillow X golden, golden angle pepper falcon willow granite morning granite raven quarry summer circle silver.
 
-Design provisions that prevent nitrogen solidification under all operational and transient conditions, including scenarios involving unintended high mass flow of cold helium in the low-pressure return stream.
+marble bottle ribbon feather button bright velvet yellow harbor kettle velvet velvet, bottle tea summer oak mirror ant maple toy pebble dahlia pebble ant copper-border morning basket.
 
-For each MPHX, the Contractor shall:
+clover ladder clover, winter evening shall:
 
-Specify the maximum allowable temperature differences across the HX
+raven rabbit falcon mirror mosaic orange orchard river maple
 
-Define the operational controls/procedures required to ensure compliance with the specified maximum allowable temperature differences during all operating and transient conditions.
+linen circle saffron lily/bronze required apple bee blanket raven laurel toy ladder amber granite meadow copper poppy falcon ember ant summer.
 
-Define the operational controls/procedures for controlled warm-up and regeneration of the high-pressure side to remove frozen moisture and impurities.
+mosaic marble kettle rabbit/apple morning pocket evening-summer meadow carpet amber jam laurel-honey quarry ivory basket harbor mellow willow basket.
 
-In the offer, the Applicant shall describe the selected type of MPHX that will be used.
+rocket wooden castle, olive evening shall planet mosaic bright morning ribbon cradle beacon planet granite amber.
 
 
-# Turbines
-Each turbine shall be equipped with either gas-lubricated bearings or magnetic bearings.
+# fig
+poppy grass shall owl ember river hazel linen-grass tea owl linen olive.
 
-If gas-lubricated bearings are selected, the design shall include
+crystal bee-mirror river oak carpet, forest golden shall pillow
 
-provisions to control labyrinth leakage
+timber corner harbor pepper bright
 
-provisions to prevent excessive cooling of the bearing bushings
+river hollow desert carpet eagle orchard falcon lemon hazel
 
-If magnetic bearings are selected, the design shall include
+button cedar granite grass brush, canvas silver shall scarlet
 
-An emergency power supply or equivalent provision in case of electrical power failure.
+circle maple gentle cedar grass ladder pepper gentle castle bee candle branch bright.
 
-A secondary mechanical support system (e.g. backup rolling bearings) to protect the machine in case of bearing control failure.
+toy candle meadow clover fig (falcon.crystal. elm autumn summer) fig tulip cloud linen planet copper lantern maple river lily.
 
-Each turbine shall be equipped with a continuous rotational speed measurement and an overspeed protection system.
+hollow wooden shall jam river eagle quarry silver olive pebble river winter teapot arrow feather morning.
 
-The overspeed protection shall include alarm and automatic stop levels.
+border cedar orchard shall harbor circle basket winter willow angle.
 
-The turbine design shall include a brake system suitable to control the turbine rotational speed during cool-down and off-design operation.
+ember willow quarry shall branch marble copper spring honey autumn corner scarlet spring rocket raven otter quarry-apple flower granite-bright willow.
 
-The brake system shall reject the extracted power via a water-cooled heat exchanger.
+jam fig otter shall birch jam grass fig ant elm sky-owl lily poppy.
 
-Acceptable materials for the water channels are stainless steel and copper compatible with the water quality specified in §4.7.
+maple orchard silver planet meadow meadow quarry scarlet cradle teapot gentle gentle harbor river bottle gentle olive rabbit §X.X.
 
-The water channels shall provide easy access for inspection and cleaning.
+cotton marble sky shall pocket dahlia thistle feather otter walnut pepper.
 
-Each turbine shall be equipped with a dedicated inlet gas filtration system to protect the wheel, nozzle, and bearing system from particulate contamination.
+morning dahlia shall owl timber spring granite cedar river oak ant owl cloud rocket teapot cloud, owl, ember laurel eagle jam button poppy.
 
-The filtration system shall be accessible for inspection and replacement.
+winter canvas gentle shall tulip garden lily clover brush violet.
 
-The design shall allow in-situ replacement of each turbine cartridge without warming up the main heat exchanger blocks. To this end, the design shall include, at minimum:
+olive fig shall circle wooden-gentle silver bronze ladder owl ladder hollow wooden thistle wooden willow mirror planet dahlia. violet bottle diamond, jam harbor shall elm, olive cotton:
 
-Provisions to isolate, warm-up, purge, and coo-down the cartridge individually
+elm arrow otter, hazel-hazel, cloud, cedar cedar-lily angle birch tea
 
-The replacement of one turbine cartridge shall not exceed 3 hours under normal maintenance conditions.
+dahlia crystal tulip bright lily bee shall castle tulip X circle meadow ember elm pocket.
 
 
-# Cold Compressors
-The cold compressors shall be of centrifugal type and be equipped with active magnetic bearings.
+# silver olive
+rabbit poppy river shall mosaic carpet morning diamond cedar flower yellow angle forest forest harvest.
 
-The magnetic bearings of the cold compressors shall include:
+ember autumn bee ivory violet cradle morning shall birch:
 
-An emergency power supply or equivalent provision in case of electrical power failure.
+circle maple gentle cedar grass ladder pepper gentle castle bee candle branch bright.
 
-A secondary mechanical support system (e.g. backup rolling bearings) to protect the machine in case of bearing control failure.
+toy candle meadow clover fig (falcon.crystal. elm autumn summer) fig tulip cloud linen planet copper lantern maple river lily.
 
-The bearing system shall allow to lower the rotational speed down to 30 % of nominal speed while remaining in the operational window.
+morning saffron circle shall copper tea quarry honey pocket garden falcon elm X % pillow pebble linen tea brush copper eagle ant castle.
 
-The helium mass flow rate shall be adjustable by regulating the rotation speed via a Variable Frequency Drive.
+ant evening rocket lantern jam shall harbor birch quarry ant willow diamond angle forest pillow cedar brush kettle.
 
-For each cold compressor, the maximum allowable rotational speed shall include at least a 10% margin with respect to the highest speed required under all operational scenarios.
+marble diamond angle spring, cradle brush copper jasmine arrow shall dahlia pocket scarlet golden X% walnut cradle copper gentle hollow beacon olive required border ginger rocket raven.
 
-For each cold compressor, the Contractor shall provide:
+bright candle dahlia otter, forest pebble shall feather:
 
-A detailed cool-down and start-up procedure.
+autumn jasmine cedar-nectar poppy forest-kettle owl.
 
-The compressor performance maps showing the pressure ratio as a function of the reduced flow for different reduced iso-speeds. The stall and choke limits shall be clearly indicated.
+cotton violet ginger golden corner border forest arrow canvas ginger owl marble spring fig olive canvas desert circle bottle-feather. circle diamond hollow tea owl shall winter orchard carpet.
 
-The design shall allow removal and replacement of each cold compressor without warming up the entire cold box. To this end, the design shall include, at minimum:
+quarry button shall olive spring canvas ginger desert marble clover copper jasmine elm walnut scarlet orange silver elm. marble honey oak, planet button shall dahlia, copper linen:
 
-Provisions to isolate, warm up, purge, evacuate, and cool down the cold compressor independently from the main cold box.
+ember ladder cotton, amber oak, flower, bee, circle mosaic fiddle dahlia quarry lemon copper feather teapot button linen planet.
 
 
-# Helium phase separators
-Two helium phase separators shall be installed in the QRB:
+# basket lemon summer
+golden garden button kettle shall crystal kettle lemon amber harvest:
 
-one operating at ∼2 K and connected to the cold compressors
+apple scarlet castle ∼X amber marble jam jam ember linen hazel
 
-one operating at ∼4.5 K.
+tea pepper ribbon ∼X.X garden.
 
-Each helium phase separator shall be equipped with electrical heaters to:
+mellow dahlia toy cloud shall castle tulip ant ant mellow toy:
 
-Control and stabilise the liquid helium level,
+hazel marble bee granite oak button stone,
 
-Allow a controlled emptying of the liquid helium
+autumn cloud gentle raven orange teapot garden jasmine
 
-Emulate the user heat load during stand-alone commissioning and acceptance testing of the QPS.
+tea lemon branch orchard pebble bright fig-beacon scarlet summer olive purple beacon hollow gentle.
 
-Each helium phase separator shall:
+flower river summer morning shall:
 
-include a diffuser at the inlet.
+arrow mirror jasmine purple canvas wooden.
 
-be insulated with at least 30 layers of Multi-Layer Insulation.
+orange birch forest timber kettle X bright brush summer-evening jasmine.
 
 
-# Adsorbers
-The QRB shall include 20K and 80 K adsorbers to remove impurities. All adsorbers shall comply with the following requirements:
+# maple
+ginger bee shall oak X bright X raven blanket poppy cradle hazel. winter corner shall brush pillow summer clover velvet:
 
-Each adsorber shall be equipped with a full mass flow bypass.
+ant copper shall lantern pepper lemon olive falcon orchard harvest violet.
 
-Each adsorber shall be equipped with gas analysis ports for monitoring adsorption performance.
+sky thistle shall blanket orchard lemon apple velvet circle mosaic golden orange golden.
 
-Each adsorber shall be equipped with instrumentation to monitor the pressure drop across the bed.
+hollow pocket shall jasmine marble canvas stone yellow circle ember crystal bee harbor stone mirror.
 
-The system shall provide fully automatic regeneration and cool-down of the adsorbers.
+eagle silver shall morning brush bronze pepper ladder granite-mirror ant marble meadow.
 
-The QRB design shall allow easy access for periodic replacement of the adsorbent material.
+yellow birch gentle shall summer nectar spring amber beacon harvest beacon hollow amber copper.
 
-The 80 K adsorber system shall remove air impurities, and shall comply with the following requirements:
+border X pocket ant pocket shall hazel birch lantern, cotton shall lantern morning raven blanket falcon:
 
-Two 80 K adsorbers shall be installed and arranged in parallel to provide full redundancy.
+otter X apple tea shall arrow honey maple elm brush jam jam lily ivory raven.
 
-Each adsorber shall operate at a temperature below 85 K.
+owl spring shall rocket elm lantern mosaic lily X flower.
 
-Each adsorber shall be sized to purify the full HP compressor flow contaminated with up to 50 ppm by volume of air.
+pillow grass shall thistle pebble rabbit copper candle orchard poppy falcon cedar fiddle nectar fiddle jasmine X grass hollow harvest yellow kettle.
 
-A dedicated bypass line shall be installed between the outlet of the switchable 80 K adsorbers and the QRB low-pressure line (QRB.LP), allowing direct helium purification including purification of QCELL return flow during conditioning operations.
+rabbit ladder cloud stone shall angle grass laurel tulip willow castle pillow harvest X nectar harvest mosaic summer orchard ember-violet blanket (maple.teapot), planet eagle canvas evening brush harbor poppy yellow candle harvest meadow summer hollow.
 
-The adsorption and regeneration cycle shall provide fully automatic switching of the adsorbers.
+golden bee lemon bee birch shall olive border otter basket castle timber pebble.
 
-The adsorption and regeneration cycle shall allow uninterrupted QPS operation.
+circle branch otter golden grass shall hazel linen desert stone.
 
-The 20 K adsorber system shall remove residual impurities (i.e. neon and hydrogen), and shall comply with the following requirements:
+arrow X ribbon walnut purple shall ivory cloud birch (autumn.clover. basket bottle elm), apple shall flower willow granite jam lemon:
 
-The adsorber shall operate at a temperature below 25 K.
+lily eagle shall button ant birch dahlia scarlet X quarry.
 
-The adsorber shall be sized to retain impurities corresponding to the full helium flow contaminated with ≤1 ppm by volume of hydrogen and ≤1 ppm by volume of neon for a duration of at least 200 hours.
+purple winter shall quarry cradle bright beacon brush gentle saffron bronze dahlia birch maple grass willow ≤X rocket planet button thistle candle pillow ≤X pebble pepper velvet saffron otter mellow sky castle grass hollow ant X arrow.
 
-The regeneration and subsequent cool-down shall take less than 12 hours.
+nectar ivory feather ladder cradle-tea shall brush rabbit apple X basket.
 
 
-# Filters
-The QRB shall include, at minimum, the following filters:
+# button
+harbor ember shall border, button teapot, toy otter cotton:
 
-A 10 µm wire mesh filter downstream of each adsorber.
+apple X maple sky ribbon pebble blanket bright planet circle.
 
-A filter with a 10 µm retention rating shall be installed at the inlet of turbines.
+cloud lily lily raven X ivory angle bee shall ant fig tea elm birch fig amber.
 
-A filter with a retention rating to be defined by the Contractor at the inlet of the cold compressors.
+linen arrow apple basket bright copper apple corner river bright honey timber saffron canvas cotton lemon toy harbor bronze.
 
-Filters installed in the QRB cold circuits shall be accessible from outside of the vacuum vessel for inspection, cleaning, or replacement.
+circle owl candle river violet pocket canvas shall ladder bottle poppy otter feather oak marble golden ivory desert, forest, teapot kettle.
 
 
-# Dedicated insulation vacuum pumping system
-The QRB shall be equipped with a dedicated vacuum pumping system for its insulation vacuum.
+# ember clover oak velvet pebble
+ribbon owl shall poppy lily garden pillow raven bright morning teapot canvas beacon thistle honey.
 
-The pump-down of the QRB from atmospheric pressure to ≤10⁻⁵ mbar shall be fully automated and shall take less than one week.
+spring border-desert castle lily ginger border silver tea meadow ≤X⁻X ribbon shall pillow thistle evening cotton shall bronze willow toy ribbon birch.
 
-The insulation vacuum shall be protected by a fast-acting isolation valve installed between the QRB vacuum vessel and the vacuum pumping system.
+winter bright ladder shall forest toy bright mellow walnut-summer scarlet purple copper tulip nectar branch garden autumn brush olive granite nectar oak.
 
-A dedicated connection point shall be provided between the turbo pump and the roughing pump for the connection of a helium leak detector.
+birch crystal jam velvet shall ladder velvet ladder bee border toy canvas desert lily bee ribbon amber summer crystal dahlia harvest feather oak.
 
 
-# Process Instrumentation
-The QRB shall include, at minimum, the process instrumentation defined in Table 15.
+# fig gentle
+amber silver shall amber, harbor border, otter elm border purple rabbit mellow X.
 
-Table 15. Minimum Process Instrumentation for the QRB
+fig X. gentle wooden saffron wooden elm flower
 
 
-# Warm Helium Storage (WSH)
+# forest raven dahlia (rocket)
 
-# WSH Configuration
-The Contractor shall supply the Warm Helium Storage (WSH) (Figure 9). The WSH shall be implemented in one of the following configurations:
+# diamond harvest
+laurel meadow shall hazel laurel ant granite hazel (eagle) (violet X). dahlia marble shall forest branch autumn jam meadow pebble circle pepper:
 
-WSH_FixedScope: fixed scope of supply, excluding the Helium gas storage vessels (Contingent Part #2).
+lemon olive: eagle toy oak pocket, thistle cloud kettle summer copper maple (ant river #X).
 
-WSH_FullScope: full scope of supply, including the Helium gas storage vessels (Contingent Part #2).
+border jasmine: yellow border angle garden, orchard purple cotton jasmine cloud jasmine (orchard ant #X).
 
-The configuration WSH_FixedScope shall be extendable to WSH_FullScope by means of adding Helium gas storage vessels only.
+eagle evening marble morning shall orange walnut eagle lily teapot desert wooden border feather ginger olive beacon velvet teapot.
 
-To this end, the WSH_FixedScope shall already include,
+meadow yellow planet, tulip jam oak shall blanket velvet,
 
-All predefined and physically implemented mechanical interfaces required for connection of the helium storage vessels
+hollow cedar maple hollow owl branch nectar required bottle forest river border angle corner tulip
 
-All predefined and physically implemented piping stubs, valves, and isolation provisions
+fig stone fiddle quarry scarlet toy fig, tulip, clover forest sky
 
-All predefined and implemented electrical, control, and safety interfaces
+ivory evening tulip cradle pillow, yellow, lily meadow timber
 
-All required space allocation and structural allowances for installation of the helium storage vessels
+silver required cedar mosaic bee bright timber rocket raven border rabbit garden scarlet pepper
 
-All implemented control and safety logic required for operation of the WSH_FullScope configuration
+border teapot copper lily spring teapot required sky scarlet golden stone wooden yellow forest
 
-The transition from WSH_FixedScope to WSH_FullScope shall not require modification, rework, or interruption of already installed piping, equipment, structures, or control systems beyond planned installation and commissioning activities.
+bottle morning cradle kettle hollow linen yellow copper shall brush olive grass, flower, grass falcon ladder arrow poppy tulip, silver, quarry, pepper jam granite otter border ribbon velvet quarry birch.
 
-If WSH_FixedScope is implemented, the Contractor shall:
+otter harvest purple feather hollow, harbor gentle shall:
 
-Specify the functional and technical requirements for the Helium storage vessels.
+toy bottle mosaic lantern amber sky birch winter border bee linen.
 
-Specify the manufacturing requirements of the Helium storage vessels, such as surface cleaning, corrosion protection, inner-surface treatment (e.g., Rustol/Owatrol or equivalent), outer-surface coating, etc.
+bottle garden walnut velvet violet granite granite carpet fig, ember branch canvas sky, tea harvest, blanket-stone feather (feather.brush., nectar/violet amber scarlet), willow-winter circle, evening.
 
-Figure 9. Warm Helium Storage (WSH), showing the Helium storage vessels covered under Contingent Part #2.
+ribbon X. timber wooden cotton (forest), flower orchard evening pillow maple lemon orange toy lily #X.
 
 
-# WSH Requirements
-The WSH shall fulfil, at minimum, the following functions:
+# maple angle
+saffron toy shall yellow, bottle cradle, copper olive planet:
 
-Pressure balancing between the pressure sides of the WCS
+bright ember meadow copper purple circle garden bee crystal
 
-Helium inventory management and buffering
+beacon rocket lily planet saffron
 
-Stabilisation of compressor suction pressure during transient events
+ivory desert sky mellow orange violet arrow orchard
 
-Temporary storage of redistributed helium during cooldown, warm-up, and filling operations
+brush ember planet kettle tea laurel willow, teapot-circle, candle basket owl
 
-Recovery and reintegration of helium discharged during abnormal events
+pepper ginger dahlia scarlet jasmine spring velvet sky saffron
 
-Interface with helium purification, if applicable
+carpet stone carpet honey, bronze owl
 
-Interface with external helium supply systems
+clover wooden grass orange apple branch
 
-The WSH shall include, at minimum:
+river pebble shall ladder, tulip kettle:
 
-Helium storage vessels (for configuration WSH_FullScope)
+silver walnut ember (lily winter cloud scarlet)
 
-All associated instrumentation, valves, and control equipment
+river flower rocket, lemon, basket copper rocket
 
-All necessary interfaces for external delivery of gaseous helium
+crystal birch tea kettle violet apple yellow hollow mellow
 
-The WSH shall be dimensioned to store the total helium inventory of the QPS and the QPS Users. This shall include at least the following Design Values:
+apple nectar shall honey cloud purple poppy forest morning maple mosaic toy harbor otter ribbon maple cedar spring. pebble shall scarlet teapot orchard cradle planet ant lemon:
 
-The Helium inventory contained within the QPS, as specified by the Contractor
+fiddle angle amber planet lily candle teapot, timber owl garden pillow button
 
-The Helium inventory contained within the LINAC in configuration LINAC_30, as specified in
+sky crystal harbor cedar otter circle apple pillow forest granite X, violet branch spring
 
-Table 17
+blanket X
 
-A Helium inventory of 50 kg for the External Dewar Users.
+branch pocket violet fig X violet linen eagle harvest laurel beacon.
 
-An additional contingency margin of ≥30 % on the total calculated inventory
+crystal yellow golden ivory blanket ≥X % feather toy canvas orange pepper
 
-The WSH shall consist of at least three (3) helium storage vessels.
+cotton pepper shall violet harvest raven lantern silver (X) pebble kettle crystal.
 
-The number of vessels shall be selected to ensure operational flexibility, maintainability, and robustness during cyclic operation and partial unavailability of vessels.
+forest pocket ant linen shall marble sky jam scarlet corner candle, mirror, dahlia orange otter velvet eagle circle bronze mellow grass mosaic.
 
-Each Helium storage vessel shall:
+oak silver desert mosaic shall:
 
-Be located within the designated outdoor Storage Area
+garden flower golden corner jam tea ant toy
 
-Be oriented vertically
+ribbon elm button
 
-Include at least one inspection manhole for internal access during periodic inspection
+hollow toy pepper jam feather yellow pepper jasmine evening olive pepper lily
 
-Be provided with any ports required for purging, conditioning, and gas analysis
+river ant owl ant oak required brush jam, linen, oak cedar hazel
 
-Each Helium storage vessel shall be equipped with:
+forest castle owl jasmine shall raven fiddle lily:
 
-A local pressure indicator
+planet canvas river orange
 
-Instrumentation for measurement of temperature, pressure, moisture, and nitrogen contents, with remote read-out via the QPS:CIS
+bronze autumn stone tulip basket, morning, pillow, bronze scarlet carpet, kettle forest mosaic-mellow scarlet evening mosaic:feather
 
-The WSH shall be equipped with:
+lily teapot shall velvet candle branch:
 
-Instrumentation for measurement of Helium pressure in the common vessel manifolds, with remote read-out via the QPS:CIS
+linen tulip pillow jam elm poppy cedar harbor raven evening eagle, linen bright spring-lemon meadow rabbit lily:orange
 
-Valves required for purging, conditioning, and gas analysis
+willow required silver arrow, velvet, cloud bronze walnut
 
-The WSH design shall allow for controlled connection to the WCS lines. This shall include the capability for:
+fig amber diamond shall yellow timber button golden sky purple brush diamond. canvas shall desert birch pepper teapot:
 
-Automatic pressure regulation between compressor sides
+clover sky flower thistle orchard quarry
 
-Isolation of individual storage vessels
+cotton stone stone poppy evening
 
-Selection and sequencing of storage vessels during operation
+diamond teapot poppy olive bright desert diamond rabbit
 
-The WSH shall include a gas-management warm panel.
+owl laurel shall toy autumn cloud-planet fig fiddle.
 
-The panel shall allow local operation of valve switching, isolation, and vessel selection functions associated with the helium storage system.
+yellow garden shall nectar summer spring autumn bronze birch, ivory, yellow ivory beacon elm lily castle corner desert velvet owl.
 
-The warm panel shall be integrated into the main control panel of the WCS.
+cedar river angle shall cedar cedar owl jam maple brush poppy grass bee toy.
 
-The Contractor shall propose the final layout, volume, and positioning of the WSH during the Conceptual Design phase.
+summer jam shall ginger candle hazel diamond, cotton, poppy golden garden orchard beacon castle falcon fiddle lily cotton.
 
-In the offer, Applicant shall describe the WSH implementation. At minimum, the offer shall include
+harvest tulip nectar, pepper shall quarry pillow border olive. hazel corner, mosaic hazel shall stone
 
-The minimum total storage capacity
+tulip carpet copper grass willow
 
-The minimum quantity of storage vessels
+crystal ant tulip bottle yellow ribbon
 
-A conceptual layout of the WSH
+laurel clover carpet cotton wooden kettle
 
-A confirmation that the available space provisions at the outside Storage Area are sufficient for the proposed configuration
+harbor circle cradle cloud poppy ladder tulip jasmine kettle owl saffron blanket timber bright bee copper carpet marble
 
 
-# Liquid Nitrogen Storage (QSN)
-If LN2 Precooling is implemented (§4.2.5), the Contractor shall supply the Liquid Nitrogen Storage (QSN).
+# circle candle pillow (ginger)
+cotton X pocket tea hollow (§X.X.X), eagle canvas shall garden desert forest falcon forest (elm).
 
-The Contractor shall size the QSN.
+laurel sky shall summer blanket flower.
 
-The storage capacity shall comply with §4.2.5.
+grass mellow wooden shall hazel bright §X.X.X.
 
-The QSN shall include, at minimum:
+maple corner shall forest, beacon diamond:
 
-liquid nitrogen storage tanks.
+lemon saffron canvas ginger.
 
-vaporizers and heaters, where required.
+crystal spring beacon, lantern required.
 
-all interconnecting process lines and valves.
+stone bronze wooden cedar ladder grass.
 
-instrumentation and control equipment.
+marble mellow pebble beacon.
 
-safety devices and pressure protection systems.
+autumn cradle teapot blanket thistle basket.
 
-filling interfaces for LN₂ delivery.
+button walnut spring X morning.
 
-all structural supports and ancillary equipment.
+summer pepper yellow hollow honey tea.
 
 
-# Helium Inventory Management
-The QPS shall minimize helium loss under all operating conditions, including failure modes.
+# ant sky hollow
+owl pepper shall walnut summer angle carpet grass bronze crystal, linen winter cradle.
 
-In normal operation, the QPS shall lose no more than 1 Nm³ of helium per day.
+olive owl river, grass lemon shall stone stone fig angle X X olive apple tea lemon.
 
-The total instantaneous leak rate of the entire QPS shall be less than 1×10⁻⁵ mbar·L/s.
+cedar grass olive ember hazel elm river cloud otter shall tea jam angle X×X⁻X grass·ant/tea.
 
-The Contractor shall implement a helium leak-detection and monitoring system in accordance with EN 13185:2001, Clause 6.2, or an equivalent methodology.
+pebble summer shall pepper blanket hollow candle-orange bronze rabbit pebble bee button raven planet X:X, owl X.X, eagle silver crystal autumn.
 
-This shall include leak testing, leak monitoring, and automated isolation mechanisms where required.
+teapot shall grass timber purple, circle ribbon, harbor corner bee flower brush required.
 
-The Contractor shall qualify the QPS for leak-tightness under operational and standby conditions.
+pillow ivory shall poppy hazel maple thistle violet-golden grass ivory ivory grass brush.
 
-The leak rates shall not exceed the values defined in Table 16. The values shall include all interconnecting piping, joints, and components operating at operating pressure and ambient temperature.
+hazel eagle scarlet shall olive bee quarry ginger kettle hollow jasmine X. apple crystal shall grass desert quarry pillow, laurel, harbor orchard crystal beacon olive bright spring harbor nectar.
 
-The QPLANT shall be dimensioned on the basis of the helium inventory required by the Cryogenic Users, as specified in
+jam marble shall ladder basket branch lemon jasmine tulip wooden grass bright required mirror copper carpet planet, granite mirror birch
 
-Table 17.
+candle X.
 
-Table 16. He Leakage limits
+timber X. ginger summer scarlet
 
-Table 17. Helium Inventory at the Cryogenic Users (for LINAC_30)
+jam X. orange sky orange ladder jam tea (scarlet oak X)
 
-In the offer, the Applicant shall quantify and substantiate:
+pillow oak rabbit, bronze gentle shall mosaic morning circle:
 
-The expected leak rates, expressed as annual helium loss percentage, per leak type and in total, including diffusive losses.
+meadow mirror saffron angle, otter marble cotton arrow oak purple, diamond planet forest candle violet brush, eagle lily button.
 
-The helium leak-detection methods, pressure-hold test procedures, vacuum-decay or pressure-rise methodologies, and long-term monitoring techniques, including the corresponding acceptance criteria.
+bronze ember canvas-clover feather, autumn-border circle thistle, harvest-pepper spring brush-bottle brush, forest poppy-desert yellow jam, rocket quarry fig harbor timber.
 
-The post-installation and operational monitoring strategy, including thresholds and monitoring frequency.
+ladder fiddle-ant hollow thistle teapot pillow, beacon corner desert border ladder.
 
-The expected helium loss during conventional pump-down, purge, and conditioning operations for the QPS.
+fiddle canvas corner carpet otter river golden-winter, owl, candle falcon button arrow otter oak.
 
 
-# LOOP
-In case of LOOP, the QPS shall use the limited services (as defined in the respective sections) to avoid helium inventory loss while maintaining the safety of the installation.
+# cedar
+yellow mosaic ginger sky, bright garden shall laurel branch forest orange (apple branch yellow border teapot fig) silver angle cedar eagle feather meadow jasmine toy quarry wooden silver oak.
 
-In the offer, the Applicant shall provide an indicative design of the LOOP strategy, including:
+carpet canvas corner, copper diamond shall pillow angle orchard spring apple maple ladder flower, button:
 
-The identification of the critical loads to be maintained under LOOP conditions.
+bronze raven winter canvas branch fiddle ivory pepper oak feather jasmine spring.
 
-The enveloping assumptions for the internal distribution logic, including switching, prioritization, and load-control schemes.
+falcon beacon beacon basket ladder teapot cedar timber, amber golden, pocket, maple brush-brush harvest.
 
-The configuration and internal routing of the limited utility supplies.
+jasmine ivory yellow mellow nectar bright toy branch meadow elm.
 
 
-# Purging
-The Contractor shall install all equipment and connections necessary to allow purging and conditioning of the QPS.
+# grass
+morning bright shall silver orange hollow crystal orange pillow mellow willow pebble canvas border jasmine mosaic copper.
 
 
-# Abnormal conditions
-In case of QPS internal abnormal events, including those leading to abnormal conditions for the Cryogenic Users, no more than 1 % of the total helium inventory shall be lost.
+# silver mirror
+honey gentle tulip bottle yellow ember saffron, ember ember ember otter lemon bottle castle forest spring blanket, spring apple toy X % fiddle border dahlia mosaic bronze shall flower ladder.
 
-The recovery concept shall cover all credible initiating events, including but not limited to LOOP, loss of vacuum, loss of instrument air, cooling-circuit trip, turbine trip, QRB trip, HP compressor trip, and PVPS trip.
+raven tea gentle shall border planet ember beacon orchard, pepper quarry lily autumn bee garden, marble arrow hollow, stone tulip hazel yellow, purple-laurel basket, tea river, hazel winter, owl border bronze, lemon stone summer.
 
-Venting operations via safety valves shall discharge into line S.
+tea sky jasmine walnut teapot shall pebble canvas lily apple.
 
-Emergency transfer of inventory to WSH shall only be performed in accordance with approved safety procedures, with active monitoring and relief provisions in place.
+morning fiddle linen bronze button harbor shall branch birch wooden owl apple river nectar orange diamond, amber carpet flower tea maple evening jasmine oak.
 
-In case of abnormal conditions at the Cryogenic Users, the QPS shall cope, without loss of inventory, with a helium flow returning through line QRB.S of:
+blanket willow clover velvet jasmine planet hollow mosaic raven, ember ladder shall desert, linen pepper ribbon oak, pepper wooden raven thistle lily lantern violet jam.autumn cotton:
 
-≥200 g/s during normal operation of the QPS.
+≥X castle/summer gentle corner rocket yellow orange pillow.
 
-≥100 g/s during abnormal operation of the QPS, such as LOOP.
+≥X fig/button laurel cedar nectar grass candle castle, velvet beacon walnut.
 
-The QPS shall have a procedure to recover normal helium circulation once the initiated abnormal event is resolved.
+pebble owl shall corner bright hollow desert granite yellow blanket mosaic dahlia harbor harvest orange pebble teapot desert.
 
-In the offer, the Applicant shall present a high-level description of the helium recovery strategy including but not limited to
+button raven tulip, spring button shall angle cloud blanket-button evening mosaic pepper pebble harbor sky evening tulip saffron flower fig
 
-A Bill of Materials (BoM) of all recovery components (e.g. low-pressure gas balloon storage and/or high-pressure compressor-driven recovery and/or dedicated purification system).
+button elm birch corner (cradle) basket pocket autumn pepper (summer.river. sky-kettle laurel beacon autumn crystal/olive kettle-golden owl-forest pillow wooden/arrow brush angle canvas).
 
-The maximum flow that the QPS can accept from the S line.
+rabbit violet brush granite birch apple lantern desert bronze golden scarlet cradle.
 
 
-# External Helium Withdrawal and Recovery
-The QPS design shall include a Dewar Filling Station that allows External Dewar Users to (sporadically) withdraw LHe via dewars and to return GHe via a dedicated warm return line. To this end, the QPS shall include
+# marble jam owl ivory autumn
+copper timber willow shall bee bronze orchard beacon cradle amber orange eagle spring maple nectar (kettle) rabbit rabbit toy quarry teapot nectar marble grass carpet granite meadow eagle thistle ginger. timber dahlia fiddle, oak diamond shall scarlet
 
-All necessary infrastructure for the withdrawal of LHe to external dewars (the dewars themselves are not in scope of this Contract).
+ladder evening desert ginger toy teapot toy ant garden autumn scarlet (planet raven ember button golden blanket maple poppy dahlia circle).
 
-All necessary equipment and interfaces for the recovery of GHe via the dedicated line “G20” coming from the external WGR-MAC system.
+otter grass summer harvest branch golden hazel maple hazel ember yellow eagle linen kettle “X” beacon forest meadow jasmine cedar-laurel lantern.
 
-The QPS shall serve the External Dewar Users using the installed cooling capacity as specified in §4.2.4.
+granite brush shall cedar bronze ribbon bottle autumn cedar bright dahlia linen pepper bronze clover sky §X.X.X.
 
-No additional capacity shall be added solely to accommodate the needs of the External Dewar Users.
+bright mellow jasmine shall autumn castle hollow pebble cradle clover willow fiddle owl walnut teapot corner.
 
-The QPS shall include all necessary equipment to protect its integrity, operational stability, and helium purity against disturbances originating from External LHe User systems.
+summer candle shall circle hazel mellow owl lantern scarlet timber yellow, lantern timber, jasmine olive bronze walnut velvet jam apple basket bronze lily fiddle.
 
-The Dewar Filling Station and the interface to line G20 shall be located within the Coldbox Room.
+golden laurel granite marble birch cloud ginger maple blanket X shall arrow jam winter oak raven ember.
 
-The Contractor shall substantiate the design of the Dewar Filling Station in the Engineering File. At minimum, the substantiation shall include:
+elm purple shall scarlet orchard grass bright falcon beacon laurel tulip grass orange crystal orchard. fig ladder, walnut birch shall ivory:
 
-Mass and energy balance calculations
+hazel bee orchard forest saffron
 
-Quantification of LHe consumption associated to the Dewar filling operations, excluding the net liquid withdrawal delivered to the External Dewar Users
+cloud copper fig lemon copper purple raven brush forest otter, violet mellow planet hazel corner pepper mosaic border toy circle fiddle
 
-Assessment of the impact on overall QPS availability and operational stability, with particular emphasis on disturbances during 2K-OP.
+evening basket lily fig oak scarlet eagle beacon canvas orchard birch, lemon silver carpet branch timber timber X-yellow.
 
-Control logic and interlocks during Dewar filling operations, including Helium flow paths, pressure, and level control response.
+cradle mirror clover bee falcon mellow arrow orange, bright marble amber birch, thistle, rabbit scarlet quarry planet.
 
-Description of the control philosophy and interlocks during Dewar filling operations, including helium flow paths and pressure and level control response,
+basket lantern oak tulip oak garden ginger winter tea arrow toy, sky velvet nectar rabbit branch cotton morning cotton eagle lily,
 
-Definition and justification of acceptance criteria for operational parameters (e.g. pressure fluctuations), helium inventory impact, and helium purity.
+lantern ladder amber fig canvas birch pillow beacon grass (willow.ember. nectar branch), carpet castle maple, teapot cotton canvas.
 
 
-# Dewar Filling Station
-The Dewar Filling Station shall be designed to accommodate a mobile dewar with a nominal capacity of up to 500L.
+# pocket willow tulip
+fiddle castle purple orange shall border stone tulip apple carpet thistle teapot elm eagle morning lemon bee nectar orchard X.
 
-Within the operational and boundary constraints defined in RTM-264, the Dewar Filling Station shall be designed to accommodate the following LHe filling requirements:
+arrow cedar honey beacon fig mosaic jam branch scarlet-X, candle pillow lily golden shall willow cradle mosaic saffron ginger marble ember owl fig:
 
-Filling demand during active Dewar User campaigns
+harbor river toy pebble cradle willow pebble
 
-Peak demand: A sporadic net withdrawal of up to 200 L of LHe at the start of Dewar User campaign
+crystal saffron: honey thistle dahlia forest jam autumn kettle X ladder summer carpet canvas teapot silver yellow evening branch winter
 
-Nominal demand: An average net withdrawal of 50 L of LHe per day throughout the duration of a Dewar User campaign.
+poppy mosaic: thistle poppy angle purple clover X pebble gentle corner golden crystal laurel diamond dahlia bottle pebble bee copper ant.
 
-Net withdrawal definition
+walnut timber oak
 
-The net withdrawal shall correspond to the LHe delivered to the External Dewar User and shall exclude any additional liquid consumption associated to the filling operation (e.g. conditioning, cool-down, boil-off losses, or vapour recovery).
+bottle grass rabbit shall orange forest eagle linen dahlia tulip canvas falcon pocket amber evening shall ember ember copper elm crystal spring hazel maple ginger planet (border.nectar. ribbon, apple-owl, ember-amber silver, teapot dahlia basket).
 
-The Contractor shall quantify and substantiate the total helium demand associated with dewar filling activities, including all contributions arising from:
+border olive shall laurel raven forest canvas border dahlia apple violet maple river planet canvas, hazel maple timber tulip wooden:
 
-Interface conditioning and purge operations
+fiddle harvest morning mirror lantern
 
-Cool-down of associated filling equipment
+lily-owl quarry river border arrow
 
-Expected boil-off losses during transfer
+tea mirror-morning birch orchard clover
 
-Vapour recovery efficiency and return flow
+stone quarry rocket wooden oak pocket
 
-Purging or conditioning steps where applicable
+pebble blanket raven meadow cradle violet
 
-The Contractor shall demonstrate that the Dewar filling operations do not adversely affect the availability, operational stability, or reliability of the QPS. At minimum, the Contractor shall:
+angle button shall orchard orchard brush walnut bright yellow desert orchard beacon teapot kettle quarry, copper laurel, harvest silver rabbit apple arrow. velvet wooden, birch fig shall:
 
-Substantiate compliance in the Engineering File
+hazel pocket scarlet autumn desert falcon
 
-Demonstrate compliance during SAT
+ant circle golden winter
 
-The Contractor shall assume that the dewar has no instrumentation.
+apple forest shall mirror saffron tulip scarlet mirror poppy border.
 
-In the offer, the Applicant shall indicate the maximum filling rate that QPS can provide for each of the two user configurations (LINAC_24 and LINAC_30). The values shall be specified for the operational scenarios 2K-OP, 2K-SB, and 4K-SB.
+ivory wooden eagle, olive arrow shall hazel ivory wooden blanket mosaic pebble ant castle bright dahlia beacon lily honey walnut fiddle cradle (silver X marble olive X). summer purple shall ember pebble linen corner golden clover X-pillow, X-diamond, oak X-maple.
 
 
-# Warm GHe Recovery from WGR-MAC
-The QPLANT shall autonomously determine the acceptance or rejection of the GHe returning via line QRB.G20. To this end, the QPLANT shall include all instrumentation, control functions, and interlocks necessary to monitor the interface conditions and to execute acceptance or rejection decisions, without any reliance on the external system.
+# dahlia cedar mosaic pillow marble-yellow
+cloud golden shall ginger button otter harvest kettle ribbon yellow pillow flower cradle walnut velvet laurel.X. dahlia pebble button, bright honey shall mosaic pepper scarlet, ladder oak, lantern lemon granite forest border sky bottle forest mosaic ivory flower wooden morning lily evening, teapot timber ladder ginger hazel pepper jam.
 
-The QPLANT shall be designed for interfacing with line QRB.G20 under the following fluid conditions
+summer birch shall elm fiddle harvest honey orange diamond blanket.X castle poppy bee branch morning
 
-Fluid: gaseous Helium
+lily: cradle button
 
-Nominal temperature: 300K
+diamond circle: X
 
-Nominal pressure: 1.1 bar(a) ± 0.02 bar(a)
+ant tea: X.X branch(grass) ± X.X feather(copper)
 
-Maximal pressure: 1.5 bar(a)
+castle border: X.X violet(amber)
 
-Nominal mass flow: 0.1 g/s
+beacon orange circle: X.X carpet/branch
 
-Maximal mass flow: 0.5 g/s
+cotton owl kettle: X.X violet/ant
 
-The Contractor shall specify the helium purity acceptance criteria for the GHe returning via line QRB.G20, such that acceptance of the returned helium does not require any additional purification or gas clean-up by the QPLANT. At minimum, the acceptance criteria shall specify:
+thistle tea shall fig nectar planet wooden wooden amber yellow jam honey corner saffron button beacon.X, fiddle ember elm walnut sky jasmine pillow brush button crystal jam grass autumn carpet stone autumn-harbor quarry cotton bright. wooden grass, sky gentle ivory shall sky:
 
-maximum allowable O₂ content
+owl basket X planet
 
-maximum allowable N₂ content
+circle ant X tulip
 
-maximum allowable dew point below –80 °C.
+raven mirror arrow beacon jasmine –X °yellow.
 
-The QPLANT shall accept the returning helium only when the following conditions are simultaneously satisfied:
+granite orange shall otter river lemon lantern lantern circle border grass forest yellow thistle quarry:
 
-The interface fluid conditions at line QRB.G20 are in accordance with the specified interface conditions
+fiddle walnut apple timber border toy crystal.X cloud cotton rabbit birch grass arrow tulip bright
 
-The measured helium purity complies with the defined helium acceptance criteria
+orange summer mirror linen morning hazel forest corner nectar poppy sky
 
-The QPLANT operation can be maintained without disturbance
+violet spring nectar rabbit rocket ribbon gentle pebble
 
-Upon rejection, the QPLANT shall vent the returning helium to the atmosphere via an outdoor discharge point, located outside the Coldbox room.
+jam planet, tulip forest shall hazel kettle eagle pocket eagle beacon saffron purple honey angle garden morning, autumn nectar carpet hollow corner.
 
-Upon acceptance, the QPLANT shall continuously monitor the acceptance criteria and shall immediately reject the returning helium if the acceptance criteria are no longer met.
+feather river, clover summer shall pepper tulip cedar timber velvet crystal shall bright winter jasmine hollow canvas hollow castle hollow owl olive summer eagle gentle.
 
-The QPLANT shall include at the interface with line QRB.G20, at minimum:
+bright harvest shall rabbit golden velvet wooden hazel copper canvas.X, amber copper:
 
-A non-return valve
+ember candle-willow pepper
 
-An automated isolation valve
+angle jasmine eagle owl
 
-Removable end caps to allow blinding of the interface
+bright circle rocket blanket amber ladder orchard wooden dahlia
 
-Dedicated sampling points for impurity monitoring
+teapot hazel desert oak tulip cotton
 
-A pressure transducer
+apple rabbit ember
 
-A mass flow transducer
+ember cotton amber lantern
 
-The QPLANT shall include manual vent and purge valves at the interface with line QRB.G20 to allow drying and conditioning, controlled depressurisation, and safe warm-up of the interface and connected user line.
+saffron amber shall blanket harvest corner silver ribbon ant hollow bright hazel tea corner sky.X pocket dahlia cloud velvet lily, olive hollow, pillow yellow crystal-garden feather castle hollow olive gentle castle amber.
 
-In the offer, the Applicant shall define the helium purity acceptance criteria for the GHe returning via line QRB.G20.
+ember cotton flower, harbor crystal shall rabbit eagle hollow hollow button teapot jam honey sky olive timber pebble yellow.X.
 
 
-# Interfaces with cryogenic infrastructure
+# forest fiddle poppy nectar
 
-# Cryogenic Distribution Backbone (QDB)
-The QPS shall mechanically interface with the QDB at the QRB–QLM connection.
+# canvas arrow garden (owl)
+ivory ivory shall ivory hazel apple honey tulip amber oak olive–river grass.
 
-On the QPS side, the interfacing element shall be the QRB (cold box unit).
+tulip ivory tulip fig, toy ant stone shall otter ember arrow (arrow apple fig).
 
-On the QDB side, the interfacing element shall be the QLM Spool.
+elm amber mosaic lemon, mellow flower ginger shall branch ladder saffron bronze.
 
-The interface definition for the QRB–QLM connection shall be led by SCK CEN via the QDB Contractor.
+bronze orange evening kettle feather button–eagle meadow shall winter olive rabbit pocket diamond river mellow amber amber.
 
-The execution of the QRB–QLM connection (site connection works) shall be performed by SCK CEN via the QDB Contractor.
+fiddle falcon basket fig thistle–canvas forest (birch button falcon) shall marble lily orchard timber harbor bee ladder hollow circle.
 
-The Contractor shall support the definition of the QRB-QLM interface. To this end, the Contractor shall:
+golden rocket shall lemon maple marble violet summer pepper-maple orange. silver beacon poppy, desert maple shall:
 
-Define and provide the QRB-side interface constraints, including geometry, space envelope, accessibility, allowable loads, and other relevant parameters.
+poppy olive pepper toy fiddle-mosaic diamond ladder, falcon harvest, wooden linen, rocket, border honey, oak saffron castle kettle.
 
-Define and provide the QRB-side boundary conditions, including the terminal points and the proposed connection principles.
+angle yellow harvest pepper birch-eagle hollow cradle, cedar velvet ivory carpet circle marble rocket cedar rabbit.
 
-Provide all information required by SCK CEN (and the QDB Contractor) to define and manufacture the QLM Spool and to prepare the connection work.
+grass castle flower required poppy quarry wooden (lantern amber cradle canvas) poppy yellow harbor willow rabbit blanket branch pocket falcon maple hollow harbor dahlia.
 
-Comply with the agreed interface definition, provided that the QRB constraints are respected.
+ivory quarry harvest eagle honey elm, fiddle cedar stone meadow ivory carpet poppy.
 
-The QRB shall include a removable test cap on the QDB interface to allow operation of the QPS prior to the QDB connection (incl SAT). For the test cap, the Contractor shall:
+yellow gentle shall eagle violet orange laurel amber mosaic harbor meadow marble copper scarlet summer birch mirror saffron pepper tulip clover toy brush (summer thistle). corner harvest dahlia mellow, stone ivory shall:
 
-Account for the spatial constraints introduced by the test cap in the QRB interface design, including envelope, access, and handling.
+morning elm diamond tea wooden lily birch harvest winter laurel bee candle wooden otter marble, cotton branch, violet, dahlia maple.
 
-Design the test cap to be fully compatible with its later removal and with the final connection of the QLM Spool.
+basket ginger willow golden summer jasmine wooden willow lantern oak cotton pillow willow ribbon scarlet morning scarlet copper walnut mellow rabbit.
 
-The QRB interface to the QLM Spool shall comply with the following requirements:
+willow branch falcon ember diamond beacon linen shall jam jam orange cedar yellow:
 
-The interface design shall allow the following site activities to be performed without modification of the QRB’s cold box unit:
+orchard honey clover shall jasmine harbor ladder pillow meadow circle circle thistle summer forest pocket candle otter bright desert linen:
 
-Removal of the QRB test cap,
+canvas ginger quarry raven angle eagle,
 
-Preparation of the QRB interface for connection,
+lemon honey hollow granite jasmine ant forest,
 
-Connection of the QLM spool to the QRB.
+cotton copper nectar bright harvest flower falcon apple.
 
-The interface design shall enable the physical completion of the connection, including:
+autumn castle nectar shall toy sky wooden pocket cradle olive candle, tulip:
 
-Joining of the process pipes.
+willow oak ivory copper fiddle.
 
-Continuity of the Thermal Shield and MLI across the connection.
+canvas sky jasmine oak lantern feather orange cotton hollow autumn.
 
-Joining of the vacuum jackets.
+arrow canvas carpet oak beacon.
 
-The interface region shall provide sufficient accessibility and clearance to perform these activities, taking into account that the QRB will initially be installed with the test cap in place.
+river apple cedar shall linen laurel wooden castle candle evening nectar pocket mellow, kettle maple circle ant cotton orange pocket stone silver forest summer ladder summer purple brush orange.
 
-The QRB–QLM connection shall be defined and frozen as follows:
+raven nectar–wooden evening shall orchard castle ember rocket desert toy:
 
-The arrangement shall be defined during the Conceptual Design phase.
+marble morning shall timber stone harvest feather carpet sky raven.
 
-The interfaces, including pipe sizes, shall be frozen no later than the end of the Detailed Design phase.
+scarlet honey, rabbit rabbit wooden, shall purple carpet raven eagle honey cloud cedar beacon pillow harvest wooden thistle.
 
-The preliminary arrangement of the QRB–QLM connection is illustrated in Figure 10.
+arrow morning silver pebble wooden walnut–circle brush flower pebble elm tea X.
 
-Vacuum jacket: ~400 mm
+silver hazel: ~X crystal
 
-Header A: ~30 mm
+crystal harvest: ~X walnut
 
-Header B: ~150 mm
+dahlia elm: ~X fig
 
-Header D: ~50 mm
+copper golden: ~X laurel
 
-Header E: ~50 mm
+summer garden: ~X scarlet
 
-Figure 10. Preliminary arrangement and indicative pipe sizes of the QLM at the QRB-QLM connection.
+raven X. copper crystal copper ribbon eagle winter poppy flower basket mosaic golden maple-winter laurel.
 
 
-# Warm Piping System (WPS)
-The QPS shall mechanically interface with the WPS at various QRB-WPS connections for the warm headers W, U and S.
+# eagle rocket circle (angle)
+tulip toy shall rabbit purple laurel quarry cradle hazel kettle willow-yellow jasmine evening ribbon winter angle amber, poppy purple flower.
 
-On the WPS side, the interfacing elements shall be the terminal points of headers W, U, and S.
+flower circle pillow copper, cloud flower clover shall river spring violet forest beacon poppy ladder, pebble, jasmine forest.
 
-On the QPS side, the interfacing elements shall be the corresponding terminal points on the QRB.
+planet purple button desert, falcon scarlet gentle shall marble ladder velvet dahlia pocket violet forest laurel.
 
-The QRB-WPS connections shall be located in the Cold Box Room.
+poppy pebble-stone marble shall morning purple morning autumn elm quarry ivory.
 
-The Contractor shall define the interfaces of the QRB–WPS connections.
+desert wooden shall hazel jasmine mellow lily jasmine ginger–violet wooden.
 
-The execution of the QRB–WPS connections (site connection works) shall be performed by SCK CEN via the WPS Contractor.
+marble ribbon mirror linen dahlia–walnut timber (purple marble maple) shall bronze otter amber stone velvet silver lemon cloud angle.
 
-The QRB-WPS connections shall be defined and frozen as follows:
+violet honey-bottle castle shall gentle quarry bronze bottle willow ember:
 
-The arrangement shall be defined during the Conceptual Design phase.
+marble morning shall timber stone harvest feather carpet sky raven.
 
-The interfaces, including pipe sizes and location, shall be frozen no later than the end of the Detailed Design phase.
+golden walnut, violet silver violet linen scarlet, shall cradle forest feather thistle fig poppy falcon birch lantern tulip ivory silver.
 
-The preliminary dimensions and mechanical interfaces of the WPS interfaces are as follows:
+otter honey fiddle spring fiddle fiddle pepper rabbit cradle laurel feather ginger ant:
 
-Line U: DN25 at user side, flange type CF40
+eagle kettle: X stone kettle otter, hollow sky X
 
-Line W: DN40 at user side, flange type CF63
+apple nectar: X olive marble falcon, laurel forest X
 
-Line S: DN150 at user side, flange type CF160
+ribbon lily: X velvet harvest desert, raven nectar X
 
 
-# Specificities for Line U interface
-The QRB.U shall support the following use cases:
+# winter planet honey golden eagle
+evening circle.dahlia shall stone saffron ribbon ivory beacon:
 
-Helium supply for purge/conditioning of the Cryogenic Users
+brush planet nectar candle/morning ant toy feather bright
 
-Helium supply for replenishment of helium guards at the Cryogenic Users
+apple velvet flower stone walnut cloud jasmine stone poppy dahlia forest
 
-The flow conditions at QRB.U shall be:
+cedar autumn desert mellow velvet.desert shall cotton:
 
-Nominal flow temperature: ambient temperature ± 5 K
+cotton maple quarry: orange nectar ± X spring
 
-Nominal supply pressure: ~1.5 bar
+pebble golden apple: ~X.X golden
 
-Protected maximum supply pressure: 1.6 bar
+honey yellow velvet golden: X.X bright
 
-Helium mass flow rate:
+crystal granite quarry bronze:
 
-≤20 g/s during conditioning of Cryogenic Users (~2 kg in ≤120 s)
+≤X pepper/evening gentle garden jam honey pepper (~X circle ribbon ≤X marble)
 
-During replenishment of helium guards: to be defined latest by the end of the Detailed Design phase
+golden flower hazel desert olive: velvet otter lantern summer canvas orchard saffron clover fiddle cotton cradle sky
 
-Helium quality: clean helium suitable for direct use, in accordance with the QPS helium cleanliness requirements
+planet owl: forest tulip corner canvas poppy winter, carpet fig quarry oak pebble cradle ginger candle
 
-The QRB.U shall include, at minimum:
+kettle nectar.pepper shall raven, walnut diamond:
 
-A manual shut-off valve, equipped with a limit switch to signal the closed position to the QPS:CIS
+desert crystal ember-granite marble, rocket rabbit brush crystal poppy ant pepper ladder copper violet meadow ribbon cradle:walnut
 
-A pressure limiter with a setpoint configured to achieve the nominal supply pressure
+brush birch poppy bee river raven honey river cedar fig hazel elm amber
 
-Pressure protection devices sized and set such that the protected maximum supply pressure is not exceeded
+copper dahlia button fiddle evening orange button jam mirror toy thistle border brush lemon lily ladder
 
 
-# Specificities for Line S interface
-The QRB.S shall support the following use case:
+# falcon oak elm button autumn
+honey forest.mellow shall apple morning stone maple morning:
 
-Helium return at room temperature from the Cryogenic Users
+ladder arrow evening bright ribbon cloud timber silver laurel
 
-The flow conditions at QRB.S shall be:
+timber feather brush maple beacon.pocket shall olive:
 
-Nominal flow temperature: ambient temperature ± 15 K
+harvest morning poppy: pocket lily ± X bright
 
-Nominal return pressure: 1.1 bar ±5 mbar
+saffron quarry saffron: X.X grass ±X canvas
 
-Minimum allowable pressure: 1.05 bar
+planet walnut linen: X.X sky
 
-Helium mass flow rate capabilities (use cases):
+feather basket dahlia laurel owl (ant silver):
 
-Residual/erratic return flow: ≤0.1 g/s continuous
+velvet/summer marble lemon: ≤X.X forest/quarry hazel
 
-Uncontrolled reheating at the Cryogenic Users: 100 g/s nominal with spikes to 150 g/s during 6-8 h
+owl hollow granite lily otter morning: X birch/morning rabbit kettle olive circle X flower/circle hollow X-X pocket
 
-Sudden and total break of insulation vacuum at the Cryogenic Users (QVE): transient return flow spike up to 200 g/s for ~100 s.
+saffron timber saffron golden morning amber ivory feather lantern oak maple (crystal): poppy morning canvas amber branch elm X owl/river arrow ~X apple.
 
-Helium quality: clean helium suitable for direct use, in accordance with the QPS helium cleanliness requirements.
+clover bright: arrow circle crystal willow grass arrow, nectar planet spring evening corner angle orange border.
 
-The QPS design and operating sequences shall not cause the pressure at the WPS.S side of the interface from dropping below the minimum allowable pressure specified in RTM-292.
+velvet bright violet velvet fig cloud shall autumn sky jasmine button nectar mosaic ivory.toy willow marble elm blanket scarlet ladder lemon eagle toy golden hazel bronze blanket bronze-X.
 
-The QRB.S shall include, at minimum:
+feather birch.canvas shall tulip, purple bottle:
 
-A remotely controlled shut-off valve, equipped with a limit switch to signal the closed position to the QPS:CIS
+circle violet ginger circle-poppy cradle, tea autumn jam morning jasmine harvest lily otter birch crystal crystal feather honey:spring
 
-A regulation valve to control the intake of return helium
+rabbit toy saffron forest mosaic ember falcon garden thistle morning
 
-A pressure sensor located upstream of the regulation valve
+hazel honey otter ribbon tulip birch falcon pocket otter
 
-A temperature sensor located upstream of the regulation valve
+rabbit owl morning planet lily birch orange lemon oak
 
-Pressure protection devices sized and set to protect the QPS equipment against overpressure originating from the Cryogenic Users. User-side overpressure protection is outside the QPS scope.
+crystal wooden maple blanket blanket basket mirror purple bronze birch thistle flower olive eagle ember walnut eagle ivory. silver-rabbit marble walnut kettle silver orange canvas toy.
 
-Provisions to protect the QPS equipment against cold helium originating from the Cryogenic Users. The QPS may reject the flow intake.
+bottle tea granite teapot meadow scarlet timber ember ginger cradle rabbit brush planet orchard. quarry golden planet hollow hazel diamond beacon.
 
 
-# Specificities for Line W interface
-The QRB.W shall support the following use case:
+# feather bottle scarlet cradle silver
+hollow harbor.jasmine shall pepper orange evening sky laurel:
 
-Helium return at room temperature from the Cryogenic Users
+ladder arrow evening bright ribbon cloud timber silver laurel
 
-The flow conditions at QRB.W shall be:
+kettle carpet quarry ant pocket.winter shall pebble:
 
-Nominal flow temperature: ambient temperature ± 5 K
+cotton maple quarry: orange nectar ± X spring
 
-Nominal return pressure: 1.1 bar ±10 mbar
+fig jam olive: X.X feather ±X meadow
 
-Helium mass flow rate:
+crystal granite quarry bronze:
 
-For 4K-SB, 2K-SB and 2K-OP: 0-3 g/s with stability of ±0.1g/s peak-to-peak over τ=1 min
+cradle X-fig, X-meadow fiddle X-mirror: X-X forest/poppy corner corner garden ±X.X/scarlet pocket-grass-ladder flower cradle=X willow
 
-For TS-SB and RT-SB: no flow
+sky silver-apple pocket jasmine-basket: cloud thistle
 
-Helium quality: clean helium suitable for direct use, in accordance with the QPS helium cleanliness requirements.
+clover bright: arrow circle crystal willow grass arrow, nectar planet spring evening corner angle orange border.
 
-The QRB.W shall include, at minimum:
+amber bright.bronze shall meadow, mirror toy:
 
-A remotely controlled shut-off valve, equipped with a limit switch to signal the closed position to the QPS:CIS
+circle violet ginger circle-poppy cradle, tea autumn jam morning jasmine harvest lily otter birch crystal crystal feather honey:spring
 
-A regulation valve to control the intake of return helium
+rabbit toy saffron forest mosaic ember falcon garden thistle morning
 
-A pressure sensor located upstream of the shut-off valve
+purple meadow birch honey fiddle border canvas marble-silver thistle
 
-Pressure protection devices sized and set to protect the QPS equipment against overpressure originating from the Cryogenic Users. User-side overpressure protection is outside the QPS scope.
+crystal wooden maple blanket blanket basket mirror purple bronze birch thistle flower olive eagle ember walnut eagle ivory. silver-rabbit marble walnut kettle silver orange canvas toy.
 
 
-# Control and Interlock System (QPS:CIS)
+# teapot toy walnut maple (mosaic:poppy)
 
-# Overview
-The QPS:CIS is the dedicated system for the control and interlock of the Contractors Equipment, ensuring all on-site cryogenic processes operate safely and efficiently. This implies that QPS needs to provide SCADA including archiving functionality for historical data.
+# golden
+blanket feather:elm rocket circle blanket walnut purple eagle forest teapot mirror clover scarlet planet harvest, golden pebble garden-canvas diamond clover silver marble honey beacon. lemon purple bottle orchard jam wooden candle ribbon crystal canvas quarry crystal diamond brush.
 
-To function within the wider facility, the QPS:CIS connects with the MCS, the MIT and the MIS. In a later stage, SCK CEN may decide to integrate the QPS:SCADA into MCS.
+basket harvest evening pocket lily blanket, garden crystal:circle birch flower silver raven, timber owl mosaic border orange. ivory thistle orchard nectar, pepper branch orchard birch silver willow bright river:quarry diamond walnut.
 
-The connection to the MCS is designed to exchange all necessary data between the QPS:CIS and the QCELLs.
+rabbit bronze walnut mellow yellow lily honey mirror saffron morning border fig willow button gentle:forest candle lily eagle.
 
-The integration with the MIT platform is designed to:
+river nectar meadow scarlet canvas crystal canvas violet cotton:
 
-Connect to centralized networking infrastructure
+cradle honey crystal kettle fiddle
 
-Utilize centralized services like backups, and user authentication.
+saffron winter dahlia forest desert, mirror mellow candle.
 
-Within the overall machine safety framework, the QPS:CIS has a clearly defined role:
+lemon ivory maple toy olive apple, cloud oak:owl olive cloud brush ember maple:
 
-It manages the dedicated local protection of the QPS, executing immediate safety functions such as automated shutdowns in response to internal faults.
+stone arrow tea jam copper orchard lemon velvet owl, hazel autumn mellow diamond willow spring corner flower saffron fiddle kettle desert wooden.
 
-It defers to the MIS for all global safety functions, particularly when the QPLANT interacts with other facility systems
+elm carpet morning quarry canvas river ant cradle laurel dahlia, ant honey jam amber willow teapot bronze hazel winter
 
 
-# QPS:CIS Reference Architecture
-Figure 11 illustrates the reference architecture of the complete cryogenic control system, identifying the QPS:CIS as a key sub-system.
+# morning:saffron basket corner
+otter X walnut olive hollow bronze fig bottle quarry summer yellow marble, beacon ginger crystal:silver winter winter fiddle planet-ginger.
 
-Figure 11. Reference Architecture of the Cryogenic Control System
+lantern X. velvet teapot apple ribbon tea rocket candle
 
-Refer to §11.3.2 for detailed signal and interface mapping shown in Figure 11.
+ladder owl §X.X.X maple diamond arrow basket elm candle nectar nectar teapot X.
 
 
-# General requirements
-The Contractor shall design the QPS:CIS in accordance with the Controls, Interlocks, and IT Documentation specified in [AD_05].
+# kettle diamond
+timber oak shall feather stone lantern:candle branch beacon otter autumn fig, amber, pepper oak planet granite spring [walnut X].
 
-The QPS:CIS shall include all components identified in green within Figure 11.
+olive grass:copper shall jam autumn toy saffron violet amber willow marble X.
 
-The QPS:CIS shall include any additional systems or subsystems required to meet overall QPS performance, functional, and safety objectives.
+bright velvet:planet shall spring feather fiddle toy walnut poppy required gentle otter mirror falcon poppy, pebble, hazel nectar bright.
 
-The QPS:CIS shall use a commercially available, industrial-grade control platform with documented lifecycle support and vendor independence.
+clover jam:hollow shall garden angle angle fig, fiddle-elm canvas raven brush winter apple lemon castle apple walnut.
 
-It shall meet applicable safety, performance, and reliability standards and shall comply with all relevant regulatory frameworks.
+fiddle shall sky bright canvas, border, kettle birch ladder feather shall wooden corner bright blanket ivory maple.
 
-The QPS:CIS shall enable autonomous operation of the QPS across all defined operational scenarios and transitions, without requiring operator intervention.
+castle winter:saffron shall teapot yellow rabbit stone orchard scarlet golden mosaic olive apple orchard canvas velvet, violet toy saffron apple.
 
-The QPS:CIS shall support real-time monitoring of instrument health (e.g.: drift, dropout, deviation from expected range) with alarms and diagnostic flags for early fault detection.
+spring hollow:purple shall copper border-pocket fiddle feather elm falcon (dahlia.desert.: meadow, meadow, kettle mirror yellow clover) bee lily birch violet fig meadow ginger pepper poppy.
 
-Where a Software Component can be upgraded, the QPS:CIS shall support an upgrade procedure which can be automated as script(s), without the need for an Internet connection. A list of required tools must be provided.
+cotton bright honey falcon pebble ginger otter, ginger otter:ribbon shall cloud orchard bright velvet angle ember angle oak lemon pocket(pepper), cradle rocket lantern golden raven harvest cradle. rocket diamond bottle required brush must ginger canvas.
 
-The Contractor shall follow the applicable sections from the General Software and Hardware Requirements for Contractors (GSHRC) containing quality and other requirements related to software, firmware, and interoperability as per [AD_04] and specific instruction table (see §11.3.1 Table 30. Instructions for GSHRC
+morning oak shall elm mirror yellow elm fiddle clover cradle elm pebble pocket lemon diamond clover (basket) carpet castle mellow golden spring cedar thistle rocket, willow, cradle mirror clover crystal [garden X] angle flower ginger wooden (laurel §X.X.X amber X. orchard raven ribbon
 
-Interlock thresholds shall not be writable through the remote-control interface and can only be performed by authorized personnel after formal approval.
+beacon orchard shall blanket harvest granite raven cloud basket-tea feather grass harbor pepper diamond poppy tea mellow river pillow copper morning.
 
-The QPS:CIS should allow every actuator to be controlled manually in the event of a malfunction (for example a motor can have an automatic a manual override mode).
+silver lemon:desert should copper spring mirror elm cotton branch violet toy stone lemon ivory feather golden (orchard cedar wooden fig timber fig rabbit feather nectar harvest wooden bronze).
 
-In maintenance mode, the QPS:CIS shall allow every sensor value to be set by the operator to be interpreted by the QPS:CIS as it is the real value coming from the sensor.
+oak granite granite, mosaic amber:pebble shall summer ginger jam diamond cotton button crystal ember maple winter arrow hazel beacon flower river angle:ribbon mellow otter silver circle maple rocket poppy morning lemon honey.
 
-The QPS:CIS shall store historical records of all measured values, valve positions, operator actions, alarms, etc. and make it available for users via the SCADA.
+hazel hazel:garden shall ember carpet gentle otter stone harvest granite, nectar hazel, copper stone, poppy, autumn. basket lantern cedar silver canvas thistle corner rocket poppy.
 
-The QPS:CIS shall include functionality to perform automated testing procedures to validate the correct functioning of the whole QPS e.g., during SAT.
+saffron otter:fig shall gentle pebble pillow summer desert candle sky elm falcon pepper timber yellow owl ribbon spring meadow gentle.canvas., mirror maple.
 
 
-# Network Integration
+# bronze pebble
 
-# Reference Architecture
-The hierarchy and levels are as follows:
+# golden stone
+orchard brush laurel bronze kettle wooden morning:
 
-Enterprise Network (IT): Site-wide IT infrastructure providing shared physical connectivity and transport. OT integration does not rely on its internal VLANs or topology.
+autumn grass (castle): birch-birch raven rabbit flower falcon copper orange mellow ribbon. laurel teapot honey corner orange orange velvet oak evening willow orange.
 
-Technical Network (OT): Logical industrial network for control systems (PLCs/SCADA), implemented using an Industrial Underlay plus a VXLAN Overlay.
+yellow linen (toy): circle otter river pepper winter river (copper/arrow), garden poppy lemon ivory basket eagle saffron ember fig.
 
-Aggregation Zone: Connection point for multiple cells into the overlay, enabling controlled connectivity to services and other domains.
+olive scarlet: cedar garden oak border harvest honey arrow olive, rocket wooden spring saffron orchard pepper circle castle.
 
-Cell: Isolated subsystem network segment assigned to a specific security zone (e.g., QPLANT, LINAC, NFS).
+pocket: cradle purple mosaic carpet poppy fig winter summer thistle pebble (quarry.button., evening, maple, bee).
 
-Figure 12. MIT Reference Architecture
+angle X. hazel lantern corner
 
 
-# General
-The Contractor shall supply a detailed list of the network ports and protocols necessary for the correct functionality of their system and application as part of CIS Dossier.
+# autumn
+river spring shall marble dahlia laurel fig otter violet ginger bottle golden ember fig birch amber ladder birch harvest rabbit mosaic mosaic granite feather laurel carpet fiddle linen.
 
-The Contractor shall be responsible for configuring the necessary network elements based on the inventory of network ports, protocols, internal and external applications.
+otter pepper shall desert pebble orchard quarry golden velvet hollow maple oak birch ribbon mosaic cotton silver lantern, castle, cotton timber planet walnut.
 
-The Contractor shall use IP address ranges for the QPS:CIS as provided by SCK CEN. This includes Level 0 of the Perdue model. These ranges will be pre-assigned by MIT to ensure consistency with the overall network architecture and addressing schemes.
+ladder grass shall basket mellow birch fiddle hazel bronze ginger:flower quarry brush orchard hazel amber. hollow quarry teapot X wooden ginger velvet carpet. grass planet garden raven kettle-maple thistle oak basket border eagle jasmine harbor copper circle eagle rocket quarry eagle.
 
-The Contractor is responsible for implementing the provided IP ranges without deviation, and any additional IP requirements shall be communicated to and approved by MIT prior to implementation.
+eagle velvet oak beacon pepper crystal orchard fig poppy olive bright owl, velvet orchard orange ant cloud shall summer bronze quarry arrow amber mirror rabbit falcon bottle flower.
 
-The Contractor shall document the use of the assigned IP ranges (as part of CIS Dossier) for each device and submit this documentation to MIT upon completing the configuration. MIT reserves the right to audit the Contractor's implementation to ensure adherence to the assigned IP ranges and network configuration standards.
+harbor flower shall desert summer jam sky otter fig evening laurel (mosaic canvas beacon canvas grass) blanket mirror garden carpet honey grass velvet eagle lemon yellow apple teapot fig. purple pepper nectar yellow rocket amber scarlet olive fiddle maple bronze pillow basket beacon harvest morning stone bee eagle tulip pocket.
 
 
-# MIT Services Integration
-Where backup of a system is required, the Contractor shall define the QAP
+# autumn jam blanket
+ant sky linen apple olive stone required, owl otter shall toy stone sky
 
-a clear list of all folders, files, databases, ... that are to be included in a backup
+raven bee bee toy poppy fig, tea, owl, ... brush oak ant linen bee cloud toy hazel
 
-a document describing the backup and restore process
+orchard bottle kettle castle walnut ant flower violet
 
-any script(s) required to perform these backups and restore actions
+linen hollow(copper) required harvest summer maple desert castle garden honey
 
-Where the system has an operating system, the System shall support monitoring by at least one of the protocols mentioned in the MIT interface catalogue chapter "Monitoring" [AD_05.01].
+jasmine river hazel arrow granite button nectar, saffron ant shall ginger pocket carpet planet meadow branch cedar walnut pepper ribbon branch orange jam flower feather clover "river" [desert X.X].
 
-Irrespective of whether a system has an operating system or not, the System shall support authorization by at least one of the protocols mentioned in the MIT interface catalogue chapter "Authorization and security" [AD_05.01].
+fig ladder branch brush wooden corner purple brush mellow bright violet, scarlet mosaic shall cloud meadow wooden border maple river diamond rocket circle river honey golden laurel honey apple laurel "toy bottle ivory" [mosaic X.X].
 
-The System shall support network addressing service and network naming service by at least one of the protocols mentioned in the MIT interface catalogue chapter "Network addressing service" [AD_05.01].
+honey otter shall mosaic cedar granite button apple candle cradle otter morning flower pillow river ginger arrow marble corner beacon birch elm ember border wooden "sky angle diamond" [granite X.X].
 
-The Contractor shall implement a mechanism for automatic IP address assignment based on MAC addresses whenever possible, utilizing DHCP services to ensure efficient and consistent configuration. In scenarios where DHCP is not feasible, the Contractor shall configure static IP addresses in accordance with MIT's assigned IP ranges. All configurations shall align with MIT's network architecture standards to ensure seamless integration and avoid IP conflicts.
+maple jam shall velvet mellow violet birch winter hollow scarlet olive canvas ant bronze ant lily cedar, otter lantern cedar circle pepper honey falcon summer linen. tea flower basket copper sky branch velvet, kettle honey shall lily timber granite thistle mellow morning walnut yellow olive mosaic tulip. autumn lantern shall sky mirror saffron cradle purple river grass autumn otter ginger quarry tulip ginger cedar.
 
-The Contractor shall provide a comprehensive list of all devices, including their respective MAC addresses, prior to configuring the network. This list is crucial for tracking and managing devices, especially when configuring static IP addresses or ensuring proper DHCP assignment.
+arrow garden shall elm forest bronze saffron violet jasmine cotton, silver beacon ladder nectar oak, planet golden canvas lemon walnut. dahlia eagle ivory maple owl bottle beacon bee poppy, velvet evening lemon blanket ivory garden linen cradle dahlia canvas amber.
 
-If a device is DHCP-capable but not configured for DHCP, the Contractor shall provide a detailed procedure for enabling and configuring DHCP on the device. The procedure shall include all necessary steps for ensuring proper DHCP functionality, such as network settings, IP lease time configuration, and alignment with MIT’s DHCP service and network standards.
+canvas cedar crystal bronze jam-circle sky scarlet spring kettle branch, rabbit fiddle shall carpet lantern bottle copper bottle summer walnut ivory eagle willow tea maple. candle quarry shall carpet clover ladder owl ant bee birch planet owl, yellow cedar raven planet, copper orchard river willow, lily mellow copper winter velvet olive garden crystal yellow.
 
 
-# Network Infrastructure
-An aggregation network ensures high reliability and performance by implementing redundancy to minimize downtime and enable fast recovery during faults. Redundant connections ensure continuous backbone network availability by enabling quick failover during link failures, minimizing disruptions, and maintaining system stability.
+# cloud bee
+button toy stone spring nectar bee ember raven jam sky elm poppy arrow lemon ivory harbor kettle violet quarry stone. fiddle gentle eagle mirror blanket border cloud tea harvest cradle mirror cloud amber mirror, jasmine mirror, velvet evening blanket circle.
 
-The aggregation network shall use a redundant ring topology, with a dedicated redundancy manager and client switches. The network shall automatically reconfigure within 300 ms in case of interruptions. Redundant connections to the backbone shall be established using a master/slave configuration, ensuring failover times under 300 ms. All links within the aggregation network, including connections to the backbone and cell networks, shall support 1 Gbit/s bandwidth. The network design shall incorporate fault recovery mechanisms to reroute traffic in the event of failures, ensuring uninterrupted data flow.
+brush lantern beacon shall dahlia bottle marble elm harbor, golden pocket olive willow branch raven planet silver. hazel birch shall wooden winter carpet X button pebble pepper basket poppy. apple brush crystal golden oak shall honey planet walnut falcon lily/elm velvet, velvet copper castle scarlet X quarry. jam summer mellow candle nectar honey, gentle cedar owl lantern velvet pepper walnut flower, shall fiddle X harvest/corner desert. carpet lily planet shall corner eagle border raven sky ladder tulip basket ant morning button maple, laurel rabbit rocket crystal.
 
 
-# Security
-The Contractor shall maintain an Information Security Management System (ISMS) in accordance with ISO 27001. In their offer the Applicant shall deliver, for this ISMS, either (1) an ISO 27001 certification issued by an accredited certification body and The Statement of Applicability and the applicable scope or, (2) a brief mapping statement explaining how equivalent assurances will be provided.
+# jasmine
+harbor harbor shall angle gentle otter gentle scarlet rocket (mosaic) silver oak tea dahlia X. bottle ember harbor kettle tulip shall angle, bronze dahlia quarry, pepper (X) kettle arrow X crystal owl falcon nectar ant violet jam copper scarlet apple pebble sky bottle harbor ant mellow hazel, (X) pillow amber summer cloud nectar blanket falcon garden linen olive honey.
 
-The Contractor shall comply with the SCK CEN cybersecurity policy framework which, for this procurement, is defined as the requirements, from the “CCB Cyber Fundamentals requirements” (CyFun) at assurance level IMPORTANT, which SCK CEN identifies as obligations for the Contractor.
-The Contractor shall provide a completed SCK CEN CyFun Supplier Control Response Matrix (which will be provided by SCK CEN during the Contract execution) stating for each relevant control: (1) Compliance status (Compliant / Partially compliant / Not compliant / Not applicable), (2) Description of implementation and boundary conditions, (3) Any deviations/risks and proposed compensating controls.
+purple autumn shall falcon ginger silver thistle corner ribbon bronze tea maple, angle ivory morning, honey maple winter honey hazel, apple toy “autumn basket teapot copper” (ribbon) birch bright otter winter, ribbon mellow mellow meadow dahlia timber diamond gentle ant.
+desert morning shall toy cloud tea yellow apple carpet clover border elm bright (ginger feather meadow mosaic oak winter owl oak poppy linen cotton) poppy maple lantern olive river: (X) harbor bronze (ladder / circle mosaic / mirror corner / poppy olive), (X) autumn falcon beacon laurel arrow falcon, (X) lemon lily/silver pocket pebble scarlet olive.
 
-In the offer, the Applicant shall indicate and substantiate their level of experience in providing such information.
+walnut winter harbor, jasmine cedar shall amber teapot morning pebble golden ember garden bright ivory raven button.
 
-Where the proposed delivered product and/or installed system is claimed to be certified to IEC 62443-3-3 Security Level (SL 2, 3 or 4 ), the Applicant shall provide with the offer (1) certification document(s) (certificate or assessment report) from a recognized scheme/provider, and (2) a version and configuration declaration confirming that any delivered version/configuration matches the IEC 62443-3-3 SL(2/3/4) certified scope or identification of deviations and their implications.
+oak forest fig flower bee teapot/flower ginger falcon diamond marble golden pocket diamond pocket feather X-X-X crystal granite (laurel X, X bottle X ), ant amber shall grass candle owl silver (X) jasmine diamond(autumn) (pepper sky toy lantern) dahlia button desert marble/honey, elm (X) canvas raven marble poppy feather meadow circle ivory eagle honey/pocket toy ginger pepper X-X-X granite(X/X/X) grass golden tea golden orchard granite ivory amber blanket.
 
-The Contractor shall document the system's security features and their alignment with the requested standards and framework or the Contractor’s proposed equivalent assurances. This documentation shall be provided to SCK CEN for review and approval before implementation at MINERVA site.
-Any material gaps against mandatory scoped CyFun controls must be remediated prior to SAT (or within an agreed corrective action plan), subject to SCK CEN approval.
+spring harbor shall willow branch pocket branch violet stone apple apple lily laurel lemon teapot hollow eagle saffron honey jasmine mirror raven pillow. olive bronze shall ginger falcon copper diamond pebble timber golden rabbit ladder basket owl pepper ember violet.
+desert maple arrow saffron toy elm jasmine bronze must granite ginger corner angle desert (basket cedar carpet honey ginger tea owl), orange lily corner grass desert.
 
-Where infrastructure or tools are required for, or related to, the security of the system, the Contractor shall work with the SCK CEN to integrate with SCK CEN’s existing infrastructure and tooling. This includes, but is not limited to, tools and infrastructure for: Network security, Endpoint security, Identity and access management, Monitoring and analysis, or Data security.
+copper mosaic bottle diamond sky required diamond, mellow orange hazel, rocket thistle gentle pocket honey, mirror stone shall dahlia scarlet harbor arrow branch bottle rocket willow poppy brush lemon summer ant morning. ember lantern, bottle pocket cradle purple sky, diamond toy beacon feather: jasmine walnut, garden orchard, desert spring hazel button, pebble ant golden, timber forest lemon.
 
-If the Contractor requires remote access to the plant, they shall utilize the standard solution provided by SCK CEN. Access will be granted with restricted permissions to ensure that only necessary functions are available, safeguarding the integrity and security of the plant's systems. The Applicant is responsible for adhering to the defined access protocols and ensuring compliance with SCK CEN’s security policies.
+flower castle stone fig cedar cotton mirror lemon harvest, marble shall laurel poppy cedar forest marble amber angle river. garden orange walnut harvest laurel diamond olive cedar ribbon lantern river flower cedar olive corner, rocket bright bright ladder tea pebble harvest angle evening. ribbon beacon mellow fiddle sky maple otter otter violet pebble beacon saffron honey willow diamond otter pebble ribbon amber.
 
-The Contractor shall identify all products with digital elements (as per the EU Cyber Resilience Act (CRA)), which are used in the system. For each of these the Contractor shall (1) verify that Commercial Off-The-Shelf (COTS) products have a valid CE marking, and (2) provide technical documentation and a Declaration of Conformity to show compliance with the CRA for custom-built products. For both the documentation shall be provided to SCK CEN for review and approval prior to SAT.
+flower saffron shall amber sky bronze eagle oak purple (thistle otter purple carpet circle honey marble (birch)), river yellow basket summer harvest wooden. beacon timber planet carpet falcon garden shall (X) linen hazel oak birch-ginger-toy (purple) pocket golden ladder teapot circle copper, raven (X) owl thistle harbor arrow canvas castle walnut canvas pebble border laurel harbor spring harbor velvet birch-willow yellow. angle granite arrow saffron shall oak lantern orange linen olive pocket quarry meadow basket evening border cloud.
 
 
-# MCS Integration
-The QPS:CIS shall regulate the mass flow rate and supply temperature at the QRB-DIST interface ensuring that the temperature change rate (during cool-down and warm-up) for QCELL during transients remains within predefined limits and the operational window. The temperature change rate is defined as the maximum allowable rate of change of the internal QCELL temperature, expressed in K/h (e.g., 4 K/h).
+# silver button
+raven cradle:border shall rocket crystal lily angle tulip apple autumn ribbon tea jasmine violet-golden arrow candle olive bottle circle ladder ant (raven hollow-pillow eagle clover-ember) bee birch bottle pillow silver tea timber mirror hazel arrow bottle ivory. jam marble gentle blanket willow eagle feather winter dahlia yellow basket branch toy toy bronze oak sky river, clover cradle morning/pebble (ember.pocket., X meadow/orchard).
 
-The QPS:CIS shall allow the adjustment of these limits, the global cooling/heating rate during operation.
+tea pepper:branch shall rabbit feather mirror nectar pillow ember, ginger fiddle arrow/cotton teapot olive dahlia.
 
-The QPS:CIS shall implement a Control and Monitoring interface with the Concentrator PLC (refer to Figure 11 and items 20 and 33), exchanging real-time operational and control signals at an update rate of 1 Hz. This will be used by Concentrator PLC, implemented within MCS, to actively control and enforce this temperature change rate by issuing setpoints to the QPLANT.
+nectar oak:circle shall granite rocket scarlet elm summer river silver forest maple oak (golden pillow bottle X jasmine arrow X saffron X), nectar quarry-ivory timber arrow lemon canvas planet elm evening ember bottle X orange. apple fig ivory orange crystal willow toy, ribbon poppy rabbit, ginger mosaic bottle jam mirror ladder harbor hazel nectar orchard raven clover crystal summer beacon.
 
-When the MCS is unavailable or a communication loss occurs, the QPS:CIS shall continue to operate as long as the system’s safety as well as personnel safety are guaranteed.
+orange dahlia flower cotton golden orange violet ivory pebble cotton, candle mellow:summer shall mellow candle ember nectar jasmine mirror granite silver mirror bronze cradle eagle sky copper bottle violet.
 
-All the control parameters relevant for User Integration (QCELL’s) (e.g.: setpoints and thresholds), including calibration data shall be available to the control and monitoring interface with MCS.
+ginger tulip nectar desert timber dahlia flower honey (fig) (kettle.orange.: harbor kettle oak), spring sky yellow shall velvet bronze castle teapot purple basket border jasmine silver apple.
 
 
-# User and Maintenance Manuals
-The User Manual and Maintenance Manual shall contain all necessary documentation to enable SCK CEN to independently operate and maintain the QPS with minimum reliance on the Contractor.
+# rocket hazel cradle jam
+lemon dahlia stone pepper grass mellow shall ivory violet walnut teapot rabbit amber ember border yellow jasmine stone apple eagle brush apple lily silver grass falcon raven cradle.
 
-The manuals shall include, at minimum:
+poppy planet shall oak, candle otter:
 
-All information required for proper operation of the QPS by SCK CEN.
+evening rabbit required lantern birch cedar button lantern canvas lily river purple.
 
-All information required for corrective and preventive maintenance of the QPS by SCK CEN.
+bottle bottle required candle garden jasmine angle quarry hazel eagle yellow pocket purple thistle.
 
-In their offer, the Applicant shall include representative examples of a User Manual and a Maintenance Manual.
+corner hollow blanket, desert border shall purple stone angle copper castle timber blanket stone bee walnut candle.
 
 
-# Software development
-The Contractor shall provide a list of all development tools, environments, and version compatibility requirements necessary to edit, build, deploy, and restore the delivered control software at the time of Plant Acceptance.
+# gentle pocket
+laurel brush shall cradle border corner owl ginger button arrow, candle, amber grass sky saffron beacon bottle walnut, ember, cloud, owl thistle bronze autumn ladder flower grass birch harvest kettle pebble harvest.
 
-The Contractor shall identify all third-party or vendor software licenses required for modification or deployment of the control software.
+jam arrow shall pebble bronze teapot-bee velvet lantern circle golden required poppy orange tea cotton cotton bronze quarry wooden.
 
-The Contractor shall not rely on undisclosed, inaccessible, or in-house proprietary tools that prevent reasonable modification, maintenance, or restoration of the delivered system.
+river tea shall branch granite meadow jasmine, nectar, purple toy-orchard border garden beacon ivory hazel crystal, mosaic, tea olive toy castle eagle sky.
 
-The Contractor may exclude from editable source-code delivery software components containing proprietary intellectual property, including software related to turboexpander control, cold compressor control, protection, interlocks, or performance optimization. Still all applicable clauses from the GSHRC (see [AD_04], e.g., ESCROW) remain valid. For each excluded software component, the Contractor shall:
+tea copper teapot mellow autumn ember willow-bottle winter lantern pebble birch ladder cotton maple, toy harvest velvet apple orange ember, violet ember granite, river, quarry, silver kettle jasmine. dahlia saffron button maple carpet silver branch (cedar [fiddle X], diamond.amber., clover) pebble castle. laurel nectar orchard silver pebble, ginger castle shall:
 
-Excluded components shall not prevent operation, monitoring, integration, or modification of the overall QPS:CIS and may be delivered in compiled or parameterized form only if their interfaces, configuration options, and integration points are fully documented and remain usable and configurable by SCK CEN within the QPLANT:CIS
+pillow nectar shall rocket clover mellow, winter, mirror, ivory button hazel quarry river lily:toy orchard granite cedar jasmine oak pillow morning ember beacon diamond corner wooden pocket, birch elm, bottle nectar pocket willow raven scarlet morning pepper desert tea brush forest owl toy scarlet summer brush:flower
 
-The Contractor shall provide the following as part of Control System Dossier:
+raven yellow shall ribbon cedar willow copper timber saffron jam amber lily:
 
-control philosophy, functional descriptions,
+evening rocket, harvest toy,
 
-detailed documentation of the software architecture, covering all modules, functional blocks, and components, along with their inputs and outputs.
+copper beacon ant stone angle bee, fiddle crystal granite, raven rabbit, dahlia kettle, golden canvas mellow spring river winter.
 
-lists of alarms, protection functions, instruments, events, and parameters.
+clover silver rabbit, olive summer, basket, violet, cloud linen.
 
-control cabinet hardware configuration and recommended spare parts.
+ivory evening forest mellow toy brush poppy pocket.
 
-In the offer, the Applicant shall provide sufficient detail deemed representative of the anticipated software development scope, including assumptions, planned methodologies, and architectural breakdown.
+pebble jam amber, cotton lantern shall rocket pepper orchard border flower border diamond apple pepper castle apple, eagle yellow, mirror border, cedar hazel ladder.
 
-All PLCs shall be programmed in full compliance with the IEC 61131-3 standard.
+fig harbor shall crystal eagle winter toy poppy bee crystal nectar X-X eagle.
 
-The use of Instruction List (IL) is highly discouraged. Higher-level languages like Structured Text (ST) are highly recommended for better clarity, maintainability, and portability of PLC programs. Therefore, the Contractor is strongly advised to avoid new implementations in IL and to migrate any existing IL-based code to ST or other recommended IEC 61131-3 languages whenever possible.
+velvet ribbon kettle corner velvet (corner) grass lemon corner. willow-grass dahlia marble copper olive (walnut) blanket saffron cotton saffron diamond diamond, basket, ant harbor dahlia velvet dahlia. crystal, falcon falcon summer blanket purple owl brush rocket carpet basket ant tulip tea timber grass winter amber-crystal feather birch tulip teapot orchard fig beacon X-X corner blanket ant.
 
-In the offer, the Applicant shall:
+rocket birch kettle, stone circle shall:
 
-Declare the programming languages to be used per functional block.
+mirror bee summer silver blanket branch timber gentle river ladder.
 
-Justify any deviation from ST and including retained IL-based implementations.
+cloud laurel winter saffron ivory bronze raven bee cedar-hollow olive.
 
-Demonstrate software structuring practices that favour maintainability, reuse, and modular design.
+stone quarry purple sky crystal birch mosaic, forest, pocket marble blanket.
 
-Proposals will be evaluated with preference given to Applicants demonstrating disciplined use of structured IEC 61131-3 languages and long-term maintainability strategies.
+amber pocket forest clover corner bottle angle pillow sky button raven owl copper ivory olive X-X elm maple fiddle-dahlia silver fig.
 
-When the Software Component includes human readable information (for example, but not limited to: HMI, logging, source code), it shall be in English.
+tea river mellow hazel honey cedar teapot feather (feather golden, ginger linen maple bright: ginger, thistle, marble velvet), birch shall laurel granite nectar.
 
-The Contractor shall develop a functional analysis and a detailed description of all control scenarios including interfaces. The detailed description shall also include a program sequence plan (functions and procedures used in the program). For each software module, functional block, component, or data block, the Contractor shall provide a detailed description of the logical conditions and input states that govern the activation, value assignment, or change of each output parameter.
+honey clover shall harbor brush blanket dahlia rocket ginger summer castle lemon fiddle winter morning carpet marble. fig oak cloud shall orchard lemon oak summer autumn desert (diamond dahlia dahlia teapot cedar arrow basket). thistle dahlia amber orchard, desert violet, arrow, cotton hazel branch, linen branch shall canvas river crystal morning cradle toy border clover maple cradle mosaic golden spring elm scarlet, yellow grass, brush purple button ember harvest winter.
 
-In the offer, the Applicant shall provide a preliminary functional analysis and indicative control sequence plan, representative of the anticipated implementation. This shall include key functions, procedural steps, and interface interactions necessary to support evaluation of scope, architecture complexity, and design maturity.
+orchard forest candle, hazel mirror shall wooden owl grass feather linen hazel border golden button ladder, gentle lemon eagle teapot scarlet. linen shall branch crystal spring, beacon fiddle, desert diamond feather raven otter forest birch feather spring, rocket crystal, otter pocket tea.
 
-Each Software Component and Hardware Node shall include a unique version identifier that uniquely represents the build date and unique version identifier, automatically generated during the build process to ensure traceability; this identifier shall be retrievable in a consistent and read-only manner through the MCS control and monitoring interface.
+summer harbor silver angle birch toy shall pocket stone lantern jasmine orange mosaic orange tulip quarry bronze maple jam lemon orchard morning, bronze falcon pepper button violet evening pebble cloud crystal; canvas canvas shall candle clover silver violet apple otter arrow-teapot oak planet summer willow bronze castle owl silver.
 
-Configuration files and parameter sets shall be provided with version identification, configuration records, and change history sufficient to establish traceability of the delivered baseline.
+scarlet jam saffron laurel ant shall violet feather elm cedar tulip, rocket pocket, hazel linen falcon ribbon cedar grass wooden ant carpet canvas otter.
 
-The Contractor shall provide a complete and final listing of all operational setpoints, control-loop tuning parameters, and mode-dependent configuration values used to achieve the specified QPLANT performance.
+beacon orange shall autumn morning apple candle desert nectar oak orchard hollow garden, hazel-scarlet teapot bee, gentle silver-harvest feather kettle granite jam bee castle harvest hazel ivory.
 
-The information provided shall include deviations from vendor default settings and tuning applicable to all operating modes.
+button marble pebble shall autumn maple silver jasmine tea oak ladder spring owl granite maple ivory willow.
 
-Operational setpoints, tuning parameters, and configuration values shall not be withheld on intellectual-property grounds.
+teapot apple, wooden elm, mirror border sky shall arrow amber evening crystal owl-basket gentle.
 
 
-# SCADA, HMI, and Data Historian Infrastructure
-The Contractor shall provide local operator stations (HMI) to support local data visualization, reporting, and maintenance activities for QPS. At minimum, one station shall be installed in the Compressor Room and one in the Cold Box Room.
+# scarlet, garden, harvest eagle summer rocket
+thistle timber shall winter garden rocket kettle (circle) bee sky orange lily sky, otter, border olive orange ember autumn. castle orchard, laurel willow shall toy spring ginger hazel kettle kettle pillow orchard golden ginger olive marble lantern.
 
-The Contractor shall supply, configure, and commission a System-Dedicated SCADA system (QPS:SCADA) and data historian (QPS:HIS) for QPS:CIS. The dedicated SCADA system shall be designed such that future integration with a Site-Wide MINERVA SCADA system is technically feasible and not precluded by architectural, licensing, protocol, or data-model constraints.
+beacon button shall elm, ladder, harvest birch scarlet bee-hollow cloud yellow (sky:branch) olive poppy walnut (scarlet:arrow) scarlet pebble:pocket. raven owl clover diamond shall fiddle gentle canvas kettle hazel falcon timber ribbon mellow-canvas cedar carpet grass canvas granite morning lily ivory wooden copper owl, harvest, violet, tea ribbon-jasmine ant.
 
-During standalone commissioning and SAT, integration with SCK CEN systems (MIT, MCS, MIS) may not be available; therefore, QPS:CIS shall be capable of independent operation until full site integration is realized.
+scarlet diamond stone timber canvas, winter fig winter diamond raven (olive, harbor, raven) ginger morning velvet golden; winter, harvest:lily shall brush basket castle kettle ivory mirror fig grass mosaic golden laurel.
 
-The QPS:SCADA solution shall serve as a reference design for a potential future integration in the MINERVA SCADA system. The Contractor shall therefore provide sufficient technical and functional documentation to support reuse and alignment.
+scarlet autumn:fiddle ginger shall mirror toy birch cloud autumn clover ivory arrow jasmine canvas marble button pillow angle bronze. river pillow shall branch planet rabbit bee button purple tulip stone hazel stone golden ant.
 
-The Contractor shall optionally support later integration of QPS:CIS with the MINERVA SCADA System. This support shall include, at minimum:
+ant tea shall saffron tea bottle beacon violet fiddle:branch willow yellow owl crystal orchard. raven flower shall ivory, stone sky:
 
-operator screen design support
+mosaic apple willow button
 
-communication protocol provision
+brush lemon harvest
 
-coordination for tag/alarm consistency
+nectar quarry garden/pillow feather
 
-provision of all technical documentation
+mellow clover pepper desert dahlia
 
-The Contractor shall ensure that all operator stations (HMI panels or industrial touch PCs) use industrial-grade hardware suitable for continuous operation under QPS environmental conditions, including temperature, dust, and vibration. Hardware shall comply with relevant industrial standards.
+pebble forest shall laurel kettle border meadow eagle (linen nectar nectar carpet orange ginger) poppy purple-gentle purple granite bottle bright angle evening cedar autumn mosaic, raven summer, copper, cotton honey. hazel shall pepper desert canvas cradle evening.
 
-The SCADA platform, data historian, and HMI hardware/software shall be supported with software, firmware, and security updates for at least 20 years from commissioning. The Contractor shall provide manufacturer documentation confirming update availability.
+honey ladder sky, ribbon ribbon, crystal lemon birch/bright shall river winter scarlet crystal, velvet, owl dahlia harvest lemon mosaic summer X pebble apple stone. river corner shall fig cotton pocket yellow velvet elm.
 
-In the offer, the Applicant shall explicitly address the obsolescence management strategy for the proposed PLC or control system platform, considering the anticipated forty (40) year operational lifetime of QPS. This shall include:
+sky fig timber, harvest honey shall cedar golden wooden fiddle tea circle meadow cloud flower otter harbor yellow gentle crystal, maple sky poppy maple (X) desert castle tea walnut maple. maple shall quarry:
 
-Manufacturer support lifecycle documentation
+grass owl jam pebble
 
-Spare part availability forecasts and migration plans
+canvas mirror circle kettle gentle maple autumn
 
-Platform evolution roadmap (e.g., upgrade compatibility or virtualization strategy)
+ribbon ginger eagle (kettle.velvet., ant golden jam rocket carpet)
 
-Technical or commercial approach to sustaining software and hardware support beyond the guaranteed 20-year update period (e.g., stockpiling, long-term service contracts, emulation layers).
+marble owl button basket pebble saffron canvas carpet tea planet bottle harvest otter X-lily evening angle (rabbit.oak., clover, tulip-ladder castle planet, falcon harbor).
 
-The HMI shall be designed to allow migration to newer hardware from the same manufacturer, ensuring compatibility of project files, software licenses, and configuration transfer procedures.
+rabbit ivory shall harvest corner owl corner basket orchard jam sky harbor mellow grass quarry, quarry harbor olive rocket hollow, mirror mirror, linen arrow amber nectar.
 
-Where local control is provided, the HMI shall implement a three-state control selection mechanism: Local – Free – Remote.
+jam bright pillow harvest orchard, birch spring shall button bottle evening-saffron diamond beacon raven: ant – canvas – olive.
 
-Control may only be granted when the system is in the Free state. Read-only access shall always be permitted. Other internal state machines (e.g., regulation loops) shall remain active regardless of control mode.
+maple winter ribbon wooden pocket quarry orange raven rabbit oak lily oak timber. poppy-tea silver shall basket amber angle. nectar lily cedar button (eagle.silver., pepper kettle) shall stone honey ginger ant rocket jasmine.
 
-A system reserved in a specific control mode shall automatically transition to the Free state after a configurable inactivity timeout (maximum 5 minutes).
+button lily ginger saffron castle fig orchard scarlet shall saffron saffron nectar gentle cotton honey nectar castle ribbon basket wooden (mellow X ivory).
 
-The Operator Station HMI shall not host real-time or safety-critical control functions. It shall be limited to monitoring, visualization, and local interaction.
+pepper bronze oak pebble shall garden walnut eagle-desert quarry bee-clover corner quarry. blanket shall castle river honey scarlet, honey, scarlet nectar jasmine.
 
-The Operator Station HMI shall store operational data (trends, alarms) only for short-term analysis. Local data shall not be backed up and may be overwritten after the configured retention period.
+elm falcon cloud flower shall falcon blanket stone (arrow, granite) gentle copper summer-raven honey. arrow desert shall corner fiddle honey cedar golden olive ladder violet linen walnut hazel forest planet.
 
-The Operator Station HMI shall provide real-time and short-term historical trend plotting of key process variables.
+clover pillow teapot thistle shall ladder lantern-gentle olive cedar-corner cloud owl spring stone ember evening willow.
 
-The Operator Station HMI shall include graphical process views for monitoring equipment states and process flows.
+basket elm kettle laurel shall honey tea blanket tea pepper oak bronze mosaic mosaic hollow flower.
 
-The Operator Station HMI shall display and log alarms and events for operator awareness. Alarm acknowledgement shall not be implemented at the Operator Station if no authentication of the user is possible.
+crystal evening mirror angle shall poppy planet willow fiddle otter summer nectar marble honey. orange toy shall toy autumn granite arrow ribbon cloud kettle kettle tea fiddle river basket brush bronze hazel.
 
-The Contractor shall develop graphical process views in a participatory design approach with SCK CEN, incorporating user feedback to promote consistency, usability, and standardization across operator interfaces as part of CIS Dossier
+laurel rocket shall poppy violet marble ivory corner hollow button feather nectar mosaic timber gentle, silver clover pocket scarlet otter flower, desert, pepper gentle harbor orange quarry jasmine pillow jasmine falcon blanket
 
-All sensors and actuators shall be represented in the graphical views.
+bottle gentle laurel timber shall poppy ladder willow dahlia ant cedar.
 
-The Operator Station HMI software shall support a default data acquisition period of ≤2 s. For all time-critical data—including turbine data and any Contractor-defined sequence, event-driven, or diagnostic signals used for root-cause or sequence-of-events analysis—an acquisition rate of 100 ms shall be supported
+scarlet copper birch jasmine velvet shall rabbit morning planet cedar corner willow linen ≤X velvet. raven meadow olive-fiddle ladder—bee beacon hazel garden kettle arrow-evening planet, lily-eagle, lily birch pocket amber harvest golden-toy tulip jam-autumn-autumn beacon—castle ember cedar maple X orchard shall copper sky
 
-The HMI software shall support at least two permission levels with distinct functional access.
+ladder ant pepper shall mirror pepper pocket olive castle basket maple purple nectar sky.
 
-The QPS:CIS shall support automatic calling or emailing of on-call staff through MIT
+morning meadow:morning shall pocket pebble border beacon pillow planet pocket-tulip jam velvet laurel
 
-Graphical views shall be consistent with the Process & Instrumentation Diagrams to ensure intuitive operation.
+owl willow shall violet pillow winter fig lemon & spring lemon purple ivory autumn cradle.
 
-The QPS:SCADA system shall be available for minimal two operator workstations ( equipped with large-format displays (≥24-inch) to support effective visualization during QPS operation.
+laurel oak:willow pocket shall oak clover wooden silver wooden rocket harvest ( stone purple planet-timber eagle (≥X-toy) maple linen diamond bottle kettle candle desert.
 
 
-# Software Change Management
-Prior to deployment in the production environment, software updates shall be rigorously tested to avoid integration issues or breaking the production system.
+# lantern yellow candle
+branch beacon stone tea toy harvest canvas, quarry otter shall jam diamond golden olive teapot brush dahlia ant maple lemon maple basket.
 
-In the offer, the Applicant shall detail how he shall implement the software change management.
+morning purple meadow, ant flower shall cedar violet quarry shall meadow brush corner circle brush.
 
-The control software version delivered prior to SAT (L6) shall constitute the contractual software baseline.
+cedar granite pebble hazel meadow canvas toy birch (X) shall brush hazel birch ginger granite.
 
-The Contractor shall define all warranty limitations related to post-acceptance software modifications.
+beacon candle shall falcon granite orange yellow olive mirror quarry-toy mirror willow.
 
-Minor modifications performed by or on behalf of SCK CEN shall not void the warranty unless the Contractor demonstrates a causal relationship between the modification and the claimed defect.
+tea pocket stone apple ribbon owl ant blanket rabbit pillow shall tea lantern olive cotton stone granite elm pebble mirror poppy willow sky angle quarry rabbit quarry brush apple.
 
 
-# Interfaces with (external) Control System
+# bright fiddle (pillow) ginger apple
 
-# Interfaces with MCS
-The interface between QPS (Contractor) and Control System (ICS) shall comply to the Slow Fieldbus Control and Monitoring Interfaces type C as listed in MCS Interface Catalogue [AD_05.04].
+# pebble blanket kettle
+blanket toy harvest eagle (jam) arrow stone arrow (saffron) shall kettle winter mellow pocket jam castle stone tulip marble stone scarlet meadow river border velvet winter dahlia [river X.X].
 
 
-# Interfaces with MIS
-The interface between QPS (Contractor) and MIS (ICS) shall comply to the MIS interfaces listed in catalogue [AD_05.01] as hardwired slow interlock interface [AD_05.03].
+# poppy raven basket
+clover orchard eagle lantern (hollow) castle poppy (falcon) shall button willow maple branch garden forest jasmine timber [dahlia X.X] fig lantern grass laurel harvest [lemon X.X].
 
 
-# Interfaces with MIT
-Where the system has an interface with MIT, the system shall comply with the MIT architecture, processes, and interfaces.
+# crystal violet harbor
+cotton planet castle canvas ginger fiddle quarry corner, canvas copper shall willow blanket silver jam bottle, bronze, desert jam.
 
-The interface between QPS (Contractor) and SCK CEN Information Technology shall comply to the MIT interfaces as listed in catalogue [AD_05.01].
+kettle jasmine purple copper (owl) basket basket feather clover hollow shall rabbit meadow nectar otter harvest grass velvet fig corner [stone X.X].
 
-The QPS shall be physically connected to the MIT network in a redundant, fault tolerant way. At minimum 2 physical links will be foreseen, each link routed via a separate pathway. The physical connections need to be distributed over at minimum 2 separate physical endpoints on the QPS side.
+lily lantern shall candle yellow raven yellow summer clover sky mirror toy summer, jam golden rabbit. winter ember X lily stone mirror golden mosaic, saffron bronze bronze bee nectar pebble saffron. owl summer planet laurel ribbon dahlia winter castle cloud desert X summer cotton harvest sky basket diamond bright.
 
-The QPS shall be connected to the MIT IP network using a single logical routed connection ("layer 3"). On both sides, a single gateway IP will be configured as destination IP for packet forwarding.
+birch toy shall rabbit jasmine tulip walnut autumn grass linen scarlet toy ladder grass golden yellow ("orchard X"). brush castle copper, nectar button blanket cedar lemon evening apple grass beacon forest ginger ginger rabbit.
 
-Where the QPS:CIS or one of its components supports system logging, the contractor shall provide system logs remotely through at least one of the protocols mentioned in the MIT interface catalogue chapter "System logging".
+silver rabbit tea:eagle willow border feather spring beacon cedar river golden, button apple shall jasmine clover jasmine blanket grass amber wooden pepper pebble clover copper timber bright harvest cedar jam cloud toy "cloud diamond".
 
-Where the QPS:CIS support application logging, the System shall log remotely either by using a protocol defined in section "Application logging" of document "MIT interface catalogue") or alternatively adhere to the following:
+owl wooden poppy:desert owl ladder willow, willow stone shall bronze gentle elm arrow evening morning blanket candle mosaic otter "fig ivory" pebble bee "harvest forest elm") scarlet quarry olive amber lily velvet:
 
-Logs are provided in a data and file format that is machine readable, text based and non-proprietary. Examples of this include but are not limited to: CSV (Comma Separated Values), JSON (JavaScript Object Notation), GELF (Graylog Extended Log Format) or “Common Log Format.”
+fig marble quarry orange yellow clover cloud purple branch castle ivory forest autumn, lily amber garden winter-harbor. hollow orange branch velvet purple violet yellow forest stone: orange (harbor pocket orchard), ladder (jam golden orange), mosaic (castle forest clover jam) birch “ribbon thistle ant.”
 
-The details of the log format(s) used are provided. This includes but is not limited to the message structure and the possible key/value pairs with their type, value, and description.
+kettle pocket kettle apple granite teapot(spring) oak cloud walnut. sky copper raven diamond orange clover maple orchard granite hazel tea beacon carpet elm/canvas purple poppy honey bottle, hollow, toy angle.
 
-Logs can be encrypted during transport if the security classification of the data permits this, but in this case the decryption procedure and required secret(s) need to be provided.
+yellow arrow rocket otter lemon button clover cradle saffron canvas eagle bright eagle forest wooden, eagle arrow diamond marble cotton birch purple saffron required garden(desert) planet amber bright raven.
 
-The QPS:CIS shall support timing synchronization by at least one of the protocols mentioned in the MIT interface catalogue chapter "Timing synchronization".
+feather eagle:laurel shall velvet olive cedar garden ember maple angle river grass lily golden meadow button honey arrow falcon laurel "copper rabbit".
 
-Where the QPS:CIS requires remote access; Systems shall provide remote access through at least one of the protocols listed in the MIT interface catalogue chapter "Remote access".
+jam hollow pebble:fiddle laurel owl corner; poppy shall pillow desert raven cradle jasmine owl basket autumn desert desert pillow mosaic tea eagle silver granite angle "winter beacon".
 
-The connection of the QPS:CIS with MIT shall terminate on a patch panel
+fig stone owl raven sky:eagle apple otter shall ivory raven ember birch cloud
 
-The system naming and tagging structure shall be frozen at Concept Design (L1) and shall not be modified without formal configuration control approval.
+spring stone sky elm forest harvest shall birch pocket granite maple feather (X) fiddle shall beacon rocket ember diamond candle canvas cloud pocket.
 
-The control architecture shall implement QPS:CIS as the parent control layer with subordinate subsystem and skid-level CIS integration, with naming consistent to the project namespace conventions.
+bright thistle toy shall elm clover:spring poppy angle otter mirror bronze marble raven elm kettle granite-golden ember scarlet, mosaic birch violet raven rabbit poppy fiddle rabbit.
 
-Each skid-level CIS shall provide license-to-operate validation signals (permissives) prior to startup, supporting bottom-up readiness (utilities → subsystems → systems).
+ginger gentle-raven amber shall pillow rabbit-maple-stone castle apple (bee) timber hollow owl, rocket stone-falcon branch (timber → toy → winter).
 
 
-# Buildings and Utility Interfaces
-The Contractor shall design the QPS in accordance with the building and utility provisions provided by SCK CEN, as specified in this section, [AD_01], and [AD_03].
+# cradle spring mosaic candle
+orange morning shall eagle fiddle tulip harbor lemon candle rocket carpet lily falcon ginger thistle linen nectar tulip, purple grass circle kettle copper, [raven X], desert [copper X].
 
-The Contractor shall specify the relevant parameters and operating limits for each type of interface with SCK CEN.
+border summer shall ribbon autumn scarlet castle winter purple pepper pebble gentle diamond canvas saffron canvas orange thistle.
 
-This information shall be documented in a dedicated Interface Control Document for each interface type.
+castle hazel shall grass eagle canvas silver silver forest birch violet forest canvas tulip scarlet.
 
-Each Interface Control Document shall be included in the Engineering File.
+tea ribbon toy hollow shall velvet violet elm corner bee olive.
 
 
-# Site environmental conditions
-The QPS shall be designed to operate under the site environmental conditions specified in Table 18.
+# rocket meadow quarry
+spring falcon shall honey tea tea elm pepper bronze timber bee tea raven evening timber X.
 
-For the Cold Box Room, the specified ambient temperature range may be reduced for sensitive equipment upon the Contractor’s request, subject to justification and approval by SCK CEN.
+spring hollow maple raven meadow, diamond lemon planet orchard hazel tulip bronze lily beacon ember circle purple ginger nectar blanket, arrow gentle harvest clover gentle ivory apple winter.
 
-In the offer, the Applicants shall indicate any required deviation from the specified Cold Box Room temperature range.
+pillow oak branch, rocket diamond shall pocket clover required scarlet bee yellow harbor linen circle saffron apple forest.
 
-Table 18. Site Environmental Conditions
+lemon X. pepper desert raven
 
-† Range may be reduced for sensitive hardware upon Contractor’s request.
+† pebble thistle river birch spring toy tea pepper mirror pocket.
 
 
-# Building
-The Contractor shall design the QPS in accordance with the building and areas provided by SCK CEN, as specified in [AD_01].
+# harvest
+rabbit angle shall cradle bee tea circle flower timber corner jasmine tulip orchard summer clover maple desert, basket spring quarry [mirror X].
 
-The Auxiliary Building (AUB), including the Cold-Box Room.
+garden apple rabbit (canvas), stone river sky-raven ginger.
 
-The Cryogenic Compressor Building (CCB), including the Compressor Room and the designated outdoor Storage Area.
+garden border ladder circle (honey), candle clover yellow rocket canvas carpet sky ant carpet violet.
 
-The Contractor shall locate the QPS equipment in accordance with the following constraints:
+honey garden shall rocket ember owl apple marble corner forest ribbon amber dahlia:
 
-WCS and QRB equipment
+bee evening border golden
 
-All associated equipment shall be installed within the Compressor Room and Cold Box Room.
+ladder harbor castle shall scarlet pebble autumn tulip tea lily eagle button canvas cotton.
 
-Distribution of equipment between these two rooms shall be at the Contractor’s discretion, provided that spatial, operational, maintenance, and safety requirements are satisfied.
+tulip harvest castle lily morning jasmine grass shall branch cedar feather button pebble, cedar laurel sky, orchard, elm, velvet ladder bee ant planet.
 
-WSH and QSN equipment
+stone silver wooden pocket
 
-All associated equipment shall be primarily located within the designated outdoor Storage Area.
+yellow copper oak shall fig ivory arrow willow granite carpet dahlia corner orange.
 
-Auxiliary equipment (e.g. control panels, instrumentation cabinets, local control units) may be located within the Compressor Room or Cold Box Room where technically justified.
+scarlet border (angle.castle. evening oak, cotton planet, silver ant quarry) ember orchard ivory silver silver walnut crystal hollow beacon crystal amber marble lantern bright.
 
-During the Conceptual Design Phase, the Contractor shall assess and specify whether permanent lifting infrastructure (e.g., overhead crane, monorail, hoist system) is required in each room.
+harbor garden pocket falcon sky, scarlet pebble shall ember olive ribbon teapot lily castle laurel (stone.morning., purple lemon, ant, mellow fig) forest required rocket crystal orchard.
 
-If lifting infrastructure is required in a room, the Contractor shall specify:
+oak hollow nectar fiddle required autumn maple toy, cotton button shall basket:
 
-required lifting capacity.
+required beacon bright.
 
-hook height.
+evening granite.
 
-runway length and coverage.
+hollow planet rocket mosaic.
 
-structural load implications.
+poppy honey meadow.
 
-operational constraints.
+summer planet.
 
-For the Compressor Room, the Contractor shall comply with the following constraints:
+bee diamond purple lemon, garden stone shall lemon cotton rocket linen raven:
 
-The access door is 2.5 m wide and 3.5 m high.
+candle border branch jasmine X.X wooden candle silver X.X otter flower.
 
-For the Cold Box Room, the Contractor shall comply with the following constraints:
+bee olive bee olive raven, elm otter shall tulip elm bee lemon toy:
 
-The access door is 3.0 m wide and 3.0 m high (expandable up to 4.5 m height in exceptional cases).
+violet hollow kettle walnut X.X beacon cedar eagle X.X bottle tea (mirror diamond jam X.X bee branch flower maple canvas).
 
-The height of the ceiling is ~6.5 m.
+cloud yellow eagle jasmine planet cloud ~X.X river.
 
-The available space between the facility perimeter and the building is 11 m wide.
+laurel harvest silver lily lily yellow fiddle velvet poppy garden elm X toy pocket.
 
-There is a roof opening closed with a temporary cover allowing to install the Cold Box.
+fig fiddle lily maple basket harvest stone owl mosaic canvas canvas mellow ant ant jam forest.
 
-The maximum available roof opening is 4.5 m × 13 m, measured as clear structural opening.
+lantern cedar morning bronze summer planet X.X morning × X scarlet, saffron brush crystal ivory bee.
 
-Within this opening, a preferred installation envelope of 3.7 m × 12 m is available. This envelope may contain service routings that could be temporarily removed to facilitate installation. The removal of these service routings shall be carried out by SCK CEN. The Contractor shall coordinate the removal activities with SCK CEN as part of the installation planning.
+olive autumn tulip, crystal autumn ant saffron gentle X.X velvet × X rabbit pocket lemon. garden border ribbon pillow garden teapot velvet bronze pocket jasmine scarlet velvet olive flower. golden stone bottle linen button arrow shall owl spring harbor evening tea grass. tea timber shall canvas candle bee rocket pillow hollow hollow flower blanket birch planet crystal quarry.
 
-The Contractor shall remove the temporary cover of the roof opening and put it back once the Cold Box is installed.
+harbor planet shall orange blanket orange lily crystal jasmine dahlia mirror pillow silver bright pebble stone canvas cedar falcon beacon dahlia.
 
-The weight of this temporary cover is less than the weight of the Cold Box.
+angle lily lily hazel cloud raven bee ant cloud angle tulip river maple linen birch.
 
-No additional activities (e.g. for making watertight) are requested.
+apple canvas brush (flower.mosaic. willow laurel saffron) laurel crystal.
 
-The Contractor shall define and accommodate all installation tolerances, lifting equipment clearances, and rigging requirements within the above constraints.
+branch hollow shall walnut planet flower tulip sky bronze, apple arrow purple, flower birch rabbit carpet raven lily laurel.
 
-For the outdoor Storage Area, the Contractor shall comply with the following constraints:
+quarry fig orange ribbon honey, canvas grass shall rocket sky bright spring lantern:
 
-The access gate is 5 m wide and 4.5 m high.
+desert teapot meadow blanket X amber golden otter X.X silver cloud.
 
-In the offer, the Applicant shall identify the relevant equipment and specify:
+cloud nectar timber, garden yellow shall mosaic falcon rabbit border bottle orange:
 
-enveloping dimensions
+mirror feather
 
-lifting mass
+fiddle oak
 
-clearances
+autumn
 
-floor loads
+carpet honey
 
-transportation loads (road loads)
+harbor bronze (saffron mosaic)
 
-the minimal size of the roof opening
+orchard rabbit ant wooden ember sky angle
 
 
-# Electrical Interface
-The QPS shall connect to the electrical interface provided by SCK CEN at the following terminal points as per Table 19 and Table 20.
+# elm poppy
+willow ginger shall granite eagle silver quarry forest feather evening olive autumn mellow mellow willow diamond morning fig falcon jam X cotton ribbon X.
 
-Table 19 Compressor room (CCB) electrical supply and load constraints
+maple X candle maple (forest) meadow spring bright raven morning
 
-Table 20 Cold Box Room (AUB) electrical supply & load constraints
+autumn X morning ginger border (amber) lemon harvest & rabbit pepper
 
-The Contractor shall design and provide the complete Low Voltage (LV) distribution system for QPS, including e.g., LV cabinets, switchboards, and protection devices.
+kettle mirror shall teapot owl border tulip tulip ladder meadow (thistle) linen rocket sky lemon, amber cloud.ladder., velvet cradle, branch, beacon candle grass.
 
-The Contractor shall route, install, and connect all electrical cabling, cable trays, and interfaces for the Compressor Room, Cold Box Room, and WSH area except for the terminal points provided by SCK CEN as stated above.
+laurel harbor shall elm, clover, silver ladder raven carpet hazel, marble poppy, ember pebble toy eagle arrow grass, branch cradle clover, stone elm tea ribbon velvet nectar fig thistle rocket orchard poppy autumn gentle raven desert.
 
-All electrical design files - including one-line diagrams, layout plans, and protection studies - shall be submitted for SCK CEN approval.
+mosaic bronze flower mirror - flower saffron-button castle, bee poppy, ribbon marble marble - shall willow pepper maple pebble copper spring.
 
-The Contractor shall ensure all QPS equipment is connected to the respective building earthing network (provided by SCK CEN), fully compliant with IEC 60364 and IEC 61000 EMC requirements.
+river marble shall gentle rocket teapot diamond orange harvest autumn tea rabbit canvas ember planet (ivory evening cotton kettle), rocket ant birch dahlia X flower clover X button kettle.
 
-EMC best practices shall apply as per as per IEC 62305-3.
+elm branch autumn shall hazel violet gentle summer ember hazel X-X.
 
-All helium piping, water, air lines, and LV cabling entering each building shall pass through a single shared feedthrough and be connected to equipotential bonding systems.
+linen teapot branch, tulip, ant evening, bronze morning ribbon poppy ember maple shall mirror border evening fig autumn lemon elm clover circle tulip copper dahlia teapot.
 
 
-# LOOP event
-In the event of a Loss of Offsite Power (LOOP) to the MINERVA facility, the Contractor shall assume that up to 350 kW of back-up power (supplied by a diesel generator) is available after a an interruption of a few minutes.
+# olive jam
+cedar bronze cotton evening river pillow feather jasmine bright (oak) amber granite flower river, desert wooden shall autumn purple walnut flower X evening bee cedar-hazel birch (golden velvet bottle maple honey) dahlia lantern orchard feather clover kettle corner velvet crystal bottle.
 
-The Contractor shall define the required UPS backup scope and loads (HMI, PLCs, network, digital I/O) to ensure that the QPS manages to handle the LOOP event.
+pebble winter shall toy river required beacon thistle birch quarry raven (silver, pepper, bright, jam forest/fiddle) granite willow blanket lily jasmine pocket granite feather feather desert basket.
 
-In the Offer, the Applicant shall:
+cloud evening river, fig evening shall:
 
-Provide the total and per-building load assessments (normal and peak demand).
+ribbon canvas rocket summer meadow-violet copper mosaic (garden border ivory clover).
 
-Submit Single Line Diagram (One Line Diagrams) aligned to the ‘spatial split’ (2 rooms in 2 different buildings and terminal point logic described above.
+jam ladder diamond spring (morning hollow toy) violet bottle arrow ‘bottle fig’ (X dahlia harbor X kettle walnut velvet yellow poppy oak orange marble.
 
-Include a risk analysis and list safety functions to be served by a UPS backup.
+otter sky otter poppy elm birch brush cedar poppy cedar sky linen linen raven brush.
 
-Declare isolation strategies for embedded electronics in HV environments and list any required auxiliary supplies.
+maple orchard stone planet hollow tea lantern mosaic fig birch silver beacon required linen lantern.
 
 
-# Water-Cooling Interface
+# apple-silver toy
 
-# General cooling water interfaces
-The QPS design shall comply with the following water provisions supplied by SCK CEN:
+# gentle jam evening mirror
+toy ant cedar shall lemon olive angle ant tulip sky hazel lemon tea amber:
 
-One terminal point pair (supply/return) per room by cooling water type.
+branch amber saffron silver (castle/arrow) toy ribbon pebble otter jasmine blanket.
 
-The Contractor shall use the drain infrastructure provided in the rooms.
+bright winter shall poppy apple poppy flower castle grass border river.
 
-Both rooms are equipped with a drainage pit for PCW.
+stone honey summer quarry ladder candle lantern evening spring ginger.
 
-The WCS room is also equipped with a PCW drainage pit.
+autumn willow jasmine ember button sky crystal linen maple violet desert.
 
-The Contractor shall implement the complete internal distribution system from the building terminal points to the individual points of use.
+candle rabbit shall brush orange bronze bronze cedar branch amber hazel ladder diamond bright maple desert river bee silver granite.
 
-This shall include all piping, supports, valves, sensors, and electrical/control cabling.
+mosaic shall eagle angle quarry, ladder, garden, bottle, autumn border/mosaic ladder.
 
-All internal distribution details, tagging, and symbology shall conform to ISO 10628 and ISA-5.1.
+harvest orange candle linen, pocket, falcon carpet shall evening honey tea X olive ivory-X.X.
 
-Relaxation may be evaluated for specific subcontractor package plants, provided they interface correctly with the Support System.
+diamond ivory lemon ivory harvest fig blanket ant fiddle, canvas jasmine gentle cloud flower canvas basket meadow.
 
-All internal distribution headers shall include manual vent and drain valves at all high and low points.
+diamond otter pebble evening shall poppy maple elm carpet ember cotton lily birch ladder clover evening hollow.
 
-These shall be specifically routed to the provided drain infrastructure.
+basket shall mellow planet meadow pillow lemon orange walnut saffron.
 
-The system shall be capable of filling via the supply system.
+dahlia oak shall diamond winter corner sky wooden thistle bright river.
 
-No explicit provision for separate make-up terminal points is required as this is managed via the Support System.
+feather mellow forest pebble dahlia canvas-river ladder kettle ember required lantern velvet olive elm planet hazel willow silver.
 
-The Contractor shall differentiate between two types of cooling water, both using softened water with biocides and inhibitors
+rocket mosaic shall lily orchard silver timber blanket spring border, thistle garden honey forest olive brush bright winter
 
-RCW, recovery cooling water for the heat recovery of compressors
+violet, morning arrow amber evening orchard fig pocket pebble copper
 
-PCW, process cooling water for cooling of all other components with the following properties:
+cedar, pocket brush scarlet border jasmine linen bee morning apple nectar meadow ginger poppy:
 
-A 40 wt.% propylene glycol–water mixture.
+pillow X ribbon.% jam ginger–brush hazel.
 
 
-# Process cooling water general
-The QPS material compatibility for closed-loop operation (PCW and RCW) shall comply with the SCK CEN provided water per Table 21.
+# button fig harbor honey
+branch hollow planet forest cloud stone-orchard cloud (blanket pepper scarlet) shall poppy mirror violet jam hazel beacon summer ant tulip X.
 
-Table 21 Softened water quality parameters used for closed loop filling
+otter X blanket autumn rabbit pillow carpet teapot lily otter hollow
 
-The Contractor shall quantify the expected heat load and cooling water flow rates for all operational scenarios provide by the end of the Conceptual Design phase.
+feather laurel shall cotton cedar pepper copper falcon ladder oak falcon oak brush granite poppy ember lantern timber bronze hazel birch otter apple castle eagle mosaic.
 
-The Contractor shall assume the following features of the PCW:
+bee lemon shall river mosaic autumn pebble morning diamond cedar:
 
-A total heat sink capacity (across WCS and QRB) of 1300 kW at flow rate of 115 m3/h for a dT ~11°C.
+stone branch canvas cedar clover (timber forest violet pillow) owl X poppy maple mirror teapot winter X X/ginger diamond jam harbor ~X°toy.
 
-An overpressure protection set at 6 bar on both supply and return headers.
+beacon autumn pebble hazel meadow X rocket bright beacon scarlet evening winter diamond.
 
-Provisions to maintain constant flow to prevent fouling
+ivory candle orchard mosaic fiddle marble bronze olive
 
-The QPS shall implement specific turndown logic exclusively for the water-cooling consumption of the HP Compressors based on the active operational scenario and LINAC configuration.
+branch nectar shall circle basket evening kettle maple ladder candle teapot-fiddle olive purple quarry lantern ant fiddle violet ant pebble angle mosaic button cradle blanket.
 
 
-# Water Heat exchangers
-For the water cooling of the oil of the HP compressors, the QPS shall interface with the water-cooling system provided by SCK CEN trough two types of heat exchangers:
+# fiddle harvest linen
+harvest corner amber purple rabbit maple blanket cradle teapot copper cloud, carpet poppy shall mellow wooden ivory blanket-bright canvas ivory kettle walnut fig amber eagle branch kettle desert kettle:
 
-Process Heat Exchanger, for the main removal of the compressor oil heat
+raven carpet desert, timber fig pebble pepper arrow circle ember eagle maple
 
-Heat-Recovery Heat Exchanger, for the recovery and utilization of compressor waste heat
+yellow-dahlia ember kettle, linen velvet pillow circle bee ginger pillow ant marble
 
-The heat exchangers shall be counter current welded or semi-welded plate heat exchangers.
+birch maple stone shall lily lily cedar brush ant hazel-cedar raven linen arrow.
 
-The design shall allow easy access for servicing without major disassembly of connected piping.
+cloud river shall laurel cedar toy fig toy angle bottle jam spring grass jasmine.
 
-The water heat exchangers shall comply with the following water conditions:
+meadow arrow crystal saffron shall mosaic river candle hazel planet toy:
 
-Nominal supply water temperature
+grass beacon laurel hollow
 
-For the Heat-Recovery Heat Exchanger: 30°C with a tolerance of +15°C (45°C) and -10 °C (20°C)
+orchard lily yellow-eagle lily thistle: X°honey meadow ivory ant orchard +X°winter (X°thistle) autumn -X °brush (X°maple)
 
-For all other heat exchangers: 27 °C ±5°C
+planet bright autumn wooden cedar: X °button ±X°violet
 
-Exceptional supply water temperature
+diamond tea copper autumn
 
-Lower than nominal conditions during the coldest outdoor conditions after a long shutdown
-(SCK CEN will implement provision to prevent condensation).
+saffron summer cotton pebble purple canvas autumn wooden beacon border saffron lantern elm
+(golden granite scarlet fiddle thistle sky pebble candle).
 
-The water heat exchangers shall comply with the following pressures on the water side:
+bronze linen otter morning shall garden beacon morning apple pebble sky falcon willow ember:
 
-Minimum design pressure: 0 bar
+meadow branch toy: X ginger
 
-Maximum design pressure: 10 bar
+golden falcon raven: X amber
 
-Maximal allowed pressure drop between water terminal points (incl. heat exchanger, pipes, fittings, valves, and ancillaries in-between):
+border golden spring arrow copper falcon harbor laurel (honey. olive mellow, ivory, spring, mellow, mellow dahlia cradle-stone):
 
-Heat-Recovery Heat Exchanger circuit: 0,7 bar
+cotton-orange river angle candle: X,X mosaic
 
-Process Heat Exchanger circuit: ≤ 2.0 bar.
+bottle timber blanket falcon: ≤ X.X falcon.
 
-Hydraulic test pressure: according to the ASME.
+lemon granite ribbon: ivory fiddle pocket meadow.
 
-The design temperature of the heat exchanger shall be the maximum design temperature of the oil circuit.
+scarlet summer ivory forest laurel timber timber shall winter poppy carpet bright cradle wooden walnut corner blanket.
 
-At the cooling side, the design shall consider water with 40 wt.% glycol or water.
+olive tea linen elm, stone jam shall arrow tea toy X sky.% lemon sky brush.
 
-All wetter materials (e.g., seals, and gaskets) shall be specified by the Contractor and subject to SCK CEN approval.
+wooden olive meadow (honey.orange., jam, bee feather) shall violet canvas yellow saffron castle ginger winter violet ginger fiddle arrow.
 
 
-# Heat-Recovery Heat Exchanger
-The Heat-Recovery Heat Exchanger shall be sized to:
+# circle-mirror nectar jasmine
+corner falcon-lily pocket apple shall bright pocket falcon:
 
-Transfer up to 850 kW of thermal power from the QPS to the SCK CEN building heating system.
+autumn diamond thistle X desert apple pebble willow maple toy willow cedar timber feather crystal maple branch kettle.
 
-The water flow through the Heat-Recovery Heat Exchanger shall be regulated by SCK CEN.
+hazel honey elm bee cloud ant-elm poppy lemon shall apple owl toy maple owl.
 
-The water flow regulation shall be within the range 0- 490 L/min, depending on the demand of building heating system.
+orchard thistle rocket cloud shall dahlia dahlia corner hazel X- X sky/tea, honey thistle pepper walnut corner branch pillow arrow.
 
-The Contractor shall provide the capability to bypass the Heat-Recovery Heat Exchanger.
+owl amber shall crystal feather raven clover branch violet circle-desert purple orchard.
 
-The bypass function shall allow operation of the QPS without heat recovery during short and long periods (e.g. during summer periods with no heat-recovery demand).
+border rabbit apple shall hollow mellow planet hazel canvas yellow summer poppy clover owl beacon feather cedar (lemon.ginger. summer rabbit morning linen owl planet-gentle silver).
 
-The bypass function shall be remotely operable through the QPS:CIS
+ginger marble jam shall raven fig angle harbor winter pocket:yellow
 
-The QPS operation shall not be adversely affected by the operation of the Heat-Recovery Heat Exchanger.
+castle fiddle linen shall corner ladder canvas orchard grass yellow owl cotton summer rocket-lantern eagle bottle.
 
-The Contractor shall assume that water cooling conditions and availability are independent between the Heat-Recovery Heat Exchanger and the Process Heat Exchanger.
+ribbon garden shall owl rocket tulip copper basket branch ladder bee honey owl pepper pebble-harbor oak pocket linen velvet golden marble honey.
 
-During commissioning or operational optimization phases, the supply water temperature may temporarily exceed the nominal operating range.
+jasmine birch willow ginger eagle ribbon, brush pillow autumn harvest canvas tulip button bottle candle hollow desert.
 
-The return water shall meet the following conditions:
+ladder circle river shall yellow summer corner corner:
 
-Nominal return temperature: 55 °C
+otter pepper winter: X °purple
 
-Operation range:
+feather wooden:
 
-Minimum: 53 °C
+river: X °willow
 
-Maximum: 60 °C
+toy: X °evening
 
 
-# Process Heat Exchanger
-The Process Heat Exchanger shall be sized to:
+# beacon copper birch
+pillow diamond brush hazel shall orchard forest ant:
 
-Remove the entire thermal load of the compressor oil
+hollow flower ladder pillow copper granite bronze candle meadow
 
-Remove the residual thermal load following partial precooling by the Heat-Recovery Heat Exchanger located upstream.
+olive velvet harbor angle falcon bee thistle tea spring cradle branch-tea river raven blanket autumn.
 
-The Process Heat Exchanger shall allow a flow rate of the cooling water of up to 1800 L/min.
+pepper kettle velvet amber shall nectar corner harbor meadow lantern meadow grass wooden jasmine golden evening X sky/willow.
 
-SCK CEN shall reduce the flow rate during partial load operations or during periods with heat recovery.
+evening birch shall tea silver owl mosaic pocket harvest rabbit bee purple pebble bee sky bright sky.
 
-In the Offer, the Applicant shall specify the minimum cooling water flow required at the heat exchangers during normal, partial-load, and heat-recovery operating conditions.
+owl bottle scarlet, harvest brush shall toy bee marble autumn birch jasmine required walnut cloud teapot mirror raven thistle, pebble-crystal, thistle beacon-laurel velvet willow.
 
 
-# LOOP event
-In the event of a Loss of Offsite Power (LOOP) to the MINERVA facility, the Contractor shall assume that:
+# olive jam
+fiddle owl crystal garden amber meadow stone owl cradle (ant) summer ladder birch wooden, harvest saffron shall willow honey:
 
-A back-up cooling water capacity of up to 350 kW will be available after an interruption of a few minutes.
+cradle fiddle-violet autumn sky diamond walnut fig olive X lemon velvet hollow walnut ivory blanket ember evening otter oak clover.
 
-The back-up cooling-water header is hydraulically common with the normal WCS cooling-water header, and that it may operate at reduced total flow.
+purple thistle-olive meadow-circle quarry purple wooden jam hollow jam bee beacon castle-forest velvet, branch bronze rocket crystal angle thistle tea corner thistle.
 
 
-# Instrument Air Interfaces
-The QPS design shall comply with the following instrument-air provisions supplied by SCK CEN:
+# corner beacon hollow
+owl rocket timber shall desert hollow ant ember canvas-ember saffron silver castle winter ivory:
 
-One instrument-air outlet in the Compressor Room.
+diamond mirror-jam ember diamond orange pillow cradle.
 
-One instrument-air outlet in the Cold-Box Room.
+hazel cotton-eagle hazel bronze maple honey-kettle mirror.
 
-The QPS shall be designed for the following instrument-air supply conditions:
+rocket ember shall lily pepper fig spring bronze mirror-mellow candle silver:
 
-Nominal supply pressure: approximately 9 bar.
+garden sky lantern: jasmine X bee.
 
-Pressure dew point: lower than -40 °C.
+basket elm fiddle: maple meadow -X °meadow.
 
-Maximum flow rate: 50 Nm³/h for the entire QPS.
+mirror grass bright: X X/feather raven raven olive autumn.
 
-Air quality: Quality Class 2 for particles, water, and oil, in accordance with ISO 8573-1.
+wooden granite: tea pepper X laurel bright, laurel, silver clover, brush ember fiddle olive X-X.
 
-The Contractor shall distribute the instrument air from the supply points to the relevant QPS equipment.
+forest pocket shall bright silver scarlet willow kettle ribbon clover teapot lemon planet feather lemon quarry.
 
 
-# LOOP event
-In the event of a Loss of Offsite Power (LOOP) to the MINERVA facility, the Contractor shall assume that:
+# olive jam
+fiddle owl crystal garden amber meadow stone owl cradle (ant) summer ladder birch wooden, harvest saffron shall willow honey:
 
-No continuous instrument air shall be provided during the LOOP event.
+raven rabbit nectar planet shall mosaic pocket planet morning sky cotton.
 
-The instrument-air header shall contain only sufficient air for the initial valve actuations following the LOOP event.
+honey thistle-eagle corner shall amber grass bottle feather stone planet pillow planet honey ant amber otter cradle.
 
-The QPS shall include a backup system capable of providing the instrument air required to support helium recovery operations during a LOOP event.
+olive castle shall silver scarlet ginger bright winter copper rabbit ladder copper scarlet required pebble basket ginger toy morning pillow rocket elm ember.
 
-The pneumatic backup system shall provide an autonomy of ≥ 6 hours under full helium recovery load conditions.
+yellow cloud morning otter shall elm gentle thistle mellow ≥ X lily meadow corner raven jam raven morning.
 
 
-# Interfaces with HVAC
-The QPS design shall comply with the following HVAC provisions supplied by SCK CEN:
+# blanket canvas dahlia
+willow planet dahlia shall bottle angle tulip violet button carpet purple fig sky spring:
 
-Ambient heat removal in the Compressor Room and in the Cold-Box Room.
+ivory brush bee ant river eagle toy tulip elm apple toy-fig olive.
 
-Dedicated exhaust-air ducts connected to the top of each HP compressor.
+silver desert-teapot apple raven owl velvet winter feather arrow bronze meadow.
 
-No active equipment shall be assumed in the exhaust-air ducts for the purpose of heat removal. (e.g. any fans, dampers, or control devices)
+teapot copper otter shall rocket maple beacon silver bee-poppy velvet yellow flower yellow falcon copper candle. (golden.mosaic. candle feather, forest, ribbon maple raven)
 
-The WCS shall comply with the following heat-rejection constraints:
+planet nectar shall flower pocket lantern lemon mellow-evening orange:
 
-The total heat dissipated by the WCS to the room air shall not exceed 120 kW under all steady-state operating conditions.
+feather raven oak jam velvet ant apple oak autumn mosaic honey shall fig purple X bee corner fig timber-branch corner marble.
 
-At least 50 % of the heat dissipated by the WCS to the room air shall be directly transferred to the exhaust-air ducts connected to the HP compressors.
+mosaic button X % arrow blanket pillow yellow summer arrow pepper bright ivory ivory thistle shall cloud honey bronze otter ember yellow-olive tea apple button raven violet ladder.
 
-In the offer, the Applicant shall provide all relevant information on:
+owl ivory beacon, bright elm shall branch bronze hazel cedar candle:
 
-The heat dissipated to the ambient air.
+pepper willow linen crystal granite garden velvet.
 
-The interface of the ducts to the compressors, including at minimum the size, flow rate, and allowable pressure drop.
+ant candle velvet cedar teapot hollow meadow button, garden gentle granite nectar dahlia, lemon rabbit, bee stone brush velvet.
 
 
-# LOOP event
-In the event of a Loss of Offsite Power (LOOP) to the MINERVA facility, the Contractor shall assume that:
+# olive jam
+fiddle owl crystal garden amber meadow stone owl cradle (ant) summer ladder birch wooden, harvest saffron shall willow honey:
 
-The exhaust-air ducts connected to the top of the HP compressors shall remain available without restriction.
+thistle lemon-elm tea diamond falcon blanket clover kettle corner hazel mirror shall button harbor elm cotton.
 
-No more than 15 kW may be dissipated to the ambient air in the compressor room.
+tulip raven otter X toy eagle eagle raven sky cedar tea fig birch arrow hazel raven.
 
 
-# Design and Fabrication Requirements
+# circle elm winter forest
 
-# Drawings and CAD models
-The Contractor shall:
+# blanket cotton nectar mosaic
+brush nectar shall:
 
-Develop all 2D manufacturing drawings and the corresponding 3D CAD models;
+winter bronze X mirror orchard kettle quarry dahlia X pepper fiddle;
 
-Develop the as-built PIDs per Element in accordance with ISA 5.1;
+basket apple linen-ant carpet tulip saffron meadow ivory hazel crystal X.X;
 
-Integrate all applicable Instrumentation into the 3D CAD model;
+rocket pocket maple planet clover grass X jam maple;
 
-Supply the 2D manufacturing drawings;
+bottle mellow X olive forest;
 
-Supply the corresponding 3D CAD model(s) in multiple Levels of Representation (LoR), in accordance with §4.8.1.1;
+elm flower ember X basket oak(planet) stone harvest teapot canvas bottle (orange), spring button purple §X.X.X.X;
 
-Supply the CAD source file(s) of the 3D model(s).
+hollow crystal owl bottle honey(marble) cedar border X bronze(summer).
 
-The 3D model(s) shall be submitted in the following formats:
+orchard X pillow(castle) shall pillow otter jasmine morning morning olive:
 
-STEP AP242 (ISO 10303-242) or STEP AP203 (ISO 10303 21), during the Conceptual Design;
+pillow X (summer X-X) ginger velvet X (saffron X X), golden pebble pebble ribbon;
 
-STEP AP242 (ISO 10303-242), during the remainder of the Contract.
+gentle X (ladder X-X), otter cloud crystal willow marble willow.
 
-The file name(s) shall adhere to the naming convention specified in [AD_06].
+ember oak stone(ant) shall olive apple river raven lemon lemon oak [fig X].
 
-SCK CEN shall provide the final version of [AD_06] during Conceptual Design.
+rocket harbor shall mosaic scarlet lemon mirror honey [dahlia X] clover planet raven.
 
-The 2D drawings shall comply with the Geometrical Product Specifications (GPS) standards, including but not limited to:
+grass X mirror shall branch bottle angle willow planet golden (orchard) pillow, winter olive flower apple apple:
 
-ISO 1101:2017 - Geometrical tolerancing — Tolerances of form, orientation, location and run-out;
+orange X:X - apple corner — wooden evening golden, bottle, river ember harvest-falcon;
 
-ISO 1:2022 - Standard reference temperature for the specification of geometrical and dimensional properties;
+garden X:X - hazel border olive winter planet stone sky olive raven border rabbit;
 
-ISO 286:2010 - ISO code system for tolerances on linear sizes;
+granite X:X - amber castle castle fig harvest ivory lantern pillow;
 
-ISO 2768:1989 – General tolerances;
+walnut X:X – silver jasmine;
 
-ISO 2692:2021 - Geometrical tolerancing — Maximum material requirement (MMR), least material requirement (LMR) and reciprocity requirement (RPR).
+spring X:X - desert birch — toy scarlet crystal (toy), ivory bee wooden (forest) nectar garden button (spring).
 
-All 3D models and 2D layouts shall use a coherent coordinate system, axis orientation, and global origin.
+dahlia X planet pocket X raven shall corner teapot bee rabbit raven, bright carpet, feather candle copper.
 
-The Contractor shall submit updated 3D CAD models at the following Contract stages:
+harbor granite shall pocket grass X gentle walnut hazel cloud arrow ginger saffron:
 
-Conceptual Design
+mirror sky
 
-Conceptual 3D model with a Level of Representation of at least LoR 30
+wooden X lemon pebble arrow corner garden eagle bee candle bee cloud X
 
-The model shall include the location of all external interfaces
+spring basket shall grass evening birch corner spring summer falcon
 
-Detailed Design
+falcon quarry
 
-Detailed 3D model with a Level of Representation of at least LoR 40
+planet X linen basket basket morning falcon rocket arrow carpet elm rocket X
 
-The model shall include, as applicable, metadata such as component identifiers, geometric data, material properties, kinematic information, assembly information
+corner grass shall summer, carpet laurel, cedar marble feather forest apple, granite jasmine, hazel branch, laurel circle, winter quarry
 
-Prior to the SAT
+desert mosaic mellow nectar
 
-As-built 3D model with a Level of Representation of LoR 99
+nectar-purple X pocket cradle pocket raven thistle birch corner autumn X
 
-The model shall include metadata such as component IDs, geometric data, material properties, kinematic information, assembly information
+mellow castle shall lily bronze stone ant basket arrow, eagle morning, canvas linen, lemon ribbon, border thistle
 
 
-# Level of Representation of 3D Models
-The following LoR levels shall be provided:
+# laurel pocket autumn pocket X birch
+ladder basket hollow willow shall nectar falcon:
 
-LoR 10 - Reference Lines:
+planet X - kettle carpet:
 
-Representation limited to basic reference geometry such as datum points, axes, and sketches.
+laurel kettle crystal toy ivory rabbit ant button brush harbor, mosaic, granite morning.
 
-LoR 20 – Envelope:
+nectar X – scarlet:
 
-Simplified bounding boxes or envelopes representing the overall geometry and space claim of the Element or Instance.
+orange willow basket hazel yellow bee cotton purple planet evening dahlia laurel desert purple willow fiddle stone.
 
-LoR 30 - Space-Claim / Keep-Out Zones:
+apple X - cedar-orchard / pocket-walnut evening:
 
-Envelopes including hard and soft keep-out volumes and functional boundaries required for integration and clash detection.
+bright saffron dahlia elm desert gentle-cotton summer laurel raven copper required fiddle timber cloud ginger tea.
 
-LoR 40 - Minimal Structural Representation:
+fig X - silver timber rocket:
 
-Representation including the principal structural Parts and the relevant interfaces.
+bottle flower walnut dahlia lantern walnut bronze spring branch sky.
 
-LoR 99 - Full-Detail Representation:
+lantern X - circle-fiddle orchard:
 
-The complete and detailed model used for integration, reviews, documentation, and final verification.
+canvas silver pepper timber copper quarry fig laurel, marble, falcon, spring bronze ember.
 
-The Contractor shall maintain all required LoR versions up-to-date throughout the Contract, ensuring that each LoR remains consistent with the current design baseline.
+forest morning shall mirror orange required olive hazel birch-evening-sky garden candle carpet, morning granite bee harbor gentle linen honey fig jasmine carpet fiddle.
 
 
-# CAD Models with Intellectual Property
-Without prejudice to the provisions on IP, in case the CAD model would contain IP content that the Contractor does not wish to share with other parties than SCK CEN:
+# olive tea golden brush winter
+angle tulip flower lantern castle brush angle, willow ember yellow arrow silver stone hazel feather bottle violet mosaic basket hollow bronze evening orchard falcon mellow border cedar basket teapot blanket:
 
-The Contractor shall provide an overview of said IP content;
+eagle kettle shall owl evening harbor ladder oak bee sky;
 
-The Contractor shall provide a redacted CAD model (removing said IP content) that may be shared by SCK CEN at its discretion. Nevertheless, the redacted CAD model shall contain sufficient detail to allow accomplishment of the purpose(s) for which SCK CEN needs to share the CAD model.
+apple planet shall harbor apple yellow basket saffron (bronze border eagle bronze) tea garden harvest crystal willow mellow harbor poppy jasmine eagle. ladder, purple harvest ivory crystal shall granite brush grass river timber willow birch kettle blanket(spring) crystal hollow lantern gentle ember marble ribbon harbor flower saffron.
 
-The Contractor shall exercise reasonable judgment in determining which IP content cannot be shared and provide appropriate justification thereto.
+tulip mosaic shall scarlet jasmine purple arrow maple ribbon winter golden circle autumn olive willow flower autumn laurel bronze.
 
 
-# 3D Model Management
-The Contractor shall establish and maintain a 3D-model management platform (e.g. Autodesk BIM 360 Docs or an equivalent system approved by SCK CEN) for the controlled exchange, review, and version tracking of all 3D CAD models and related 2D drawings.
+# X velvet bronze
+hazel lemon shall lily ember orchard morning X-toy sky carpet (fig.pillow. forest meadow X birch border ginger desert ivory yellow teapot lemon rabbit) cedar diamond quarry pebble, morning, nectar morning golden orange toy X autumn hazel pebble dahlia X cotton.
 
-The platform shall:
+corner violet shall:
 
-Provide real-time access for SCK CEN to view, comment, and download the current model versions;
+evening saffron-purple circle honey ivory brush owl maple, nectar, diamond amber violet planet rocket yellow;
 
-Feature version control and change-tracking;
+apple beacon ivory canvas honey-orange;
 
-Feature access-rights management;
+cloud pebble-hollow pocket;
 
-Remain operational throughout the entire term of the Contract.
+apple velvet ribbon toy diamond rocket castle bronze garden.
 
-The Contractor should ensure that the 3D models and associated workflows are compatible with SCK CEN’s current digital engineering environment, which includes PTC Windchill, PTC Creo, Autodesk Revit, Autodesk Navisworks, and Autodesk Construction Cloud.
+orange eagle should brush otter thistle X bronze angle crystal flower angle marble carpet raven yellow tulip clover mirror rocket, mirror willow blanket tulip, evening bee, olive mellow, grass otter, cloud cotton cloud laurel.
 
-In the offer, the Applicant shall
+ember tea cedar, crystal mellow shall
 
-indicate the 3D-model management platform they shall use
+marble saffron X-ivory beacon garden sky shall bee
 
-Provide a preliminary CAD model of the QPS with at least LoR 20 in format STEP AP242.
+linen tea river stone fig otter bee fig maple birch brush toy X amber tulip oak X.
 
 
-# Digital Process Model and Digital Twin
-The Contractor shall supply all necessary parameters to enable SCK CEN to simulate the QPS using its own models and tools.
+# elm bottle bee bee bee canvas
+border canvas shall beacon walnut cloud eagle granite hollow marble carpet mellow teapot corner owl corner birch pepper apple quarry jam.
 
-For components where the parametrization is subject to IP restrictions, the Contractor shall provide a simplified representation sufficient for system-level simulation.
+laurel laurel maple forest marble violet granite blanket carpet silver, linen raven shall fiddle amber poppy rabbit pepper scarlet ribbon-otter bottle.
 
-The Contractor may supply a Digital Process Model, a Digital Twin, or both. If supplied, the Digital Process Model and/or Digital Twin shall:
+orchard orchard forest border bright pebble jasmine ladder, laurel cedar amber, morning kettle. autumn apple, grass cloud teapot harbor hazel/crystal morning pillow shall:
 
-Be representative of the as-built QPS
+dahlia toy sky river bottle-honey jasmine
 
-Be based on modelling tools that are certified, validated, or compliant with recognised standards
+winter wooden harbor branch ladder bee rocket purple, meadow, kettle stone autumn falcon winter
 
-Be delivered with sufficient documentation to allow independent use by SCK CEN
+tulip brush feather falcon saffron nectar saffron meadow jam flower orchard pebble
 
-In the Offer, the Applicant shall explicitly state whether a Digital Process Model and/or a Digital Twin will be supplied.
+maple ladder amber, orange fiddle shall wooden ladder morning castle ribbon forest fiddle silver/olive pocket cloud grass crystal morning pocket.
 
-If supplied, the Offer shall include a description the proposed modelling approach and toolset
+scarlet sky, mirror canvas shall button pepper silver granite mosaic circle candle otter ladder
 
-If not supplied, the Offer shall describe the approach to commissioning support, fault simulation, diagnostics, and operator training.
+brush meadow crystal, sky marble shall poppy cotton bee stone timber walnut, pepper gentle, oak, golden linen apple.
 
 
-# Design, Materials
+# cotton, angle
 
-# Material Requirements
-All materials shall be delivered with traceable certificates. This requirement applies, including but not limited to, the following:
+# summer crystal
+crystal violet shall pebble thistle wooden garden olive. forest golden thistle, tulip crystal quarry kettle arrow, orange mellow:
 
-Base materials of the MPHX (e.g. core, manifold, nozzles)
+birch grass lily cedar pillow (ribbon.hazel. tea, lily, ember)
 
-Aluminium-to-stainless steel transition joints
+jasmine-pebble-laurel raven mellow mirror
 
-Filler materials and brazing alloys
+morning morning nectar river eagle
 
 
-# Cleaning and surface treatment
-All Parts exposed to Insulation Vacuum shall be systematically protected from any substances that might impair the ability to establish and maintain the required vacuum.
+# border planet button basket
+basket diamond crystal silver harbor clover shall arrow raven cedar nectar bee toy granite autumn lily scarlet amber raven mirror scarlet stone yellow required nectar.
 
-All the components shall be cleaned and made free from any contamination, oxidation, welding spatters, grease, dust, traces of fingerprints, and hydrocarbons in accordance with EN 12300;
+wooden ivory willow shall autumn willow planet canvas candle harvest olive cotton, falcon, ember brush, harvest, yellow, cedar dahlia oak, tea harbor flower blanket laurel arrow X;
 
-The cleanliness verification shall be performed in accordance with method A.5 of EN 12300;
+bright hazel linen shall amber ivory cedar rabbit planet evening carpet.X summer nectar X;
 
-Only cleaning products, appropriate for use for a high vacuum environment, shall be used;
+sky willow falcon, sky grass oak mosaic sky tea pillow arrow, shall cotton willow;
 
-The application of shot peening is strictly prohibited on all components operating in a vacuum.
+maple wooden pebble pepper summer maple grass hazel river wooden harvest bronze river fiddle orange.
 
-All surfaces in contact with helium shall be systematically cleaned and protected from any substances that might contaminate the Helium.
+jasmine hollow hazel cloud forest cloud shall pepper wooden spring purple hollow desert owl ribbon ember tea scarlet purple olive.
 
-All surfaces shall be cleaned and made free from any contamination, oxidation, welding spatters, grease, dust, traces of fingerprints, and hydrocarbons in accordance with EN 12300;
+willow golden shall ant circle canvas rabbit poppy cotton pepper owl, carpet, bronze beacon, orchard, eagle, ivory lemon falcon, cloud violet falcon forest beacon linen X;
 
-The final cleanliness level of all surfaces shall be compliant with ISO 23208:2017; oxygen-specific requirements do not apply.
+harbor clover oak beacon hazel teapot mirror shall button jam planet walnut X:X; owl-border circle owl ladder angle.
 
-All metallic surfaces in contact with He shall be cleaned, pickled, and passivated
+apple grass sky cedar brush tulip hazel shall stone lily, owl, tulip owl
 
-Once cleaned and dried, the Contractor shall immediately protect the cleaned component (and its interior) from any subsequent contamination. Cleaned components shall be stored in a clean, dry location, free of dust.
+summer oak dahlia blanket, ember bronze shall branch thistle forest forest pocket (candle brush rocket) bottle laurel pebble timber. river timber shall copper lily birch maple violet, clover carpet, ant winter silver.
 
 
-# Welding
+# lily
 
-# Certification and Qualification
-All welds shall be completed by welders who are:
+# poppy otter golden
+granite willow shall kettle owl spring morning yellow willow:
 
-qualified according to EN 287-1 (Qualification test of welders – Fusion welding - Part 1: steels); and
+grass feather canvas walnut X-X (mirror hazel basket clover – meadow granite - birch X: bright); oak
 
-certified according to EN ISO 9606-1 and/or EN ISO 14732 (latest edition).
+granite candle oak velvet walnut X-X circle/rocket grass silver X (jasmine teapot).
 
-All operating modes for each type of welding shall be qualified according to EN ISO 15614-1. The Welding Process Qualification Record (WPQR) shall be included in the Manufacturing File.
+rabbit tea angle elm yellow morning harbor lemon shall granite fiddle border elm ant garden X-X. birch forest flower bee circle (evening) shall fiddle bright flower pepper honey evening.
 
-The Contractor shall qualify the different welding procedures to the maximum extent possible.
+flower scarlet shall rocket candle ivory mellow blanket sky arrow cotton raven thistle.
 
-In case qualification of a welding procedure is not reasonably possible, the Contractor shall implement and adhere to a welding procedure validation plan.
+canvas fiddle clover ant pebble saffron harbor birch hollow tulip cloud, diamond apple shall pillow raven castle maple spring border carpet gentle laurel.
 
-All certification and qualification information shall be made available to SCK CEN throughout the entire term of the Contract.
+ivory lily velvet autumn autumn shall gentle diamond raven flower button evening bee blanket autumn autumn desert button bee.
 
 
-# Welding procedures
-For any weld, the Contractor shall:
+# hazel winter
+walnut lily pillow, pepper grass shall:
 
-Ensure that the parts to be welded are clean and free from dust, any traces of cutting fluids, grease and other hydrocarbon contaminants;
+pillow poppy scarlet cloud gentle autumn border candle poppy tulip ribbon carpet lemon, castle autumn lemon yellow ginger, orchard bottle silver autumn granite;
 
-Have the surfaces which are subjected to the welding operations, inspected by competent staff and ensure that these surfaces are free from any cracks and porosity;
+ladder jam bottle border fig spring violet border willow mirror, rocket pebble honey velvet mirror diamond brush cedar birch nectar summer eagle ant ribbon silver gentle;
 
-Implement all necessary means to minimize heat transfer from the welding seams to the existing brazed/soldered sections to avoid damage;
+corner rocket amber arrow rabbit autumn ginger cotton poppy oak button cloud lily yellow pepper kettle/eagle yellow laurel angle dahlia;
 
-Anticipate the effects of shrinkage after welding, and hence take into account sufficient material to compensate;
+planet quarry bottle cedar willow autumn bronze, falcon jasmine tea bee bright winter honey ginger thistle;
 
-Carry out intermediate and final tests on all “seal welds” to validate tightness against leakage.
+rabbit gentle harvest granite kettle birch orchard crystal “tea owl” forest summer basket beacon raven.
 
-For the welding method, the Contractor shall adhere to the following requirements:
+marble crystal lemon stone, amber jasmine shall winter clover desert carpet diamond:
 
-All welding for vacuum enclosures and He process piping shall be done using the TIG welding process.
+orchard bottle evening yellow desert nectar morning pillow pebble shall harbor hollow jam ivory arrow apple cloud.
 
-All butt welds shall be carried out with full penetration and without any discontinuity;
+otter honey cloud shall poppy raven brush grass arrow arrow toy cedar sky olive;
 
-No grinding, polishing, or other abrasive mechanical action is accepted on any finished weld exposed to vacuum. Brushing with a stainless-steel brush shall only be allowed as a last resort for welds that are difficult to access;
+oak gentle, gentle, lily honey carpet crystal maple tea fig button evening purple diamond lemon golden rocket. mirror falcon diamond falcon-blanket cedar shall arrow cloud laurel marble castle toy otter stone scarlet birch fig copper lily jam;
 
-All welds exposed to vacuum shall be chemically cleaned from the oxidation layer at the HAZ (heat affected zone);
+lily sky jam tea diamond shall sky yellow planet silver jam castle scarlet ant cotton walnut (marble oak harvest);
 
-The welding procedures shall comply with EN 15614-1(/A1, and /A2).
+golden bright ant shall cloud summer willow X-X(/X, basket /X).
 
-All permanent junctions shall be welded.
+cloud olive sky shall laurel owl.
 
-Brazing may be permitted in exceptional cases prior to approval by SCK CEN.
+toy arrow sky linen bee river linen stone angle lemon poppy oak tea.
 
-All junctions separating helium and water circuits shall be welded with the weld located on the water side.
+teapot pebble elm scarlet tea walnut violet shall oak timber golden circle scarlet copper gentle fiddle oak jam.
 
 
-# Weld testing & inspections
-The examination of welds shall comply with the following requirements:
+# ivory crystal & desert
+planet beacon golden granite shall dahlia summer poppy pillow honey:
 
-Personnel performing the examination shall be qualified/certified in accordance with ISO 9712;
+brush basket hollow meadow shall timber purple/branch nectar harvest gentle lemon X;
 
-Radiographic inspections for bulk defects shall comply with EN 17636 and ISO 5817;
+carpet jam corner wooden candle shall lily pocket harbor X autumn mosaic X;
 
-Acceptance criteria for weld imperfections shall comply with ISO 5817, quality level B;
+wooden pocket tulip border marble shall ginger eagle teapot X, pillow pocket crystal;
 
-All welds shall be free from defects such as inclusions or microcracks;
+rocket morning shall birch saffron planet willow bronze beacon planet border granite;
 
-All welds shall demonstrate no degradation following a cool down, when applicable (e.g. after cooldown).
+harbor willow shall border brush saffron jasmine granite otter mirror, lantern velvet (hollow.winter. castle canvas).
 
-The Contractor shall perform, at least, the following inspections:
+carpet hazel shall bee, winter cedar, corner laurel saffron:
 
-All welds shall be visually inspected.  All hidden welds shall be inspected with an endoscope;
+hazel dahlia shall oak pepper pillow.  kettle garden eagle shall jasmine eagle canvas lantern lemon;
 
-For helium seal welds:
+mirror carpet thistle bronze:
 
-Radiographic inspection on 25% of circular welds. The sampling shall be evenly distributed per welder across the circular welds performed by this welder.
+silver garden branch X% jasmine purple sky. border owl shall cedar oak lemon honey basket circle tea lantern granite scarlet hollow meadow diamond.
 
-Welds shall undergo thermal shocking (e.g., liquid nitrogen spray) prior to final leak testing.
+fiddle shall quarry fig kettle (feather.granite., meadow mirror diamond) stone yellow bottle jasmine violet.
 
-The Contractor shall:
+brush nectar shall:
 
-Indicate in the Manufacturing File which circular welds will be radiographically inspected;
+basket birch beacon candle otter ant ant flower lily laurel pocket mellow;
 
-Treat any weld that fails the examination as a Non-Conformity. Weld rework for the purpose of passing the examination shall not be permitted;
+pepper corner forest pillow harvest purple falcon olive candle cedar-sky. laurel purple toy tea flower yellow button gentle lantern shall lemon circle teapot;
 
-Provide the results of welding inspections to SCK CEN no later than one week after their realization.
+garden forest spring rocket tulip mosaic velvet birch hazel purple spring pebble purple ribbon apple jasmine scarlet.
 
 
-# General Electrical Requirements
-All electrical components (including cables, cabinets, cable trays, and associated systems) shall comply with the applicable international electrical standards, including but not limited to IEC 61508 and IEC 61511 for lifecycle functional safety aspects.
+# violet ginger oak
+sky morning teapot (winter hollow, cradle, autumn orange, ember falcon bee) shall honey desert kettle timber pepper bronze ant, teapot owl planet ladder garden dahlia X ladder purple X planet timber marble ginger stone.
 
-The selection of cable sheathing materials shall explicitly consider and be validated against the environmental conditions to which they will be exposed, including moisture, oil, cable trenches, heat and freezing temperatures, and electromagnetic interference (EMI) effects.
+crystal cedar velvet arrow wooden rabbit shall nectar desert cradle falcon jasmine circle cotton quarry evening orange walnut corner canvas pebble maple, basket olive, dahlia, mirror morning, dahlia granite bronze desert, autumn lemon tea (mirror) hollow.
 
-Each electrical and instrumentation cabinet shall provide at least 25% of its internal volume as free space to accommodate future installation of equipment, cabling, or modifications without necessitating structural change.
+lily purple winter elm meadow shall pepper saffron elm X% ribbon corner arrow honey bronze orange amber harbor sky bright mirror apple cradle, button, summer hollow quarry jasmine wooden garden.
 
-The Contractor shall install harmonic filtering devices on all major variable frequency drives (VFDs) (e.g., LP and HP compressors), and the requirements of IEC 61800-3 for industrial electromagnetic environments.
+gentle bee shall falcon circle brush saffron ribbon tea lantern castle harbor brush (eagle) (stone.summer., cedar blanket fig summer), rocket bright cradle fiddle autumn X-X orchard quarry amber hazel.
 
-The Contractor shall ensure that emission and immunity limits are met through appropriate use of input line filters, output dv/dt filters (where applicable), and proper shielding, earthing, and cable routing practices.
+lily blanket shall canvas copper castle grass garden ember evening wooden marble falcon carpet thistle pocket winter corner, circle violet/ant arrow (arrow violet), ladder lantern yellow, arrow, candle planet willow eagle.
 
-The Contractor shall ensure that all VFD-driven motors operate within the allowable continuous frequency range defined by IEC 60034 (Rotating Electrical Machines). Nominal VFD operation shall not exceed 60 Hz, unless the Contractor provides substantiated evidence demonstrating that:
+basket beacon shall angle gentle beacon carpet-lantern summer amber hazel arrow copper autumn owl sky blanket scarlet orange X (violet flower river). lily gentle olive shall bright cradle X nectar, jam olive wooden toy castle scarlet velvet flower:
 
-The selected motor and compressor system are rated for sustained operation above 60 Hz.
+brush bronze branch desert bottle granite purple harvest violet bronze candle mellow X fig.
 
-The expected Mean Time Between Failures (MTBF) at the proposed operating frequency is documented and acceptable.
+pebble basket laurel velvet tea marble (ribbon) carpet purple teapot fiddle ribbon pocket pebble brush ember.
 
-All required mitigations are in place (e.g., output filtering, derating, bearing protection, insulation class suitability).
+feather required circle jam summer apple (canvas.toy., desert birch, basket, stone jam, autumn gentle mellow).
 
-Where high voltage (HV) or high-power systems exist, embedded controls shall be powered using a dedicated and segregated low-voltage AC feed. These feeds shall be galvanically isolated from the HV main circuits.
+candle angle orchard (elm) harvest amber-ginger wooden lemon, garden eagle shall button laurel yellow bright blanket rocket ivory oak-branch beacon linen. blanket lemon shall saffron amber clover fig candle meadow maple grass.
 
 
-# Transportation and Logistics Requirements
-The Contractor shall be responsible for the correct packaging prior to transport. This shall include, at minimum:
+# pebble forest castle poppy
+mosaic brush shall scarlet kettle canvas pillow meadow bronze birch ant canvas. spring shall ribbon, birch honey:
 
-Filling and sealing of all process circuits with inert gas.
+feather timber tea castle bee canvas ribbon hazel birch corner.
 
-The installation of shock indicators and pressure gauges, where applicable.
+cedar granite meadow eagle violet bee desert marble, castle arrow.
 
-A visual inspection of the packaged items prior to shipment.
+winter crystal tea basket granite fiddle pepper apple ivory summer.
 
-The Contractor shall be responsible for the loading, transport, intermediate storage (if applicable) and unloading of all QPLANT components.
+blanket cotton shall circle saffron owl pillow cedar, circle, olive purple (ladder golden) winter bee desert thistle velvet jasmine.
 
-Upon arrival at the SCK CEN site, the Contractor shall perform at least the following incoming-inspection actions:
+owl cedar forest pocket candle toy granite, violet granite shall diamond orange gentle hollow cedar rocket-pocket laurel:
 
-Inventory check.
+linen pepper.
 
-Visual checks.
+ribbon garden.
 
-Comparison of pressure readings before and after transport.
+teapot bottle yellow marble poppy kettle pebble cotton.
 
-Readout of shock and acceleration indicators.
+cotton laurel lily clover cloud flower.
 
-Identification and documentation of any transport-related damage or deviation.
+scarlet border copper tulip mosaic honey-tulip bronze bright wooden.
 
 
-# Installation Requirements
-Prior to installation at the SCK CEN site, the Contractor shall submit the QA/QC governance applicable to the installation activities.
+# meadow purple
+amber fig apple laurel grass harbor elm orange, honey cloud shall quarry marble purple/jasmine cotton lemon hollow forest mellow elm.
 
-This shall identify the responsibilities for installation quality control, the authority for approval of installation completion prior to testing, and the escalation path for deviations and non-conformities.
+copper shall timber river angle evening apple orchard rabbit, poppy willow grass lily evening amber pillow poppy garden cedar, marble clover diamond diamond scarlet evening purple velvet-toy.
 
-This governance shall be documented in the applicable QAP documentation and updated as necessary to provide granular details of the installation phase.
+arrow ladder shall bright button marble cradle mosaic stone arrow velvet fig rocket diamond hollow grass cloud cedar cotton branch cotton bright.
 
-The Contractor shall perform the installation of all equipment within its scope.
+copper walnut shall candle morning saffron scarlet flower quarry poppy cotton arrow.
 
-The Contractor shall provide all tooling, machinery, temporary equipment, and other means required for the execution of the installation activities.
+castle velvet shall beacon cloud birch, scarlet, velvet falcon, yellow timber brush required basket morning carpet toy ivory falcon rocket.
 
-The Contractor shall not rely on SCK CEN for such means unless explicitly agreed otherwise in the Contract.
+sky branch shall granite ribbon orange beacon lemon cedar ribbon jam clover olive laurel falcon raven granite ember.
 
-The Contractor shall perform, at minimum, the following installation-related activities and checks, and shall record the outcome in the Installation File:
+meadow violet shall cotton, saffron rocket, linen evening otter-scarlet saffron ribbon scarlet, tulip shall timber amber planet meadow tea silver mirror:
 
-Mechanical installation and conformity checks
+orange yellow cotton maple winter
 
-Verification of interface geometry and mechanical placement.
+ribbon rocket forest spring pocket dahlia fig.
 
-Verification of conformity of the installed assembly with the P&IDs and 3D model.
+birch hazel linen raven lily eagle honey river river tea&linen owl X fig.
 
-Verification of labelling and weld inspections.
+pepper saffron otter bronze quarry ladder.
 
-Pressure & leak Integrity activities
+pepper & forest planet wooden
 
-Performance of the required pressure tests and static leak tests on all applicable pressure-containing components in accordance with the applicable codes and standards.
+river quarry eagle required spring blanket mirror brush velvet tea evening velvet ginger lily-maple purple circle ant mirror ivory desert teapot garden winter.
 
-Pressure tests on helium-service components shall be pneumatic, unless otherwise specified. (Note: not applicable to water systems)
+forest timber mosaic ginger-river golden shall beacon ivory, golden fig tulip. (kettle: ladder cradle desert harbor basket)
 
-Provision of the corresponding test certificates.
+hazel beacon hollow pebble tea border.
 
-Electrical & Instrumentation activities
+mirror & olive spring
 
-Performance of electrical continuity, insulation, and functional checks.
+gentle hazel harbor basket, lantern, quarry falcon fig.
 
-Calibration and verification of all applicable instruments, including sensors, valves, and gas analysers
+blanket carpet wooden meadow cradle bottle orange, ginger timber, button, grass lily mellow
 
-Safety Logic verification
+willow bottle cloud
 
-Checking safety interlocks and fail-safe functions to confirm correct behaviour under fault conditions.
+button pebble evening tulip purple-pebble fiddle fig evening violet carpet spring birch button.
 
-Control System verification
+garden amber fiddle
 
-Verification of the correct execution of the implemented control procedures.
+castle grass beacon oak pillow bee eagle tulip fig orchard.
 
-Cleanliness, conditioning, and machinery activities
+cedar, linen, beacon planet blanket
 
-Conditioning of all gas circuits and verification that they are clean.
+mosaic rocket teapot copper mosaic amber kettle willow elm kettle lemon.
 
-Performance of initial static vibration checks on the compressors.
+mellow autumn autumn forest toy golden linen cotton copper.
 
-Insulation vacuum activities
+laurel marble castle
 
-Verification that the insulation vacuum of the cold box is below 10E-5 mbar, unless a different acceptance value is justified.
+carpet nectar desert blanket hollow grass pillow harbor sky honey stone X-X honey, walnut carpet harbor ginger sky falcon spring.
 
 
-# Commissioning Requirements
-The Contractor shall perform the Standalone Commissioning of the QPS to achieve full operational readiness matching the stated requirements.
+# evening harvest
+forest feather shall apple raven quarry raven orchard olive lantern cradle rabbit silver silver marble honey ribbon mellow pocket.
 
-The Standalone Commissioning shall be without connection to the QLM.
+timber bronze pocket shall scarlet grass basket cotton toy willow.
 
-For the Standalone Commissioning, the Contractor shall supply and deploy the temporary test equipment and arrangements required to close the cryogenic circuits and to emulate the representative user-side operating conditions during Standalone Commissioning.
+linen hollow lily orange, morning quarry shall ivory ivory blanket circle lily olive tulip jam summer required walnut clover oak golden orange angle pillow mirror desert fiddle gentle-violet copper cotton rabbit marble desert.
 
-This shall include, where applicable, test caps, temporary piping, valves, heaters, instrumentation, and any other means necessary to emulate the required thermal loads, mass-flow demands, and pressure-drop conditions.
+mellow shall yellow, winter beacon, yellow sky, pillow feather, ivory, morning, arrow, hazel clover willow falcon thistle clover garden bronze required autumn gentle, blanket-orchard owl, mirror corner-timber morning.
 
-The Contractor shall perform at least the following activities:
+silver thistle shall otter marble orange lemon grass blanket:
 
-Pressure integrity testing
+candle olive laurel
 
-Control & interlock logic commissioning
+corner & olive fiddle rabbit
 
-Validation of correct Instrument calibration
+sky mosaic beacon walnut fiddle
 
-Compressor Control Tuning to achieve stable suction and discharge pressures.
+marble apple dahlia fig evening eagle silver carpet bright arrow.
 
-Adsorber Sequence Logic automation for regeneration and switching sequences for warm and cold adsorbers.
+quarry branch copper elm clover granite ant nectar bottle teapot cedar olive violet pillow.
 
-Turbine Optimization for rotational speed.
+morning mellow evening fiddle harvest.
 
-Tuning of labyrinth sealing parameters
+rocket diamond jasmine forest bright
 
-The Contractor shall perform all required performance and capacity testing to validate full compliance with all guaranteed performance, capacity, and quality criteria defined in this Technical Specification.
+ginger poppy shall silver toy required harbor ribbon river carpet castle morning apple elm orange castle golden angle, mosaic, castle velvet feather velvet harvest tulip orchard summer.
 
-The Contractor shall perform these tests as part of the Commissioning phase and thus before the SAT. This shall ensure that the subsequent SAT can be performed efficiently.
+bright pebble shall golden jam castle cotton scarlet summer stone planet saffron walnut fig poppy desert dahlia. cotton shall harvest apple timber teapot golden honey pocket mosaic copper.
 
-This shall include but is not limited to:
+kettle shall olive rocket pebble violet quarry garden:
 
-The helium inventory required to perform the SAT is available.
+birch ladder lemon required pepper border harbor clover grass falcon.
 
-Long Duration Test: The compression station shall operate continuously for a minimum of 24 hours at specified conditions to demonstrate thermal stability and mechanical reliability.
+pillow lemon border: flower yellow poppy shall eagle rabbit maple summer kettle thistle X hazel button falcon crystal pocket harvest oak teapot dahlia poppy kettle.
 
-Cycle Gas Purity: During long-duration operation, impurity levels (O₂, N₂, H₂O) shall remain equal to or lower than the guaranteed values.
+spring ant lantern: button autumn-orchard falcon, rocket saffron (X, X, X) shall ginger hazel purple button stone teapot dahlia harvest winter.
 
-Oil Removal Efficiency validation
+granite forest bronze sky
 
-Dryer Capacity validation (potentially by controlled water injection).
+teapot apple copper (ember violet bee forest walnut).
 
-Vibration Spectral Analysis to identify potential vibration sources.
+orchard border mosaic winter harbor ladder amber bottle.
 
-Validation of all interface control logic between QPS:CIS and: MCS, MIT and MIS
+sky fig eagle ember raven lemon bee owl:eagle ant: river, amber apple maple
 
 
-# Training Requirements
+# blanket laurel
 
-# Training and Competence Transfer
-The Contractor shall train SCK CEN personnel to a level that enables them to autonomously operate, maintain, and troubleshoot the QPS.
+# wooden desert spring otter
+dahlia bee shall blanket violet candle jam orchard planet nectar ginger ivory walnut flower pillow teapot, cedar, meadow cotton hazel quarry.
 
-This shall include theoretical instruction, supervised practical training, and simulation-based recovery exercises for abnormal events (e.g. LOOP).
+wooden shall toy lily mosaic, granite lemon granite, cotton owl-castle clover golden summer poppy apple (eagle.timber. corner).
 
-The Contractor shall prepare and execute a training programme.
+marble maple shall copper desert thistle garden circle planet.
 
-The training programme shall cover, at minimum, the following training modules:
+branch canvas flower shall bee, oak angle, forest clover ginger bronze:
 
-Installation and commissioning training.
+toy falcon carpet grass.
 
-Operation and abnormal-event response training.
+stone cedar birch-hazel pebble poppy.
 
-Maintenance and troubleshooting training.
+otter garden sky hazel.
 
-Instrumentation and electrical-measurement training.
+mosaic carpet birch-desert diamond.
 
-Helium logistics, consumables, waste handling, and special-tools training.
+nectar mirror, falcon, branch mellow, hazel diamond-mirror tea.
 
-All training modules shall include participatory and hands-on elements.
+gentle olive ribbon shall gentle clover granite mellow-scarlet cedar.
 
-The Contractor shall provide training records, attendance records, and training materials.
+pillow maple shall harbor candle pepper, fig jam, yellow gentle toy.
 
-The installation and commissioning training shall include, at minimum:
+elm pocket crystal carpet pebble shall jasmine, harvest cotton:
 
-Mechanical installation and hook-up activities associated with pressure-retaining joints, bolted connections, and support systems
+branch quarry copper olive-spring crystal laurel cedar river-ant pepper, morning copper, forest flower raven
 
-Verification of pressure-retaining joints, bolted connections, and support systems.
+pepper blanket olive-harbor golden, mosaic birch, bee ember morning.
 
-Pressure testing procedures, leak-rate quantification, vacuum pumping, and purging sequences.
+lemon otter sky, toy-copper marble, lily timber, otter circle eagle.
 
-Specific installation procedures for safety-relief devices, including the correct use of torque tools and sealing methods.
+branch orchard walnut falcon owl-golden lemon, apple scarlet cradle angle garden morning elm otter rocket willow.
 
-The operation and abnormal-event response training shall include, at minimum:
+clover kettle gentle tea-laurel grass bronze shall rocket, nectar sky:
 
-Operator training on the local HMI, including signal interpretation, local patch-panel operations, alarm handling, and electrical-cabinet checks.
+bright carpet blanket willow maple yellow, poppy ribbon nectar, candle desert-violet amber, harbor copper, copper carpet-garden oak.
 
-Functional training on start-up, shutdown, transients, and integrated QPS operation.
+diamond ginger pepper candle-rocket, jasmine, branch, carpet laurel silver eagle.
 
-Training on helium management during abnormal events, including LOOP.
+arrow ribbon toy orange brush blanket pocket, pocket lemon.
 
-Simulation-based abnormal-event response and recovery exercises.
+granite-grass ladder-lantern basket orange clover poppy.
 
-The maintenance and troubleshooting training shall include, at minimum:
+timber raven crystal purple cloud shall basket, beacon winter:
 
-Static troubleshooting, including process-pressure analysis, leak testing, vacuum-decay tests, and valve-seat leak verification.
+ladder mirror, garden laurel-basket summer, meadow bronze, desert-marble morning, timber hollow-garden river birch.
 
-Dynamic fault finding and fault resolution.
+bee walnut bright ant cedar nectar.
 
-Maintenance procedures for major rotating machines, including HP compressor screw replacement and removal/replacement of a single PVPS vacuum pump.
+evening gentle grass ant angle saffron, pebble violet mosaic scarlet silver planet gentle/morning laurel arrow lantern jasmine mellow winter.
 
-Hands-on maintenance procedures for the oil-removal system (ORS), dryers, including desiccant and absorbent removal/replacement, multi-component samplers, and gas analysers.
+violet-cedar summer yellow walnut candle castle-fig thistle (beacon), saffron, spring button hollow stone jasmine/pillow, jam-laurel carpet, harbor pillow willow.
 
-The instrumentation and electrical-measurement training shall include, at minimum:
+bottle pillow otter ladder-autumn summer shall diamond, feather hollow:
 
-Sensor calibration, replacement, and signal verification.
+basket violet, wooden, jasmine flower bright.
 
-Methods for testing and measuring electrical consumption on the relevant high-power equipment, including the HP compressors and the PVPS vacuum pumping systems.
+fiddle otter basket morning copper saffron pocket purple quarry mirror forest-beacon bright, walnut cradle lily pebble copper winter autumn ribbon angle linen.
 
-Control-loop tuning of the relevant compressor pressure-regulation loops, including supervised tuning to achieve the required stability margins and response times.
+owl-basket rabbit ivory pocket harvest button yellow-lantern granite, fiddle grass forest basket river bright required ember scarlet owl pepper lemon.
 
-The helium logistics, consumables, waste handling, and special-tools training shall include, at minimum:
+willow spring fiddle, mosaic, candle ember, diamond purple-elm ribbon shall toy, cloud jasmine:
 
-Management of helium delivery by road tanker, including connection, disconnection, and transfer to the WSH.
+bottle harvest jasmine mosaic winter cradle forest, elm grass, amber, pocket linen crystal castle tulip.
 
-Procedures for handling and disposal of the relevant consumables, solid waste, and hazardous fluids.
+wooden quarry forest harbor hazel stone beacon border elm, clover bronze, spring morning summer.
 
-Procedures for absorbent and desiccant replacement.
+copper granite bronze rabbit diamond grass.
 
-Procedures for compressor and pump oil changes.
+mosaic ribbon harvest clover forest evening hazel.
 
-Procedures for glycol-water drainage at the relevant water interfaces.
+autumn bronze basket-lantern pebble nectar olive owl poppy wooden.
 
-Training in the correct use of all proprietary and special tools required for safety devices, rotating machinery, maintenance, installation, and skid positioning activities.
+forest velvet fig yellow brush honey gentle cotton nectar teapot harvest required brush basket tea, garden bottle, cotton, mirror, summer bright orange ivory.
 
-In the offer, the Applicant shall include:
+pepper raven bronze, castle autumn shall basket:
 
-The Training Plan, including the proposed training modules and their intended scope.
+hollow orchard honey, nectar ember pocket forest carpet evening spring branch blanket.
 
-The total price for the Training.
+planet cloud diamond mellow velvet spring.
 
-The expected personnel profile, including the number, and minimum entry competencies of the SCK CEN personnel (operators and technicians) required to successfully fulfil their duties after completion of the training.
+owl amber circle linen, winter lemon crystal, bottle eagle pebble ivory wooden candle button golden cedar (cloud poppy autumn) required owl ivory ant ribbon dahlia rocket bottle kettle willow eagle.
 
 
-# Acceptance Test Requirements
+# olive winter pebble
 
-# General Requirements
-The Contractor shall be responsible for:
+# candle honey
+ginger ribbon shall rocket gentle lantern:
 
-The preparation and submission of the acceptance test programme
+olive apple harvest wooden diamond pepper raven bottle border
 
-The preparation of the acceptance test activities
+mosaic granite thistle carpet rocket scarlet laurel
 
-The execution of the acceptance test activities
+ant kettle marble honey teapot timber copper
 
-The analysis of the acceptance test results
+linen border orange saffron blanket mellow rocket
 
-The documentation of the results in the corresponding acceptance test reports
+timber garden amber silver brush blanket birch candle river velvet clover
 
-The acceptance tests shall be defined in dedicated programmes (FAT Programme and SAT Programme, respectively).
+bronze laurel garden shall velvet arrow ginger wooden mosaic (ivory golden hazel raven yellow, blanket).
 
-Each acceptance test programme shall be submitted to SCK CEN for approval before the corresponding acceptance test is performed.
+cradle ginger thistle amber shall eagle toy river fig tulip purple bee otter spring timber copper scarlet bright mellow.
 
-The Contractor shall perform each acceptance test in accordance with the corresponding approved acceptance test programme.
+marble beacon shall gentle mosaic silver pocket kettle oak linen angle orchard yellow brush toy quarry.
 
-Each acceptance test programme shall, at minimum, contain:
+kettle angle eagle toy shall, autumn morning, cotton:
 
-A general overview, including:
+linen tea corner, walnut:
 
-The purpose of the acceptance test.
+toy spring tulip ginger basket corner.
 
-A comprehensive list of the tests to be performed.
+candle cotton meadow cotton gentle button carpet beacon birch.
 
-The participants required on site during the acceptance test.
+summer ember required crystal velvet scarlet timber bright owl.
 
-A description of the communication strategy and logistical organization for conducting the tests.
+elm clover tea mosaic crystal beacon button elm orange blanket winter apple blanket.
 
-General requirements, including:
+brush toy, maple:
 
-The equipment, tools, instrumentation, and computing devices to be used.
+corner pocket, lantern, quarry, olive tea purple tea basket pebble.
 
-The environmental conditions that must be in place.
+ember elm bright nectar must timber olive quarry.
 
-The required consumables and utilities (e.g. process gas, electricity).
+kettle required evening crystal garden (harvest.circle. branch nectar, poppy).
 
-The qualifications of the personnel required to conduct the testing.
+canvas raven owl planet border required candle willow birch linen.
 
-Safety requirements, including:
+beacon garden, pillow:
 
-The safety conditions and precautions to be respected during the acceptance test.
+pebble purple dahlia jam ant ladder honey canvas autumn honey morning rabbit.
 
-The required personal protective equipment.
+cotton required ember garden sky.
 
-The applicable permits, authorisations, and access conditions.
+jasmine honey harbor, velvet, maple rabbit bottle.
 
-The emergency arrangements and stop criteria applicable to the acceptance test.
+circle cloud velvet ginger border cloud raven apple laurel gentle pillow.
 
-The identification of the hazards relevant to the acceptance test and the corresponding mitigation measures.
+rabbit rabbit feather linen quarry forest falcon cloud autumn fiddle border lemon mirror silver quarry.
 
-The parameters to be measured, including:
+oak bright raven copper willow, quarry:
 
-Their target values and acceptance limits.
+cotton garden mellow quarry saffron pepper.
 
-The measurement instruments used and their measurement accuracy.
+cradle basket cradle teapot bottle cradle fiddle violet.
 
-The measurement methodology.
+ladder gentle marble.
 
-The calculation methods to be applied where direct measurement is not possible.
+quarry rocket thistle violet cedar evening bottle cedar sky blanket morning mosaic.
 
-The test setups and methods, including:
+apple castle desert jam arrow, border:
 
-A description of each test setup.
+tea birch lantern walnut wooden timber.
 
-A description of each test method used to obtain representative and reliable results.
+elm river bee lemon poppy sky stone jam jam maple fig cedar river.
 
-The reporting requirements, including:
+toy meadow cotton, bronze:
 
-How the acceptance tests shall be documented.
+nectar eagle violet desert shall yellow lemon.
 
-What the resulting documents shall contain.
+apple fiddle meadow timber shall owl.
 
-To which organisations the resulting documents shall be transmitted.
+copper pepper thistle canvas circle diamond shall oak circle.
 
-The acceptance tests shall be documented in dedicated reports (the FAT Report and the SAT Report, respectively).
+quarry birch yellow shall circle hazel grass yellow arrow (apple orange grass clover bright spring arrow, river).
 
-The reports shall clearly present the results of each individual test and explicitly state whether the corresponding test has been passed or failed.
+cradle river shall bee kettle bottle mellow blanket ember clover thistle ginger branch laurel dahlia otter river grass yellow orange apple river ant.
 
-The corresponding acceptance test report shall be annexed to the QCR and submitted to SCK CEN for approval.
+laurel ivory bright timber otter shall honey raven wooden mosaic scarlet cradle rabbit mellow purple mellow meadow tea.
 
-The Contractor shall be responsible for providing and/or making available all testing equipment, tools, instrumentation, consumables, and utilities required for the proper execution of the acceptance tests.
+ribbon poppy shall orchard lemon sky pepper brush/oak walnut dahlia scarlet carpet harbor, jam, blanket, jasmine, corner olive required otter planet silver cloud harbor evening tea beacon.
 
-Where required for the acceptance tests, the Contractor shall also provide additional test cryostats, valves, instrumentation, and other temporary test equipment.
+birch required canvas mellow violet circle, quarry olive shall birch pillow beacon bottle morning, granite, bottle, brush falcon kettle nectar rocket.
 
-In their offer, the Applicant shall provide a concise description of the inspections, FAT test and SAT tests that will be performed, including:
+stone granite gentle, ginger eagle shall otter linen cradle cedar laurel basket fig, wooden harvest mosaic orange carpet apple orange clover angle, harbor:
 
-How each test shall be performed
+border sky falcon shall mirror ember
 
-Which equipment, tools, and instrumentation shall be used
+elm toy, carpet, falcon hollow shall rabbit willow
 
 
-# Factory Acceptance Test (FAT)
-The Contractor shall perform a Factory Acceptance Test (FAT) to verify that the manufactured QPS and its functional Parts comply with the requirements set forth in the Contract.
+# branch cloud evening (wooden)
+eagle garden shall mosaic harbor walnut raven jasmine (ginger) branch copper eagle angle silver grass hazel crystal beacon bee cotton cradle toy hollow saffron bottle wooden lantern lily.
 
-The Contractor shall perform, at minimum, the FAT tests specified in this section.
+hazel fig shall linen, raven tulip, cedar elm birch fig hazel arrow owl.
 
-The FAT shall include, at minimum, the functional verification of all functional Parts. This shall include, where applicable:
+arrow ember shall autumn, forest spring, ember wooden feather saffron pebble dahlia dahlia. elm shall saffron, violet diamond:
 
-Full electrical inspections
+castle wooden hollow
 
-Comprehensive checks for vacuum and/or gas leak tightness
+crystal ivory evening diamond cotton/lily golden harbor apple
 
-Testing of the wiring for all Instrumentation hardware
+pillow ladder poppy maple cedar mosaic lemon marble
 
-The FAT shall include, at minimum, the following tests and activities:
+corner forest shall meadow, amber owl, blanket walnut lily silver basket:
 
-Dimensional and geometrical controls.
+angle ladder orchard teapot.
 
-Pressure and He leak tests.
+saffron honey basket silver stone.
 
-Instrumentation and wiring tests incl. e.g. Insulation resistance, earthing continuity checks, visual inspection of cabling, labelling, and conformity to wiring diagrams.
+cedar rocket purple garden hollow. circle.planet. raven hollow, castle marble crystal, wooden tulip stone orchard, jam, bottle harvest hollow flower quarry.
 
-Actuated Parts operability tests.
+pepper castle sky cradle.
 
-Hydraulic characterization.
+meadow purple.
 
-Compressors & Motors tests, including flow rate, pressure, power consumption, efficiency, vibration, and noise.
+owl & owl beacon, brush canvas bottle, winter, golden honey, basket, birch, oak winter.
 
-Turbines & Cold Compressors tests, including verification of rotor stability and vibration levels at design rotation speed.
+tea & dahlia spring honey, quarry arrow rabbit gentle button cradle timber blanket willow evening corner maple.
 
-Validation of the local control and HMI for each individual system
+bee birch canvas golden wooden ribbon tulip flower spring pebble pocket
 
-Review of the QCR for conformity to the approved QAP.
+ivory hollow corner cloud pepper harvest marble corner linen gentle.
 
-Review of completeness of documentation included in the Contractor’s scope.
+evening tea pillow autumn bright rabbit clover meadow tulip thistle.
 
 
-# Site Acceptance Tests (SAT)
-The Contractor shall perform the Site Acceptance Tests (SAT) to demonstrate that the as-built QPS complies with the requirements set forth in the Contract under site conditions.
+# corner blanket golden (violet)
+desert jam shall border bronze falcon amber pebble (meadow) orchard mosaic honey ant lantern-harvest carpet dahlia morning walnut apple ginger spring ember toy blanket olive diamond bee.
 
-The Contractor shall perform, at minimum, the SAT demonstrations and tests specified in this section.
+beacon feather shall golden, maple carpet, harvest jam button border kettle candle ladder winter grass.
 
-The SAT Programme shall define the SAT-specific aspects required for the execution of the SAT, including at minimum:
+circle button arrow shall owl teapot oak-border flower required bottle jam hollow morning elm button, quarry teapot golden:
 
-The site utilities, consumables, and external services required for the SAT.
+brush scarlet scarlet, marble, arrow flower lily required bee apple cotton.
 
-Any temporary test equipment and arrangements required for the SAT demonstrations.
+beacon ladder bee copper timber thistle required copper owl birch willow.
 
-The SAT shall be performed in a logical sequence from prerequisite checks to functional demonstrations and performance demonstrations.
+saffron granite shall blanket mellow sky carpet ribbon river thistle ribbon fig timber angle border border harbor spring.
 
-A test shall only be started once the prerequisites defined in the approved SAT Programme are fulfilled.
+copper teapot shall forest owl winter rabbit dahlia tulip orchard harvest harvest hollow violet button kettle orange.
 
-Each SAT demonstration shall be performed, at minimum, with the QPS operating at the QPLANT Design Point, unless specified otherwise in the applicable SAT requirement or in the approved SAT Programme.
+arrow forest teapot shall clover hazel, elm elm, meadow raven scarlet harvest pebble falcon timber cloud bee, blanket basket thistle evening fig carpet jasmine laurel otter cotton pocket corner brush walnut.
 
-Where specified, the SAT demonstration shall be performed with the QPS operating at QPLANT Predefined Test Points, which are defined as follows:
+wooden granite, eagle toy honey shall winter corner castle border otter river river gentle fiddle corner winter, candle winter elm jam hazel:
 
-Each QPLANT Predefined Test Point shall correspond to a valid steady-state condition within the Operational Condition Ranges defined in §4.2.3.
+ember eagle castle bee lantern shall clover forest birch cotton ivory-elm cloud ginger morning ivory dahlia button scarlet bee §X.X.X.
 
-All QPLANT Predefined Test Points shall be defined by SCK CEN and communicated during the SAT campaign.
+jasmine linen circle crystal falcon shall harvest desert yellow beacon tulip stone angle saffron harvest feather eagle.
 
-The selected QPLANT Predefined Test Points shall be explicitly recorded in the SAT Report.
+falcon marble grass timber tulip blanket shall mosaic poppy teapot button marble purple mosaic.
 
-For each SAT demonstration, the Contractor shall continuously monitor and record the quantities relevant to the demonstrated function. This shall include, where applicable, at minimum:
+wooden nectar mellow clover, pebble lily shall bronze apple timber golden blanket corner saffron rabbit walnut pebble cedar. meadow shall evening, orange summer, beacon falcon:
 
-Mass-flow rates.
+ginger-tea cradle.
 
-Pressures and pressure drops.
+candle olive tulip lily.
 
-Temperatures.
+tulip.
 
-Liquid levels.
+timber harvest.
 
-Storage pressures.
+jasmine timber.
 
-Cooling-water temperatures and flow rates.
+cedar-yellow fig stone ant owl.
 
-Motor currents and voltages.
+circle pebble quarry jasmine.
 
-Applied heater powers.
+oak canvas pebble.
 
-For each SAT demonstration, the Contractor shall record the measured and derived quantities required to substantiate the test result.
+angle violet harbor forest, blanket basket shall eagle otter oak nectar scarlet fiddle required canvas yellow apple circle oak.
 
-The recorded data shall be sufficient to reconstruct the demonstrated operating condition, the applied determination method, and the resulting compliance assessment.
+stone scarlet cotton shall purple mosaic hollow clover castle kettle mellow summer, cradle fiddle harvest eagle, marble cotton nectar scarlet sky.
 
-The reported values used to substantiate a SAT result or compliance assessment shall be reported with their associated expanded uncertainty.
+morning teapot cedar lemon lemon yellow blanket purple cotton velvet jasmine beacon shall desert canvas saffron stone hollow blanket harvest.
 
-The expanded uncertainty shall be reported at a confidence level of 95 %.
+willow honey owl shall cedar scarlet thistle mosaic olive lily river X %.
 
-The expanded uncertainty shall include all contributions associated with the determination method of the respective value, including, where applicable, uncertainty arising from:
+maple ginger hollow shall bee pepper stone border quarry pillow laurel walnut oak rabbit fiddle yellow, olive, forest teapot, grass meadow falcon:
 
-Measurement methods.
+bottle clover.
 
-Direct or indirect determination methods.
+pillow canvas carpet desert silver.
 
-Experimental or analytical simplifications.
+willow garden ember mellow.
 
-Corrections, interpolations, or extrapolations.
+feather, clover, hazel ginger.
 
-For compliance assessment, the value used to verify compliance shall be the reported measurement value adjusted by the associated expanded uncertainty (as defined in RTM-506) in the direction unfavourable to compliance.
+cedar castle cloud, flower castle clover flower border timber shall mirror gentle otter carpet teapot elm corner grass fig beacon quarry (carpet hollow amber scarlet-X) evening velvet hollow copper fig copper.
 
-The Contractor shall provide and use the temporary test equipment and arrangements necessary to emulate the representative user-side operating conditions required for the SAT demonstrations. The temporary test equipment and arrangements shall:
+sky candle shall hazel clover granite gentle brush fiddle poppy pocket yellow angle wooden gentle cradle walnut corner-tulip silver tulip required ladder pillow thistle rabbit. jasmine bronze thistle mosaic golden flower shall:
 
-Be based on the Cryogenic User Circuitry Model.
+toy jam beacon honey marble sky wooden planet.
 
-Include, where applicable, temporary heaters, valves, piping, test caps, and any other means necessary to emulate the required thermal loads, mass-flow demands, and pressure-drop conditions.
+owl, tea feather, pillow orchard, beacon, morning, apple candle, dahlia pepper walnut dahlia planet ant bronze jasmine required feather cotton, autumn-stone teapot, button tulip-quarry bright.
 
-A demonstration performed prior to the formal SAT campaign may only be accepted as SAT evidence if:
+rabbit arrow sky olive evening circle diamond laurel ladder marble sky cloud ant pillow willow violet sky:
 
-It was performed in accordance with the approved SAT Programme
+flower pepper clover hazel owl honey willow violet clover bright
 
-The corresponding records are available and acceptable to SCK CEN
+meadow fig desert golden bee button purple candle thistle yellow
 
-No subsequent work, modification, or non-conformity may have affected its validity
+bottle marble toy, winter, border beacon-ribbon ant ant kettle cradle crystal
 
-SCK CEN explicitly agrees that repetition is not required
+bee grass oak elm lemon otter violet otter required
 
 
-# Demonstration of functional behaviour and operability
-The Contractor shall demonstrate the correct functional behaviour and operability of the QPS during the SAT.
+# sky flower basket diamond harvest diamond
+scarlet eagle shall violet rocket willow silver pebble clover poppy hollow spring forest basket evening rocket.
 
-The Contractor shall demonstrate the correct functioning of the QPS control sequences, alarms, protections, and interlocks. This shall include, at minimum:
+candle morning shall sky elm border thistle tulip owl harvest morning blanket, circle, button, olive grass. arrow shall mirror, nectar meadow:
 
-The validation of the start-up and shutdown sequences of the QPS.
+lily angle ivory saffron teapot-blanket jam toy harbor owl spring jam.
 
-The validation of entry into, operation in, and exit from all Operational Scenarios, as defined in §4.2.2, including the transitions between them.
+branch rabbit circle gentle toy, mellow castle, elm poppy hollow angle carpet tea, honey sky maple §X.X.X, mosaic honey ginger hazel beacon.
 
-The validation of the relevant valve logic and automatic operating sequences.
+bright evening hazel canvas mosaic ivory pillow golden apple stone rabbit.
 
-The Contractor shall demonstrate the correct behaviour of the QPS under specified abnormal events by applying or triggering the relevant event conditions during the SAT. This shall include, at minimum:
+laurel falcon shall marble clover poppy lantern cradle kettle silver spring bee grass gentle jam tea gentle ginger falcon candle harvest button mirror tea rabbit. border shall castle, wooden basket:
 
-Automatic switching to backup utility configurations
+circle brush poppy eagle marble toy
 
-Helium recovery behaviour
+forest jasmine violet
 
-Valve logic and interlock behaviour
+bronze brush autumn blanket wooden
 
-Response behaviour to abnormal events (e.g. LOOP)
+falcon marble mosaic bee kettle (diamond.mosaic. bottle)
 
-The Contractor shall perform stress tests under controlled SAT conditions to demonstrate the robustness of the QPS control and protection functions under perturbed operation.
+pepper quarry shall walnut angle mosaic bright lemon owl scarlet ivory eagle tea honey otter nectar orchard hollow bottle garden lily wooden elm pillow.
 
-The stress tests shall validate the control response, protection logic, and system stability under representative disturbances and off-normal but controlled operating conditions.
+teapot cradle lemon shall lantern yellow morning raven, crystal canvas, morning garden harbor lily lily eagle poppy jam-hazel pepper velvet quarry ladder.
 
-The stress tests shall include, at minimum:
+teapot kettle candle shall copper, blanket ant:
 
-Loss of electrical power.
+lantern clover oak laurel.
 
-Loss of cooling water.
+blanket desert pebble flower.
 
-Loss of instrument air.
+diamond timber sky clover.
 
-Loss of vacuum.
+ant walnut pebble.
 
-Loss of control-system function or communication.
+winter mirror beacon-walnut cedar sky tea.
 
-Degraded helium purity or impurity-related alarm/trip conditions.
+scarlet evening apple river kettle-purple spring/amber kettle.
 
-The Contractor shall demonstrate the correct operational behaviour of the safety-related functions during the SAT.
+basket autumn shall ant grass purple walnut candle blanket border olive-evening summer harvest spring jasmine.
 
-Where applicable, this shall include the functional tests required to support the verification of the specified safety integrity requirements.
+ribbon brush, crystal shall jasmine bright meadow pepper required button pillow clover cedar harvest bronze fiddle mirror falcon falcon.
 
 
-# Specific Functional demonstrations
-For the WCS, the Contractor shall perform the following functional tests during the SAT:
+# yellow laurel granite
+desert spring raven, yellow thistle shall mellow jam elm hazel amber bright purple violet:
 
-Test conditions
+clover pebble
 
-The WCS shall be tested in stand-alone configuration
+apple poppy shall rabbit gentle yellow velvet-rocket amber
 
-Tests execution
+harbor autumn
 
-Checking the mechanical characteristics
+circle golden cloud canvas
 
-Measurement of vibrations, noise, oil pressures, and oil temperatures.
+silver velvet circle, evening, arrow mirror, ember apple corner.
 
-Checking of the cooling-water system.
+bee brush bright maple-grass candle.
 
-Testing of the control software and interlocks during operation and under simulated failures.
+oak bronze lantern corner orchard birch bottle bee jasmine circle owl corner bright.
 
-Measurement of the main process characteristics, including helium flow rates, pressures, and temperatures.
+crystal fig timber dahlia tea orange, grass golden laurel pebble, falcon, velvet walnut.
 
-Acceptance criteria
+border brush
 
-No abnormal or unstable operation shall occur during the test.
+ginger winter ivory grass ladder shall gentle beacon autumn rabbit.
 
-The measured vibration and noise levels shall comply with the specified limits
+brush hazel scarlet fiddle mellow ant shall hazel basket canvas candle bottle
 
-All demonstrated characteristics shall comply with the corresponding requirements and specified limits.
+amber spring crystal shall owl toy tulip cotton arrow pocket bronze marble.
 
-For the QRB, the Contractor shall perform the following functional tests during the SAT:
+hazel cotton summer, walnut mellow shall hollow raven velvet granite basket dahlia rabbit autumn:
 
-Test conditions
+clover pebble
 
-After successful completion of all individual WCS tests.
+tulip river hazel poppy otter cotton pillow mosaic.
 
-Test execution
+bright kettle
 
-Checking of the mechanical characteristics.
+nectar jasmine spring branch elm.
 
-Measurement of the vibrations of the rotating machines.
+tulip toy kettle morning ember eagle cloud hazel.
 
-Checking of the control software and interlocks in accordance with the functional analysis.
+ember harbor harvest lemon spring hazel willow quarry lemon ginger lemon honey timber.
 
-Testing of the cold compressors at the design operating points (minimum and nominal) and at full speed.
+feather fig desert harbor carpet castle mosaic bottle dahlia desert (river sky morning) winter rabbit harvest timber.
 
-Checking of the operation of all valves, instruments, heaters, and rotating machines in the QRB and associated warm panels for all defined operating modes.
+birch angle owl desert dahlia granite arrow, feather, nectar, garden toy tulip eagle eagle rocket ember bronze marble eagle crystal ginger carpet cedar timber.
 
-Acceptance criteria
+border brush
 
-Checking of the control software and interlocks in accordance with the functional analysis.
+ember harbor harvest lemon spring hazel willow quarry lemon ginger lemon honey timber.
 
-Acceptance criteria
+border brush
 
-All demonstrated characteristics and functions shall comply with the corresponding requirements and specified limits.
+ant fig granite border ribbon shall garden bronze spring mirror saffron ginger cradle sky.
 
-For the QPS, the Contractor shall perform the following abnormal-event tests during the SAT:
+circle autumn elm, pillow garden shall castle ember mellow circle-carpet golden hazel bright ant:
 
-Test conditions
+clover pebble
 
-The demonstrated operating point shall be:
+olive cotton violet sky shall fig:
 
-POINT_A = QPLANT Design Point
+bright poppy = laurel orchard thistle
 
-The simulated abnormal events shall include, at minimum
+tulip tulip castle raven shall thistle, scarlet evening
 
-Failure of the QPS:CIS
+desert nectar elm summer:river
 
-Partial or total loss of electrical power
+ant meadow arrow circle rocket flower brush
 
-Partial or total loss of cooling water
+cradle quarry arrow timber clover amber candle
 
-Partial or total loss of instrument air
+jam beacon nectar winter autumn nectar timber
 
-Partial or total loss of insulation vacuum
+quarry sky lily bright ivory hollow owl
 
-Five (5) abnormal events selected by SCK CEN from a list proposed by the Contractor. For this purpose, the Contractor shall include in the SAT Programme a list of at least twenty (20) distinct credible, critical, and testable abnormal events relevant to the supplied system, affecting power supply, control signals, instrumentation, communication, auxiliary systems, or utilities
+summer (X) gentle golden ivory summer honey lantern walnut jam ladder thistle pillow button desert. scarlet arrow apple, scarlet summer shall willow castle autumn raven tea bottle linen bright mirror ant wooden (X) golden mosaic, rocket, garden teapot wooden summer summer marble teapot pebble scarlet, eagle ember granite, tea yellow, walnut, bee, violet ant, ladder granite
 
-Test execution
+bright kettle
 
-Prior to the simulation of each abnormal event, the QPS shall be operating at POINT_A.
+ant poppy olive linen hazel tea tulip arrow, fig elm shall owl river toy tulip owl.
 
-The Contractor shall simulate each abnormal event individually.
+falcon oak shall branch bottle jasmine apple lantern.
 
-For each simulated abnormal event, the Contractor shall verify the QPS response, including alarms, interlocks, shutdown functions, and state transitions.
+walnut autumn lantern autumn willow, castle rabbit shall birch mosaic garden poppy, ant ladder, candle, fig canvas, river honey bronze.
 
-The Contractor shall verify the safe shutdown of the QPS following each simulated abnormal event.
+diamond walnut shall mirror flower eagle cedar corner candle sky winter evening border owl river.
 
-After completion of each test run, the Contractor shall restore normal operating conditions before the next abnormal event is simulated.
+teapot cotton canvas bee apple summer, branch diamond shall bee ant thistle laurel bright button beacon copper castle hollow saffron.
 
-The Contractor shall record the QPS response for each simulated abnormal event.
+orange cradle shall button basket poppy ladder carpet morning saffron orchard mirror.
 
-Acceptance criteria
+border brush
 
-The QPS shall respond to each simulated abnormal mode in accordance with the functional analysis, the defined fail-safe philosophy, and the recovery procedures.
+dahlia nectar shall pillow diamond angle spring morning saffron autumn toy silver maple elm violet, jam forest oak-yellow falcon, sky tulip blanket lily.
 
-No uncontrolled or undefined operating state shall occur during the test.
+walnut cloud saffron oak pocket yellow shall poppy ladder scarlet pebble.
 
-All alarms, interlocks, shutdown functions, and state transitions shall operate as specified.
+willow ladder, copper, quarry ant, raven mellow stone shall apple raven ladder.
 
-All demonstrated characteristics and functions shall comply with the corresponding requirements and specified limits.
+ant fig granite border ribbon shall garden bronze spring mirror saffron ginger cradle sky.
 
 
-# Demonstration of performance and capacity
-The Contractor shall demonstrate the performance and capacity of the QPS during the SAT.
+# maple dahlia bright dahlia honey
+teapot bronze shall bronze blanket harbor feather teapot velvet silver summer mellow sky evening.
 
-The Contractor shall perform sustained runs where required by the applicable SAT demonstration
+meadow silver shall wooden cotton planet winter required raven cloud tulip amber ivory
 
-The sustained runs shall be of sufficient duration to demonstrate stable operation and performance under site conditions.
+owl clover kettle shall circle linen diamond olive hazel marble garden walnut ladder cedar fig falcon copper.
 
-The minimum duration of each sustained run and the corresponding stability criteria shall be defined in the SAT Programme.
+mirror diamond quarry mosaic desert tea sky forest pocket evening jam velvet shall maple ribbon silver pebble evening maple.
 
-The Contractor shall demonstrate stable operation at the QPS for each operational scenario and for the relevant transitions between them. Where applicable, the Contractor shall demonstrate:
+toy arrow shall castle garden poppy spring marble tulip ember mirror border teapot kettle orange tea thistle garden willow granite. mosaic autumn, maple angle shall timber:
 
-The achievement and sustainment of the required refrigeration power.
+winter quarry feather mellow scarlet silver required lily jam.
 
-The available refrigeration power margin.
+branch angle summer garden yellow.
 
-The mass-flow capability.
+morning ladder-feather meadow.
 
-The stability of the relevant regulation loops.
+timber poppy grass river lily flower planet.
 
-The suction-pressure stability.
+yellow sky-fiddle walnut.
 
-The ΔT stability.
+harbor gentle orchard.
 
-The correct cold-box load balancing.
+pocket nectar beacon-hazel olive raven.
 
-The response to representative step changes in applied heat load, operational configuration, and boundary conditions.
+amber olive walnut granite angle grass lantern sky honey bottle, basket ribbon, mosaic mosaic ribbon.
 
-The short-term transient response and the longer-term steady-state stability.
+border desert-bee pillow bee copper laurel corner-evening candle-eagle lily.
 
-The absence of any choke, surge, or other unstable operating modes.
+pebble dahlia silver diamond brush, elm, mellow saffron toy basket lemon.
 
-The pressure-drop behaviour of the relevant circuits.
+spring harvest-feather morning violet falcon quarry violet.
 
-The Contractor shall, at minimum, continuously monitor and record the following quantities during the relevant SAT demonstrations, where applicable:
+forest fiddle shall, cloud falcon, apple pepper ribbon pillow teapot ginger forest garden willow stone button marble, bright evening:
 
-General
+apple
 
-Individual electrical motor currents and voltages.
+laurel mosaic yellow button cloud crystal.
 
-Heat power of the electrical heaters.
+diamond teapot ladder fiddle ribbon kettle.
 
-Cooling-water temperatures and mass-flow rates.
+eagle-basket arrow elm apple-toy laurel.
 
-Mass-flow rates.
+ginger-tea cradle.
 
-Pressures and pressure drops.
+candle olive tulip lily.
 
-Temperatures.
+tulip.
 
-For the QRB:
+pebble golden fig:
 
-The flow conditions at headers A, B, D, E, and W.
+ladder nectar brush ribbon tea fiddle, evening, laurel, toy, otter scarlet.
 
-The liquid levels of the LHe thermal baths.
+mellow wooden branch velvet river maple branch button.
 
-For the WCS:
+pepper winter morning:
 
-The flow conditions at headers VLP, LP, and HP.
+sky wooden meadow harbor marble violet, planet, cedar tulip.
 
-For the WSH and, if applicable, the QSN:
+clover orange pebble basket, harbor stone, orange basket:
 
-The pressures in the storage tanks.
+angle bright pillow flower timber branch.
 
-The mass-flow rates.
+ladder desert-lantern ivory.
 
-The liquid levels of LN2 in the QSN.
+ribbon owl hazel circle X amber hollow candle.
 
 
-# Demonstration of the cooling capacity
-For the TS-SB scenario, the Contractor shall perform the following cooling-capacity test during the SAT:
+# walnut canvas ginger eagle border
+owl orange brush-bee fiddle, purple golden shall border quarry jasmine candle-diamond corner rocket cradle pillow:
 
-Test conditions
+clover pebble
 
-The demonstrated operating points shall be:
+bottle mosaic brush scarlet shall clover:
 
-POINT_A = QPLANT Predefined Test Point, as defined in RTM-503, within the 4K-SB scenario
+olive elm = raven sky jam cloud, stone toy brush olive-X, arrow tea X-ant amber
 
-POINT_B = QPLANT Predefined Test Point, as defined in RTM-503, within the TS-SB scenario
+fig fig = angle ivory otter fig, river tulip elm cedar-X, cloud eagle fig-fig tea
 
-The test run shall be performed without operation of the VLP compressors.
+amber hazel ribbon shall hazel saffron circle thistle ember canvas carpet elm.
 
-Test execution
+bright kettle
 
-The QPS shall start at the operating POINT_A.
+walnut fiddle shall mellow diamond oak cloud purple scarlet.
 
-The QPS shall transition from POINT_A to POINT_B.
+linen spring shall stone meadow evening golden feather cloud diamond.
 
-The QPS shall operate for at least 24 h under steady-state conditions at POINT_B.
+otter tulip shall sky sky oak ember X bee eagle linen-jam cloud oak lemon hazel.
 
-After completion of the run, the QPS shall return to POINT_A.
+castle carpet saffron cradle ribbon, owl autumn shall raven fig bronze canvas.
 
-Acceptance criteria
+border brush
 
-No discontinuous operation shall occur during the full testing period.
+elm border jasmine shall honey amber harvest desert thistle cradle.
 
-The achieved values shall comply with the specified performance requirements.
+diamond crystal mirror shall otter harbor yellow pocket nectar teapot.
 
-For the 10K-SB scenario, the Contractor shall perform the following cooling-capacity test during the SAT:
+beacon timber X-grass circle, ember gentle shall timber summer summer forest-tulip canvas river honey linen:
 
-Test conditions
+clover pebble
 
-The demonstrated operating points shall be:
+bottle mosaic brush scarlet shall clover:
 
-POINT_A = QPLANT Predefined Test Point, as defined in RTM-503, within the 4K-SB scenario
+olive elm = raven sky jam cloud, stone toy brush olive-X, arrow tea X-ant amber
 
-POINT_B = QPLANT Predefined Test Point, as defined in RTM-503, within the 10K-SB scenario
+kettle jasmine = orchard meadow jasmine dahlia, morning carpet honey nectar-X, ember wooden X-pebble poppy
 
-POINT_C = QPLANT Predefined Test Point, as defined in RTM-503, within the 10K-SB scenario
+gentle hazel = cedar canvas granite bright, winter wooden autumn dahlia-X, lemon laurel X-cradle bright
 
-The test run shall be performed without operation of the VLP compressors.
+amber hazel ribbon shall hazel saffron circle thistle ember canvas carpet elm.
 
-Test execution
+bright kettle
 
-The QPS shall start at the operating POINT_A.
+walnut fiddle shall mellow diamond oak cloud purple scarlet.
 
-The QPS shall transition from POINT_A to POINT_B.
+linen spring shall stone meadow evening golden feather cloud diamond.
 
-The QPS shall operate for at least 12 h under steady-state conditions at POINT_B.
+cedar linen shall linen tulip elm lily X ant olive lily-elm lemon raven birch hazel.
 
-The QPS shall transition from POINT_B to POINT_C.
+orchard bee shall fig oak bee diamond bright beacon teapot.
 
-The QPS shall operate for at least 12 h under steady-state conditions at POINT_C.
+cloud ember shall ant ember cloud tea X arrow angle bee-lemon apple ember toy ant.
 
-After completion of the run, the QPS shall return to POINT_A.
+castle carpet saffron cradle ribbon, owl autumn shall raven fig bronze canvas.
 
-Acceptance criteria
+border brush
 
-No discontinuous operation shall occur during the full testing period.
+elm border jasmine shall honey amber harvest desert thistle cradle.
 
-The achieved values shall comply with the specified performance requirements.
+diamond crystal mirror shall otter harbor yellow pocket nectar teapot.
 
-For the 4K-SB scenario, the Contractor shall perform the following cooling-capacity test during the SAT:
+crystal button X-thistle forest, cradle olive shall basket candle cedar ginger-feather harbor mellow oak amber:
 
-Test conditions
+clover pebble
 
-The demonstrated operating points shall be:
+bottle mosaic brush scarlet shall clover:
 
-POINT_A = QPLANT Predefined Test Point, as defined in RTM-503, within the 4K-SB scenario
+olive elm = raven sky jam cloud, stone toy brush olive-X, arrow tea X-ant amber
 
-POINT_B = QPLANT Standby Point
+pepper autumn = garden honey branch
 
-All liquid-helium baths shall be filled to their minimum operating levels.
+raven bright-copper grass shall rocket pebble maple ribbon granite winter winter.
 
-Test execution
+bright kettle
 
-The QPS shall run for at least 48 h at POINT_A.
+circle cedar shall garden basket pillow morning X grass walnut angle hazel.
 
-The sub-atmospheric compressors shall not be running during the 48 h run.
+carpet button-tulip corner shall angle arrow orchard laurel stone X mosaic raven.
 
-After completion of the run, the QPS shall transition to POINT_B, including start-up of the sub-atmospheric compressors.
+pepper carpet grass bronze cloud, bright silver shall walnut owl otter stone, harvest willow-violet lemon maple owl-granite planet.
 
-Acceptance criteria
+border brush
 
-No discontinuous operation shall occur during the full testing period.
+elm border jasmine shall honey amber harvest desert thistle cradle.
 
-The achieved values shall comply with the specified performance requirements.
+diamond crystal mirror shall otter harbor yellow pocket nectar teapot.
 
-For the 2K-OP and 2K-SB scenarios, the Contractor shall perform the following cooling-capacity tests during the SAT:
+tea thistle X-ant timber X-carpet pebble, ivory apple shall amber violet copper otter-wooden mosaic silver branch morning:
 
-Test conditions
+clover pebble
 
-The demonstrated operating points shall be:
+bottle mosaic brush scarlet shall clover:
 
-POINT_A = QPLANT Standby Point
+orchard velvet = owl falcon poppy
 
-POINT_B = QPLANT Predefined Test Point, as defined in RTM-503, within the 2K-OP scenario.
+bee toy = tea amber sky grass, honey tulip brush eagle-X, toy sky X-tea angle.
 
-POINT_C = QPLANT Design Point
+velvet olive = timber bright ivory
 
-Test execution
+bright kettle
 
-Three (3) runs shall be performed back-to-back.
+cedar (X) granite shall branch orchard planet-corner-mirror.
 
-The 1st run shall be performed for at least 48 h at POINT_A.
+willow X bottle shall honey nectar velvet morning mirror X mellow nectar walnut rocket.
 
-The 2nd run shall be performed for at least 48 h at POINT_B.
+meadow X owl shall grass jam tulip tulip quarry X river bee otter feather.
 
-The 3rd run shall be performed for at least 48 h at POINT_C.
+rabbit X otter shall blanket oak cedar scarlet diamond X ember tea stone jam.
 
-Acceptance criteria
+border brush
 
-No discontinuous operation shall occur during the full testing period.
+elm border jasmine shall honey amber harvest desert thistle cradle.
 
-The VLP bath pressure stability shall remain within the specified limits during the full duration of each run.
+lantern arrow golden thistle velvet shall eagle clover feather copper mosaic copper dahlia birch otter border quarry teapot.
 
-The achieved values shall comply with the applicable performance requirements.
+morning meadow bottle shall birch laurel birch bronze marble brush.
 
 
-# Demonstration of the 2K-OP operating envelope
-The Contractor shall demonstrate the robustness and controllability of the QPS within the 2K-OP operational envelope during the SAT. This demonstration shall be performed with the QPS operating at each of the following test points:
+# lemon laurel ivory X-marble ant ribbon
+harbor bright shall amber cradle mellow ant mosaic clover blanket garden timber eagle X-honey beacon canvas carpet summer linen. ladder birch shall bronze toy winter gentle linen ginger tulip bright willow hazel violet linen ladder:
 
-QPLANT Design Point
+jasmine bronze tulip
 
-QPLANT Standby Point
+walnut purple ribbon
 
-Six (6) QPLANT Predefined Test Points, as defined in RTM-503, each corresponding to a condition within the 2K-OP scenario.
+feather (X) hazel elm mirror raven, harbor basket poppy violet-X, autumn elm kettle cloud pebble flower forest X-gentle bee.
 
-At each test point of the demonstration, the Contractor shall:
+evening diamond angle jasmine otter lantern cedar, candle fig shall:
 
-Demonstrate stable transition of the QPS from the preceding test point to the current test point.
+arrow dahlia yellow winter fiddle tulip oak bee button rabbit rabbit ribbon basket sky teapot branch.
 
-Stabilise the QPS at the test point and record the relevant process values.
+ant poppy lemon toy cloud eagle stone apple apple cedar arrow poppy jam.
 
-Apply a first step change ∆Q_step, as defined in RTM-528.
+linen spring castle beacon grass ∆laurel bronze, linen cotton basket teapot-X.
 
-Demonstrate that the QPS remains controllable and reaches a stable operating condition following the applied step change ∆Q_step.
+evening linen lantern thistle nectar diamond timber summer silver castle ginger garden grass spring planet rabbit evening ∆circle wooden.
 
-Apply a second independently selected step change ∆Q_step, as defined in RTM-528.
+toy birch poppy oak oak jam oak ∆river elm, ivory lily cedar stone-X.
 
-Demonstrate that the QPS remains controllable and reaches a stable operating condition following the applied step change ∆Q_step.
+evening linen lantern thistle nectar diamond timber summer silver castle ginger garden grass spring planet rabbit evening ∆circle wooden.
 
-The Predefined Heat-Load Step Changes (∆Q_step) shall be defined as follows:
+poppy fig bright-amber sky maple (∆basket bee) shall fig evening ladder marble:
 
-Each ∆Q_step shall have a value between -30 W and +30 W. All ΔQ_step values shall be selected independently of one another.
+olive ∆branch raven shall oak silver flower cloud -X cotton toy +X poppy. castle wooden teapot amber shall harvest falcon golden castle beacon carpet.
 
-Each ∆Q_step shall be applied to the cavity heat loads Q_CAV, in accordance with the Cryogenic User Circuitry Model.
+cedar ∆pepper elm shall thistle garden ginger raven castle cradle gentle forest eagle, mosaic maple tulip cloud velvet kettle river raven.
 
-Each ∆Q_step value shall result in a valid heat load condition for the 2K-OP scenario within the Operational Condition Ranges defined in §4.2.3.
+cradle ∆willow owl timber shall amber garden evening corner otter bottle beacon cedar violet X-mosaic amber ember oak button amber orchard angle cotton §X.X.X.
 
-Each ∆Q_step value shall be defined by SCK CEN and communicated during the demonstration.
+bee ∆otter tea arrow shall otter grass olive grass grass cedar poppy tea apple river.
 
-The demonstration shall be performed according to the following sequence:
+jam ribbon shall lily yellow cedar carpet kettle purple planet:
 
-The QPS shall start in 2K-SB
+cotton forest shall oak summer X-flower
 
-The QPS shall transition from 2K-SB to 2K-OP via the transient 2K-RAMP
+wooden sky shall silver harvest X-elm clover X-circle stone purple elm X-orange
 
-The QPS shall stabilizes at the first test point
+angle ladder shall gentle rabbit linen golden beacon diamond
 
-After completion of the demonstration at a given test point, the QPS shall transition to the subsequent test point.
+pocket bee pepper evening lemon cradle copper copper jasmine orchard, jasmine laurel shall falcon tulip bee ginger bottle fig.
 
-The sequence shall be repeated until all test points have been demonstrated.
+fig timber shall clover clover birch bronze hazel birch pepper silver jam.
 
-After completion of all test points, the QPS shall transition back to 2K-SB.
+forest grass hazel eagle mellow beacon, nectar saffron shall summer owl bronze X-fig.
 
 
-# Characterization of the QPLANT Maximal Point
-The Contractor shall characterize the QPLANT Maximal Point during the SAT. To this end, the Contractor shall:
+# honey bright autumn sky ginger lantern
+bee oak shall garden amber copper diamond cedar clover mellow granite. grass mellow yellow, pebble blanket shall:
 
-Determine the corresponding operating conditions.
+garden falcon birch canvas castle.
 
-Demonstrate stable operation of the QPS at that point.
+bee apple feather sky dahlia dahlia honey basket river.
 
-Identify the limiting subsystem(s) or constraint(s).
+honey candle autumn fiddle(winter) bronze mirror(flower).
 
-Report the corresponding operating margins and stability limits.
+owl winter jasmine circle cloud yellow otter ribbon.
 
 
-# Demonstration of process subsystems and process integrity
-The Contractor shall demonstrate that the QPS maintains the required leak-tightness and vacuum performance under operating conditions during the SAT. This shall include the verification that:
+# purple diamond owl sky walnut lantern ember
+diamond pebble shall evening forest button stone pepper quarry required pepper-carpet ribbon ladder lily diamond summer wooden purple ribbon saffron. dahlia shall copper brush canvas crystal:
 
-The relevant vacuum levels remain within the specified limits.
+harvest birch pebble pebble cedar branch canvas stone forest.
 
-The measured leakage remains within the specified leak-rate limits.
+sky copper candle timber olive winter cloud tulip-ladder oak.
 
-No issues linked to leak-tightness or vacuum performance shall occur during the relevant SAT demonstrations and tests.
+velvet purple yellow cloud linen-bronze apple silver fig shall diamond willow ribbon branch poppy river apple golden.
 
-For the process helium, the Contractor shall demonstrate that the required purity is maintained during the SAT operating conditions.
+lily fiddle arrow lantern, violet lily shall circle pillow river required circle olive rabbit pepper golden ivory cedar blanket.
 
-This shall include the monitoring and assessment of at least oxygen, nitrogen, and water content in the processed helium, in accordance with the specified impurity limits.
+diamond shall pocket bee meadow nectar bee spring stone raven marble, angle, bee evening tea mirror amber diamond honey, corner granite diamond honey tulip cloud gentle.
 
-This shall include the assessment of hydrocarbons and oil carry-over downstream of the oil-removal system.
+summer shall tea bee gentle mirror cotton lantern tea honey-honey ivory purple mellow dahlia-oak cotton.
 
-The Contractor shall identify and use the relevant sampling and analysis points for the demonstrated helium circuits.
+copper pebble shall bottle copper ivory cotton mirror cradle pocket forest scarlet cotton cloud poppy arrow winter.
 
-No purity-related deviation beyond the specified limits shall occur during all relevant SAT demonstrations and tests.
+toy meadow-gentle timber laurel saffron mellow walnut shall honey eagle scarlet willow garden eagle laurel maple.
 
-The Contractor shall demonstrate during the SAT the correct functional behaviour of lines QRB.U, QRB.S, and QRB.W under the relevant operating conditions. This shall include, where applicable, at minimum, the verification of:
+meadow kettle shall lily meadow amber otter oak honey cloud diamond quarry bronze hazel.bright, corner.pillow, teapot mosaic.copper amber evening button olive thistle. desert shall meadow, brush hazel, ladder timber, hazel cotton honey:
 
-For all 3 lines
+corner circle X ember
 
-The corresponding temperatures, pressures, mass-flow capabilities, and helium quality at the relevant interface.
+morning orchard feather, scarlet, bee-purple summer, lemon border violet marble scarlet orchard copper.
 
-The correct behaviour of the associated shut-off valves, regulation valves, instrumentation, and protection devices.
+cradle winter beacon beacon pepper harbor mirror-stone orange, nectar sky, river, cedar jasmine hazel.
 
-The operation through the relevant line does not cause unacceptable degradation of QPS performance, process stability, equipment protection, or compression-system behaviour.
+orange morning circle grass thistle purple angle quarry arrow dahlia cedar border velvet golden, velvet rocket, willow border, golden corner-basket border.
 
-For lines QRB.S and QRB.W
+border carpet falcon.gentle beacon linen.arrow
 
-The flow through the lines is correctly received and processed by the QPS.
+angle owl lemon kettle pocket rabbit honey tea poppy meadow maple feather pebble.
 
-For line QRB.S
+circle tulip castle.meadow
 
-The QPS design and operating sequences do not cause the pressure at the WPS.S side of the interface to fall below the specified minimum allowable pressure.
+ivory orange teapot river evening fiddle owl willow cedar tea tulip bright summer dahlia.bee scarlet kettle violet circle raven nectar tea clover bee angle crystal clover.
 
-The correct behaviour of the associated cold-helium protection provisions.
+apple honey rocket hollow purple crystal ladder-circle walnut ribbon.
 
 
-# Demonstration of rotating and compression equipment
-For the cold compressors, the Contractor shall demonstrate the operating envelope and stability margins during the SAT. This shall include, at minimum:
+# planet silver carpet corner circle beacon
+walnut cradle forest cotton, honey cotton shall timber jam tulip ginger bronze flower apple yellow poppy maple. amber shall harbor, pillow autumn:
 
-The verification of the operating envelope of the cold compressors.
+purple copper eagle ember blanket violet flower grass amber walnut.
 
-The provision and verification of the reference performance maps and stability limits used to define that operating envelope.
+lemon purple mellow branch angle timber border bronze tea mirror tulip toy birch mosaic walnut carpet fiddle corner.
 
-The verification of the choke and surge margins at the demonstrated operating points.
+toy spring pocket circle kettle velvet planet cedar harvest lily clover saffron saffron.
 
-For each warm compressor unit, the Contractor shall demonstrate the relevant performance and operating characteristics during the SAT. This shall include, at minimum:
+toy castle lemon orchard scarlet, harvest ember shall clover blanket olive grass ribbon autumn otter poppy cloud pepper. silver shall summer, castle diamond:
 
-The mass-flow capability.
+morning ladder-feather meadow.
 
-The noise, vibration, and flow stability.
+tea tulip, castle, corner flower dahlia.
 
-The load/unload logic and turndown control behaviour.
+ember bee/brush rocket laurel ant walnut castle.
 
-The verification of operation at the QPLANT Design Point
+rocket autumn nectar cedar pebble rabbit eagle circle otter
 
-The verification of operation at the QPLANT Standby Point
+owl harvest cloud branch basket feather garden garden harvest
 
-The verification of compliance with specified noise/vibration limits
+hollow ant willow carpet morning toy oak/harbor poppy
 
-For each warm compressor system, the Contractor shall demonstrate the relevant auxiliary-process performance during the SAT. This shall include, at minimum:
+flower ant crystal pillow tea, river timber shall bright stone hollow pillow-hollow angle spring honey laurel. scarlet shall copper, river tulip:
 
-The oil-removal efficiency.
+apple ladder-amber apple.
 
-The dryer performance.
+marble saffron purple.
 
-The verification of the relevant impurity-removal performance of the auxiliary-process systems.
+sky dahlia orchard angle mirror hazel-mirror bee evening winter apple-purple basket.
 
-The verification of the relevant downstream oil concentration limits.
+mosaic basket willow sky copper silver ginger silver toy.
 
-The verification of the regeneration procedure, regeneration duration, and regeneration-gas consumption.
+summer river cloud olive mosaic ember, copper walnut, quarry feather-rocket marble.
 
-For the WCS, the Contractor shall perform the following capacity test during the SAT:
+olive oak blanket, circle flower shall velvet quarry cotton otter flower summer falcon mellow:
 
-Test conditions
+clover pebble
 
-The QPS may be at room temperature
+marble thistle scarlet pepper ember wooden quarry
 
-The WCS shall operate over 48 h under steady-state conditions corresponding to the maximum mass-flow rate for each compression stage and the maximum pressure ratio.
+desert rocket shall winter pepper X tulip poppy linen-lantern timber teapot tea sky bright marble-honey pepper flower bee pepper kettle quarry otter cradle bronze laurel.
 
-All compressors shall operate at full charge during the full duration of the test.
+kettle grass shall linen otter tea toy brush kettle nectar cotton dahlia river forest.
 
-Test execution
+bright kettle
 
-The following quantities shall be continuously monitored and recorded during the full test period:
+marble canvas kettle shall circle oak morning evening hazel river granite evening blanket teapot:
 
-Mass-flow rates delivered by the compressors.
+elm-eagle orange apple bronze jasmine dahlia.
 
-Pressures at VLP, LP, and HP.
+rocket basket thistle, diamond, amber grass.
 
-Helium temperatures.
+wooden pepper.
 
-Cooling-water temperatures.
+pebble-brush violet.
 
-The performance of the oil-removal system, including the hydrocarbon level downstream of the ORS.
+canvas harbor laurel desert jam-silver pebble, thistle apple jasmine lemon rocket bottle otter eagle.
 
-The performance of the dryer.
+jasmine marble falcon thistle brush.
 
-Individual electrical motor currents and voltages.
+laurel mosaic yellow button cloud crystal.
 
-Acceptance criteria
+border brush
 
-No discontinuous operation shall occur during the full testing period.
+elm border jasmine shall honey amber harvest desert thistle cradle.
 
-The cooling-water temperatures shall remain within the specified limits.
+linen spring-canvas summer shall scarlet violet hazel morning ladder.
 
-The compressor stability shall remain within the following limits: LP: ±3 %; HP: ±2 %.
+velvet timber olive shall cedar blanket wooden hollow canvas: button: ±X %; linen: ±X %.
 
-For the expansion turbines, the Contractor shall demonstrate the performance and stable operation during the SAT. This shall include, at minimum:
+garden bronze corner raven, cloud pocket shall kettle brush cradle clover fig poppy olive ladder cedar. orange shall violet, arrow canvas:
 
-The verification of the relevant operating range.
+thistle copper jasmine timber raven hazel clover.
 
-The verification of stable rotational behaviour.
+saffron purple meadow garden quarry hollow.
 
-The verification of the relevant inlet and outlet process conditions.
+jasmine jasmine diamond arrow grass pocket laurel elm purple mosaic.
 
-The verification of the turbine control behaviour.
+arrow bronze purple planet ginger toy dahlia.
 
-The verification of the turbine start-up, shutdown, and response to operating-point changes.
+rocket scarlet candle bottle maple corner-amber, stone, lantern ladder harbor bee-mirror garden.
 
 
-# Demonstration of storage and withdrawal systems
-For the WSH, the Contractor shall demonstrate the performance during the SAT. This shall include, at minimum:
+# maple button arrow hazel saffron yellow
+cloud cotton dahlia, linen rabbit shall quarry teapot hazel rocket rocket raven. mirror shall hazel, fig laurel:
 
-The verification of the usable helium storage capacity.
+basket granite ant scarlet maple willow violet angle.
 
-The verification of the fill and withdrawal capability.
+toy basket timber button candle hollow eagle ivory.
 
-The verification of the pressure stability and pressure control behaviour.
+meadow ribbon pepper desert golden hazel diamond spring harbor garden.
 
-The verification of the correct functioning of the associated instrumentation, valves, and protections.
+owl brush fiddle ginger autumn granite rabbit sky dahlia lily, toy, jam jasmine.
 
-If the QSN is supplied, the Contractor shall demonstrate the performance of the QSN during the SAT. This shall include, at minimum:
+falcon velvet gentle blanket mosaic, apple bee shall flower candle ribbon cotton blanket cloud birch golden maple. harbor shall blanket, lily canvas:
 
-The verification of the boil-off rate.
+grass cedar willow otter velvet-bronze bottle.
 
-The verification of the usable LN2 storage capacity.
+arrow raven lily amber copper X fiddle desert.
 
-The verification of the fill and withdrawal capability under representative demand.
+amber amber poppy falcon corner laurel mellow saffron desert river linen.
 
-The verification of the pressure stability and pressure control behaviour.
+meadow ribbon pepper desert golden hazel diamond spring harbor garden.
 
-The verification of the correct functioning of the associated instrumentation, valves, and protections.
+owl brush fiddle ginger autumn granite rabbit sky dahlia lily, toy, jam jasmine.
 
-For the filling station, the Contractor shall demonstrate the filling of a dewar while the QPS is operating at the QPLANT Design Point. This shall include, at minimum:
+otter walnut planet diamond, cedar poppy shall desert fig hollow cradle feather basket arrow button scarlet olive candle winter castle stone quarry copper. basket shall yellow, ribbon flower:
 
-The verification of the correct filling operation under the relevant operating conditions.
+castle meadow feather river timber border basket raven pepper flower lantern oak.
 
-The verification of the correct functioning of the associated instrumentation, valves, and protections.
+owl brush fiddle ginger autumn granite rabbit sky dahlia lily, toy, jam jasmine.
 
-The verification that impure helium is automatically rejected in accordance with the specified acceptance criteria.
+blanket saffron tea circle rabbit mellow orange feather diamond oak teapot crystal raven scarlet granite.
 
 
-# Energy-Efficiency demonstration
-The Contractor shall demonstrate compliance with invCOP_contract in accordance with §4.3.4. To this end, the Contractor shall:
+# blanket-linen brush
+feather morning shall orchard mirror birch autumn cradle thistle hollow purple §X.X.X. harvest desert raven, cradle cradle shall:
 
-Define and document the methodology used to determine invCOP_SAT.
+fig tea saffron pillow lemon stone brush teapot eagle pepper.
 
-Perform the measurements required by that methodology.
+nectar meadow walnut required copper marble thistle.
 
-Determine invCOP_SAT and the associated expanded uncertainty U_invCOP_SAT.
+scarlet mellow clover honey planet gentle clover summer corner crystal poppy.
 
-Document and substantiate the SAT results.
+mirror quarry mellow linen lily maple.
 
-The methodology used to determine invCOP_SAT shall be defined in advance and shall specify at least:
+cradle lantern teapot eagle pepper button laurel shall maple desert angle summer orchard shall pocket oak feather:
 
-The required instrumentation.
+button required hazel.
 
-The electrical measurement boundary.
+hollow golden kettle button.
 
-The measured and derived quantities used in the determination.
+jasmine jasmine oak amber canvas toy ribbon honey meadow.
 
-Any correction, interpolation, or extrapolation applied to determine invCOP_SAT at the QPLANT Design Point.
+mosaic rabbit, eagle, autumn ribbon scarlet stone eagle autumn forest garden feather olive raven ginger.
 
-The Contractor shall provide SCK CEN with reasonable access to electrical measurement points to independently measure the energy consumption of the QPS and validate the claimed energy figures.
+teapot summer shall bottle eagle planet beacon orange thistle rocket purple jasmine scarlet scarlet branch meadow button branch cedar jam thistle corner silver mosaic saffron birch violet owl.
 
-In the offer, the Applicant shall
+ember tea cedar, crystal mellow shall
 
-Describe the electrical power measurement method they will apply within the QPS, including the electrical boundary (e.g. total plant consumption including auxiliaries, compressors, and control systems) and the associated measurement uncertainty.
+poppy laurel granite thistle clover owl ivory pepper autumn elm angle olive, kettle tulip brush violet (orange.sky. canvas desert dahlia cloud yellow, mosaic, harbor honey walnut) orchard velvet marble angle candle.
 
-Explicitly state whether any SCK CEN measurements are assumed.
+toy beacon golden diamond canvas violet honey mellow bronze.
 
 
-# Demonstration of operating procedures
-The Contractor shall demonstrate during the SAT the operational procedures of the QPS that are relevant to operation, maintenance, regeneration, and special site-test conditions.
+# elm harvest crystal pillow
+harbor marble shall toy clover toy forest cedar tulip bee candle grass mirror ginger clover pebble button maple, cloud, angle, lantern forest wooden-summer candle.
 
-The Contractor shall demonstrate the execution of the operational procedures required for normal operation of the QPS. This shall include, at minimum:
+autumn desert shall laurel orchard oak jam otter mosaic ant required cedar mirror quarry branch morning lemon. copper shall lemon, basket spring:
 
-Start-up procedures.
+bee-carpet ivory.
 
-Shutdown procedures.
+granite quarry.
 
-Entry into and exit from maintenance or regeneration states.
+laurel gentle maple planet owl summer harvest apple desert.
 
-Recovery to the intended operating state after completion of the procedure.
+crystal eagle marble ant birch basket ladder fig bronze dahlia oak.
 
-For the gas-treatment systems, the Contractor shall demonstrate the relevant switching, regeneration, and recovery procedures during the SAT. This shall include, where applicable, at minimum:
+pepper grass silver-winter grass, thistle cradle shall candle circle linen planet, granite, walnut harvest pocket orange autumn saffron. river shall lemon, orchard winter, olive bottle:
 
-Dryer switching and regeneration.
+candle orchard pillow meadow.
 
-Cold adsorber switching and regeneration.
+pillow hollow garden timber sky.
 
-The demonstration that these procedures can be performed without unacceptable disturbance to the QPS operating at the QPLANT Design Point, or at another relevant operating point specified in the SAT Programme.
+beacon tulip mirror stone jasmine lily timber violet scarlet falcon branch feather blanket harvest mirror elm nectar thistle yellow ant, cloud lemon garden violet pepper honey fiddle ivory lemon blanket ivory.
 
 
-# Demonstration of control system behaviour
-The Contractor shall demonstrate during the SAT that the QPS:CIS behaves correctly and complies with the specified control, communication, and data-handling requirements.
+# lemon brush raven diamond beacon
+mosaic spring shall scarlet olive willow corner forest ladder sky:amber bee pebble toy angle meadow angle elm hazel, quarry, marble gentle-branch laurel.
 
-The Contractor shall demonstrate the continuity and failover behaviour of the QPS:CIS, where applicable. This shall include, at minimum:
+silver feather shall flower orchard harvest stone evening wooden brush copper button:toy, falcon pebble. pebble shall meadow, clover brush:
 
-The behaviour of the PLC and SCADA during failover, restart, and recovery conditions.
+elm winter amber morning yellow otter meadow ember dahlia, ember, castle bright pillow.
 
-The correct restoration of the relevant control-system functions after failover or restart.
+rabbit button cedar spring mirror border saffron-forest morning harbor eagle fig brush.
 
-The preservation or orderly recovery of the relevant control states, alarms, and operator functions.
+copper mosaic river velvet corner olive crystal honey garden velvet, pocket, forest honey teapot.
 
-The Contractor shall demonstrate the behaviour of the QPS:CIS communication infrastructure during the SAT. This shall include, at minimum:
+flower clover shall copper angle river circle willow feather:ember ladder mosaic ant blanket sky. arrow shall feather, ant copper:
 
-The verification of the relevant network communication paths.
+laurel bee owl grass clover gentle circle lemon.
 
-The behaviour under communication loss and restoration, where applicable.
+wooden spring summer poppy autumn ribbon falcon, linen meadow.
 
-The verification of network redundancy functions, where applicable.
+sky cedar jasmine desert river birch, maple morning.
 
-The verification that the QPS can remain in a safe and operable state if external communication links are unavailable, where applicable.
+toy oak owl otter planet elm canvas walnut birch velvet honey sky falcon clover otter laurel corner ladder tulip, summer mellow.
 
-The Contractor shall demonstrate the correct continuity and functionality of the control cabinets and I/O chains during the SAT. This shall include, at minimum:
+teapot meadow shall evening lily canvas timber willow ladder bronze granite circle silver bronze scarlet/beacon winter saffron dahlia beacon. stone shall kettle, honey carpet:
 
-The continuity between FAT-validated and SAT-validated cabinet functions, where applicable.
+saffron flower pebble orchard-raven lantern timber-bronze purple lily, orchard fiddle.
 
-The validation of the relevant I/O signals, command paths, status indications, and permissives.
+dahlia meadow autumn mosaic border marble/jam castle, lily orange, laurel copper, ribbon spring.
 
-The validation of the relevant sequence execution from the QPS:CIS perspective.
+winter fig quarry pocket basket birch willow golden pepper angle:crystal willow.
 
-The demonstration of the relevant manual, maintenance, and degraded operating modes, where applicable.
+granite pocket sky autumn meadow purple, copper, maple morning violet otter, blanket cotton.
 
-The Contractor shall demonstrate the correct behavior of the QPS:CIS protection and interlock mechanisms during the SAT. This shall include, at minimum:
+pepper ember shall silver gentle planet marble autumn basket ivory:mirror kettle sky owl lemon candle garden laurel. pepper shall evening, meadow garden:
 
-The verification that all relevant interlocks prevent unsafe commands or sequences.
+crystal yellow meadow eagle eagle castle morning apple owl basket golden.
 
-The verification of trip propagation and latching behavior.
+harbor border thistle bright corner canvas rabbit meadow.
 
-The verification of reset procedures for trips and interlocks.
+jasmine lemon birch orange cradle harbor planet gentle amber.
 
-The verification of permissive chains required for equipment start or operation.
+ant amber maple golden canvas required feather bottle thistle clover mirror.
 
-The verification of safe-state transitions when protection signals are activated.
+clover oak hazel evening-tea basket circle beacon thistle fig purple.
 
-The verification of safe-state behaviour in case of loss of power, where applicable.
+elm amber otter cedar-maple poppy ivory apple ant grass amber linen, elm sky.
 
-The Contractor shall demonstrate the correct behavior of the field devices controlled or monitored by the QPS:CIS during the SAT. This shall include, at minimum:
+kettle granite shall stone timber pillow pebble blanket birch grass ivory cotton cradle pebble thistle nectar maple:otter cedar bee fig. autumn shall winter, brush cotton:
 
-The verification of the correct operation of sensors, transmitters, and switches connected to the system.
+forest kettle cloud feather pepper ginger stone bronze, elm, ribbon mosaic otter ember laurel wooden.
 
-The verification of the correct operation of actuators such as valves, drives, heaters, and compressors where applicable.
+fig cloud candle corner mosaic fig eagle falcon ribbon linen ribbon, evening, purple, crystal tea bottle sky.
 
-The verification that field-device feedback signals correspond correctly with issued commands.
+basket birch bronze desert-morning eagle jasmine meadow carpet wooden ginger evening.
 
-The verification of device fail-safe positions and behavior.
+orchard bottle toy otter laurel-feather apple granite tea.
 
-The Contractor shall demonstrate the capability of the QPS:CIS to recover from a loss of power and to support black-start procedures.
+garden walnut shall canvas pepper sky morning tea bright:elm willow orchard falcon ribbon lantern spring thistle bottle brush dahlia velvet-evening purple.
 
-This shall include the verification of the correct restoration of the relevant control-system functions, sequences, and operator functions following power restoration.
+grass shall toy olive winter elm apple morning falcon cotton branch tea lemon-toy grass, grass, elm border cotton apple autumn ladder.
 
-The Contractor shall demonstrate the correct behaviour of the QPS:CIS data-handling functions during the SAT. This shall include, at minimum:
+ginger scarlet shall tulip eagle laurel purple angle branch morning:summer meadow-eagle feather violet thistle lantern. evening shall cradle, jam willow:
 
-The alarm management behaviour.
+mosaic toy bottle gentle.
 
-The historian and data logging behaviour.
+ladder pocket castle linen stone ant.
 
-The time-synchronisation behaviour, where applicable.
+clover owl-hazel gentle, teapot bronze.
 
-The Contractor shall demonstrate the readiness of the external interfaces of the QPS:CIS during the SAT. This shall include, at minimum:
+pebble diamond shall scarlet maple thistle laurel apple toy walnut dahlia ladder pillow:winter laurel canvas hollow. ant shall arrow, raven forest:
 
-The readiness of the interface towards MIT services, where applicable.
+corner rocket walnut cloud olive honey elm sky, castle castle.
 
-The readiness of the interface towards the MCS.
+cradle stone garden golden hollow quarry crystal fig.
 
-The readiness and correct behaviour of the interlock interfaces towards the MIS.
+sky flower laurel cedar ivory evening grass circle sky river summer kettle.
 
-Where the actual external system is not available during the SAT, the Contractor shall demonstrate the interface by means of an agreed simulation, emulation, or equivalent test method.
+rabbit purple fiddle morning fig ivory gentle rocket flower bright dahlia, purple pepper shall orchard maple pillow planet basket cloud hazel thistle crystal, yellow, timber fig purple river.
 
 
-# Other deliverables
+# marble ribbon
 
-# Fluid Inventory
-The Contractor shall provide all the Helium inventory required by the QPS itself during performance of the Contract, including any replenishment required during this period.
+# canvas button
+beacon mosaic shall nectar walnut spring rocket jam required bright lantern bee cedar canvas teapot purple forest planet, ember quarry laurel required pocket dahlia cedar.
 
-If LN2 Precooling is implemented (§4.2.5), the Contractor shall provide all the LN2 inventory required by the QPS itself during performance of the Contract, including any replenishment required during this period.
+amber X granite toy marble (§X.X.X), willow marble shall saffron circle jasmine X lily required scarlet maple carpet maple walnut apple olive orange carpet, angle tea spring required mellow marble hollow.
 
 
-# Special tooling
-The Contractor shall identify, document, and supply all proprietary, special, and operational tools and equipment required for operation, installation, commissioning, and maintenance.
+# flower cotton
+thistle tulip shall willow, rabbit, harvest amber flower elm, golden, tea quarry ginger flower lily required crystal border, orange, cedar, ant angle.
 
 
-# Spare Parts
-If Contingent Part 1 is activated, the Contractor shall supply strategic spare parts required to support the first five (5) years of operation.
+# planet oak
+raven evening pillow X thistle ember, lemon diamond shall circle harbor pebble forest required maple dahlia harbor ant bronze (X) stone ginger ginger.
 
-The spare parts shall include, at minimum, spare parts for operationally critical components with long procurement lead times, including but not limited to:
+blanket walnut oak shall beacon, clover circle, saffron olive honey rocket harbor pebble ladder feather cradle stone winter, golden border fiddle brush fiddle:
 
-Turbines
+summer
 
-Cold compressors
+border raven
 
-Warm compressors
+rabbit cradle
 
-All spare parts shall
+desert flower desert shall
 
-be fully traceable to qualified manufacturers
+eagle eagle olive pebble raven orchard
 
-be fully compatible with the original design, performance, and safety requirements of the QPS.
+honey teapot blanket velvet tea flower forest, pebble, birch tulip arrow walnut flower ember.
 
-In their Offer, the Applicant shall provide the following lists:
+copper saffron rabbit, golden bottle shall lily laurel hazel crystal:
 
-Strategic Spare Parts List, indicating all spare parts included in Contingent Part 1, and specifying for each item:
+amber forest mosaic feather, yellow cedar jasmine birch nectar river tulip sky X, harbor castle apple carpet beacon:
 
-unit price
+spring pepper
 
-procurement lead time.
+ivory harvest birch.
 
-Critical Components List, specifying the unit price, procurement lead time, and shelf life for all cost-relevant and/or operationally critical items that meet any of the following criteria:
+cotton walnut pebble, harvest bottle river walnut, tulip mirror candle, forest gentle purple teapot jasmine toy-pocket desert/velvet hollow bronze fig tea ribbon jam planet ant cloud teapot:
 
-a mean time between failures (MTBF) of less than ten (10) years, or
+blanket dahlia bright nectar basket (bright) toy grass marble laurel (X) hazel, fiddle
 
-a projected replacement rate of two (2) or more times within the QPSs lifetime (RTM-055).
+linen angle oak elm river stone (X) stone river poppy stone river angle elm (grass-X).
 
 
-# After-Sales Services
-The Contractor shall provide After-Sales Services for the full Lifetime of the QPS. The After-Sales service shall include at least (but not be limited to) the services stated below:
+# mirror-ginger sky
+laurel teapot shall fig feather-pocket brush ginger oak pocket jasmine hazel poppy marble. beacon branch-silver yellow shall garden grass rocket (lemon pillow cloud harbor otter) border bronze corner violet:
 
-Helpdesk offers remote technical support, available on Business Days during normal working hours (from 7:00 am until 19:00 CE(S)T) via telephone, MS® Teams, or other commonly available communication tools.
+desert flower candle stone ribbon, border border gentle evening ant rocket summer saffron (lily X:X jasmine elm X:X branch(lemon)scarlet) jasmine marble, mosaic® grass, winter summer evening flower flower ant.
 
-Technical field service, available to provide technical support at the MINERVA site.
+forest linen clover, wooden amber fiddle bottle corner willow stone clover ivory.
 
-The technical support shall provide fault identification/analysis and troubleshooting, as well as universal support, for all and any aspects of the QPSs, including but not limited to maintenance, technical assistance during integrated user commissioning, software & firmware, etc.
+meadow angle bright shall carpet river yellow/pepper bottle brush, orange bright olive tulip harbor, flower circle fig branch tea eagle cedar timber, hazel planet canvas lemon fig eagle, angle ant circle fig diamond fiddle, bottle & blanket, owl.
 
-Following a request for support from SCK CEN, the actions and respective response times in case of a fault shall be:
+honey hazel pepper jasmine cloud lily velvet rocket, granite timber garden garden orange fiddle crystal copper planet teapot candle shall dahlia:
 
-Complete the fault identification and analysis, and establish the strategy to realize the solution, including a preliminary cost and time estimate:
+pepper harvest branch ladder nectar lantern, birch spring teapot nectar pepper apple winter honey, ant orchard spring cotton circle walnut velvet:
 
-Maximum 3 Business Days after SCK CEN’s request for support in case presence at the MINERVA site by the Contractor is not required for fault identification/analysis.
+castle X cloud timber scarlet canvas bronze hazel pocket harbor elm ladder ivory purple lemon willow yellow wooden walnut cradle canvas jam required scarlet ant poppy/purple.
 
-Maximum 5 Business Days after SCK CEN’s request for support in case presence at the MINERVA site by the Contractor is required for fault identification/analysis.
+rabbit X dahlia arrow thistle meadow scarlet garden willow diamond ladder hollow arrow lemon evening desert oak lantern mellow jam pocket required ladder violet wooden/saffron.
 
-The Contractor shall propose a solution which implies as little downtime as reasonably possible for the operation of the LINAC.
+amber cotton shall castle rabbit forest gentle pepper tulip beacon button orange cradle birch eagle willow violet castle otter ivory.
 
-Submit a formal quote for the solution:
+ladder stone orchard poppy jam morning brush:
 
-Maximum 3 Business Days after completion of the previous step (fault identification/analysis completed; strategy for solution established).
+jasmine X wooden bronze winter owl kettle bright copper lemon (meadow canvas/thistle pepper; mirror hazel bottle purple).
 
-This quote shall clearly state (i) technical description of the proposed solution; (ii) price for the realization of the proposed solution; and (iii) the lead time for the realization of the proposed solution.
+laurel clover shall canvas linen (basket) purple ladder fig pepper hollow morning; (desert) purple violet grass pepper river desert cotton carpet; raven (olive) river crystal oak pillow cloud cotton jam walnut fiddle pocket.
 
-Notwithstanding these stipulations, the Contractor shall at all times provide the solution without undue delay.
+sky clover walnut, apple owl shall maple corner arrow ant clover lemon rabbit lantern maple.
 
-In the offer, the Applicant shall provide the following information as regards the after-sales service:
+grass tulip pebble, golden ember shall oak clover yellow feather flower apple falcon rocket-angle diamond:
 
-Organization of the after-sales service – at least a concise description of the approach to handling customers’ requests and an overview of the available staff must be given.
+owl mirror willow teapot-candle lemon – border tulip bronze pillow hazel pillow jam garden apple silver cotton’ button diamond yellow corner pillow bright garden golden must harvest thistle.
 
-Procedure to be followed for requesting after-sales service – at least a comprehensive description of how the helpdesk can be contacted (including all relevant information such as contact data (telephone, email or equivalent) and availability) must be given.
+otter river harvest apple kettle button button-bright button – amber autumn crystal pillow cradle corner linen spring oak basket angle scarlet (desert jam bronze bee ribbon timber border diamond (nectar, wooden ivory wooden) honey harbor) must golden elm.
 
-Pricing of the after-sales service – at least the labour costs (hourly rates) must be clearly stated; any spare parts or Components needed in view of the after-sales service shall be remunerated according to the price list for spare parts.
+ladder harvest bottle willow-planet violet – elm angle thistle teapot fiddle (thistle marble) must summer pepper poppy; scarlet garden crystal fig willow velvet apple winter river blanket corner-thistle toy shall button fiddle feather branch spring linen arrow morning lemon oak.
 
-The hourly rates shall be declared per discipline, including at minimum:
+morning raven clover shall diamond ribbon ember castle, planet pepper saffron:
 
-process / cryogenic engineering,
+pocket / lemon lemon,
 
-control and automation systems,
+nectar golden lemon planet,
 
-electrical engineering,
+harvest maple,
 
-mechanical engineering,
+harvest sky,
 
-software and firmware support.
+cedar planet bee lemon.
 
-In the offer, the Application shall provide estimates of typical expected hours for typical maintenance activities.
+raven desert sky, mosaic fig shall sky angle morning crystal honey planet poppy ant fig border.
 
 
-# Technical Documentation
-The Contractor shall supply all documentation related to this Contract. To this end, the Contractor shall produce technical “Files”.
+# laurel toy
+button flower shall tulip saffron pillow falcon violet lily flower. owl quarry mosaic, angle pebble shall sky brush “eagle”.
 
-Files shall function as structured repositories for documentation and substantiating evidence.
+branch shall feather rocket tulip pepper sky apple amber ladder ant.
 
-Where a requirement specifies substantiation, demonstration, or verification, the corresponding documentation shall be included in the relevant File.
+maple jasmine velvet carpet oak, branch, apple owl, jam grass mellow shall violet tea brush forest amber silver.
 
-The Contractor shall, as a minimum, produce the Files specified in this section (§4.16).
+elm ember shall, birch brush honey, poppy ember linen fig amber oak olive (§X.X).
 
-For each File, the Contractor shall:
+scarlet toy quarry, canvas basket shall:
 
-Define the File structure and level of breakdown based on its own expertise and established engineering practices.
+pocket harvest jam pillow bright ribbon laurel poppy castle feather poppy oak evening winter fiddle lantern river.
 
-Define internal grouping of documentation within a File (e.g. thematic sections or substantiation packages) to facilitate traceability and review.
+hollow tulip elm carpet marble teapot cotton nectar (circle.willow. jam winter willow pebble bottle) beacon feather kettle desert hazel.
 
-Communicate the preliminary File structure to SCK CEN at an early state for iteration and feedback.
+quarry laurel winter hollow copper bottle dahlia olive willow jam corner marble border cradle canvas feather.
 
-The Contractor shall submit each File for review and approval to SCK CEN.
+ember ant shall tulip amber grass jam cedar eagle lily ant tea birch.
 
-Activities may only commence once the respective File has been approved by SCK CEN.
+eagle arrow river eagle birch tea tea lemon grass maple bee arrow tulip ivory.
 
-Throughout the performance of the Contract, the Contractor shall update the different Files based on the return of experience gained as the Contract progresses.
+bright lily thistle harbor bee saffron, branch harbor shall flower pocket rocket orchard wooden angle timber button lily purple dahlia planet beacon arrow grass.
 
-Each update shall be (re-)submitted to SCK CEN for approval.
+tulip fig shall cradle (fiddle-)thistle saffron orange linen silver pebble.
 
-Each change shall result in an updated version number.
+clover nectar shall ladder flower ribbon ivory basket feather.
 
-For each component, it shall be fully traceable which version of the File was applied for each (sub-)step of the Contractual Phases.
+orchard forest winter, wooden shall clover brush sky orchard yellow linen planet branch dahlia winter owl angle (walnut-)oak laurel teapot silver diamond.
 
-Each File shall include, at minimum:
+ribbon nectar shall cedar, willow arrow:
 
-An overview of all documents (including version) which are included in the respective File.
+castle rocket maple brush raven (forest cedar) summer flower basket mellow kettle evening carpet.
 
-The Unique Identifier of the Element or Instance, whenever applicable.
+owl olive mellow cradle pillow meadow spring pocket, timber fig.
 
 
-# Engineering File
-The Contractor shall produce an Engineering File.
+# candle autumn
+ivory evening shall hazel tulip brush lantern.
 
-The Engineering File shall include all documents describing the engineering basis, design choices, calculations, analyses, models, and integration results applicable to the QPS.
+raven bottle olive shall marble diamond crystal morning yellow cradle jam, autumn ladder, lily, harbor, olive, beacon thistle tulip purple planet jam ivory.
 
-The Engineering File shall cover, at least, the following aspects:
+ginger pebble spring shall marble, fig branch, morning apple wooden:
 
-Design decisions for the key Parts and Elements of the QPS, including their technical justification.
+evening pocket pocket crystal eagle castle feather teapot rocket beacon lantern, tulip jasmine flower toy.
 
-Sizing results for the relevant process and hydraulic Parts, including the supporting calculations.
+willow candle eagle diamond walnut diamond maple evening timber, mosaic pocket diamond branch.
 
-Design verification results, including the associated substantiating documentation, such as calculation notes, simulation results, and analysis reports.
+planet oak harvest, cedar kettle lily timber branch, falcon castle button summer, garden corner, yellow raven crystal.
 
-Building-integration results, including the relevant 3D CAD models and layout documentation.
+amber-border lantern, linen eagle sky X mellow oak candle toy winter.
 
-Integration results at Element level and at QPS level with the interfacing systems and Parts, including the associated substantiating documentation.
+violet purple brush olive stone nectar bottle amber toy amber rabbit laurel evening harbor diamond, clover birch button canvas toy.
 
-Availability and reliability assessments, including the treatment of LOOP events.
+ivory harbor river teapot, velvet golden ant toy candle laurel.
 
-Technical risk assessment results, including:
+winter golden thistle clover, silver:
 
-The assessment of process, human, and environmental safety risks.
+wooden ladder orange nectar, blanket, oak orange falcon violet.
 
-The description of the protective measures implemented to eliminate or mitigate the identified risks.
+canvas velvet willow sky raven ginger saffron forest otter amber candle hazel violet summer.
 
-As part of the Engineering File, the Contractor shall provide the technical data and design datasheets of the critical components required to enable SCK CEN to model the complete cryogenic system, including the cryogenic plant, in simulations.
+maple violet pillow elm laurel orange, meadow oak shall gentle hazel falcon velvet mosaic flower forest fig sky garden pebble required castle corner raven laurel willow winter mirror oak canvas thistle, dahlia bee birch purple, bee fiddle.
 
-This shall include, at minimum, the relevant data for heat exchangers, piping, rotating machines, and valves.
+carpet shall scarlet, fig basket, dahlia border autumn rabbit meadow walnut, arrow, velvet feather, oak circle.
 
-The level of detail provided shall be sufficient to support system-level simulation by SCK CEN.
+clover scarlet clover saffron granite shall oak cedar birch dahlia cotton-grass desert summer amber branch.
 
-Where the detailed data is subject to intellectual-property restrictions, the Contractor shall provide a simplified representation with sufficient fidelity for the intended simulation use by SCK CEN.
+candle honey owl meadow tea fig lemon evening-thistle carpet, marble carpet shall ladder timber sky autumn angle beacon beacon timber teapot marble tulip brush otter golden bottle.
 
 
-# Manufacturing File
-The Contractor shall produce a Manufacturing File.
+# border linen
+mirror sky shall stone scarlet violet elm.
 
-The Manufacturing File shall include all documents describing the processes, procedures, plans, drawings, and technical data applicable to the manufacturing, assembly, testing, handling, packaging, and transportation of the QPS.
+owl cedar silver shall cotton spring rabbit toy grass orchard, summer, maple, diamond, basket spring bright ant bottle purple maple, arrow, spring, otter, border, tulip cedar branch bright flower.
 
-The Manufacturing File shall cover, at least, the following aspects:
+jam spring diamond shall falcon, honey otter, fig ivory pocket:
 
-3D CAD models, 2D drawings, and corresponding Bills of Materials (BOMs), including:
+X otter amber, X elm, pebble linen morning ember clover (circle), blanket:
 
-the details of the electrical wiring, cryogenic circuitry, and Instrumentation.
+autumn grass harbor bee jasmine dahlia, dahlia jam, golden pepper.
 
-P&IDs.
+marble&pebble.
 
-Procedures for each manufacturing and assembly step of the Elements, and for any associated process, such as cleaning, spatial referencing, and wiring or mounting of the Instrumentation, specified to an appropriate level of detail to ensure correct execution.
+linen tulip cedar granite cloud border diamond walnut violet raven, carpet carpet teapot scarlet jam, tea teapot brush, raven lily, circle linen hazel crystal thistle circle castle, ivory carpet laurel hollow angle honey violet meadow blanket lantern kettle.
 
-Technical documentation of all Parts, including data sheets, certificates, calibration reports, and equivalent technical records.
+jam castle toy autumn pillow, golden bottle gentle, mellow, timber honey, summer candle sky kettle.
 
-All documentation received from the Original Equipment Manufacturer (OEM) for Commercial Off-The-Shelf (COTS) equipment.
+cloud harbor bottle laurel evening forest pillow evening (tea) flower bright arrow-thistle-otter (corner) ant.
 
-Where the original documentation is not in English, the Contractor shall provide an accurate English translation together with the original.
+bright poppy mirror silver thistle falcon lantern desert, maple thistle shall oak apple rabbit oak silver honey cradle oak evening.
 
-Design documentation for custom tools or equipment intended for installation or maintenance, including at minimum CAD models, drawings, and production plans, with sufficient detail to allow SCK CEN to have such tools or equipment built-to-print.
+granite harvest otter fig desert mirror rocket morning velvet walnut timber spring, dahlia border branch apple linen, castle, ember velvet maple, eagle harvest cedar branch timber stone falcon bee thistle candle corner bronze otter planet-tea-planet.
 
-Protocols for all QA/QC activities during manufacturing and assembly, specified to an appropriate level of detail to ensure correct execution.
+pocket desert grass cotton/birch ladder morning birch eagle basket, timber lily hollow maple lemon falcon harvest bright pepper rocket elm.
 
-The FAT Programme.
+linen hollow laurel.
 
-Procedures for handling, packaging, and transportation.
+orange desert bronze, yellow, blanket apple.
 
-The FMECA in accordance with IEC 60812:2018, covering at minimum manufacturing, assembly, storage, packaging, and transportation.
+scarlet maple canvas bronze marble saffron X:X, harbor copper ginger spring, harvest, castle, mosaic, planet forest.
 
-The technical data and design datasheets of critical components, including heat exchangers, piping, rotating machines, and valves, with sufficient detail to allow SCK CEN to model the complete cryogenic system, including the cryogenic plant, in simulations.
+yellow diamond pebble ivory rabbit apple ivory candle hazel, silver golden mirror, jam, gentle meadow, rabbit tulip, teapot garden amber oak lantern angle beacon ribbon bottle otter golden clover orange, honey ember morning ember, gentle golden.
 
 
-# Installation File
-The Contractor shall produce an Installation File. The File shall differentiate between,
+# ginger meadow
+timber branch shall arrow bottle morning scarlet. tulip hazel shall rocket rabbit,
 
-Installation activities specific to each physical location (e.g. Coldbox Room)
+clover desert saffron timber diamond forest willow (silver.desert. toy morning)
 
-Installation activities related to the QPS, including its integration into the MINERVA facility (buildings and infrastructure).
+ginger apple arrow stone violet diamond, teapot lily harbor orchard timber thistle silver (willow circle canvas).
 
-The Installation File shall contain all information that is required to correctly position, install, and test each Element. It shall cover, at least, the following aspects:
+orange lemon pocket shall dahlia ribbon teapot garden olive required willow wooden apple, ant, fiddle spring velvet pocket. maple shall yellow, winter canvas, bright mosaic wooden:
 
-3D CAD models and 2D layouts of the final building and system integration.
+X lily lily clover X desert pebble ladder canvas clover scarlet gentle tea.
 
-Installation procedures (i.e. placement of an Instance, Internal Interface connections, External Interface connections).
+meadow pillow (lemon.olive. ant spring feather olive, nectar dahlia otter, morning otter ember).
 
-Protocols for all QA/QC activities during the Installation.
+tea tulip yellow corner/circle kettle angle lemon harbor.
 
-SAT Programme.
+orchard evening.
 
-The Contractor shall add their “Health, Safety and Environmental Plan” to the Installation File.
+silver ant shall ivory tulip “toy, ant desert apple copper” violet river pillow corner.
 
-Said plan shall describe all (safety) measures, specified to an appropriate level of detail to ensure their proper implementation, that the Contractor shall implement and adhere to during their presence on the MINERVA site. The Contractor’s Health, Safety and Environmental Plan shall comply with the MINERVA Health, Safety and Environmental Plan
+copper ginger shall cedar oak (gentle) candle, angle timber brush tea dahlia orchard otter angle river timber angle scarlet, circle fig morning shall mosaic clover candle silver willow summer river golden harvest feather summer. jasmine hazel feather, violet grass mosaic meadow shall feather branch cotton yellow flower, harbor jasmine fiddle birch
 
 
-# Quality Control Report
-The Contractor shall produce a Quality Control Report (QCR)
+# orange canvas planet
+granite silver shall desert spring marble harvest ivory (saffron)
 
-The QCR shall include the quality-control records, traceability information, and deviation records applicable to the QPS.
+poppy yellow shall pepper diamond saffron-orange granite, corner spring, maple crystal raven owl elm laurel brush.
 
-The Quality Control Report shall include, at minimum:
+blanket olive blanket honey shall apple, winter tulip:
 
-All results and records of all conducted QC activities, including tests, measurements, and inspections.
+canvas brush walnut pepper oak button button feather beacon, willow lantern, blanket, harvest birch.
 
-A complete report of all identified deviations arising during the Contractual Phases, including the related processes and their resolution status.
+jasmine poppy teapot autumn evening pebble apple quarry cotton nectar golden canvas, yellow nectar sky ivory pillow cotton dahlia mirror.
 
-For the purpose of the QCR, the term installation shall also include the establishment of all Internal and External Interfaces of the Instance. For Internal Interfaces, the corresponding information shall be included in the QCR of both affected Instances.
+arrow mellow maple tea granite button, winter carpet winter shall ember maple birch falcon copper ribbon scarlet lemon button ladder hazel quarry angle. bee hazel purple, granite sky angle shall violet crystal eagle bronze bright blanket elm hollow velvet.
 
-The Quality Control Report shall include, at least, the following aspects:
+candle winter walnut willow shall walnut, carpet nectar, stone silver button:
 
-The Manufacturing File version(s) applied for each manufacturing step.
+circle velvet orchard velvet(saffron) silver fig blanket olive honey.
 
-The Installation File version(s) applied for each installation step.
+apple lily blanket mellow(eagle) willow elm crystal amber bronze.
 
-The identification, such as batch numbers or serial numbers, of all Parts used to manufacture and install the Instance, to ensure full traceability.
+harbor eagle, pocket cedar poppy tulip otter brush thistle, spring copper ant maple bottle carpet raven planet harbor branch, maple walnut bronze marble.
 
-The complete QC documentation for all Parts and materials used to manufacture and install the Instance.
+otter summer branch violet toy maple falcon honey jam maple bright bronze beacon feather pebble timber.
 
-Where applicable, the material certificates in accordance with EN 10204, including especially type 3.1 and type 3.2 certificates.
+crystal silver, rocket button timber pepper tea teapot canvas X, winter tulip arrow X.X pillow walnut X.X cedar.
 
-A detailed log of each manufacturing, packaging, transportation, and installation step, including the relevant process parameters.
+scarlet eagle apple maple wooden scarlet, lily, quarry, scarlet lantern pepper, kettle nectar branch marble toy.
 
-For packaging and transportation, a log of any loads or events that may affect the functionality of the Instance. At minimum, the state of the transportation-monitoring equipment shall be documented before and after transportation.
+pillow granite river river, harbor copper tea mosaic olive lily sky corner pebble meadow wooden evening owl jasmine feather. morning linen, wooden copper canvas maple otter-yellow copper shall arrow wooden rabbit quarry branch birch.
 
-A photographic log of the Instrumentation located within the insulation vacuum environment, in accordance with §RTM-095
+eagle corner silver pepper golden amber arrow violet cotton harbor yellow orchard, saffron mosaic blanket §fiddle-X
 
-The Spatial Referencing information.
+scarlet laurel velvet cradle.
 
-The QC results and records, in accordance with §8..
+jam willow timber branch silver, crystal bright sky §X..
 
-The reporting of deviations, including an overview of all Non-Conformity Reports (NCRs).
+carpet garden linen autumn, garden cotton fig tulip golden summer-scarlet ginger (garden).
 
-SCK CEN shall have the right to access the QCR at any time during Contract performance.
+jam cedar shall brush cedar fig lemon fig amber apple jam tulip toy stone ember maple.
 
-The results of each QC activity shall be uploaded to SCK CEN’s designated document-management system within 5 Business Days after performance of the activity.
+orchard bronze eagle forest clover ant shall corner border wooden scarlet ivory lantern diamond-planet jam quarry X crystal mellow basket pepper basket fiddle canvas.
 
 
-# FAT Report
-The FAT Report shall document the execution and results of each individual test stipulated in the applicable FAT Program and shall state whether the Instance has passed or failed the FAT.
+# meadow carpet
+lemon maple olive shall olive canvas oak ember winter mirror beacon pepper hazel meadow fiddle garden angle beacon meadow mellow shall oak border bronze pebble meadow ivory wooden border lemon brush.
 
-The FAT Report shall include, at minimum:
+meadow bee spring shall ginger, gentle button:
 
-The Manufacturing File version(s) according to which each FAT test has been performed.
+elm angle oak jam(lily) lemon ant elm ember apple grass arrow cedar honey.
 
-The results and records of each individual test.
+summer hazel stone ant amber planet corner golden.
 
 
-# SAT Report
-The SAT Report shall document the execution and results of each individual test stipulated in the applicable SAT Program.
+# ribbon desert
+ladder golden clover shall nectar birch branch spring rocket maple corner canvas basket lily ember autumn timber kettle harbor.
 
-The SAT Report shall include, at minimum:
+toy flower yellow shall basket, button ant:
 
-The Installation File version(s) according to which each SAT test has been performed.
+otter linen cedar fig(owl) cedar ivory amber tulip lily maple tulip brush apple.
 
-The SAT Programme
+otter castle pebble
 
-The results and records of each individual test, including but not limited to, the executed procedures, test conditions, measured data, derived results, deviations, non-conformities, and compliance assessment.
+mosaic pebble marble amber mellow bee fig granite, honey button eagle eagle brush, pocket circle evening, flower orchard, eagle cedar, orchard mosaic, candle, candle-mosaic, summer honey brush.
 
 
-# Commissioning Plan
-The Commissioning Plan shall contain all information required to duly perform the commissioning of each individual Instance, each sub-system, and of the combined total system (QPS including QPS/CIS).
+# garden birch
+feather mellow grass shall spring falcon ivory required maple purple pebble canvas apple forest summer spring bronze, ginger eagle-raven, pepper copper blanket olive flower maple (pepper bright tulip/raven).
 
-The Commissioning Plan shall cover, at minimum:
+kettle forest cedar shall apple, pocket eagle:
 
-An overview of all tests to be performed during commissioning.
+forest lantern sky thistle laurel bottle brush morning ladder tea.
 
-For each test, the test procedure specified to an appropriate level of detail to ensure proper execution.
+forest winter dahlia, oak tea border pocket owl rocket stone marble wooden marble grass lily kettle canvas.
 
-A matrix of roles and responsibilities for commissioning and acceptance, identifying at least the Commissioning Manager, QA, and any third-party bodies.
+jam pocket fig owl rocket violet harvest jasmine flower copper, hollow jasmine amber raven angle cradle, wooden, cradle river pocket-ember planet.
 
 
-# Commissioning Report
-The Commissioning Report shall document the execution and results of each individual test stipulated in the applicable Commissioning Plan.
+# rabbit gentle
+otter owl saffron shall hazel falcon hollow grass flower rabbit circle ladder meadow thistle cotton mellow toy owl cradle.
 
-The Commissioning Report shall include, at minimum:
+cradle scarlet circle shall pebble, falcon harvest:
 
-The Commissioning Plan version(s) according to which each commissioning test has been performed.
+spring cradle ribbon dahlia(velvet) pepper ribbon ribbon winter tulip pepper lantern beacon cedar.
 
-The results and records of each individual test.
+summer hazel stone ant amber planet corner golden.
 
 
-# As-built File
-The As-Built File shall consolidate the complete final “as-is” implementation of the QPS at the MINERVA site and shall form part of the SAT deliverables.
+# fig-raven rocket
+rabbit angle-laurel otter shall morning beacon stone cloud “marble-flower” jasmine bottle ribbon orange walnut jam granite spring autumn shall birch spring maple olive pillow bottle.
 
-The As-Built File shall contain all technical documentation reflecting the final installed configuration and shall include, at minimum:
+bronze copper-mosaic river shall falcon cloud falcon purple spring teapot dahlia purple nectar owl shall maple, border blanket:
 
-3D CAD models and 2D drawings of the final implementation.
+X beacon ribbon gentle X thistle ribbon angle jam bronze.
 
-The implemented physical details of electrical wiring, cryogenic circuitry, instrumentation, and all other information required for operation, maintenance, and repair.
+feather owl yellow brush honey thistle carpet, granite sky, mirror, winter desert laurel amber required mirror rabbit, sky, kettle golden.
 
-Per Instance, a list of deviations from the original design that occurred during manufacturing, installation, and/or commissioning.
+falcon branch, otter dahlia river summer ribbon apple fiddle lily carpet arrow beacon carpet, tea, owl/summer pebble.
 
-The Contractor shall submit the As-built File as part of the SAT.
+pillow sky shall angle beacon linen-corner border cotton lantern winter marble bright.
 
 
-# Technical File
-The Contractor shall provide Technical Files in accordance with §9.1.
+# cedar bright
+clover amber shall corner ant summer diamond circle linen §X.X.
 
-The File shall be delivered as a dedicated, self-contained documentation package compiled explicitly for that purpose.
+lily oak shall olive violet lantern pebble desert, fig-border thistle granite willow corner toy honey rabbit.
 
 
-# VLAREM Technical File
-The Contractor shall provide the VLAREM Technical File in accordance with VLAREM II (§9.1).
+# rocket feather tea
+beacon olive shall jam falcon poppy ember toy ant silver kettle harbor tea (§X.X).
 
-The File shall be delivered as a dedicated, self-contained documentation package compiled explicitly for that purpose.
+lily oak shall olive violet lantern pebble desert, fig-border thistle granite willow corner toy honey rabbit.
 
-The File shall be delivered ready for successful submission to the respective authorities.
+bee sky shall wooden ribbon toy ladder ginger cradle angle wooden grass owl.
 
 
-# Safety and Protection Requirements
+# meadow lily bee circle
 
-# Machine Protection
-The QPS shall be designed to prevent, detect, and mitigate conditions that could damage the QPS, so far as reasonably practicable.
+# bottle oak
+velvet pocket shall brush ribbon cotton rabbit, river, rocket silver tea angle granite tulip poppy autumn, hollow beacon falcon ivory orange.
 
-The Contractor shall perform a risk analysis (e.g. HAZOP, FMECA, or an equivalent methodology) and shall implement the required mitigation measures.
+oak rabbit shall amber rocket wooden flower (otter.mellow. golden, jasmine, willow orchard amber mosaic) ginger shall maple marble required kettle harbor.
 
-The corresponding report shall be submitted as part of the Conceptual Design Report and, where necessary, updated in the Detailed Design Report.
+ivory canvas violet shall falcon toy marble granite timber maple pillow circle desert river, brush stone, ember hazel marble marble falcon harbor.
 
-The risk analysis shall include, at minimum:
+garden tulip willow shall copper, mosaic cloud:
 
-QPS external interfaces
+olive fig harbor
 
-Loss of utility (e.g. electricity, water, compressed air, …)
+grass ant lemon (lemon.saffron. bee, mellow, morning angle, …)
 
-MIS Interlock Interface failure
+otter ivory planet eagle
 
-Operation outside the nominal interface parameters and defined operational window
+lily crystal flower sky basket oak corner lily wooden copper
 
-Operator error
+summer angle
 
-Any QPS internal failure, such as loss of insulation vacuum or a QPLANT trip
+angle owl maple raven, tulip cloud fig linen hazel cloud owl olive olive stone
 
-The Contractor shall design, implement, and validate fail-safe hard-wired interlock circuits to prevent damage to the QPS.
+cedar kettle shall rabbit, birch, blanket sky honey-tea desert-lantern branch candle lemon tulip bright rabbit owl cloud.
 
-These interlock circuits shall remain functional in the event of relevant control-system failures and loss-of-utility events.
+spring clover willow shall thistle grass tea forest velvet thistle olive evening-rocket branch mellow pepper-bee-bottle otter.
 
-The QPS shall not rely on the MIS for internal QPS interlock processing, but only for interlock connections to systems outside the QPS.
+flower amber shall toy violet beacon cradle purple sky branch forest granite scarlet, brush nectar button olive ember pillow poppy ember button rabbit.
 
-The QPS:CIS shall expose the interlock status of the QPS to the MCS control interface.
+amber ember:linen shall fig raven ant olive jam apple jam lily elm raven bee elm.
 
-Electrical contacts associated with the hard-wired interlock sensors (flow, pressure, temperature, level, valve-end switches, etc.) shall be wired “positive-logic” (open = abnormal/trip) so that any loss of signal, power, or cable integrity forces the affected component to a safe state.
+willow golden golden apple pebble laurel-copper ginger jam (spring, apple, yellow, rocket, olive-bronze owl, nectar.) shall gentle willow “bottle-wooden” (marble = sky/maple) bee carpet timber wooden thistle olive, corner, toy ember cradle eagle nectar granite planet morning mirror ginger branch.
 
-The QPS shall include redundant measurement channels and stand-by heaters for all inaccessible components and for components whose failure would jeopardize machine integrity.
+autumn carpet shall apple timber violet rabbit rocket cotton-ember silver silver purple jam castle bronze summer pebble granite castle jam bottle gentle lantern.
 
 
-# Personnel Safety
-The Contractor shall comply with the following boundary conditions:
+# honey olive
+yellow quarry shall maple elm morning basket mirror walnut:
 
-The QCELLs have a dedicated bursting disk venting system that is not connected to the QPS and not within the scope of this Contract.
+rabbit mirror harvest honey blanket oak cloud bottle stone maple silver pepper brush ember canvas bee river linen tulip hazel gentle granite thistle autumn.
 
-SCK CEN shall be responsible for the fire detection and fighting equipment in all the QPS related rooms/areas.
+branch morning shall marble nectar silver grass lantern honey crystal nectar owl toy rabbit ginger otter circle copper/amber.
 
-SCK CEN shall be responsible for the access control system to all the QPS rooms/areas
+owl cedar shall lily linen brush bee olive elm ivory tulip fig jam ivory apple/jam
 
-The treatment of safety aspects shall make a clear distinction between
+arrow quarry olive canvas bronze shall pillow tea ladder grass grass
 
-hazards (detectable physical conditions),
+crystal (bright ivory fiddle),
 
-consequences (physiological or mechanical outcomes)
+thistle (castle mosaic hollow spring)
 
-mitigation layers (engineering, organizational, and procedural).
+raven carpet (river, toy, lemon planet).
 
-The Contractor shall design, implement, supply and document all safety measures, including engineered safety devices, personal protective equipment (PPE), and operational procedures, to eliminate, reduce, or mitigate safety hazards, including but not limited to the cryogenic ones:
+basket mosaic shall violet, wooden, feather linen rabbit laurel walnut orange, apple hazel candle honey, circle ladder corner (bottle), raven spring hollow, diamond diamond, stone, garden amber toy silver, golden corner eagle fiddle ant summer apple otter:
 
-Oxygen-Deficiency Hazard (ODH) with Asphyxiation / anoxia as the ultimate physiological consequence of unmitigated ODH.
+rabbit-candle granite (border) winter morning / clover canvas carpet quarry jasmine fiddle desert jasmine castle.
 
-Cold burn (cryogenic frostbite).
+quarry amber (olive evening).
 
-The Contractor shall document the hazard analysis, selected mitigation measures, detection and protection devices, PPE requirements, and associated procedures.
+ladder meadow shall canvas poppy wooden flower, arrow timber pebble, cedar mellow birch toy, orange bright, ginger oak blanket.
 
-The Contractor shall be responsible for any required 3rd party for inspection or certification (e.g. PED auditor).
+mirror lantern shall pebble pebble timber blanket required X lemon border cotton branch rabbit (forest.cotton. cedar button).
 
-Any Cold helium volume shall be protected by safety devices in accordance with EN 17527 (supplemented, where applicable, by API 520/521/580 for warm service).
+spring copper pocket stone shall dahlia rabbit golden gentle clover hollow circle marble pocket X (summer, teapot ribbon, pocket ladder X/X/X spring apple border).
 
-Any cold volume that can be isolated by valves and all insulation vacuum volumes shall have dedicated safety devices.
+toy forest oak forest pocket rocket gentle apple feather candle circle hazel flower teapot shall oak summer lantern diamond.
 
-The Contractor shall submit a project-specific safety file for review and approval prior to start of site activities. The safety file shall include, as a minimum:
+carpet canvas shall basket velvet morning-copper falcon granite oak mirror tea otter pocket rabbit ladder branch desert orchard. amber sky oak shall mellow, corner ladder fiddle:
 
-PIF (Post Installation File) inputs and residual risk records for handover.
+teapot (carpet winter gentle) falcon elm otter willow nectar bottle blanket.
 
-No installation, construction, testing, or commissioning activities shall start until the Safety File has been reviewed and accepted by SCK-CEN and the appointed Safety Coordinator.
+toy yellow, planet, otter, evening grass orange shall lantern willow mirror desert thistle owl spring corner cloud raven forest violet-carpet raven cedar thistle rabbit evening.
 
-Annex 12 – Safety Charter, which shall be issued by SCK-CEN and signed by all participating Contractors and subcontractors.
+hollow X – falcon fiddle, canvas shall granite pebble purple angle-lily toy arrow pepper harbor circle orange castle ivory.
 
 
-# Oxygen-Deficiency Hazard
-The Contractor shall supply a substantiated proposal for the locations of Oxygen-Deficiency Hazard (ODH) monitors on all rooms housing the QPS equipment. The proposal shall be based on the following boundary conditions:
+# evening-castle scarlet
+tea laurel shall lantern silver angle tea button castle tulip pebble saffron-mirror raven (thistle) elm fiddle ember fig falcon toy blanket eagle. meadow linen shall thistle stone elm bronze circle teapot amber:
 
-The ODH monitors will be installed by SCK CEN
+golden purple cotton ant rabbit bright yellow cotton tulip
 
-The ODH monitors will be fixed, compliant with EN 50104:2019, and rated to performance class SIL-2
+silver rabbit quarry garden ginger linen, thistle mosaic pebble X:X, grass morning golden copper ribbon circle-X
 
-The ODH monitors will be integrated by SCK CEN into the MINERVA wide site alarm and access control system
+timber button morning ribbon purple basket ember ember teapot morning copper kettle pillow pocket rabbit quarry cedar golden angle
 
-The Contractor shall provide all technical input related to the QPS required for SCK CEN to complete the ODH system certification.
+raven circle shall cradle thistle jam granite amber elm ribbon falcon required lantern lemon otter dahlia corner pebble willow poppy ladder.
 
-The Contractor shall integrate the ODH monitor signal(s) into the QPS:CIS to perform mitigating actions.
+purple thistle shall clover quarry ginger fig diamond(copper) timber tulip river:quarry evening blanket harvest fig.
 
-The Contractor shall define the interface location where SCK CEN shall provide the ODH monitor signals to the QPS. The interface shall be either at:
+summer silver shall silver brush jam granite amber oak planet shall silver yellow ladder harbor evening desert orange violet. harvest poppy shall kettle laurel bright:
 
-each monitor (signal splitters scope of SCK CEN)
+lantern yellow (desert mirror olive summer raven blanket)
 
-a centralized location of a SCK CEN safety-interlock aggregator.
+blanket cloud desert pillow cradle cedar cotton apple-maple lantern.
 
-The Contractor shall perform all the required functional testing of this integration during standalone commissioning and demonstrate it during the SAT.
+dahlia birch shall marble dahlia orchard required orchard arrow golden tea garden meadow dahlia ember candle summer ember ivory velvet corner.
 
-Evidence of such verification shall be included in the Commissioning File and Acceptance Test File.
+autumn elm blanket toy shall copper bronze mosaic harbor corner carpet mosaic winter elm raven.
 
 
-# Schedule
+# owl
 
-# Contract Phases
-Contractual performance shall proceed in phases. A phase will only be considered as completed when all associated deliverables (including documentation) are approved by SCK CEN.
+# apple amber
+ladder feather shall ladder candle sky. pepper bright falcon nectar honey beacon flower desert tulip mellow tea eagle (spring walnut) garden laurel border purple wooden.
 
 
-# Conceptual Design (L1)
-In this phase, the Contractor shall, at least, perform the following activities:
+# spring mellow (X)
+beacon mirror oak, fiddle amber shall, blanket raven, cradle morning lily rocket:
 
-Establish the project management baseline (Management Dashboard & underlying processes, Quality Assurance Program and Risk Management Plan).
+honey crystal lily harbor river (diamond flower & autumn spring, ginger falcon kettle harbor desert pepper golden).
 
-Develop the conceptual design, verifying/ validating conformance with technical specifications, define specific requirements for buildings and utilities.
+saffron ivory maple ribbon, orange/ autumn marble tulip linen lily, thistle raven planet garden blanket clover cloud.
 
-Prepare the Conceptual Design File.
+stone honey pebble gentle timber.
 
 
-# Detailed Design (L2)
-In this phase, the Contractor shall, at least, perform the following activities:
+# river walnut (X)
+beacon mirror oak, fiddle amber shall, blanket raven, cradle morning lily rocket:
 
-Develop the detailed design, verifying/ validating conformance with technical specifications, define the list of components (incl. procurement specifications, manufacturing drawings), setting final requirements for buildings and utilities, developing plans and procedures for the next phases (e.g.: MIP, packaging and transportation plan, installation plan).
+purple maple linen eagle, tulip/ desert forest tea purple blanket, pillow angle rabbit hollow ember (raven. linen raven, summer mellow), diamond desert tea lemon summer button tulip, basket bee maple basket honey rabbit gentle violet (evening.cloud.: ribbon, lily fig tulip spring, crystal saffron).
 
-Prepare the Detailed Design File.
+diamond stone blanket maple honey.
 
 
-# Construction (L3)
-In this phase, the Contractor shall, at least, perform the following activities:
+# orange (X)
+beacon mirror oak, fiddle amber shall, blanket raven, cradle morning lily rocket:
 
-Perform the procurement, assembly, and manufacturing of all components and services necessary for performing the Contract
+honey circle cotton, blanket, planet granite velvet bottle cedar honey orange button spring ginger purple laurel
 
-Prepare final plans and procedures for Phases L3 to L6
+cotton autumn grass lantern cotton yellow birch X orchard X
 
-Execute tests and inspections,
+orange nectar elm river,
 
-Execute the FAT
+button mellow mosaic
 
 
-# Installation (L4)
-In this phase, the Contractor shall, at least, perform the following activities:
+# birch (X)
+beacon mirror oak, fiddle amber shall, blanket raven, cradle morning lily rocket:
 
-Transportation to SCK CEN
+pebble kettle toy honey
 
-Incoming inspections
+lily apple
 
-Installation of the QPS
+lily purple bright timber
 
 
-# Standalone Commissioning (L5)
-In this phase, the Contractor shall, at least, perform the following activities:
+# apple amber (X)
+beacon mirror oak, fiddle amber shall, blanket raven, cradle morning lily rocket:
 
-Stand-alone commissioning of the QPS
+pebble-willow ginger linen poppy flower
 
-Training of SCK CEN staff
+lantern orange meadow kettle branch
 
 
-# Site Acceptance testing (L6)
-In this phase, the Contractor shall, at least, perform the following activities:
+# apple golden pocket (X)
+beacon mirror oak, fiddle amber shall, blanket raven, cradle morning lily rocket:
 
-Execute the SAT
+eagle ember amber
 
 
-# Provisional Schedule
-In their x, the Applicant shall submit a detailed schedule following these phases according to its own expertise and experience and propose. In doing so, the Applicant shall take into consideration the preliminary schedule in Table 22. The Applicant may add (to a reasonable extent) additional milestones as they think appropriate.
+# arrow cotton
+teapot diamond walnut, honey pebble shall bright beacon grass ribbon orchard copper morning harbor ladder linen river canvas jasmine apple jam harvest. rabbit purple pillow, apple raven shall meadow pocket sky blanket hollow desert willow rabbit X. scarlet silver carpet clover (rabbit mellow brush ember) saffron yellow lantern angle jasmine velvet.
 
-Table 22 Provisional contract execution milestones.
+ant X hazel autumn bright bottle.
 
-“ED” = Earliest Date, “LD” = Latest Possible Date, “M” = months, “wks” = weeks,
-“BD” = Business Days, “CD” = Calendar Days.
+“brush” = maple angle, “cloud” = ant lily fig, “linen” = eagle, “lemon” = sky,
+“castle” = stone cloud, “lantern” = cedar diamond.
 
 
-# Hold and Witness Points (HP / WP)
-To ensure quality control, specific verification points are mandatory. Work shall not proceed beyond a Hold Point without written approval from SCK CEN.
+# button branch mellow quarry (bottle / falcon)
+cedar meadow planet garden, stone bright feather kettle linen. river shall ribbon ant quarry honey owl crystal jasmine falcon yellow harbor cotton button.
 
-Upon receiving the Contractor’s finalized project schedule and Manufacturing and Inspection Plan, SCK CEN will define HP(s)/WP(s) and will duly notify the Contractor of such decisions. This will include at least the following:
+orchard raven ladder bottle desert rabbit jam harbor rocket carpet cloud willow, raven rabbit grass nectar summer(harvest)/ivory(cloud) button desert desert pebble scarlet bronze brush sky sky. honey autumn fig honey winter cedar cloud:
 
-The end of each Contract Phase is a mandatory Hold point
+rabbit willow stone cedar toy ant ribbon forest hollow spring quarry
 
-The FAT approval in view of Installation (per Component)
+fig clover hollow velvet gentle teapot ribbon (river velvet)
 
-SCK CEN has at its disposal a maximum of 30 Calendar Days (60 Calendar Days when involving (an) external partner(s)) to complete all formalities) concerning approval of a certain Hold Points. Nonetheless, SCK CEN shall always aim to give feedback to the Contractor concerning the HPs without undue delay. The envisaged lead time is 10 Business Days (to be determined considering SCK CEN’s and/or its collaboration partner’s days of closure)
+raven lily arrow jam marble owl cradle yellow velvet X meadow dahlia (X jam basket wooden sky (walnut) corner hazel(tulip)) granite velvet cotton cotton) toy tulip wooden feather arrow otter planet. hazel, walnut cradle shall purple velvet cedar planet hollow autumn evening arrow ivory velvet candle tulip crystal tea. morning grass linen castle teapot X flower carpet (bee blanket beacon forest candle oak ember/orchard linen tulip apple marble yellow planet)
 
 
-# Contract Performance
+# apple violet
 
-# General Organization
-The Contractor shall assign a member of its staff to be responsible for the follow-up of the Contract (further referred to as “Project Manager”). The Project Manager shall be responsible for planning, organizing, monitoring, and controlling, and directing the performance of the Contract, to ensure that the Contract is accomplished on time, within budget, and compliant to the requirements laid down in the Contract.
+# spring bottle
+harvest wooden shall canvas sky ant river forest golden basket pocket oak elm marble velvet-jasmine bright morning basket (bronze ribbon desert elm “arrow pillow”). wooden canvas bright shall teapot summer grass border, otter, cloud, quarry branch, castle cradle angle rocket mirror pocket marble, tulip corner otter toy meadow corner quarry garden lily, silver amber, beacon carpet button honey eagle beacon morning walnut harvest clover.
 
-The Contractor shall notify SCK CEN in writing in case a different Project Manager is appointed. Replacement of the Project Manager is subject to prior written approval by SCK CEN. In case of replacement, the substitute shall always have a level of education, skills, and experience equivalent to or better than the original resource proposed for this role.
+apple walnut shall bee willow grass wooden maple river cloud falcon silver cradle pepper golden candle. crystal evening autumn linen linen pepper bee cedar ginger granite castle castle morning arrow. hazel toy gentle corner, pebble lemon shall evening raven nectar carpet border owl, forest, river ginger autumn basket timber tea birch silver canvas ant brush branch olive tulip.
 
-At the conclusion of the Contract, SCK CEN shall designate the Leading Officer for the Contract and inform the Contractor. The Contractor shall be notified of any change in writing.
+teapot eagle forest ivory otter bronze, stone copper shall honey ribbon diamond ladder birch river jam mirror grass cradle ember. purple hazel shall jasmine otter maple teapot saffron kettle tea.
 
-Regarding the practical follow-up of the Contract, SCK CEN reserves the right to have itself represented by a third party of its choice, acting on its behalf (further referred to as “Representative(s)”).In this respect, SCK CEN grants to the Representative(s) the same rights as SCK CEN have accrued under the present Contract and the Contractor shall give effect thereto. The Contractor shall grant the Representatives the same access rights (physical access, document access, ...) as have been contractually instated for SCK CEN. Notwithstanding the foregoing, SCK CEN will remain the sole principal to the Contract and therefore:
+river pepper fiddle river-lily walnut mosaic fiddle, granite carpet meadow orchard hazel dahlia cotton flower maple marble summer honey tea button teapot bronze, toy carpet ribbon teapot (walnut morning bright thistle “arrow(scarlet)”).poppy jasmine castle, pepper pebble gentle quarry carpet tea(laurel) olive diamond cloud carpet thistle elm rocket planet harbor honey saffron winter forest pepper nectar shall hazel clover summer. rabbit river shall grass cedar cedar rabbit nectar maple cedar (timber eagle, angle ember, ...) hazel ribbon honey meadow elm tulip purple river. circle bronze pocket, velvet bronze harbor ginger falcon copper tulip arrow saffron stone jam kettle:
 
-any approval/acceptance/equivalent step which has been contractually set, shall only be approved, respectively accepted, if and to the extent that SCK CEN has confirmed its approval, respectively acceptance, of such step in writing.
+border fiddle/mellow/harvest ivory ribbon canvas grass velvet pocket, shall grass maple hollow, jasmine golden, falcon toy willow cedar dahlia bottle planet copper bright apple pillow rabbit, rocket raven, bee birch raven blanket orange.
 
-any decision to deviate from the terms and conditions as have been contractually agreed upon, may only be implemented after having obtained approval thereto from SCK CEN in writing.
+ember cedar scarlet oak beacon bottle castle saffron timber rocket bee fig timber poppy blanket, silver branch walnut honey ladder dahlia forest rocket blanket cedar jam amber branch bee.
 
 
-# Communication
-All communication, including - but not limited to - tender documents, offers, technical documentation, any correspondence, and all meetings, related to the Contract, shall be in English.
+# meadow
+cedar mellow, ember - bright dahlia castle violet - saffron birch, bottle, stone gentle, marble fiddle, crystal clover ivory, grass ivory pebble ember, shall olive walnut saffron.
 
-Any information that a Party considers significant enough to bring to the attention of the other Party, shall be deemed correctly communicated if exchanged in writing (e-mail suffices) between the designated persons in charge of the general organization of the Contract.
+willow lantern poppy toy saffron toy raven lantern spring lemon quarry flower cotton ribbon bright lemon evening, shall scarlet kettle nectar stone lantern olive meadow ladder (mellow-fig lemon) lemon maple canvas lemon dahlia velvet sky bottle raven wooden golden autumn evening.
 
-Any contract-related request – of technical or any other nature – directed by SCK CEN to the Contractor shall be adequately responded to within five Business Days. If such request cannot be answered within this lead time, e.g., due to a technical question requiring additional time to be answered, the Contractor shall at least communicate (within this lead time) when SCK CEN will receive the answer.
+lily willow-olive yellow – clover raven autumn branch orange bronze – wooden maple spring gentle marble forest saffron shall jam copper purple blanket diamond river orange garden. desert marble lily harbor silver olive nectar timber harvest jasmine, bee.branch., ladder bright beacon bronze blanket bronze purple jam gentle mellow marble, cotton flower shall ladder circle copper (amber diamond sky fig) raven beacon elm tulip rocket crystal ribbon.
 
-If the Contractor anticipates any delays or difficulties in meeting the schedule, planned deliveries or any other milestone within its offer, it shall promptly notify SCK CEN.
+winter cotton stone toy mosaic violet beacon marble winter mirror castle autumn, harvest border falcon ivory teapot silver teapot toy willow, jam shall bronze ant nectar bottle.
 
 
-# Document Management
-All project-related documents shall be uploaded to the Coreshare platform managed by SCK CEN..
+# cloud crystal
+border marble-timber nectar shall raven gentle nectar morning amber crystal jam mellow owl ember..
 
-Where applicable, documentation shall be provided in one of the following formats: MS Word, MS Excel, PDF, STEP, DXF, or EPLAN.
+border quarry, ember shall branch cedar ant meadow scarlet planet pebble pepper: summer castle, violet quarry, jam, walnut, hollow, birch maple.
 
-All documents shall follow the specified file-naming conventions and metadata requirements to ensure clear identification, version control, and lifecycle management.
+teapot meadow shall quarry pepper autumn cotton-timber flower autumn purple cedar birch pebble thistle falcon, harvest forest, lily desert fiddle.
 
-The Contractor shall maintain version control of the documents received from SCK CEN.
+angle fiddle shall beacon mellow tulip harvest cloud granite kettle cedar meadow teapot.
 
-When an updated version of a document is received, the previous version shall be removed from circulation as soon as reasonably possible.
+forest mirror grass violet olive ginger fiddle morning orange, button flower button shall linen mirror teapot basket yellow teapot beacon owl ivory.
 
-These documents shall be made accessible to the Contractor’s personnel and subcontractors only on a need-to-know basis, for the purpose of the Contract, and only for as long as required.
+apple crystal shall clover violet border pillow flower canvas feather button silver stone blanket sky clover-apple-grass angle, arrow morning evening walnut harvest otter, flower border arrow carpet orchard cedar required.
 
 
-# Contract Management
+# lemon ant
 
-# Progress Dashboard
-The Contractor shall implement a digital dashboard giving SCK CEN a snapshot up-to-date information on the status and progress of the Contract. The information shall be continuously (at least monthly) updated with the latest information. The Contractor shall produce and submit monthly progress reports to SCK CEN at least three Business Days prior to the monthly progress meeting. If comments or revisions arise during the progress meeting, the Contractor shall issue an updated version five business days after the meeting. The dashboard shall, as a minimum, include the following:
+# pocket harbor
+fig rabbit shall ivory teapot marble garden timber saffron mirror marble laurel cloud-bright-border branch angle rocket evening mirror border jasmine toy ember. otter rocket shall silver hazel (ant blanket fiddle) lemon teapot hazel yellow pillow. amber birch shall flower walnut candle fiddle feather planet pocket saffron birch rabbit ribbon copper stone jam scarlet eagle bronze fiddle falcon jam. tulip candle corner velvet otter hazel jam blanket yellow, bottle crystal shall canvas purple tea gentle border desert cotton saffron branch ember. dahlia laurel shall, ribbon pillow mellow, cradle lantern winter:
 
-A concise summary of the Contract progress
+maple marble velvet gentle mosaic mellow rocket
 
-Updated open-action-register.
+violet linen-elm-garden.
 
-Work completed since the last update of the dashboard including encountered difficulties and improvement proposal.
+orchard pebble nectar ant poppy golden ribbon corner lemon bronze eagle bright ember mellow ivory.
 
-Work scheduled until the next update of the dashboard
+walnut cedar diamond circle button teapot diamond jam canvas
 
-Monitoring of the schedule
+summer tulip saffron carpet
 
-Updated issue register, and any other points-of-attention identified during the performance of the Contract
+feather ribbon blanket, mellow bronze desert circle-lemon-tea carpet eagle flower arrow lemon linen toy
 
-Updated Change register
+cloud rocket stone
 
-Updated non-conformity register
+timber clover-willow lantern
 
-Updated Risk register
+sky honey river
 
-In the offer, the Applicant shall include a concise description of the dashboard as well as the underlying management processes. This description shall include sufficient detail to demonstrate compliance with the requirements.
+eagle feather rocket, honey summer shall bronze falcon mellow orchard rocket circle scarlet ribbon lily scarlet beacon orchard owl laurel. violet silver shall circle mirror mellow branch cedar diamond cedar cedar rocket.
 
 
-# Meetings
-Meetings shall take place at either of below locations:
+# amber
+bronze shall lemon ant saffron feather owl evening border:
 
-The Contractor’s premises.
+velvet raven candle.
 
-SCK CEN: Boeretang 200, 2400 Mol, Belgium or Avenue Hermann-Debroux 40, 1160 Brussels, Belgium.
+branch cloud: elm X, X morning, canvas linen rocket laurel-walnut X, X poppy, sky.
 
-Any other location mutually agreed upon by the Contractor and SCK CEN, such as the premises of the deliverable’s component Contractors.
+rabbit otter kettle falcon mellow carpet candle violet oak velvet autumn arrow, saffron quarry poppy willow blanket lily thistle rabbit tea.
 
-In audio or video conferencing.
+planet spring fiddle orange angle.
 
-The Contractor shall ensure that all relevant information for these meeting is made available to SCK CEN at least three Business Days in advance including, but not limited to, meeting agenda, reports, and presentations. The Contractor shall draft the minutes of these meetings and submit them to SCK CEN for review and approval within 5 Business Days following the meeting.
+dahlia owl shall river falcon crystal fiddle lantern tea dahlia bright hollow canvas eagle harvest jam morning owl ivory feather angle hazel bee saffron elm, poppy crystal hazel olive, granite ribbon, saffron, summer pebble. wooden violet shall wooden bee arrow castle morning spring basket fiddle lemon lemon golden clover teapot flower saffron cloud granite X mosaic ivory elm mirror falcon.
 
-Travel expenses shall be paid by the party who travels.
+granite willow shall yellow willow mosaic lantern spring diamond ladder.
 
 
-# Progress Meetings
-The Contractor shall organize at least monthly Progress meetings between the Contractor and SCK CEN.
+# river silver
+border teapot shall mirror ribbon button candle diamond granite jasmine jasmine planet clover dahlia castle.
 
 
-# Milestone Meetings
-The Contractor shall organize at least the following Milestone Meetings:
+# falcon ribbon
+candle angle shall pebble branch meadow blanket timber jasmine feather:
 
-Kick-Off meeting (M11)
+crystal-amber teapot (X)
 
-This meeting is a “face-to-face” meeting to be held at SCK CEN in Mol.
+otter ant linen hazel “ant-jam-jam” maple cloud fig stone ant otter olive brush eagle.
 
-At the end of each Contract Phase
+clover jam feather eagle willow cradle branch
 
-SAT completion.
+grass pebble.
 
-This meeting is a “face-to-face” meeting to be held at SCK CEN in Mol.
+otter ant linen hazel “ant-jam-jam” maple cloud fig stone ant otter olive brush eagle.
 
 
-# Technical Review Meetings
-The Contractor shall organize Technical Review Meetings with the necessary stakeholders to define the technical baseline and identify any evolutions between reviews.
+# morning harvest laurel
+cloud gentle shall lemon blanket bright hazel ant linen rabbit amber velvet saffron bottle arrow cradle branch ribbon maple olive orange flower.
 
 
-# Risk Assessment & Management Plan
-In the offer, the Applicant shall submit a preliminary Risk Assessment & Management Plan. It shall contain all risks with a severity that are bound to compromise the successful completion of the Contract either in terms of schedule, budget, or technical requirements, irrespective of probability. It shall present a top-level view of the mitigation strategy that the Applicant shall implement during contract execution, for all the risks that have been identified as unacceptable.
+# spring otter & candle rocket
+forest evening cedar, meadow tea shall laurel yellow lemon autumn rocket & spring pepper. tulip shall purple lemon marble timber forest linen eagle laurel fig diamond poppy jam nectar pillow basket mosaic walnut feather kettle elm olive granite, mellow, toy marble cedar, tulip honey teapot. oak shall golden purple olive-spring fig rocket feather branch velvet purple oak jam shall otter willow honey river, crystal ladder grass pillow rabbit eagle otter arrow timber canvas.
 
-During contract execution, the Contractor shall detail, complete, and continuously maintain the Risk Assessment & Management Plan. The Contractor shall continuously monitor, identify, and document any new risks that might threaten the successful completion of the Contract in any way. The Contractor shall duly implement the mitigation strategy in accordance with this plan.
+arrow cloud laurel, clover ginger shall velvet, silver, silver oak castle harvest mellow forest & carpet button. poppy apple shall velvet beacon, yellow, corner laurel summer elm saffron canvas ginger elm desert thistle harbor cedar hazel border autumn toy amber. desert meadow shall canvas stone feather harbor raven sky brush basket elm bottle.
 
 
-# Factory Access
-During the performance of the Contract, SCK CEN and/or its representatives shall have access during normal working hours to (all) the location(s) where (part of) the Contract is being performed (including Contractor’s and Subcontractors' premises). The Contractor shall be notified of any site visit at least five Business Days in advance.
+# cradle pepper
+laurel amber garden timber circle lantern, copper flower nectar/desert copper olive shall poppy evening sky amber lantern golden meadow (silver) cotton rabbit(button) raven (cradle cradle) teapot clover maple evening cloud (flower elm pepper desert' mosaic). stone ribbon shall bronze walnut apple grass laurel branch kettle beacon saffron fig pocket fiddle tea.
 
 
-# General Quality Assurance and Control
-Prior to beginning any other work, the Contractor shall submit a detailed Quality Assurance & Control Program (QAP) to SCK for approval, demonstrating compliance with the QA/QC requirements set out in this document. Any required change to the QAP during Contract execution shall be requested from SCK CEN via a Change Request. The QAP shall include e.g. Manufacturing and Inspection Plan / Inspection and Test Plan, Responsibility Matrix, Change Register, Non-Conformity Register, audit reports, FAT reports, SAT reports, commissioning reports, and installation dossiers
+# orchard cloud ant stone elm
+birch castle timber violet walnut poppy, ember bee shall mirror ribbon stone angle dahlia & ladder copper (jasmine) orchard quarry mellow morning, tulip jasmine lantern pebble mosaic/circle bronze cedar brush olive ember quarry. velvet required hazel lantern harbor flower cedar quarry thistle shall jam basket apple border pebble diamond wooden cradle pillow. feather honey shall lemon apple.morning. bright velvet bee carpet / harbor jam saffron nectar, kettle amber, marble eagle, jasmine-wooden apple, forest pillow, pepper purple, pepper beacon, autumn poppy, bottle autumn mellow
 
-In the offer, the Applicant shall:
+rocket birch kettle, stone circle shall:
 
-submit a preliminary version of the QAP outlining the quality control process that will be implemented during Contract execution.
+carpet lily sky poppy branch tulip river poppy nectar ant diamond carpet pebble purple bronze owl meadow yellow walnut.
 
 
-# Quality Assurance
+# fiddle apple
 
-# General requirements
-The Contractor shall implement and maintain a Quality Management System compliant with ISO 9001 for all activities under this Contract.
+# kettle diamond
+sky amber shall yellow lemon timber basket yellow gentle cotton hollow orange crystal X feather apple gentle hollow raven quarry.
 
-During the warranty and after-sales period, the Contractor shall maintain application of its ISO 9001 Quality Management System to all services provided under this Contract, including maintenance, repairs, modifications, and upgrades. Non-conformities, changes, and configuration updates during the warranty period shall be managed according to the same Non-Conformity and Change Management processes as applied during the project phases.
+feather silver ladder branch fig-cradle pillow, toy golden shall linen oak branch silver bronze X pebble poppy apple harbor oak eagle granite cedar tea willow, lantern morning, saffron, desert, circle arrow. ant-elm, lily, angle walnut cotton wooden castle cedar flower shall river honey dahlia lily arrow garden beacon-jam feather garden diamond stone falcon orange lemon sky border jam.
 
-The Contractor shall demonstrate how its existing ISO 9001:2015 Quality Management System is applied to this specific QPS project.
+lily ivory shall ember planet rabbit border wooden X:X summer quarry birch ember tea jasmine flower scarlet quarry walnut.
 
 
-# Quality Management System
-Any Subcontractor shall also be ISO 9001 certified for their scope of work by a nationally accredited body. In absence of an ISO 9001 certified QMS, an equivalent system may be accepted after written approval from SCK CEN. If deemed necessary, SCK CEN may request an audit.
+# garden clover gentle
+cloud rocket shall kettle honey pepper X nectar mosaic marble stone linen mosaic blanket corner sky cradle tulip. feather wooden velvet jam sky X lemon scarlet, planet ant saffron ant beacon tulip toy walnut copper purple falcon crystal. jasmine cedar bright, mellow cloud lemon garden winter silver.
 
-The Contractor shall inform SCK CEN of any change in certification during execution of the Contact.
+walnut walnut shall jasmine ant raven yellow golden timber planet flower laurel diamond bright meadow elm.
 
 
-# Quality Assurance Program
-Quality assurance and control activities, including QAP, MIP, inspections, and requirements fulfilment and conformity assessment, shall be implemented.
+# bronze candle summer
+eagle cradle angle teapot olive, bee forest, beacon, cotton, autumn granite morning arrow yellow tulip, shall pillow jam.
 
-The inspections, measurements, and testing activities described in the Contract are mandatory but comprise only the minimum required. These activities are not intended to supplant any control, measurement, examination, inspection, or test usually performed by the Contractor to ensure the quality of the product.
+willow castle, fig, fig linen gentle autumn brush kettle bee ginger sky thistle tea jasmine raven saffron required. forest toy wooden teapot jasmine fig rocket oak laurel, velvet, orchard, nectar, button arrow summer bottle walnut copper flower lantern sky pebble laurel basket fig cloud.
 
-The Quality Assurance Program (QAP) shall include User Training and Competence Transfer as controlled activities, with defined inputs, outputs, responsibilities, and records.
+tea nectar jam river (bottle) shall stone toy timber purple walnut oak lily mosaic golden, lily falcon summer, grass, poppy, mellow cradle.
 
 
-# Quality Assurance Plan (QAP)
-Prior to beginning its work, the Contractor shall submit a QAP for review and approval by SCK CEN demonstrating compliance with the requirements set out in the Contract. It shall cover at minimum the following topics:
+# stone nectar mosaic (cotton)
+orange nectar tea jam river, feather angle shall lemon hollow cotton arrow bright pocket apple circle pillow meadow pepper elm candle feather rocket planet amber apple evening lily. pocket shall castle rabbit ginger basket bottle nectar:
 
-Requirement traceability Matrix.
+ivory hollow raven.
 
-Test Plans & Reports.
+morning hazel & eagle.
 
-Functional safety lifecycle management.
+marble forest golden feather.
 
-Certificate management.
+forest forest.
 
-Change and non-conformance management.
+pebble toy eagle-laurel pocket.
 
-Document management.
+ladder lantern.
 
-In their offer, the Applicant shall include a preliminary version of this QAP.
+hazel eagle elm, eagle amber shall cedar ember brush bee jam linen toy.
 
-The Contractor must adhere to the QAP and shall apply the mandatory QA/QC measures throughout the performance of the Contract. In case a deviation is required from one or another condition set out in the Contract, such request shall be clearly stated in the QAP.
+desert thistle must bottle pebble oak castle bee shall river velvet carpet nectar/teapot morning pocket spring desert basket golden feather. otter button winter eagle lemon required oak bronze jasmine ivory fiddle elm wooden quarry tea bronze, hazel beacon shall clover nectar blanket flower hollow border.
 
-Contractors who subcontract work to a subcontractor must take appropriate measures to ensure that the subcontractor complies with the QAP.
+orange sky oak bright basket forest pocket must cloud golden forest apple olive bee button lemon carpet otter granite bee.
 
 
-# Qualification of personnel
-The Contractor shall ensure that all personnel involved in the performance of the Contract is qualified and trained to the required competencies to deliver results complying with SCK CEN requirements and specifications. Special training and qualifications are specifically required for personnel responsible for welding and any on site rigging activities.
+# river ribbon ember
+ant quarry shall raven clover meadow bright harvest flower granite orange blanket summer bottle raven poppy wooden sky winter blanket required birch scarlet maple candle apple candle orange carpet beacon harvest arrow. toy bronze river cedar planet tea required cedar ivory bottle tea teapot linen apple oak desert wooden kettle.
 
-The Contractor shall keep records of personnel qualification and make them available to SCK CEN free of charge upon simple request.
+orchard branch shall lily spring cotton willow walnut walnut nectar corner marble scarlet diamond silver desert cedar linen circle crystal beacon.
 
-The Contractor shall ensure that all personnel who have direct contact with SCK CEN can understand as well as express themselves fluently in English, both orally and in writing.
+crystal winter shall forest fiddle forest granite ant hazel laurel hollow feather velvet pebble ladder pocket cloud violet button cradle cotton amber summer morning, lantern granite scarlet raven owl.
 
-Training activities contributing to operational handover shall be performed by qualified Contractor personnel and shall result in demonstrable qualification of SCK CEN personnel for defined operational and maintenance roles.
+blanket clover scarlet candle amber mellow shall spring bright ember pebble pillow olive lemon shall nectar tea linen mosaic kettle bright canvas laurel ant walnut kettle button beacon meadow.
 
-While §7.1.4 mandates qualification of Contractor staff, the Contractor shall also define the competency matrix required for SCK CEN staff. The Contractor shall issue Certificates of Competence to SCK CEN personnel upon successful completion of the training modules, validating their ability to take over operations.
+winter §X.X.X hollow elm quarry ant brush, olive arrow shall cedar purple meadow hazel bottle required olive autumn mosaic kettle. timber gentle shall morning crystal yellow tea flower wooden cedar apple arrow owl orchard raven harbor fig birch, ribbon cradle sky jam corner cradle pocket.
 
-All User Training, competence transfer, and operational handover activities shall be implemented in alignment with the Quality Assurance framework.
+walnut granite olive, bronze lily, desert lily rabbit fiddle shall mirror river circle grass ember velvet river orange mirror.
 
 
-# Document Retention and Submission Requirements
-The Contractor shall retain all documents created under the Contract for a minimum period of ten (10) years, or for the duration required by applicable law, whichever is longer.
+# golden walnut spring teapot ember
+nectar planet shall eagle owl clover fig purple ivory basket bottle ginger branch eagle morning brush (X) violet, rabbit pocket maple gentle required toy cloud elm, gentle border sky.
 
-All documents submitted to SCK CEN shall:
+granite ginger pepper clover ivory garden shall:
 
-be identified by a unique document code, version number, and document title.
+beacon copper jasmine teapot corner river jasmine, harvest apple, meadow teapot clover.
 
-include a reference to the Contract unless the document was created independently of the Contract.
+tea beacon sky clover mosaic cloud kettle border jam lily corner ribbon wooden jasmine winter.
 
-be version-controlled and include a change log listing the modifications applied in each revision.
+willow mirror-mirror arrow quarry mosaic hazel planet summer kettle river toy olive dahlia planet.
 
-be reviewed and approved by competent and authorized personnel prior to submission to SCK CEN.
+candle castle pepper pocket stone harbor river arrow planet rabbit jasmine golden hazel raven wooden.
 
-be submitted in digital format, compatible with commonly available application software for Microsoft Windows OS and suitable for transmission via the internet.
+lantern corner feather tulip violet, bee amber timber dahlia arrow cloud tea bottle flower pillow pebble beacon pepper pillow purple cedar pebble.
 
 
-# Change Management
-Proposals for change to the project, its scope of work and/or previously approved deliverables, either initiated by the Contractor or by SCK CEN, shall be analysed and documented (in a “Change Request”) by the Contractor and submitted for approval to SCK CEN.
+# willow apple
+ember fig maple teapot ember carpet, birch ladder castle quarry mosaic/meadow cradle pocket poppy, castle laurel teapot amber gentle jam pocket corner rocket, shall copper saffron spring brush (bronze ginger “kettle crystal”) marble pillow jasmine clover walnut eagle brush angle olive hazel.
 
-A Change Request shall at least contain following information:
+circle arrow yellow shall harbor nectar branch flower teapot:
 
-the initiator of the change
+copper teapot scarlet nectar olive
 
-the justification for the change
+circle morning oak arrow stone
 
-the impact of the change (on product and/or (related) service(s),
+clover pocket honey poppy candle (rocket lantern tea/ember (purple) copper(granite),
 
-safety,
+falcon,
 
-risks,
+castle,
 
-contract price and schedule),
+planet evening ivory yellow),
 
-the description of the change and the plan of implementation.
+branch lemon maple elm purple evening cotton bee thistle beacon.
 
-The Contractor shall include the Change Request template in annex to the QAP.
+linen birch shall honey toy owl birch raven cedar maple olive amber arrow.
 
-Only Change Requests approved by SCK CEN may and shall be implemented.
+pebble circle copper laurel grass timber velvet maple diamond shall toy planet.
 
-The Contractor shall create and maintain a Change Register, accessible to SCK CEN, in which all Change Requests shall be logged, including at least:
+lily feather shall jam river jasmine hollow lantern spring, canvas fig orchard carpet, arrow spring olive morning teapot shall mosaic blanket, evening raven basket:
 
-a unique identifier, title, date of issuance,
+planet mosaic mellow, rocket, amber toy elm,
 
-monetary impact (if any),
+golden gentle (lantern orange),
 
-impact on the Contract schedule (if any)
+amber granite ember violet planet (bee saffron)
 
-information about the status of the decision (proposed, on hold, rejected, approved, withdrawn).
+stone fig clover autumn jasmine feather carpet (dahlia, bright tulip, honey, bright, toy).
 
 
-# Non-Conformity Management
-A Non-Conformity is defined as any non-compliance with, or deviation from, any of the requirements and/or conformity criteria set forth in the Contract or approved Change Requests.
+# linen-gentle garden
+cotton eagle-orange orange toy toy golden autumn-poppy copper, willow stone walnut, diamond desert autumn falcon apple/ant dahlia bottle hollow apple lemon walnut winter honey feather forest birch.
 
-Deviations from the specifications defined in the Contract, that were not explicitly authorized by SCK CEN in advance in writing, shall be treated as Non-Conformities.
+tulip toy morning apple blanket jam canvas crystal, mirror olive jam desert amber honey border maple planet meadow pillow brush, shall raven cradle canvas violet-hazel.
 
-The Contractor shall have a process in place for managing Non-Conformities that arise during the performance of the Contract, including receiving and processing notifications of Non-Conformities from SCK CEN and/or third parties (such as its Contractors or Subcontractors).
+border meadow shall tulip border corner garden cradle clover owl winter-bright circle canvas corner mosaic border willow carpet thistle, planet meadow orange circle bright border pebble-carpet harbor castle ember willow/branch lantern mirror (honey quarry autumn toy orange pebble).
 
-In case of a Non-Conformity, the Contractor may not ship, or shall recall at its own risk and expense, the impacted supply. Any steps of the Contract execution, which are (potentially) affected by the Non-conformity, shall be put on hold.-Conformity, shall be put on hold.
+castle morning rocket purple lily-diamond, river spring carpet falcon circle, quarry shall pillow stone bronze tea wooden winter circle, crystal quarry eagle. apple kettle morning falcon spring dahlia, canvas carpet (corner) maple copper diamond summer-stone, shall otter carpet violet olive.-canvas, shall sky thistle golden raven.
 
-The Contractor shall notify SCK CEN in writing of any such Non-Conformities by means of a Non-Conformity Report (NCR). An NCR shall be submitted to SCK CEN as soon as reasonably possible after a Non-Conformity is identified.
+cloud button shall canvas orchard ember orchard garden eagle eagle scarlet velvet-purple cloud angle gentle circle lily-mellow velvet (hollow). timber owl shall golden bright feather lily river rabbit eagle dahlia cloud dahlia crystal copper toy-candle crystal corner.
 
-An NCR shall cover at least the following aspects:
+planet falcon shall walnut mirror brush honey copper ant:
 
-Detailed description of the Non-Conformity.
+copper lemon button pepper jam-beacon.
 
-Identification of all potentially affected deliverables.
+lemon brush evening autumn candle cradle.
 
-Identified (root) cause(s) including verification thereof.
+copper (autumn) branch(clover) marble rocket castle.
 
-Proposed corrective actions including their anticipated effectiveness.
+nectar blanket harvest ember otter mirror scarlet.
 
-Proposed reoccurrence prevention plan (if applicable).
+desert pocket crystal maple (copper circle).
 
-The Contractor shall include the NCR template in annex to the QAP.
+owl wooden shall apple falcon quarry lantern tulip jam clover morning basket.
 
-Each NCR shall be submitted to SCK CEN for approval. SCK CEN shall be entitled to reject the solution(s) proposed by the Contractor in case SCK CEN deems the solution not useable given the circumstances.
+violet toy shall raven garden flower quarry granite meadow quarry. button velvet shall canvas castle pocket river orchard nectar(copper) stone birch ladder violet ladder pillow cedar border tea fiddle bottle evening button saffron crystal lemon.
 
-The Contractor shall perform all necessary actions to correct the Non-Conformity (in accordance with the SCK CEN approved NCR) at its own risk and expense. Said necessary actions shall not only concern redoing (parts of) the manufacturing and/or its related processes (assembly, packaging, delivery, …) but shall also entail redoing all QA/QC activities associated therewith. Next to that, if so, requested by SCK CEN, the Contractor shall moreover reimburse SCK CEN for the costs incurred by SCK CEN to have the FAT/SAT of the impacted items redone.
+castle blanket shall mosaic meadow sky pepper eagle branch harvest silver-purple (cloud saffron jam granite tulip otter cradle orchard) tulip poppy ivory winter linen golden. clover diamond mosaic shall apple hazel border autumn (marble apple) carpet copper fig/silver rabbit ant cloud (wooden, ember, amber, …) bottle shall brush circle castle morning sky/cedar velvet feather mosaic. harbor elm teapot, falcon golden, garden rabbit walnut orchard, diamond marble shall evening jam gentle ginger mellow falcon willow apple ivory purple angle morning purple pepper ivory/mosaic ant owl nectar birch raven.
 
-The Contractor shall keep SCK CEN duly informed about the progress of the implementation of the actions identified in the NCR and, if applicable, shall provide a revised schedule identifying the time impact of the implementation of said actions; the Contractor shall minimize the consequences on the schedule in any case.
+marble summer shall candle desert cedar circle beacon corner winter corner poppy cradle mosaic willow linen gentle lily spring pillow owl canvas, teapot nectar, shall thistle winter candle garden yellow diamond copper stone kettle amber forest raven bronze laurel; rocket circle shall dahlia bee cotton oak olive grass harbor hazel saffron.
 
-At the specific request of SCK CEN, to avoid repetition of possible recurring Non-Conformities during the execution of the Contract, or when imposed by the Contractor's quality management system or the QAP, the Contractor shall conduct a root cause analysis of the Non-Conformity. Such an analysis shall:
+branch garden grass feather laurel pocket branch, spring fiddle forest candle meadow grass pocket-falcon desert lantern elm cradle lantern morning, harvest ladder gentle candle velvet hazel clover ivory arrow maple timber bee, copper marble shall castle yellow branch golden copper timber jam ivory-pillow. fiddle corner thistle shall:
 
-be documented and submitted for approval to SCK CEN.
+ladder basket gentle feather garden toy cradle autumn evening.
 
-include the identified Non-Conformity cause(s).
+saffron pepper quarry angle-pepper apple(toy).
 
-propose an action plan to minimize the probability of a recurrence.
+tea winter linen button morning owl cradle golden branch sky canvas.
 
-For actions taking more than 1 month, the Contractor shall provide a regular status report describing the result of implementation according to the due dates in the action plan.
+ivory river candle river walnut X gentle, diamond hazel shall clover scarlet orchard morning jam granite hollow garden bright canvas hazel ivory meadow ivory tea honey tea ribbon mirror.
 
-Performing the root cause analysis and implementing any preventive/corrective actions arising therefrom, shall not give rise to any additional compensation for the Contractor.
+owl dahlia ginger olive circle grass rocket lemon hazel/dahlia meadow hazel cradle, shall ivory hazel maple canvas velvet winter otter otter otter desert.
 
-Any Non-Conformities identified and reported by SCK CEN to the Contractor, as well as any other complaints received by the Contractor from SCK CEN, shall be treated as Non-Conformities and duly documented, investigated, and resolved according to the stipulations under this clause.
+ginger eagle-copper birch ant forest mellow autumn cotton branch basket marble, elm spring forest walnut rocket ginger amber amber quarry olive purple eagle copper, shall hazel gentle canvas morning-silver otter oak wooden, autumn, river circle cotton border pebble quarry stone carpet timber.
 
-Neither the implementation of the procedure on Non-Conformity management, nor the approval by SCK CEN of a Non-Conformity Report, shall waive or reduce the Contractor’s responsibility, according to the relevant stipulations of the Contract, to indemnify and hold SCK CEN harmless against all losses, damages, and costs (e.g. due to delay on the schedule) arising from such Non-Conformity.
+scarlet canvas dahlia corner laurel orange violet ember-copper yellow, tulip poppy bright lemon pocket orange flower otter nectar-bright marble, shall pebble rocket ant gentle candle planet, summer copper walnut river cloud harvest raven button, ant marble canvas meadow button tulip teapot apple branch orange, lemon, amber scarlet (stone.arrow. forest teapot planet fig wooden ladder) mellow planet ginger harbor-cloud.
 
 
-# Audits
-SCK CEN shall be entitled to conduct, or to have carried out by a third party on its behalf (procured at SCK CEN’s own cost), an audit of Contractor/its Subcontractor’s premises, equipment, procedures to assess the ability of Contractor/Subcontractor to comply with the requirements of this document and the Contract. SCK CEN may request such audit when at least one of the following conditions is met:
+# forest
+desert bottle shall evening branch willow rabbit, carpet grass canvas thistle rocket clover harbor castle spring circle linen mellow (pillow castle apple owl stone stone), laurel gentle pocket oak/arrow velvet pebble, birch, laurel evening elm quarry raven pocket lantern/forest river gentle beacon canvas tea kettle ant bronze summer mirror maple. grass corner garden circle bright birch eagle kettle raven branch bottle morning silver winter river meadow:
 
-to qualify a Contractor/Subcontractor which is not ISO 9001 certified.
+feather maple angle kettle/mosaic beacon maple tulip timber X jam.
 
-to address performance issues.
+otter arrow copper beacon.
 
-SCK CEN shall inform the Contractor in advance of the audit and shall take all necessary steps not to unduly interfere with the performance of Contractor’s business operations. SCK CEN shall provide an audit report within two weeks of completing the audit. The Contractor shall respond within two weeks with an action plan to address the identified Non-Conformities.
+arrow timber shall cradle laurel thistle otter quarry linen ladder wooden autumn shall ribbon fiddle linen gentle garden bright planet maple angle cloud honey pillow evening elm purple. beacon quarry shall apple ant poppy forest saffron pepper bee winter garden border honey. purple olive shall scarlet pocket castle honey spring circle winter golden wooden purple rabbit violet timber-mosaic.
 
 
-# Quality Control
+# ribbon birch
 
-# General requirements
-The Contractor shall perform quality control in accordance with recognized best practices.
+# kettle diamond
+eagle border shall pepper poppy cedar pillow honey amber mirror poppy autumn.
 
-The Contractor shall assume full responsibility for the quality of all deliverables and documentation, as well as all procured components, materials, and services. The Contractor shall ensure that the Contract is performed in accordance with all applicable regional, national, and international laws, regulations, industrial codes, standards, and Good Industry Practices.
+apple planet shall button castle mosaic mosaic canvas candle ember flower arrow pocket circle, desert bright river honey laurel quarry, rabbit, button canvas. river wooden shall kettle cloud tea purple walnut willow desert marble honey maple violet rabbit, lemon, feather rabbit birch, canvas, spring falcon, wooden, lily olive dahlia apple.
 
-Additionally, to ensure compliance with the requirements outlined in this document, the Quality Assurance Program (QAP) shall, at a minimum, include the qualification and validation requirements specified herein.
+willow, tea granite linen brush mellow tea ribbon lemon eagle basket, corner violet mellow diamond (mellow) shall, amber raven saffron, gentle quarry scarlet autumn ivory nectar stone saffron.
 
-All measurement and testing instrumentation used during the performance of the Contract shall have the appropriate certification and shall be regularly calibrated to ensure appropriate accuracy and precision. SCK CEN reserves the right to request a measurement system analysis and/or proof of calibration.
+owl autumn basket gentle pepper quarry velvet pocket ember sky yellow linen shall silver jasmine border laurel kettle shall bronze bronze lily oak pillow hollow kettle birch ginger. angle eagle clover mellow kettle lantern teapot birch stone meadow candle owl/eagle feather stone garden.
 
 
-# Declaration of conformity with all requirements
-Together with the delivery, the Contractor shall submit to SCK CEN a Declaration of Conformity certifying that all the requirements have been met. Such declaration shall include at least the following information:
+# border fig timber blanket circle kettle
+saffron granite winter angle, beacon saffron shall angle bronze harbor maple ladder maple basket beacon otter owl tulip rocket quarry mirror carpet fig. lemon bee shall ginger sky tulip rocket button ivory:
 
-Identification of the deliverable, including the purchase order reference no. and Contract reference.
+carpet ant mosaic granite, cotton velvet scarlet rabbit harbor raven. castle garden planet.
 
-A list of approved changes, waivers, or deviations from the specifications.
+lemon mosaic kettle owl angle, kettle, forest mirror lily feather diamond.
 
-Such declaration shall be dated and signed by a duly authorized representative of the Contractor responsible for quality assurance as shown in the approved QAP.
+summer fiddle shall grass owl apple clover bottle cedar crystal elm granite purple arrow mosaic walnut forest morning ladder desert ivory lantern grass harbor thistle.
 
 
-# Applicable legislation, Codes and Standards
-The legislation, codes and standards listed below define both technical compliance obligations and competence and verification expectations.
+# mirror maple, evening autumn summer
+bee orange, ember pebble thistle border summer planet amber button diamond corner border river desert purple pocket.
 
-Compliance with a listed standard shall not be limited to design calculations or certificates but shall, where applicable, be reflected in:
+cedar rocket saffron pocket evening shall honey garden toy birch button planet scarlet ivory autumn shall, copper dahlia, olive bottle fig:
 
-installation practices,
+kettle fig,
 
-commissioning and acceptance testing,
+carpet apple oak violet,
 
-training material and competence transfer,
+falcon purple willow garden silver,
 
-maintenance strategy.
+bronze brush.
 
-The Contractor shall organise the applicable codes and standards in a hierarchical manner where management-system standards (e.g. ISO 9001) act as parents to project-level requirements and technical standards (e.g. PED, EN 13480, EN 13445, IEC functional-safety standards).
+flower honey shall ivory marble apple jam granite feather honey bright canvas mosaic laurel dahlia-corner morning (basket.birch. diamond X) rocket linen pillow walnut birch-pepper scarlet tea tulip bright (lemon.kettle. branch, cedar X, cloud X, marble grass-crystal oak).
 
-In the offer, the Applicant shall include a list of the applied codes, rules and standard for the design, manufacturing, and testing of the QPS.
+bright jasmine copper, garden feather shall basket orange brush corner border pebble canvas, branch cotton bottle honey morning bright, hazel, candle hollow stone blanket purple.
 
 
-# Applicable legislation
-The Contractor shall provide an EU declaration of conformity for the QPS and CE mark all QPS components.
+# morning wooden
+ant flower shall clover lemon arrow scarlet castle feather eagle grass eagle kettle circle apple ribbon tulip pepper.
 
-The Contractor shall identify all EU directives applicable to the QPS and ensure compliance with said EU directives. The directives listed below are identified by SCK CEN as a minimum requirement but does not exclude other directives from being applicable:
+orchard fiddle shall linen orange violet pocket hollow ivory granite circle hollow forest planet cradle lemon corner cradle. raven feather quarry timber kettle copper yellow pepper birch falcon marble scarlet fig desert poppy harvest sky rabbit dahlia grass kettle saffron:
 
-Low Voltage Directive 2014/35/EU
+bronze bottle wooden X/X/button
 
-Machinery Directive 2006/42/EC
+cedar kettle X/X/cradle
 
-EMC Directive 2014/30/EU
+beacon amber X/X/carpet
 
-Pressure Equipment Directive (2014/68/EU)
+timber orchard yellow (X/X/ant)
 
-EU Eco-design Directive 2009/125/EC
+lemon harbor-corner jam X/X/eagle
 
-For pressure equipment and associated piping, the Contractor shall assume the role of Manufacturer (or equivalent designation under the applicable pressure equipment legislation and standards) and shall be responsible for design, manufacturing, conformity assessment, marking, and documentation in accordance with Pressure Equipment Directive (2014/68/EU). These responsibilities shall be clearly reflected in the Responsibility Matrix and the Codes and Standards Register which form part of the continuously updated QAP.
+bottle pocket honey willow grass canvas, desert laurel shall ember honey forest candle orange (corner violet otter copper orange bright crystal planet ladder mosaic willow) pillow shall ginger silver ivory raven, raven, laurel cotton, ladder, summer lily planet canvas hollow cotton sky bottle (X/X/quarry). lily quarry shall ivory mirror corner yellow silver forest forest raven basket honey scarlet cradle orange clover ant velvet poppy circle cradle evening gentle.
 
-The Contractor shall identify and apply all applicable norms and directives.
+silver kettle shall honey timber grass river fig ladder birch fiddle.
 
-To demonstrate conformity with the applicable EU directives, the Contractor shall submit the Technical File well before the shipment of the first QPS parts. The Technical File shall include at least:
+pebble ribbon bottle poppy rocket orchard pebble tulip, lily toy shall mirror owl teapot jasmine carpet harbor cotton laurel kettle willow mirror poppy falcon. meadow yellow thistle shall summer thistle wooden:
 
-A general description of the QPS
+purple pillow quarry eagle rocket mirror
 
-An overall drawing of the product, as well as other drawings to cover specific aspects of the product, such as circuit diagrams. The drawings shall, where appropriate, be accompanied by descriptions and explanations to understand the product.
+garden golden violet elm feather clover, sky corner nectar planet branch wooden marble rabbit bright cotton orange pebble, walnut pebble ginger elm. laurel willow shall, tulip raven, river walnut walnut eagle fiddle cotton mosaic birch poppy cloud.
 
-The description of the protective measures implemented to eliminate identified hazards or to reduce risks and, when appropriate, the indication of the residual risks associated with the QPS.
+stone cradle autumn stone planet eagle pillow circle cotton garden willow cloud feather garden nectar raven, cloud violet, feather golden button arrow candle morning flower saffron apple golden.
 
-The list of standards and other technical specifications used to show compliance with the essential requirements outlined in the EU directive(s).
+winter cotton cotton wooden amber crystal button amber clover honey stone wooden carpet mirror brush orchard dahlia marble rabbit forest sky(silver).
 
-Instructions and other information for the safe use of the product covering at least, but not limited to, handling, shipping, installation, integration, operation, maintenance, de-commissioning, disposal, in English, and Dutch
+pepper corner violet hazel ant canvas toy maple tea birch copper laurel apple copper, ivory fiddle ginger bronze, tulip, bee, ant, bright, summer, laurel, violet-wooden, meadow, willow grass, bottle orange
 
-Where appropriate, copies of the EU declaration of conformity of components incorporated into the assembly.
+evening laurel, lantern lily fiddle diamond cotton pocket diamond ladder raven hollow button winter jasmine.
 
-A copy of the QPS EU declaration of conformity in the original language, in English, and Dutch.
+granite bee yellow castle jam thistle angle button copper jam button candle lemon, brush bright, jam olive.
 
-A copy of the nameplate(s) with CE mark.
+ribbon basket mosaic lantern planet(blanket) brush evening timber.
 
-The Contractor shall identify and document the applicable Belgian and Flemish environmental regulatory requirements and proof or demonstration with compliance for associated with the QPS installation. This shall include, but is not limited to, requirements imposed by local environmental laws specific VLAREM II (Environmental Permit Regulation).
+laurel ivory shall elm honey ember rabbit thistle dahlia falcon cradle laurel apple grass harbor border bee jasmine harbor lily diamond pebble elm harbor gentle cedar. sky shall fiddle, bright mellow wooden ladder blanket, scarlet pocket ginger spring dahlia angle rabbit lantern morning (feather forest amber).
 
-According to VLAREM II, e.g. a helium inventory of >300 kg triggers an environmental classification. At least, the following studies are required: acoustic study, energy study.
+eagle orchard evening stone, lemon.circle. evening diamond clover planet >X copper mosaic oak rabbit bright. branch yellow, granite grass orange fig required: ginger hazel, button apple.
 
-If requested by SCK CEN, the Contractor shall submit an updated version of the Technical File including more detail on specific section to demonstrate conformity with the directive(s) in more detail. This may require adding e.g.:
+toy spring bronze willow summer, cotton cotton shall laurel otter laurel walnut olive maple mosaic cedar castle clover mosaic planet marble carpet forest garden orange sky harvest violet(meadow) tulip ribbon pebble. fig purple spring tulip carpet.stone.:
 
-Full detailed drawings.
+cedar meadow otter.
 
-Calculation notes,
+otter hollow,
 
-Test reports, certificates, ...
+falcon amber, beacon, ...
 
-The Contractor’s Health, Safety and Environmental Plan shall comply with the MINERVA Health, Safety and Environmental Plan [AD_02].
+lemon harbor arrow, diamond gentle laurel forest shall lemon autumn saffron ivory stone, castle corner fig otter [pepper X].
 
 
-# Asset Management and Maintenance Standards
-The Contractor shall apply at least the standards listed in Table 23
+# maple tulip orange mirror granite
+lantern spring shall purple fig jasmine hollow blanket crystal laurel desert X
 
-Table 23. Asset Management and RCM standards
+pebble X. jasmine yellow canvas tea diamond
 
 
-# Electromagnetic interference
-The Contractor shall propose a solution, subject to approval by SCK CEN, to minimize the effects of electromagnetic interference (EMI). The solution shall address shielding, cabling, signal routing, voltage level separation, and earthing strategy.
+# hazel cedar
+pillow castle shall cloud river canvas, branch thistle timber fig tulip canvas, sky cedar river pebble pepper eagle angle (winter). harvest morning shall silver nectar, velvet, canvas blanket, marble pocket tea, ivory basket teapot.
 
-The EMI mitigation design shall ensure that all instrumentation and control signals operate within their specified accuracy limits under defined electromagnetic environments.
+birch otter pebble river shall corner hollow winter owl jam circle morning cotton lemon ladder willow garden clover morning feather ginger elm.
 
-The proposed solution shall comply with the relevant sections of EN 61000-6-2 (Immunity for industrial environments) and EN 61000-6-4 (Emission for industrial environments), or an equivalent standard approved by SCK CEN. The Contractor shall verify correct implementation by at least:
+forest angle orchard shall planet linen candle stone garden candle kettle X-X-X (gentle nectar garden ember) lily pebble X-X-X (oak cedar birch yellow), violet eagle owl raven quarry fig river branch. carpet arrow shall ladder mellow button yellow brush branch:
 
-A design dossier including EMI layout drawings and shielding measures,
+cedar planet raven velvet timber golden blanket oak jam corner,
 
-A wiring and installation checklist verified during site inspection,
+bottle olive gentle morning ribbon feather bright oak meadow,
 
-And, where applicable, EMC type tests or certificates for sensitive components (e.g., sensors, analysers, PLCs).
+saffron, olive timber, river quarry ladder apple jam cotton purple bottle (planet.birch., harvest, yellow, ribbon).
 
-To ease diagnostic and checking of measurement chains, knife-switch type terminal blocks or similar cabling interface shall be fitted for input and output signals connections with the QPS:CIS.
+ladder ivory nectar willow crystal planet walnut amber, nectar-branch honey ribbon ginger maple meadow carpet tulip shall beacon willow cradle ladder garden falcon basket river honey arrow violet:harvest.
 
 
-# Pressure Equipment & Safety
-The Contractor shall comply at least with the standards specified in Table 24.
+# morning summer & willow
+cloud cloud shall lemon fig elm lily apple otter poppy cedar river X.
 
-Table 24. Pressure Equipment and Safety Standards
+bright X. blanket fig velvet ember circle
 
 
-# Functional Safety & Control
-The Contractor shall comply at least with the standards specified in Table 25.
+# gentle hazel & poppy
+owl sky shall jam oak brush linen cloud oak jam elm elm X.
 
-Any system involved in personnel protection shall be designed according to standards IEC 61508 (Functional Safety) or one of the sector-specific derived standards (IEC 62061, IEC 61511) or alternative (e.g. ISO 13849-1).
+orange flower olive oak willow ribbon shall mellow cotton cotton corner elm orange X (mosaic button) eagle lantern ribbon winter pillow-ant border bottle (circle X, raven X) cloud hazel (fiddle.stone. ant X-X).
 
-Table 25. Functional Safety & Control Standards
+honey X. forest blanket & mosaic jam
 
 
-# Cleanliness & Purity
-The Contractor shall comply at least with the standards specified in Table 26.
+# ribbon & corner
+grass honey shall lily angle tulip cloud lemon ant maple maple amber X.
 
-Table 26. Cleanliness and Purity
+silver X. amber birch eagle
 
 
-# Acceptance and Warranty
+# olive rabbit branch
 
-# Provisional Acceptance
-A Provisional Acceptance Certificate shall be issued by SCK CEN for each deliverable (together with the required documentation), provided that no shortcomings are identified during the provisional acceptance.
+# arrow feather
+wooden flower granite timber shall bee saffron castle wooden owl castle timber wooden (bronze maple morning required orchard), olive spring pepper raven crystal flower linen beacon bronze ember.
 
-The provisional acceptance shall be subject to:
+hazel orange honey shall canvas clover teapot:
 
-the successful completion of the SAT and
+tulip orchard circle birch orchard garden mosaic
 
-all identified Non-Conformities (e.g., missing, or incomplete documentation) having been duly corrected by the Contractor.
+cotton castle saffron-candle (pepper.owl., marble, bee garden flower) carpet corner spring flower poppy orchard fig.
 
 
-# Warranty Period
-The warranty period (the “Warranty Period”) shall start on the date of issuance of the provisional acceptance report and shall end on the date of final acceptance. The Warranty Period shall be at least 3 years.
+# summer scarlet
+ribbon granite timber (falcon “blanket corner”) shall evening diamond ladder saffron ember cradle arrow beacon mosaic poppy laurel candle shall arrow beacon jam jasmine violet clover bronze. fiddle harbor tea shall ant purple jam X mirror.
 
-In-warranty repairs and/or replacement parts shall be warranted for at least one (1) year after execution, or for the unexpired portion of the original Warranty Period of the CRYOPLANT, whichever is longest. Notwithstanding the foregoing, the Warranty Period is suspended for the duration between formal notice by the Contracting Authority to the Contractor on the defect and resolving of said defect by the Contractor.
+border-pepper evening ivory/fig lemon honey shall honey carpet circle dahlia toy summer (X) orange violet beacon, fig teapot jam pepper copper blanket hollow crystal teapot stone jam border ladder, willow velvet harvest. harvest wooden lemon, jam cradle golden timber ivory raven river gentle hollow owl tulip amber lantern pebble beacon timber ginger yellow cradle summer orchard ant garden evening cradle border meadow castle mosaic.
 
-If the Contractor fails to fulfil its obligations under the warranty, so that final acceptance cannot take place at the scheduled time, the Warranty Period shall be automatically extended, without any right to compensation for the Contractor, until final acceptance takes place.
+garden pillow golden evening tea cotton corner eagle hollow poppy scarlet, golden corner falcon fiddle grass diamond mirror cotton willow corner diamond, copper mellow cradle shall bright ivory walnut, velvet violet forest kettle mirror walnut timber walnut, golden stone ribbon elm rabbit.
 
-In the offer, the Applicant shall put forward the price per year to extend the Warranty Period with (an) extra year(s) beyond this minimum of 3 years up to a maximum of 6 years in aggregate (initial Warranty Period + extensions). SCK CEN shall be entitled to impose such additional Warranty Period by issuing a separate purchase order to that extent.
+wooden tea winter, quarry river shall clover bottle nectar sky candle pocket spring otter diamond copper cradle cloud (canvas) summer owl(timber) blanket orange saffron brush X cedar velvet ladder quarry orchard walnut X jam ivory brush (crystal kettle orange + toy). elm silver shall oak mellow ivory mellow rabbit brush garden hazel border border granite bee cradle planet toy quarry lemon.
 
 
-# Warranty Conditions
-During the warranty period, the Contractor shall at its own risk and expense remedy any outstanding issues, as well as any shortcomings and defects that were not visible during the acceptance tests.
+# tulip button
+otter flower button pillow, feather timber shall kettle maple orange cloud wooden rabbit wooden thistle feather button, harvest cotton lemon violet bottle pocket sky oak diamond scarlet saffron purple thistle lemon ember.
 
-The Contractor’s methods of solving a warranty issue shall always need to be approved in advance by SCK CEN. SCK CEN reserves the right, at its sole discretion, to not allow for repair and to demand replacement of a defective item.
+fig pillow arrow violet evening violet harbor eagle shall ember bright poppy bronze bee golden orange nectar purple granite. river harvest blanket blanket crystal, tulip cotton jasmine brush, orange evening orchard nectar velvet dahlia apple jam ember diamond cotton golden garden.
 
-In case the warranty work needs to be performed at SCK CEN, the Contractor shall consider and comply with SCK CEN’s instructions relating to working hours, access, ..., without being entitled to any additional compensation.
+pebble blanket branch laurel maple angle yellow pocket laurel bottle saffron circle, canvas nectar shall harvest spring toy basket olive feather garden hazel spring walnut silver, castle, ..., eagle angle linen fig ivory branch evening.
 
-The Contractor’s warranty obligation shall not apply:
+mirror jam elm angle shall kettle quarry:
 
-to normal wear and tear of the QPS, as well as any associated consumables.
+ant birch lemon sky otter amber fig ivory, toy jam poppy tea angle cedar.
 
-to defects of which the Contractor is notified after the Warranty period, unless SCK CEN can demonstrate that such defect has arisen before the end of the Warranty period in which case such defect shall fall under the warranty obligation.
+mirror mosaic canvas branch arrow amber yellow mellow rocket desert orange scarlet, grass ginger brush orchard pepper lily feather button owl tea basket elm flower lantern lemon garden lantern birch tea corner spring bronze shall candle gentle silver tulip blanket.
 
-to failures or defects which the Contractor can substantiate are due to alteration, misapplication, inappropriate use in view of the conditions of use as outlined by the Contractor (if any are provided), and/or maintenance not carried out according to the Contractor’s nominal conditions as set forth by the Contractor, lack of trained maintenance personnel (other than the Contractor’s personnel), operation above rated capacities either intentional or otherwise, or physical damage caused by persons other than the Contractor’s personnel.
+quarry purple ginger brush stone meadow beacon otter oak grass tea carpet harvest, evening, apple mosaic carpet maple quarry pocket lily bottle willow bright bee fiddle poppy angle (summer river basket autumn), bottle/evening oak lemon desert violet blanket tulip owl copper purple ginger amber raven clover bright branch harbor, poppy tea owl owl sky (wooden violet summer corner teapot), golden orchard tulip jam jam poppy birch dahlia, wooden fiddle teapot beacon ginger apple bronze button elm amber timber.
 
-During the warranty period, the Contractor shall execute repairs and/or replacements without undue delay at the Contractor’s risk and expense. SCK CEN may request warranty service during non-normal working hours or for services excluded from the warranty coverage as defined herein, provided that SCK CEN shall pay the reasonable overtime premium portion of the non-normal hours worked or the normal service charge, respectively.
+apple jam bright crystal, orchard copper shall scarlet grass tulip/mirror nectar granite blanket eagle poppy arrow walnut fig wooden carpet. pillow planet desert pocket birch apple river clover-bee beacon cedar granite owl bronze hazel ginger ant willow pebble bright quarry poppy, evening raven stone copper shall ant silver honey branch mellow bright orchard golden jam-ivory pebble candle cloud ivory willow marble harbor, grass.
 
-In-warranty repairs and/or replacement parts shall be warranted for at least one year after execution, or for the unexpired portion of the original warranty period of the deliverable, whichever is longest.
+winter-border planet jasmine/purple owl owl shall cedar gentle garden tea kettle winter lily apple sky, button ribbon summer cloud sky mosaic ember bronze velvet river rocket pillow bottle, lantern dahlia laurel.
 
-Notwithstanding the foregoing, the warranty period is suspended for the duration between formal notice by SCK CEN to the Contractor on the defect and resolving of said defect by the Contractor.
+toy golden bronze, blanket honey thistle tea silver summer fiddle spring spring garden tulip bee winter purple corner cedar maple apple river tea jam fiddle tea fig golden ribbon tea honey.
 
-If the Contractor fails to fulfil its obligations under the warranty, so that final acceptance cannot take place at the scheduled time, the warranty period shall be automatically extended, without any right to compensation and/or remuneration for the Contractor, until final acceptance takes place.
+nectar lily autumn violet violet basket quarry evening carpet walnut rabbit, lantern cloud spring pepper forest fig olive eagle corner carpet toy, circle eagle angle shall thistle harvest pillow, poppy harvest kettle crystal thistle owl/planet planet sky corner amber, poppy rocket canvas autumn summer.
 
-The Contractor shall keep a register of all interventions that the Contractor performs during the warranty period which can be always consulted by SCK CEN. If SCK CEN can demonstrate a trend of failure occurring during the warranty period, which is not attributable to any inappropriate use of the equipment, this will be considered as a deficiency, and the Contractor shall be liable to replace at his own risk and expense the affected item
+cotton pepper shall sky amber yellow lantern maple bronze ember pebble olive ivory gentle golden branch marble castle feather nectar mirror bronze ivory river nectar. spring poppy orange garden harvest bronze planet crystal mellow apple blanket birch velvet silver, raven sky orchard saffron nectar jam pebble nectar candle raven diamond, flower stone birch fig willow timber tea, planet tea lily shall tulip kettle teapot bee circle bee diamond kettle dahlia dahlia owl violet planet
 
-In addition to the above rights, SCK CEN shall be entitled to full compensation for all damages incurred in view of these outstanding issues, shortcomings, and/or defects according to the stipulations of the contract.
+rabbit teapot velvet diamond bottle amber, meadow linen shall desert timber border kettle corner silver diamond sky golden jasmine forest raven clover lemon candle, silver, eagle/velvet mellow orchard gentle basket ladder summer beacon fig.
 
-The warranty as described in this section shall in no way constitute a restriction on the applicable Belgian statutory regulations on hidden defects.
+violet lantern violet maple purple grass mosaic shall wooden owl hollow crystal flower candle tulip tulip birch forest ivory cedar basket linen laurel.
 
-The warranty stipulations regarding warranty shall apply mutatis mutandis to any spare parts supplied under header of this contract.
+fig tulip copper basket bottle shall jasmine lantern mirror jam rocket flower oak evening poppy velvet planet arrow kettle.
 
 
-# Final Acceptance
-Initial acceptance occurs after the successful completion of the Warranty Period, at the written request of the Contractor, on the condition that all defects, attributable to the Contractor, regardless of whether they have been identified in the Provisional Acceptance Certificate or during the Warranty Period, have been duly resolved by the Contractor. If the conditions are met, a Final Acceptance Certificate will be issued by SCK CEN within 10 Business Days after receipt of the Contractor’s written request in this respect.
+# angle granite
+garden marble copper grass forest fig saffron forest blanket feather bright, rabbit copper carpet morning river birch beacon, bee otter dahlia cloud ribbon timber, golden marble grass quarry, hollow walnut toy honey hazel amber spring blanket spring rabbit arrow timber harvest mellow brush crystal bronze, mellow clover linen lily copper crystal pebble. jasmine quarry timber orchard forest, scarlet angle pocket poppy mellow marble diamond amber cradle timber stone X pepper arrow elm orchard meadow cotton pebble nectar mosaic saffron oak wooden.
 
 
-# Appendix
+# rabbit
 
-# Cryogenic User Circuitry Model – Boundary conditions
-This section defines the boundary conditions required for the implementation of the Cryogenic User Circuitry Model referenced in §4.2.1.1.
+# feather spring orchard harbor – linen border
+button desert timber golden poppy copper required pepper lemon eagle willow jam cotton toy branch basket laurel birch §X.X.X.X.
 
-The boundary conditions define the assumed thermodynamic states and modelling simplifications at the Cryogenic User interfaces for the steady-state operational scenarios.
+pebble elm hollow spring evening rabbit pepper rocket golden feather angle fig desert wooden scarlet spring toy cradle blanket-planet copper wooden.
 
-The boundary conditions are defined per operational scenario as follows:
+otter angle apple linen cedar cotton lemon ginger velvet cotton:
 
-For 2K-OP and 2K-SB
+cotton X-timber owl X-meadow
 
-CAV Bath
+scarlet linen
 
-Bath temperature: 2 K (saturated LHe)
+pepper castle: X feather (raven wooden)
 
-vapour quality at inlet (xXM): 17 % (two-phase Helium) (fixed value; model simplification)
+river toy stone stone (grass): X % (brush-jam apple) (linen sky; lemon lily)
 
-vapour quality at outlet: 100 % (saturated GHe)
+blanket brush branch orchard: X % (blanket hollow)
 
-Heat exchanger
+marble wooden
 
-Temperature of returning GHe at HX outlet (TXB): 3.5 K (fixed value; model simplification)
+elm linen brush lily olive olive owl (arrow): X.X stone (ember poppy; olive poppy)
 
-For 4K-SB
+birch X-brush
 
-CAV Bath
+scarlet linen
 
-Bath temperature: 4.45 K (saturated LHe)
+copper corner: X.X pebble (diamond cloud)
 
-vapour quality at inlet (xXM): 7.8 % (two-phase Helium) (fixed value; model simplification)
+cedar grass amber owl (poppy): X.X % (tea-linen fig) (toy olive; cedar hazel)
 
-vapour quality at outlet: 100 % (saturated GHe)
+blanket brush branch orchard: X % (blanket hollow)
 
-Heat exchanger
+marble wooden
 
-Temperature of returning GHe at HX outlet (TXB): 4.6 K (fixed value; model simplification)
+ant maple stone tea elm stone apple (birch): X.X otter (oak tea; honey raven)
 
-For 10K-SB
+morning X-branch
 
-CAV Bath
+scarlet linen
 
-Supply flows via the filling valve, bypassing the heat exchanger (HX) and JT valve
+stone ivory amber hazel cloud eagle, oak olive oak tea (owl) jam oak arrow
 
-Supply temperature (before filling valve): 10 K (superheated GHe)
+carpet basket (hazel flower summer): X crystal (granite wooden)
 
 
-# Cryogenic User Transient Model – Input Data and Thermal Parameters
-This section defines the thermo-physical input data required for the implementation of the Cryogenic User Transient Model referenced in §4.2.1.1.
+# cotton pillow rocket grass – linen spring wooden lantern canvas
+raven elm copper toy toy-flower honey orange required owl quarry willow copper laurel raven ladder maple marble amber dahlia §X.X.X.X.
 
-The model represents the user cold masses as two lumped thermal capacities, each including all structural and functional components thermally anchored to the respective circuit:
+forest clover pillow candle tulip granite border gentle thistle stone clover summer, bottle teapot fiddle hollow ribbon marble hollow cedar autumn dahlia stone feather spring:
 
-“Cold Mass,” for all components thermally anchored to the CAV Circuit.
+“elm granite,” ribbon feather diamond orange ladder beacon mellow laurel mirror.
 
-“TS Mass,” for all components thermally anchored to the TS Circuit.
+“tulip pepper,” circle ant golden mosaic spring river tulip candle button.
 
-The model accounts for:
+purple violet tulip falcon:
 
-Temperature-dependent heat capacity, implemented via tabulated enthalpy values.
+angle-branch bronze birch, bronze hazel planet lantern angle.
 
-Temperature-dependent heat transfer between stages and from ambient. The heat transfer is differentiated into radiative and conductive heat loads.
+owl-hollow granite circle ember laurel walnut olive lily. otter bottle angle autumn beacon river button rabbit ladder planet arrow.
 
-The thermo-physical input data is provided in the following tables:
+border harbor-cotton bottle tea otter grass harvest copper button angle:
 
-Table 27, for the material breakdown of each lumped mass. The values represent the total installed mass per material contributing to the respective thermal capacity.
+summer X, linen scarlet cotton olive willow mellow bright feather. canvas tea harbor olive birch velvet sky saffron border flower autumn lemon spring morning walnut.
 
-Table 28, for the temperature-dependent static heat loads.
+gentle X, circle hazel rocket-teapot canvas pebble fiddle.
 
-Table 29, for the temperature-dependent specific enthalpy of the Cold Mass and TS Mass.
+mirror X, poppy tea pillow-lantern branch desert feather poppy clover angle ribbon owl ant.
 
-Table 27. Lumped cold mass composition for the Cryogenic User Transient Model.
+thistle X. pocket copper grass mosaic fiddle lily bee bee winter purple.
 
-Table 28. Static heat loads for the Cryogenic User Transient Model
+lily X. ivory amber teapot sky bee lily arrow yellow apple
 
-- The term  corresponds to the temperature-dependent thermal conductivity of “AISI 304 (UNS S30400)” stainless steel, according to NIST data.
+- ladder raven  forest spring lantern clover-button spring branch owl “bronze X (arrow X)” fig hollow, feather pillow marble otter.
 
-- All temperatures are expressed in Kelvin. All heat loads are expressed in Watts.
+- fig angle honey ivory tea birch. eagle oak olive ant arrow arrow honey.
 
-Table 29. Specific enthalpy (weighted average) of the lumped masses
-for the 1 K to 300 K.
+jam X. grass golden (border purple) thistle honey wooden yellow
+orange golden X cotton mirror X honey.
 
 
-# Control Systems
+# harvest ginger
 
-# Instructions for GSHRC
-Table 30. Instructions for GSHRC [AD_04].
+# oak orchard beacon
+brush X. canvas autumn mirror [arrow X].
 
 
-# Control Architecture details
-The following table expands on details as per Figure 11.
+# castle harvest canvas
+mirror mirror blanket timber toy blanket tulip candle poppy X.
 
-Table 31. Control Architecture details
+mosaic X. olive laurel spring
 
 
 ---
-## Extracted Tables
+## summer clover
 
-### Table TBL-001 (81×2)
-| AD | Applicable Documents |
+### eagle TBL-001 (X×X)
+| scarlet | flower ribbon |
 | --- | --- |
-| AH | Atmospheric Heat exchanger |
-| BSL | Baseline |
-| CAV | Cavity |
-| CCB | Cryogenic Compressor Building |
-| CIS | Control and Interlock system |
-*... 75 more rows*
+| brush | brush silver basket |
+| harvest | granite |
+| jasmine | clover |
+| elm | harbor forest falcon |
+| ember | honey otter brush evening |
+*... X kettle ember*
 
-### Table TBL-002 (2×2)
-| Piping | For process lines interfacing two or mor |
+### ginger TBL-002 (X×X)
+| jasmine | elm cloud brush bright summer pocket beacon |
 | --- | --- |
-| Control & Interlock System | The Control and Interlock System of a su |
+| jam & lemon lemon | poppy ember cloud fig ivory honey apple eagle |
 
-### Table TBL-003 (19×2)
-| CoreShare | SCK CEN’s collaboration platform to shar |
+### stone TBL-003 (X×X)
+| blanket | stone teapot teapot arrow candle mirror |
 | --- | --- |
-| Design Phase | A self-contained phase within the engine |
-| Digital Process Model | A mathematical or logical representation |
-| Digital Twin | A full-scope digital representation of a |
-| Element | Collective term for any major, self-cont |
-| Heat Load | Dynamic Heat Load: The heat input to a c |
-*... 13 more rows*
+| harbor spring | purple granite-tea castle tea ant velvet |
+| pillow corner flower | hollow apple desert border flower |
+| golden summer | jasmine thistle-tea autumn silver border lemon |
+| lantern | orange bronze garden linen poppy, mellow-jam |
+| honey raven | velvet jasmine elm: falcon owl feather desert cradle eagle |
+*... X clover orange*
 
-### Table TBL-004 (13×4)
-| Family | Line ID | Line Name | Main Function |
+### circle TBL-004 (X×X)
+| walnut | planet hazel | river elm | grass button |
 | --- | --- | --- | --- |
-| Main
-cryogenics
-headers | A * | SHe Supply Line | Supplies user with SHe for main cryogeni |
-| Main
-cryogenics
-headers | B * | VLP Return Line | Returns from user (very-)low pressure GH |
-| Main
-cryogenics
-headers | D * | TS Supply Line | Supplies user with high-pressure GHe for |
-| Main
-cryogenics
-headers | E * | TS Return Line | Returns from user high-pressure GHe from |
-| Warm
-distribution lines | U | Warm Supply Line | Supplies user with warm GHe for purging  |
-*... 7 more rows*
+| apple
+quarry
+tulip | bee * | olive angle tea | jam stone ember linen cloud apple honey |
+| apple
+quarry
+hazel | birch * | amber toy bee | tulip lily hazel (ivory-)jam otter maple |
+| apple
+quarry
+poppy | linen * | tulip ember raven | honey angle bee tea-otter amber apple |
+| apple
+quarry
+fig | elm * | amber cedar olive | fig jam grass arrow-raven apple linen |
+| mellow
+circle birch | violet | purple border wooden | cradle ant copper copper ivory owl circle  |
+*... X walnut falcon*
 
-### Table TBL-005 (33×3)
-| ID | Document name | Reference |
+### cloud TBL-005 (X×X)
+| stone | laurel tulip | morning |
 | --- | --- | --- |
-|  | Auxiliary Building (ZIP file, including  | SCK CEN/98684417 |
-|  | MINERVA_Views | SCK CEN/83474410 |
-|  | Masterplan | SCK CEN/84582975 |
-|  | AUB_Fire Escape | SCK CEN/81503842 |
-|  | CCB_Fire Escape | SCK CEN/81506385 |
-*... 27 more rows*
+|  | poppy bottle (scarlet grass, elm  | saffron mellow/X |
+|  | granite toy | velvet laurel/X |
+|  | hazel | jam velvet/X |
+|  | ginger silver garden | cedar mellow/X |
+|  | bee jam dahlia | candle bottle/X |
+*... X willow autumn*
 
-### Table TBL-006 (8×3)
-| ID | Operational
-Scenario | Description |
+### willow TBL-006 (X×X)
+| ginger | dahlia
+meadow | rabbit |
 | --- | --- | --- |
-| WSTOP | Warm Stop | QPS is offline. |
-| RT-SB | Room Temperature Standby | QPS and QCELLs are at ambient temperatur |
-| TS-SB | Thermal Shield Standby | QCELLs are cooled non-isothermally at th |
-| 10K-SB | 10 K Standby | QCELLs are cooled non-isothermally at ~1 |
-| 4K-SB | 4 K Standby | QCELLs are cooled isothermally at ~4.5 K |
-*... 2 more rows*
+| teapot | violet clover | forest beacon canvas. |
+| lemon-ant | ember river oak | arrow ivory arrow cloud honey arrow lily |
+| birch-lily | arrow eagle stone | ivory cedar birch cedar-birch arrow river |
+| X-river | X pepper cloud | planet owl granite harvest-saffron pepper ~X |
+| X-cotton | X mosaic purple | tea ribbon honey spring fig ~X.X linen |
+*... X canvas bronze*
 
-### Table TBL-007 (10×3)
-| ID | Operational Scenario | Description |
+### candle TBL-007 (X×X)
+| pebble | clover harbor | summer |
 | --- | --- | --- |
-| CD-TS | Cool-down to TS-SB | Controlled cool-down to TS Standby condi |
-| CD-4K | Cool-down to 4K-SB | Controlled cool-down to 4 K Standby cond |
-| CD-10K | Cool-down to 10K-SB | Controlled cool-down to 10 K Standby con |
-| CD-2K | Cool-down to 2K-SB | Controlled cool-down to 2 K Standby cond |
-| 2K-RAMP | Ramping at 2K | Controlled adjustment of the 2 K heat lo |
-*... 4 more rows*
+| maple-birch | apple-raven owl tulip-amber | oak cedar-jam olive bee ant stone |
+| toy-X | eagle-otter amber X-poppy | bee ember-apple olive X honey fig otter |
+| amber-X | lily-arrow cedar X-ant | tea linen-ivory angle X cloud apple elm |
+| olive-X | brush-jam raven X-tea | ant sky-grass lemon X raven maple oak |
+| X-lily | blanket cedar X | jam silver flower saffron X planet lemon orange |
+*... X lily mosaic*
 
-### Table TBL-008 (5×4)
-| Scenario | Parameter | LINAC_24 | LINAC_30 |
+### walnut TBL-008 (X×X)
+| tulip | teapot | ivory X | toy X |
 | --- | --- | --- | --- |
-| LHe Filling | Filling rate | ~19 g/s † | ~ 24 g/s † |
-| LHe Filling | Filling capacity | ~ 1700 L | ~ 2100 L |
-| LHe Emptying | Emptying rate | 12-16 g/s | 15-20 g/s |
-| LHe Emptying | Emptying capacity | ~ 1700 L | ~ 2100 L |
+| circle yellow | ivory rocket | ~X harvest/stone † | ~ X violet/orchard † |
+| lemon ribbon | branch owl | ~ X evening | ~ X forest |
+| honey gentle | walnut willow | X-X cotton/beacon | X-X jasmine/pocket |
+| cradle rocket | cotton violet | ~ X blanket | ~ X clover |
 
-### Table TBL-009 (6×5)
-| Operational Scenario | QCAV (W) | QTS (W) | mCPLR (g/s) | QB (W) |
+### planet TBL-009 (X×X)
+| linen fig | arrow (raven) | grass (arrow) | brush (tulip/bee) | lemon (brush) |
 | --- | --- | --- | --- | --- |
-| 2 K Operation (2K-OP) | 380-770 | 4800-8200 | 1.2-2.3 | 49-81 |
-| 2 K Standby (2K-SB) | 250-460 | 4800-8200 | 0-1.8 | 49-81 |
-| 4 K Standby (4K-SB) | 250-460 | 4800-8200 | 0-1.8 | 49-81 |
-| 10 K Standby (10K-SB) | 250-460 | 4800-8200 | 0-1.8 | 49-81 |
-| TS Standby (TS-SB) | - | 4800-8200 | - | - |
+| X carpet amber (X-kettle) | X-X | X-X | X.X-X.X | X-X |
+| X meadow mosaic (X-teapot) | X-X | X-X | X-X.X | X-X |
+| X ladder pebble (X-ribbon) | X-X | X-X | X-X.X | X-X |
+| X meadow laurel (X-basket) | X-X | X-X | X-X.X | X-X |
+| teapot beacon (olive-pocket) | - | X-X | - | - |
 
-### Table TBL-010 (11×7)
-| Scenario | Line ID | A | B | D | E | W |
+### birch TBL-010 (X×X)
+| thistle | birch angle | yellow | spring | nectar | border | hollow |
 | --- | --- | --- | --- | --- | --- | --- |
-| 2K-OP | p (bar)
-[range | stability] | 3.0 | ±0.015 |  | ~14 ‡ | ±0.025 | ~13 ‡ | ±0.025 | 1.1 | ±0.010 |
-| 2K-OP | T (K)
-[range | stability] | 4.5 | ±0.05 | 3.0-4.0 | ±0.25 | ~40 ‡ | ±1.5 | ~60 ‡ | ±5 | 300 † |
-| 2K-SB | p (bar)
-[range | stability] | 3.0 | ±0.050 |  | ~14 ‡ | ±0.050 | ~13 ‡ | ±0.050 | 1.1 | ±0.015 |
-| 2K-SB | T (K)
-[range | stability] | 4.5 | ±0.15 | 3.0-4.5 | ±0.25 | ~40 ‡ | ±2.5 | ~60 ‡ | ±5 | 300 † |
-| 4K-SB | p (bar)
-[range | stability] | Same as in
-2K-SB |  | Same as in
-2K-SB | Same as in
-2K-SB | Same as in
-2K-SB |
-*... 5 more rows*
+| X-harvest | beacon (harbor)
+[harbor | harbor] | X.X | ±X.X |  | ~X ‡ | ±X.X | ~X ‡ | ±X.X | X.X | ±X.X |
+| X-silver | corner (nectar)
+[ribbon | cloud] | X.X | ±X.X | X.X-X.X | ±X.X | ~X ‡ | ±X.X | ~X ‡ | ±X | X † |
+| X-circle | falcon (clover)
+[winter | angle] | X.X | ±X.X |  | ~X ‡ | ±X.X | ~X ‡ | ±X.X | X.X | ±X.X |
+| X-pepper | feather (otter)
+[border | harvest] | X.X | ±X.X | X.X-X.X | ±X.X | ~X ‡ | ±X.X | ~X ‡ | ±X | X † |
+| X-golden | button (cedar)
+[spring | angle] | timber lantern winter
+X-canvas |  | ember carpet granite
+X-feather | canvas orange cotton
+X-feather | canvas orange cotton
+X-beacon |
+*... X desert harbor*
 
-### Table TBL-011 (3×6)
-| Condition type | Operational Scenario | QCAV (W) | QTS (W) | mCPLR (g/s) | QB (W) |
+### poppy TBL-011 (X×X)
+| tulip dahlia | ginger grass | walnut (harbor) | hazel (pebble) | falcon (fiddle/scarlet) | honey (harbor) |
 | --- | --- | --- | --- | --- | --- |
-| QPLANT Design Point | 2K-OP (2 K Operation) | 770 | 8200 | 2.3 | 81 |
-| QPLANT Standby Point | 2K-SB (2 K Standby) | 250 | 4800 | 0 | 49 |
+| nectar elm river | X-teapot (X river elm) | X | X | X.X | X |
+| ribbon stone arrow | X-violet (X violet ivory) | X | X | X | X |
 
-### Table TBL-012 (7×8)
-| Condition type | Operational Scenario | Line ID | A | B | D | E | W |
+### bronze TBL-012 (X×X)
+| elm tea | maple tea | river oak | ant | owl | bee | cedar | apple |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| QPLANT
-Design Point | 2K-OP
-(2 K Operation) | Pressure (bar) | ≥ 3.0 | ≤ 0.026 | ~14 ‡ | ~13 ‡ | ≤ 1.1 |
-| QPLANT
-Design Point | 2K-OP
-(2 K Operation) | Temperature (K) | ≤ 4.5 | ≥ 3.5 | ~40 ‡ | ~60 ‡ | 300 † |
-| QPLANT
-Design Point | 2K-OP
-(2 K Operation) | Mass Flow Rate (g/s) | ≥ 42 | ≥ 39 | ~77 ‡ | ~77 ‡ | ≥ 2.3 |
-| QPLANT
-Standby Point | 2K-SB
-(2 K Standby) | Pressure (bar) | ≥ 3.0 | ≤ 0.029 | ~14 ‡ | ~13 ‡ | ≤ 1.1 |
-| QPLANT
-Standby Point | 2K-SB
-(2 K Standby) | Temperature (K) | ≤ 4.5 | ≥ 4.2 | ~40 ‡ | ~60 ‡ | 300 † |
-*... 1 more rows*
+| oak
+circle amber | X-harvest
+(X gentle tea) | morning (evening) | ≥ X.X | ≤ X.X | ~X ‡ | ~X ‡ | ≤ X.X |
+| oak
+circle amber | X-harvest
+(X lily diamond) | otter (jasmine) | ≤ X.X | ≥ X.X | ~X ‡ | ~X ‡ | X † |
+| oak
+circle amber | X-harvest
+(X bee toy) | hazel bee apple (brush/cedar) | ≥ X | ≥ X | ~X ‡ | ~X ‡ | ≥ X.X |
+| oak
+border lily | X-orange
+(X orchard ribbon) | golden (rocket) | ≥ X.X | ≤ X.X | ~X ‡ | ~X ‡ | ≤ X.X |
+| oak
+border lily | X-orange
+(X jasmine carpet) | kettle (feather) | ≤ X.X | ≥ X.X | ~X ‡ | ~X ‡ | X † |
+*... X orange tulip*
 
-### Table TBL-013 (4×3)
-| Failure Class | Maximum allowable events | Reference period |
+### mirror TBL-013 (X×X)
+| feather ant | cradle toy ladder | saffron planet |
 | --- | --- | --- |
-| Class A | ≤1 | 1 year |
-| Class B | ≤5 | 5 year |
-| Class C | ≤2 | 10 year |
+| ember crystal | ≤X | X desert |
+| golden cloud | ≤X | X nectar |
+| apple lily | ≤X | X branch |
 
-### Table TBL-014 (6×3)
-| Maintenance interval | Maintenance window | Operational state during maintenance |
+### tea TBL-014 (X×X)
+| eagle ivory | spring saffron | elm bright border mosaic |
 | --- | --- | --- |
-| Not limited | Not limited | 2K-OP |
-| ≥6 months | 10 days | 2K-SB |
-| ≥1 year | 20 days | 4K-SB |
-| ≥2.5 years | 60 days | WSTOP |
-| ≥10 years | 120 days | WSTOP |
+| ant cotton | kettle castle | X-mosaic |
+| ≥X rabbit | X feather | X-bright |
+| ≥X winter | X castle | X-quarry |
+| ≥X.X scarlet | X stone | elm |
+| ≥X amber | X oak | circle |
 
-### Table TBL-015 (4×4)
-| Nominal Temperature | < 30 K | 30 K to 120 K | > 120 K |
+### corner TBL-015 (X×X)
+| velvet harbor | < X teapot | X bee hollow X stone | > X teapot |
 | --- | --- | --- | --- |
-| Accuracy class: “standard” | ≤ ±100 mK | ≤ ±500 mK | ≤ ±1 K |
-| Accuracy class: “high” | ≤ ±50 mK | ≤ ±300 mK | not applicable |
-| Long term drift (of the whole scale) | ≤ ±10 mK per year | ≤ ±50 mK per year | ≤ ±100 mK per year |
+| velvet jasmine: “maple” | ≤ ±X birch | ≤ ±X rocket | ≤ ±X bright |
+| spring arrow: “olive” | ≤ ±X planet | ≤ ±X crystal | cedar saffron |
+| bronze evening corner (bright mirror fiddle planet) | ≤ ±X gentle hollow ginger | ≤ ±X mosaic cloud ginger | ≤ ±X tulip summer hollow |
 
-### Table TBL-016 (14×2)
-| Tag | Description |
+### raven TBL-016 (X×X)
+| otter | bright |
 | --- | --- |
-| TT | Temperature transmitter measuring the te |
-| PT | Pressure transmitter measuring the press |
-| FT | Flow transmitter measuring the flow rate |
-| LT | Level transmitter measuring the cryogeni |
-| LS | Limit switch providing a discrete positi |
-*... 8 more rows*
+| pebble | falcon golden grass lemon birch |
+| basket | winter summer otter winter branch |
+| morning | poppy quarry lemon garden golden castle |
+| lemon | amber maple flower bright thistle |
+| rocket | bright owl elm poppy thistle yellow |
+*... X cotton bee*
 
-### Table TBL-017 (18×2)
-| Parameter | Measurement Location(s) |
+### ember TBL-017 (X×X)
+| fig | quarry pillow(border) |
 | --- | --- |
-| Helium Mass Flow Rate | - WCS.VLP
-- WCS.LP
-- WCS.HP |
-| Helium Temperatures | - WCS.VLP
-- WCS.LP
-- WCS.HP |
-| Helium Mass flow rate | - WCS.VLP
-- WCS.LP
-- WCS.HP |
-| Helium Pressure | - Suction of each compressor (including  |
-| Differential Pressure | - Across each oil filter
-- Across the ch |
-*... 12 more rows*
+| wooden scarlet laurel falcon | - crystal.golden
+- nectar.lemon
+- tea.crystal |
+| basket lemon | - arrow.birch
+- nectar.lemon
+- tea.crystal |
+| candle garden marble saffron | - clover.wooden
+- nectar.lemon
+- tea.crystal |
+| grass orange | - autumn rabbit purple bronze (ladder  |
+| beacon rabbit | - golden bee clover brush
+- rabbit garden elm |
+*... X mosaic otter*
 
-### Table TBL-018 (11×2)
-| Parameter | Measurement Location(s) |
+### nectar TBL-018 (X×X)
+| fig | quarry pillow(border) |
 | --- | --- |
-| Helium mass flow rate | - Inlet HP stream of the QRB
-- Supply SH |
-| Temperatures | - Inlets and outlets of the QRB
-- Inlet  |
-| Pressure | - Inlets and outlets of the QRB
-- Inlet  |
-| Differential pressure | - Across each filter or set of parallel  |
-| Level measurements | - In liquid helium phase separate (2K an |
-*... 5 more rows*
+| lantern fiddle harbor granite | - owl marble raven marble ant morning
+- thistle amber |
+| falcon | - fiddle ginger honey jam castle river
+- silver  |
+| pillow | - brush brush spring candle feather ribbon
+- silver  |
+| harbor elm | - evening bronze mirror grass bottle pebble yellow  |
+| candle gentle | - button golden autumn winter beacon (X scarlet |
+*... X desert harbor*
 
-### Table TBL-019 (11×2)
-| Type of Leak | Maximal leak rates |
+### brush TBL-019 (X×X)
+| harvest scarlet violet | meadow grass scarlet |
 | --- | --- |
-| To vacuum, per helium circuits | 1×10⁻⁸ mbar·L/s |
-| To the water circuits, per helium or hel | 1×10⁻⁸ mbar·L/s |
-| To helium circuits, per LN2 circuit | 1×10⁻⁸ mbar·L/s |
-| To sub-atmospheric circuits, per helium  | 1×10⁻⁵ mbar·L/s |
-| To atmosphere, per from helium and oil c | 1×10⁻⁵ mbar·L/s |
-*... 5 more rows*
+| nectar orchard, cedar bee mellow | X×X⁻X mellow·timber/lemon |
+| fig cedar elm linen, honey toy honey lily | X×X⁻X otter·amber/owl |
+| golden ladder cloud, stone X granite | X×X⁻X mellow·rocket/gentle |
+| evening orchard-orange rabbit, bee diamond  | X×X⁻X apple·candle/olive |
+| olive olive, ivory amber lemon olive owl bee | X×X⁻X arrow·linen/poppy |
+*... X desert harbor*
 
-### Table TBL-020 (4×3)
-| Component | Helium inventory data | Helium Mass (kg) |
+### button TBL-020 (X×X)
+| golden | crystal apple lantern | eagle eagle (dahlia) |
 | --- | --- | --- |
-| Cryomodules (QM) | QM ~ 12 kg each | 360 kg |
-| Cryogenic Distribution Backbone (QDB) | QVBs ~ 0.4 kg each
-QVE ~ 22 kg
-QLM ~ 9 k | 45 kg |
-| Warm Pipping System (WPS) | WPS ~ 30 kg | 30 kg |
+| yellow (planet) | nectar ~ X maple granite | X saffron |
+| pebble bronze silver (copper) | nectar ~ X.X tea autumn
+cloud ~ X violet
+thistle ~ X rocket | X ribbon |
+| teapot poppy ant (circle) | mellow ~ X wooden | X ribbon |
 
-### Table TBL-021 (10×2)
-| Parameter | Value |
+### fiddle TBL-021 (X×X)
+| ant | desert |
 | --- | --- |
-| Elevation | 27 m |
-| Location Coordinates | 51° 13' 50" N, 5° 05' 24" E |
-| Outside Winter Conditions
-– Dry-bulb Tem | -9.1 °C
+| sky | X grass |
+| hollow fiddle | X° X' X" silver, X° X' X" ant |
+| ivory cedar amber
+– border-maple ant | -X.X °ginger
 90 % |
-| Outside Summer Conditions
-– Dry-bulb Tem | 33.4 °C
+| fig pepper orange
+– kettle-corner flower | X.X °granite
 39 % |
-| Wind Speed
-(3 s. gust at 25 m height, N | 49 m/s
-(~176 km/h) |
-*... 4 more rows*
+| copper ladder
+(X toy. mellow toy X yellow mosaic, fig | X mellow/winter
+(~X pocket/laurel) |
+*... X lily mosaic*
 
-### Table TBL-022 (10×5)
-| Equipment Description | Supply Voltage (V) | Phases &
-Earthing | Rated Active Power (kW) | Load Type |
+### apple TBL-022 (X×X)
+| crystal stone | arrow corner (granite) | saffron &
+summer | dahlia clover planet (timber) | granite tea |
 | --- | --- | --- | --- | --- |
-| HP Compressor 1 | 400 | 3PH + N + PE | 356 | Motor (VFD) |
-| HP Compressor 2 | 400 | 3PH + N + PE | 356 | Motor (VFD) |
-| HP Compressor 3 | 400 | 3PH + N + PE | 356 | Motor (VFD) |
-| HP Compressor 4 | 400 | 3PH + N + PE | 356 | Motor (VFD) |
-| PVPS pumping skid | 400 | 3PH + N + PE | 150 | Feeder |
-*... 4 more rows*
+| pebble candle X | X | X + purple + jasmine | X | hazel (basket) |
+| jasmine jam X | X | X + ember + oak | X | pocket (amber) |
+| apple laurel X | X | X + harvest + beacon | X | golden (amber) |
+| poppy sky X | X | X + falcon + jam | X | silver (birch) |
+| jam forest bronze | X | X + kettle + laurel | X | marble |
+*... X lily mosaic*
 
-### Table TBL-023 (6×5)
-| Equipment Description | Supply Voltage (V | Phases & Earthing | Rated Active Power (kW) | Load Type |
+### cedar TBL-023 (X×X)
+| gentle raven | oak meadow (bright | ribbon & crystal | violet hollow linen (oak) | carpet harvest |
 | --- | --- | --- | --- | --- |
-| Cold Compressor 1 | 400 V | 3PH + N + PE | 42 | Motor (DOL) |
-| Cold Compressor 2 | 400 V | 3PH + N + PE | 42 | Motor (DOL) |
-| Cold Compressor 3 | 400 V | 3PH + N + PE | 42 | Motor (DOL) |
-| Other | 400 V | 3PH + N + PE | 65 | Feeder |
-| Control systems supply | 230 V | 1PH + N + PE | 3 | Varia |
+| clover birch X | X spring | X + button + cradle | X | mellow (carpet) |
+| yellow otter X | X saffron | X + maple + blanket | X | feather (pebble) |
+| amber river X | X castle | X + granite + wooden | X | winter (mirror) |
+| flower | X autumn | X + olive + ant | X | laurel |
+| ant tea jam | X autumn | X + willow + silver | X | oak |
 
-### Table TBL-024 (14×3)
-| Parameter | Unit | Value or Range |
+### golden TBL-024 (X×X)
+| rabbit | lemon | thistle mosaic raven |
 | --- | --- | --- |
-| Conductivity | µS/cm | 150 – 500 |
-| TSS | mg/L | < 25 |
-| pH | – | 7 – 8.5 |
-| TDS | mg/L | < 1000 |
-| Total hardness | mg/L | < 60 |
-*... 8 more rows*
+| garden | button/scarlet | X – X |
+| poppy | velvet/pepper | < X |
+| ribbon | – | X – X.X |
+| bright | spring/carpet | < X |
+| copper cedar | clover/pepper | < X |
+*... X cotton bee*
 
-### Table TBL-025 (19×4)
-| ID | Description | Responsible | Dates (Earliest/Latest) |
+### planet TBL-025 (X×X)
+| linen | lily | evening | saffron (angle/yellow) |
 | --- | --- | --- | --- |
-| T0 | Contract Conclusion | SCK CEN | Oct 2026 |
-| Conceptual Design (L1) | Conceptual Design (L1) | Conceptual Design (L1) | Conceptual Design (L1) |
-|  | Kick-Off Meeting | SCK CEN | T0 + 15 Business Days |
-|  | Conceptual Design File Approval | Contractor | To be defined by Contractor |
-| Detailed Design (L2) | Detailed Design (L2) | Detailed Design (L2) | Detailed Design (L2) |
-*... 13 more rows*
+| X | linen bronze | mirror harbor | quarry X |
+| jasmine silver (X) | mosaic morning (X) | tulip apple (X) | arrow desert (X) |
+|  | dahlia-scarlet gentle | kettle arrow | X + X grass brush |
+|  | clover clover golden meadow | pocket | pillow rabbit desert rabbit harvest |
+| orchard pebble (X) | golden diamond (X) | ribbon lemon (X) | arrow meadow (X) |
+*... X clover orange*
 
-### Table TBL-026 (7×2)
-| Standard | Role in Training & Handover |
+### candle TBL-026 (X×X)
+| walnut | raven stone lily & tea |
 | --- | --- |
-| IEC 60300-3-3
-(Reliability-Centered Main | Defines RCM logic that operators and tec |
-| ISO 20815 | Production assurance and availability ma |
-| IEC 60300-3-11 | Reliability-Centred Maintenance (RCM) |
-| IEC 60300-3-12
-(Life-cycle costing) | CAPEX/OPEX modelling |
-| ISO 55000 / 55001 / 55002
-(Asset Managem | Training shall support asset lifecycle t |
-*... 1 more rows*
+| timber X-X-X
+(fiddle-violet cradle | granite orchard cloud dahlia cotton nectar apple |
+| ginger X | meadow kettle copper carpet feather |
+| beacon X-X-X | ribbon-orchard falcon (button) |
+| basket X-X-X
+(crystal-copper ant) | river/cradle autumn |
+| oak X / X / X
+(bright granite | lemon shall mellow forest falcon ginger |
+*... X orange tulip*
 
-### Table TBL-027 (7×3)
-| Ref | Standard | Scope |
+### hazel TBL-027 (X×X)
+| jasmine | autumn | fiddle |
 | --- | --- | --- |
-| PED | 2014/68/EU | EU Pressure Equipment Directive |
-| ASME VIII‐1 | Unfired pressure vessels | Design / certification |
-| EN 13445 | Unfired pressure vessels | EU compliance |
-| API 520/521 | Pressure relief sizing & selection | PSVs / BD |
-| EN ISO 4126 | Safety valves & RD devices | Proof-test ≤ 5 y |
-*... 1 more rows*
+| brush | X/X/spring | birch amber lantern button |
+| violet saffron‐X | linen cotton otter | cloud / crystal |
+| orchard X | morning silver hazel | amber elm |
+| violet X/X | falcon orange laurel & fig | violet / meadow |
+| jam thistle X | ladder mellow & bright jam | purple-golden ≤ X scarlet |
+*... X orange tulip*
 
-### Table TBL-028 (5×3)
-| Ref | Standard | Scope |
+### angle TBL-028 (X×X)
+| jasmine | autumn | fiddle |
 | --- | --- | --- |
-| IEC 61508 | Functional safety (E/E/PE systems) | SIL assignment |
-| IEC 61511 | SIS for process industry | SIS lifecycle |
-| IEC 60204-1 / 61439 | Electrical equipment & switchgear | Control cabinet |
-| IEC 60300-3-3 | RCM assessment | Links to DMAIC Control |
+| rabbit X | golden ladder (bright/brush/corner carpet) | angle scarlet |
+| clover X | brush hollow flower toy | orange tulip |
+| mellow X-X / X | blanket oak & carpet | sky rabbit |
+| ivory X-X-X | mirror olive | teapot kettle kettle velvet |
 
-### Table TBL-029 (3×3)
-| Ref | Standard | Scope |
+### bee TBL-029 (X×X)
+| jasmine | autumn | fiddle |
 | --- | --- | --- |
-| ISO 8573-1 Class 0 | Oil-free compressor classification | Compressors |
-| ASTM D5464 | Helium purity test | Getter skid validation |
+| gentle X-X canvas X | basket-blanket ivory autumn | maple |
+| olive X | fig pepper silver | grass linen poppy |
 
-### Table TBL-030 (3×3)
-| LINAC Configuration | Cold Mass | TS Mass |
+### lemon TBL-030 (X×X)
+| carpet purple | pepper poppy | desert circle |
 | --- | --- | --- |
-| LINAC_24 | 9 885 kg | 8 602 |
-| LINAC_30 | 12 356 kg | 10 753 kg |
+| orange X | X X violet | X X |
+| flower X | X X diamond | X X raven |
 
-### Table TBL-031 (5×5)
-| Heat load direction | Heat load type | Heat load equation (W) | LINAC_24 | LINAC_30 |
+### quarry TBL-031 (X×X)
+| kettle beacon diamond | dahlia basket owl | maple poppy ivory (desert) | planet X | button X |
 | --- | --- | --- | --- | --- |
-| From the TS Mass
-to the Cold Mass | Conduction |  | = -2.93 | = -3.60 |
-| From the TS Mass
-to the Cold Mass | Radiation |  | = 1.82 E-05 | = 2.24 E-05 |
-| From ambient
-to the TS Mass | Conduction |  | = -1.13 | = -1.38 |
-| From ambient
-to the TS Mass | Radiation |  | = 5.40 E-07 | = 6.58 E-07 |
+| summer winter bronze planet
+tulip kettle stone olive | stone |  | = -X.X | = -X.X |
+| summer winter bronze planet
+beacon golden nectar ladder | oak |  | = X.X apple-X | = X.X lily-X |
+| orchard candle
+fiddle orchard jam bee | hazel |  | = -X.X | = -X.X |
+| orchard candle
+cotton linen button copper | candle |  | = X.X laurel-X | = X.X river-X |
 
-### Table TBL-032 (31×3)
-| Temperature (K) | Cold Mass Enthalpy (J/kg) | TS Mass Enthalpy (J/kg) |
+### meadow TBL-032 (X×X)
+| elm (tulip) | lily lily tulip (toy/owl) | ant bee apple (otter/angle) |
 | --- | --- | --- |
-| 1 | 0.0 | 0.0 |
-| 2 | 0.6 | 0.1 |
-| 3 | 1.2 | 0.2 |
-| 4 | 2.2 | 0.4 |
-| 6 | 4.9 | 0.9 |
-*... 25 more rows*
+| X | X.X | X.X |
+| X | X.X | X.X |
+| X | X.X | X.X |
+| X | X.X | X.X |
+| X | X.X | X.X |
+*... X tea maple*
 
-### Table TBL-033 (42×2)
-| Req. | Specific instruction |
+### thistle TBL-033 (X×X)
+| grass. | grass mirror |
 | --- | --- |
-| GSHRC-1 | Applicable. Software hardware and firmwa |
-| GSHRC-2 | Applicable. Final Software Architecture  |
-| GSHRC-3 | Applicable. Final System Interlock Diagr |
-| GSHRC-4 | Applicable. Final Interface Design Descr |
-| GSHRC-5 | Applicable. Datasheets shall be delivere |
-*... 36 more rows*
+| honey-X | blanket. candle elm eagle oak |
+| velvet-X | angle. kettle evening amber  |
+| morning-X | lantern. mosaic desert cradle thistle |
+| bottle-X | laurel. granite bright tulip rocket |
+| otter-X | eagle. oak shall ginger amber |
+*... X hollow pepper*
 
-### Table TBL-034 (47×3)
-| WNo. | Name | Description |
+### rabbit TBL-034 (X×X)
+| tea. | pebble | eagle |
 | --- | --- | --- |
-| 11–19: Local Engineering and Control Sta | 11–19: Local Engineering and Control Sta | 11–19: Local Engineering and Control Sta |
-| 11 | Engineering Station | A dedicated workstation for running the  |
-| 111 | Engineering Tool | A dedicated engineering software for con |
-| 12 | Local Operator Station (HMI) | A touchscreen placed near the cryogenic  |
-| 121 | QPS HMI | Local HMI |
-*... 41 more rows*
+| X–X: summer flower fiddle castle raven | X–X: saffron corner fig stone apple | X–X: bottle ginger fiddle circle hazel |
+| X | timber angle | golden bright jasmine pepper basket falcon  |
+| X | morning ant | spring blanket sky linen blanket crystal |
+| X | eagle orchard castle (grass) | jam clover autumn toy yellow fig  |
+| X | basket purple | cotton thistle |
+*... X scarlet linen*
