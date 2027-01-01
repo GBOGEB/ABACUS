@@ -1,0 +1,10 @@
+# TEMPLATE. Who may promote a mycelium candidate into the golden thread, and which typed relations exist.
+# Copy to PROMOTION_REGISTRY.yaml in ESTATE_HOME and keep that copy private. Without it, thread_promote.py
+# refuses every promotion (HOLD): an authority that cannot be checked is not an authority.
+# This template is never read as a registry.
+schema: gbogeb.estate.promotion_registry/0.1
+authorities: []
+# - "<owner name or accepting document>"
+relations: []
+# - process_flow
+# - signal
