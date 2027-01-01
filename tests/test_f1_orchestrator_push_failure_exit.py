@@ -13,7 +13,6 @@ from __future__ import annotations
 
 import json
 import runpy
-import subprocess
 import sys
 from pathlib import Path
 from types import SimpleNamespace
@@ -44,9 +43,9 @@ class FakeGit:
             raise self.raises[verb]
         rc = self.rc.get(verb, 0)
         if verb == "status":
-            return subprocess.CompletedProcess(cmd, rc, self.status, "")
+            return cgo.subprocess.CompletedProcess(cmd, rc, self.status, "")
         stderr = f"{verb} refused" if rc else ""
-        return subprocess.CompletedProcess(cmd, rc, "" if rc else "ok", stderr)
+        return cgo.subprocess.CompletedProcess(cmd, rc, "" if rc else "ok", stderr)
 
 
 @pytest.fixture(autouse=True)
@@ -97,9 +96,9 @@ def test_rejected_push_exits_2_and_records_failed_status(tmp_path, monkeypatch, 
 @pytest.mark.parametrize(
     "raises",
     [
-        {"add": subprocess.CalledProcessError(1, ["git", "add", "."])},
-        {"commit": subprocess.CalledProcessError(1, ["git", "commit"])},
-        {"push": subprocess.TimeoutExpired(["git", "push"], 120)},
+        {"add": cgo.subprocess.CalledProcessError(1, ["git", "add", "."])},
+        {"commit": cgo.subprocess.CalledProcessError(1, ["git", "commit"])},
+        {"push": cgo.subprocess.TimeoutExpired(["git", "push"], 120)},
         {"push": OSError("git unavailable")},
     ],
     ids=["add-fails", "commit-fails", "push-timeout", "push-oserror"],

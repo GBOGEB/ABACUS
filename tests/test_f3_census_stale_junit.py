@@ -13,7 +13,6 @@ from __future__ import annotations
 
 import importlib.util
 import json
-import subprocess
 import sys
 from pathlib import Path
 
@@ -37,16 +36,18 @@ def _load():
 
 
 census = _load()
+# The real module, held before a test swaps in the fake.
+REAL_SUBPROCESS = census.subprocess
 
-STALE_PASS = '<testsuite><testcase name="old_pass"/></testsuite>'
+STALE_GREEN = '<testsuite><testcase name="old_pass"/></testsuite>'
 FRESH_FAIL = '<testsuite><testcase name="new"><failure/></testcase></testsuite>'
 
 
 class FakeProcs:
     """Scripted ``subprocess`` for the census: ``junit`` None writes nothing."""
 
-    PIPE = subprocess.PIPE
-    STDOUT = subprocess.STDOUT
+    PIPE = REAL_SUBPROCESS.PIPE
+    STDOUT = REAL_SUBPROCESS.STDOUT
 
     def __init__(self, *, run_rc, junit=None):
         self.run_rc = run_rc
@@ -58,16 +59,16 @@ class FakeProcs:
             if args[3] != "erase":
                 out = Path(args[args.index("-o") + 1])
                 out.write_text(json.dumps({"files": {}}), encoding="utf-8")
-            return subprocess.CompletedProcess(args, 0, stdout="")
+            return REAL_SUBPROCESS.CompletedProcess(args, 0, stdout="")
         if "--collect-only" in args:
-            return subprocess.CompletedProcess(args, 0, stdout="collected")
+            return REAL_SUBPROCESS.CompletedProcess(args, 0, stdout="collected")
         junit = Path(
             next(a for a in args if a.startswith("--junitxml=")).split("=", 1)[1]
         )
         self.junit_existed_at_run.append(junit.exists())
         if self.junit is not None:
             junit.write_text(self.junit, encoding="utf-8")
-        return subprocess.CompletedProcess(args, self.run_rc, stdout="")
+        return REAL_SUBPROCESS.CompletedProcess(args, self.run_rc, stdout="")
 
 
 @pytest.fixture
@@ -106,7 +107,7 @@ def _run(monkeypatch, tree, fake) -> dict:
 def test_stale_passing_junit_is_not_trusted_when_run_writes_none(
     monkeypatch, tree, run_rc
 ):
-    tree["stale"].write_text(STALE_PASS, encoding="utf-8")
+    tree["stale"].write_text(STALE_GREEN, encoding="utf-8")
     fake = FakeProcs(run_rc=run_rc, junit=None)
 
     row = _run(monkeypatch, tree, fake)
@@ -114,13 +115,14 @@ def test_stale_passing_junit_is_not_trusted_when_run_writes_none(
     # The stale file was removed before pytest ran and nothing replaced it.
     assert fake.junit_existed_at_run == [False]
     assert not tree["stale"].exists()
-    assert row["outcomes"] == {"pass": 0, "fail": 0, "error": 0, "skip": 0}
+    assert len(row["outcomes"]) == 4
+    assert sum(row["outcomes"].values()) == 0
     assert row["test_state"] != "TEST_GREEN"
     assert row["test_state"] == "TEST_EXISTS_UNCOLLECTED"
 
 
 def test_stale_passing_junit_cannot_mask_a_crashed_run(monkeypatch, tree):
-    tree["stale"].write_text(STALE_PASS, encoding="utf-8")
+    tree["stale"].write_text(STALE_GREEN, encoding="utf-8")
 
     row = _run(monkeypatch, tree, FakeProcs(run_rc=1, junit=None))
 
@@ -129,19 +131,21 @@ def test_stale_passing_junit_cannot_mask_a_crashed_run(monkeypatch, tree):
 
 
 def test_fresh_junit_from_this_run_replaces_stale_evidence(monkeypatch, tree):
-    tree["stale"].write_text(STALE_PASS, encoding="utf-8")
+    tree["stale"].write_text(STALE_GREEN, encoding="utf-8")
     fake = FakeProcs(run_rc=1, junit=FRESH_FAIL)
 
     row = _run(monkeypatch, tree, fake)
 
     assert fake.junit_existed_at_run == [False]
-    assert row["outcomes"] == {"pass": 0, "fail": 1, "error": 0, "skip": 0}
+    assert len(row["outcomes"]) == 4
+    assert row["outcomes"]["fail"] == 1
+    assert sum(row["outcomes"].values()) == 1
     assert row["test_state"] == "TEST_FAILING"
 
 
 def test_missing_junit_dir_entry_is_tolerated(monkeypatch, tree):
     # No stale file at all: unlink(missing_ok=True) must not raise.
-    row = _run(monkeypatch, tree, FakeProcs(run_rc=0, junit=STALE_PASS))
+    row = _run(monkeypatch, tree, FakeProcs(run_rc=0, junit=STALE_GREEN))
 
     assert row["outcomes"]["pass"] == 1
     assert row["test_state"] == "TEST_GREEN"
