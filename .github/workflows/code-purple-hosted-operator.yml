@@ -1,3 +1,4 @@
+# yamllint disable rule:line-length
 name: CODE PURPLE Hosted Operator Flight
 run-name: Hosted / ${{ inputs.profile || 'page-qa' }} / ${{ inputs.expected_main_sha || github.sha }}
 on:
