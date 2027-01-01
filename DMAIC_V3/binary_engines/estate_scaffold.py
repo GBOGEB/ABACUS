@@ -309,7 +309,9 @@ def agg_known(code: str) -> dict:
         p = inv_dir(rid) / "probe" / f"{code}.jsonl"
         if p.exists():
             recs += [
-                json.loads(l) for l in p.read_text("utf-8").split("\n") if l.strip()
+                json.loads(line)
+                for line in p.read_text("utf-8").split("\n")
+                if line.strip()
             ]
     if not recs:
         return {}
@@ -409,7 +411,7 @@ def main() -> int:
             "capabilities": {
                 c: {"status": caps[c][0], "how": caps[c][1]} for c in CAPABILITIES
             },
-            "lanes": [l for l, _ in LANES],
+            "lanes": [lane for lane, _ in LANES],
             "dag": [s for s, _, _ in DAG],
             "sipoc": sipoc(code),
             "outputs": OUTPUTS,
@@ -578,7 +580,10 @@ Consequence: {"this type already exists in the catalogue" if cat else f"{code} i
 
     # ---------------- golden-thread graph (mycelium): nodes + edges
     nodes, edges = [], []
-    add = lambda i, k, **a: nodes.append({"id": i, "kind": k, **a})  # noqa: E731
+
+    def add(i, k, **a):
+        nodes.append({"id": i, "kind": k, **a})
+
     for repo in OG5:
         add(f"repo:{repo}", "repo")
     for rid, (rpath, depth) in ROOTS.items():
@@ -599,8 +604,8 @@ Consequence: {"this type already exists in the catalogue" if cat else f"{code} i
             if epic_repo[e]
             else None
         )
-    for l, desc in LANES:
-        add(f"lane:{l}", "lane", desc=desc)
+    for lane, desc in LANES:
+        add(f"lane:{lane}", "lane", desc=desc)
     for s, deps, lane in DAG:
         add(f"step:{s}", "step")
         edges.append({"s": f"step:{s}", "t": f"lane:{lane}", "rel": "in_lane"})
@@ -690,10 +695,10 @@ Consequence: {"this type already exists in the catalogue" if cat else f"{code} i
         + " | Capabilities now |"
     )
     body = "\n".join(
-        f"| [{l} {c}](engines/{l}_{c}.gg_Engine/README.md) | {cat or '**proposed**'} | {n} | "
+        f"| [{lane} {c}](engines/{lane}_{c}.gg_Engine/README.md) | {cat or '**proposed**'} | {n} | "
         + " | ".join(str(be.get(e, 0)) for e in epics)
         + f" | {k}/{len(CAPABILITIES)} |"
-        for l, c, cat, n, be, k in index
+        for lane, c, cat, n, be, k in index
     )
     final = collections.Counter((r["type"], r["epic_final"]) for r in rows)
     other_left = sum(v for (t, e), v in final.items() if e == "E0_OTHER")

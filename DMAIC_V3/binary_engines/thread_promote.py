@@ -175,7 +175,7 @@ def publish(p: Path, line: str) -> None:
 
 def load(p: Path) -> list[dict]:
     return (
-        [json.loads(l) for l in p.read_text("utf-8").split("\n") if l.strip()]
+        [json.loads(line) for line in p.read_text("utf-8").split("\n") if line.strip()]
         if p.exists()
         else []
     )
