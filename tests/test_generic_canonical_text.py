@@ -110,3 +110,26 @@ def test_twins_can_be_rebuilt_and_a_stale_tree_is_reported(tree, tmp_path, capsy
     assert twin.main([*dry, "--write"]) == 0
     assert twin.main(dry) == 0
     assert "CURRENT" in capsys.readouterr().out
+
+
+def test_a_regenerated_report_says_that_its_text_is_synthetic(tmp_path):
+    spec = importlib.util.spec_from_file_location("rtm_gen", ROOT / twin.GENERATOR)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    report = tmp_path / "report.md"
+    generator = module.ImprovedCryoplantRTMGenerator()
+    generator.create_markdown_document([], str(report))
+    text = report.read_text(encoding="utf-8")
+    assert f"{twin.MARKER}." in text
+    assert "must not be used for engineering" in text
+    assert not any(claim in text for claim in twin.REPORT_CLAIMS)
+
+
+def test_a_report_without_the_label_is_found(tree):
+    found = edit(tree, twin.GENERATOR, f"\n{twin.MARKER}.\n", "\n")
+    assert f"{twin.GENERATOR}: the report does not say" in found
+
+
+def test_an_unknown_report_is_refused():
+    with pytest.raises(twin.TwinError):
+        twin.relabel("another report")

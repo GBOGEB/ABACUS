@@ -12,7 +12,7 @@ GENERIC TWIN: synthetic text, not a source document.
 
 ## Executive Summary
 
-This Requirements Traceability Matrix (RTM) provides a comprehensive breakdown of the QPLANT cryogenic system requirements extracted from the technical specification document "Addendum II - Cryoplant Technical Requirements". The RTM establishes clear traceability from high-level system requirements down to specific component-level requirements through a hierarchical System Breakdown Structure (SBS).
+This Requirements Traceability Matrix (RTM) shows the structure of a QPLANT requirements breakdown. Its requirement texts and values are synthetic and must not be used for engineering. The RTM establishes clear traceability from high-level system requirements down to specific component-level requirements through a hierarchical System Breakdown Structure (SBS).
 
 ### Key Metrics
 - **Total Requirements:** 16
@@ -324,4 +324,4 @@ This RTM is prepared for integration with the existing GitHub infrastructure:
 
 ---
 
-*This document was generated automatically from the QPLANT technical requirements specification. For questions or updates, please contact the project technical team.*
+*This document was generated automatically from synthetic requirement texts, not from a specification. For questions or updates, please contact the project technical team.*
