@@ -28,7 +28,8 @@ def _case(*, rotate=False, grouped=False):
         "abs_size_mm": [10.0, 6.0],
         "abs_aabb_mm": (
             {"left": 22.0, "top": 13.0, "right": 28.0, "bottom": 23.0}
-            if rotate else {"left": 20.0, "top": 15.0, "right": 30.0, "bottom": 21.0}
+            if rotate
+            else {"left": 20.0, "top": 15.0, "right": 30.0, "bottom": 21.0}
         ),
         "net_rotation_deg": 90.0 if rotate else 0.0,
     }

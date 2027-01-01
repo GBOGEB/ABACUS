@@ -47,7 +47,12 @@ def _identity(source):
     locator = source.get("native_locator")
     if not isinstance(locator, dict) or not locator.get("id"):
         raise ValueError("K6103_MISSING_NATIVE_LOCATOR")
-    if locator.get("kind") not in {"svg_element", "pptx_shape", "pdf_page", "model_object"}:
+    if locator.get("kind") not in {
+        "svg_element",
+        "pptx_shape",
+        "pdf_page",
+        "model_object",
+    }:
         raise ValueError("K6103_UNTYPED_NATIVE_LOCATOR")
     return name
 

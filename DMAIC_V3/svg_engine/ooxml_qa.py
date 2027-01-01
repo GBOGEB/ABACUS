@@ -134,18 +134,29 @@ def compare_w1_w2(w1_deck, w2_geometry, tol_mm=0.01):
             wh = obj.get("geometry_mm_ext") or {}
             centre = resolved.get("abs_centre_mm")
             size = resolved.get("abs_size_mm")
-            if not all(k in xy for k in ("x", "y")) or not all(k in wh for k in ("cx", "cy")) or centre is None or size is None:
+            if (
+                not all(k in xy for k in ("x", "y"))
+                or not all(k in wh for k in ("cx", "cy"))
+                or centre is None
+                or size is None
+            ):
                 missing_geometry.append(key)
                 continue
             xcentre, ycentre = xy["x"] + wh["cx"] / 2, xy["y"] + wh["cy"] / 2
             delta = max(
-                abs(xcentre - centre[0]), abs(ycentre - centre[1]),
-                abs(wh["cx"] - size[0]), abs(wh["cy"] - size[1]),
+                abs(xcentre - centre[0]),
+                abs(ycentre - centre[1]),
+                abs(wh["cx"] - size[0]),
+                abs(wh["cy"] - size[1]),
             )
-            compared.append({"slide": key[0], "native_id": key[1], "delta_mm": round(delta, 4)})
+            compared.append(
+                {"slide": key[0], "native_id": key[1], "delta_mm": round(delta, 4)}
+            )
 
     worst = max((r["delta_mm"] for r in compared), default=0.0)
-    failed = bool(missing_w2 or missing_id or duplicate_w1 or duplicate_w2 or worst > tol_mm)
+    failed = bool(
+        missing_w2 or missing_id or duplicate_w1 or duplicate_w2 or worst > tol_mm
+    )
     return {
         "w1_objects": sum(len(s["shapes"]) for s in w1_deck["slides"]),
         "w2_objects": w2_geometry["object_count"],
@@ -160,6 +171,10 @@ def compare_w1_w2(w1_deck, w2_geometry, tol_mm=0.01):
         "duplicate_w1_keys": duplicate_w1,
         "duplicate_w2_keys": duplicate_w2,
         "comparison_basis": "TOP_LEVEL_CENTRE_UNROTATED_SIZE",
-        "full_deck_parity": "DEFER_COM_ORACLE_REQUIRED" if grouped or missing_geometry else "TOP_LEVEL_ONLY",
+        "full_deck_parity": (
+            "DEFER_COM_ORACLE_REQUIRED"
+            if grouped or missing_geometry
+            else "TOP_LEVEL_ONLY"
+        ),
         "result": "FAIL" if failed else ("DEFER" if not compared else "PASS"),
     }

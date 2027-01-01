@@ -2,6 +2,7 @@
 
 Source-safe, synthetic only. Independent PowerPoint COM oracle stays a separate gate.
 """
+
 import copy
 
 import pytest
@@ -10,22 +11,61 @@ from DMAIC_V3.svg_engine.ooxml_qa import compare_w1_w2
 
 
 def fixtures():
-    w1 = {"slides": [{"number": 1, "shapes": [
-        {"native_id": "1", "name": "rotation-90", "parent_group_ids": [],
-         "geometry_mm_off": {"x": 10.0, "y": 20.0},
-         "geometry_mm_ext": {"cx": 40.0, "cy": 10.0}},
-        {"native_id": "2", "name": "group-child", "parent_group_ids": ["7"],
-         "geometry_mm_off": {"x": 1.0, "y": 2.0},
-         "geometry_mm_ext": {"cx": 5.0, "cy": 3.0}},
-    ]}]}
-    w2 = {"object_count": 2, "slides": [{"slide": 1, "objects": [
-        {"native_id": "1", "abs_centre_mm": [30.0, 25.0],
-         "abs_size_mm": [40.0, 10.0],
-         "abs_aabb_mm": {"left": 25.0, "top": 5.0, "right": 35.0, "bottom": 45.0}},
-        {"native_id": "2", "abs_centre_mm": [92.0, 84.0],
-         "abs_size_mm": [5.0, 3.0],
-         "abs_aabb_mm": {"left": 89.5, "top": 82.5, "right": 94.5, "bottom": 85.5}},
-    ]}]}
+    w1 = {
+        "slides": [
+            {
+                "number": 1,
+                "shapes": [
+                    {
+                        "native_id": "1",
+                        "name": "rotation-90",
+                        "parent_group_ids": [],
+                        "geometry_mm_off": {"x": 10.0, "y": 20.0},
+                        "geometry_mm_ext": {"cx": 40.0, "cy": 10.0},
+                    },
+                    {
+                        "native_id": "2",
+                        "name": "group-child",
+                        "parent_group_ids": ["7"],
+                        "geometry_mm_off": {"x": 1.0, "y": 2.0},
+                        "geometry_mm_ext": {"cx": 5.0, "cy": 3.0},
+                    },
+                ],
+            }
+        ]
+    }
+    w2 = {
+        "object_count": 2,
+        "slides": [
+            {
+                "slide": 1,
+                "objects": [
+                    {
+                        "native_id": "1",
+                        "abs_centre_mm": [30.0, 25.0],
+                        "abs_size_mm": [40.0, 10.0],
+                        "abs_aabb_mm": {
+                            "left": 25.0,
+                            "top": 5.0,
+                            "right": 35.0,
+                            "bottom": 45.0,
+                        },
+                    },
+                    {
+                        "native_id": "2",
+                        "abs_centre_mm": [92.0, 84.0],
+                        "abs_size_mm": [5.0, 3.0],
+                        "abs_aabb_mm": {
+                            "left": 89.5,
+                            "top": 82.5,
+                            "right": 94.5,
+                            "bottom": 85.5,
+                        },
+                    },
+                ],
+            }
+        ],
+    }
     return w1, w2
 
 

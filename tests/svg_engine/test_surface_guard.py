@@ -1,8 +1,8 @@
 """Adversarial QCELL source boundary cases, no controlled binary content."""
+
 import pytest
 
 from DMAIC_V3.svg_engine.surface_guard import validate_surface_relation
-
 
 SHA_A = "a" * 64
 SHA_B = "b" * 64
@@ -42,23 +42,33 @@ def test_valid_candidate_remains_review_only():
     assert not result["release_authorized"]
 
 
-@pytest.mark.parametrize("mutation,code", [
-    (lambda x: x["target"].update(surface="ORIGINAL_P_AND_ID"), "K6101"),
-    (lambda x: x["source"].update(artifact_sha256="stale"), "K6102"),
-    (lambda x: x["source"].update(revision=""), "K6102"),
-    (lambda x: x["target"].update(native_locator={"id": "x"}), "K6103"),
-    (lambda x: x["target"].update(native_locator={"kind": "svg_element"}), "K6103"),
-    (lambda x: x["target"].update(artifact_sha256=SHA_A, surface="ORIGINAL_P_AND_ID", repository="GBOGEB/MINERVA_PID"), "K6104"),
-    (lambda x: x.update(relation="SAME_SEMANTIC_OBJECT"), "K6105"),
-    (lambda x: x.update(relation="PROJECTION_OF"), "K6105"),
-    (lambda x: x.update(evidence_class="AUTO_APPROVED"), "K6106"),
-    (lambda x: x.update(owner_accepted=True), "K6107"),
-    (lambda x: x.update(write_authorized=True), "K6107"),
-    (lambda x: x.update(evidence_refs=[]), "K6108"),
-    (lambda x: x.update(method="COLOUR_ONLY"), "K6109"),
-    (lambda x: x.update(method="TAG_MATCH_ONLY"), "K6109"),
-    (lambda x: x.update(method="PROXIMITY_ONLY"), "K6109"),
-])
+@pytest.mark.parametrize(
+    "mutation,code",
+    [
+        (lambda x: x["target"].update(surface="ORIGINAL_P_AND_ID"), "K6101"),
+        (lambda x: x["source"].update(artifact_sha256="stale"), "K6102"),
+        (lambda x: x["source"].update(revision=""), "K6102"),
+        (lambda x: x["target"].update(native_locator={"id": "x"}), "K6103"),
+        (lambda x: x["target"].update(native_locator={"kind": "svg_element"}), "K6103"),
+        (
+            lambda x: x["target"].update(
+                artifact_sha256=SHA_A,
+                surface="ORIGINAL_P_AND_ID",
+                repository="GBOGEB/MINERVA_PID",
+            ),
+            "K6104",
+        ),
+        (lambda x: x.update(relation="SAME_SEMANTIC_OBJECT"), "K6105"),
+        (lambda x: x.update(relation="PROJECTION_OF"), "K6105"),
+        (lambda x: x.update(evidence_class="AUTO_APPROVED"), "K6106"),
+        (lambda x: x.update(owner_accepted=True), "K6107"),
+        (lambda x: x.update(write_authorized=True), "K6107"),
+        (lambda x: x.update(evidence_refs=[]), "K6108"),
+        (lambda x: x.update(method="COLOUR_ONLY"), "K6109"),
+        (lambda x: x.update(method="TAG_MATCH_ONLY"), "K6109"),
+        (lambda x: x.update(method="PROXIMITY_ONLY"), "K6109"),
+    ],
+)
 def test_fail_closed_source_boundary(mutation, code):
     x = candidate()
     mutation(x)

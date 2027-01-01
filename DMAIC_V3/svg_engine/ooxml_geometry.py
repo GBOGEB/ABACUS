@@ -32,7 +32,10 @@ NS = {
     "r": "http://schemas.openxmlformats.org/officeDocument/2006/relationships",
 }
 EMU_MM = 36000.0
-ln = lambda e: etree.QName(e).localname
+
+
+def ln(e):
+    return etree.QName(e).localname
 
 
 def xfrm_of(el):
@@ -43,11 +46,11 @@ def xfrm_of(el):
         x = el.find("./p:xfrm", NS)
     if x is None:
         return None
-    g = lambda tag, a: (
-        int(x.find(f"a:{tag}", NS).get(a))
-        if x.find(f"a:{tag}", NS) is not None
-        else None
-    )
+
+    def g(tag, a):
+        node = x.find(f"a:{tag}", NS)
+        return int(node.get(a)) if node is not None else None
+
     return {
         "x": g("off", "x"),
         "y": g("off", "y"),

@@ -272,7 +272,10 @@ def review_bridge(
 def tag_crosswalk(deck, root, tag_pattern=DEFAULT_TAG_PATTERN):
     """Exact lexical tag matches between deck text and source SVG ``<text>``. Not engineering identity."""
     pat = re.compile(tag_pattern, re.I)
-    norm = lambda s: re.sub(r"[-\s]", "", s).upper()  # noqa: E731
+
+    def norm(s):
+        return re.sub(r"[-\s]", "", s).upper()
+
     tags = {
         norm(m)
         for e in root.iter()
