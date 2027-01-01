@@ -26,7 +26,7 @@ numpy>=1.24.4,<2.0.0; python_version < '3.9'
 numpy>=2.0.2,<2.1.0; python_version >= '3.9' and python_version < '3.10'
 numpy>=2.2.6,<2.3.0; python_version >= '3.10' and python_version < '3.11'
 numpy>=2.4.6,<2.5.0; python_version >= '3.11' and python_version < '3.12'
-numpy>=2.5.4,<3.0.0; python_version >= '3.12'
+numpy>=2.6.0,<3.0.0; python_version >= '3.12'
 
 # ============================================================================
 # VISUALIZATION
@@ -55,7 +55,7 @@ jinja2>=3.1.6,<4.0.0
 # ============================================================================
 
 # YAML support
-pyyaml>=6.0.3,<7.0
+pyyaml>=6.0.5,<7.0
 
 # JSON schema validation
 jsonschema>=4.25.1,<5.0.0; python_version < '3.11'
@@ -87,7 +87,7 @@ PyGithub>=2.10.0,<3.0.0; python_version >= "3.10"
 watchdog>=7.1.1,<8.0.0
 
 # Governed PDF semantic extraction for the binary bridge
-pypdf>=7.2.0,<8.0.0
+pypdf>=7.4.2,<8.0.0
 
 # Safe XML parsing (scripts/ci/family_collect_guard.py, imported by DMAIC tests)
 defusedxml>=0.7.1,<1.0
@@ -151,7 +151,7 @@ sphinx>=8.1.0,<9.0.0; python_version >= '3.10' and python_version < '3.12'
 # Sphinx 9.2.0 drops Python 3.12: keep exclusive interpreter cohorts.
 sphinx>=9.1.1,<9.2.0; python_version >= '3.12' and python_version < '3.13'
 sphinx>=9.2.0,<10.0.0; python_version >= '3.13'
-sphinx-rtd-theme>=3.1.0,<4.0.0
+sphinx-rtd-theme>=3.1.1,<4.0.0
 
 # ============================================================================
 # OPTIONAL: ENHANCED FEATURES
