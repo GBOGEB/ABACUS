@@ -275,6 +275,20 @@ jobs:
           python -m pip install -r requirements-dev.txt
           python -m pip install .
 
+      - name: Provision pinned binary-engine dependencies and gg_MATH kernels
+        shell: bash
+        run: |
+          set -euo pipefail
+          python -m pip install -r requirements-binary-engines.txt
+          pinned_commit=4a9a56518f1db9c2f3a59c268e816c6cfa9b482a
+          git clone --quiet --no-checkout \
+            https://github.com/GBOGEB/gg_MATH.git "$RUNNER_TEMP/gg_math"
+          git -C "$RUNNER_TEMP/gg_math" \
+            checkout --quiet --detach "$pinned_commit"
+          test "$(git -C "$RUNNER_TEMP/gg_math" rev-parse HEAD)" = \
+            "$pinned_commit"
+          echo "GG_MATH_HOME=$RUNNER_TEMP/gg_math" >> "$GITHUB_ENV"
+
       - name: Run pre-commit hooks
         shell: bash
         run: |
@@ -311,8 +325,7 @@ jobs:
             --benchmark-disable \
             --cov=. \
             --cov-branch \
-            --cov-report=term-missing \
-            --cov-report=xml:"${evidence_dir}/coverage.xml" \
+            --cov-report= \
             --junitxml="${evidence_dir}/junit.xml" \
             || pytest_rc=$?
 
@@ -324,12 +337,14 @@ jobs:
             --max-xfails 0 \
             || census_rc=$?
 
-          # The deleted isort-base-tree fixture is not repository source.
-          # Exclude only the transient package; other NoSource stays red.
-          python -m coverage json \
-            --show-contexts \
-            --omit='/tmp/tmp*/localpkg/__init__.py' \
-            -o "${evidence_dir}/coverage-contexts.json"
+          # Preserve raw coverage data; omit only source-verified
+          # deleted fixture files.
+          python scripts/ci/coverage_temp_source_guard.py \
+            --data-file .coverage \
+            --root . \
+            --receipt "${evidence_dir}/missing-source-guard.json" \
+            --xml "${evidence_dir}/coverage.xml" \
+            --coverage-json "${evidence_dir}/coverage-contexts.json"
 
           python scripts/coverage_dab_census.py \
             --coverage-json "${evidence_dir}/coverage-contexts.json" \

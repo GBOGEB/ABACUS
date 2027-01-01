@@ -19,7 +19,7 @@ MANIFEST = ROOT / "requirements.txt"
 PLUGINS = {
     "pytest": {"3.9": "8.3.5", "3.11": "9.1.1", "3.12": "9.1.1"},
     "pytest-mock": {"3.9": "3.15.1", "3.11": "3.17.0", "3.12": "3.17.0"},
-    "pytest-benchmark": {"3.9": "5.2.3", "3.11": "5.3.0", "3.12": "5.3.0"},
+    "pytest-benchmark": {"3.9": "5.2.3", "3.11": "5.3.1", "3.12": "5.3.1"},
 }
 
 
@@ -65,7 +65,7 @@ def test_known_incompatible_interpreter_versions_are_rejected():
     entries = _requirements(MANIFEST.read_text(encoding="utf-8"))
     for name, candidate in (
         ("pytest-mock", "3.17.0"),
-        ("pytest-benchmark", "5.3.0"),
+        ("pytest-benchmark", "5.3.1"),
         ("pytest", "9.2.0"),
     ):
         matching = _applicable(entries, name, "3.9")

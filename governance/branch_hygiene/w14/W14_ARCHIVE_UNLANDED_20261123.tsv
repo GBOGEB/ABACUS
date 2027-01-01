@@ -1,0 +1,20 @@
+# ABACUS W14 census 2026-11-23 against main 4390fb9e. Archive mode: each head is tagged archive/<branch> before the branch is removed.
+code-purple-evidence-census-20261012	c5d4aecc6571bf9c6376b5f566acaed75466454b	archive
+code-purple/p40-145-file-source-census-20261019	e757fc1d3fd4f6769fd4e300993951c8062ac0f4	archive
+codex/adr-ocd-canvas-lineage-dmaic	ad4d84b6d8ae748d0404b82d79e3b1c127b524e6	archive
+control/qps-w43-bridge-test-oracle	586f51749df7e6d8ffdc0f9a8276d22d5a4d7c73	archive
+control/w43-agentic-federation-runtime	7e5cfdfdddd7c410658eb918ceb23737c93883bf	archive
+docs/user-spine-weighted-graph-proposal-20261018	42e8715ee7dc6508e28a804adcb295e0bc5f6832	archive
+feat/mcp-orchestration-session-2026-05-22-noworkflows	0dbb66534ff3d6fbae5504b85f1f6fd6097ddaf6	archive
+federation/qps-p43-triage-bridge	bd4d3e2ed32d0502cd4362aa134a281d6470be3f	archive
+fix/parent-runtime-baseline-modules	57d126d223dd1ff5908ae2e6e99207fd0ca366f7	archive
+fix/u16-markdown-hard-breaks-20261031	dfeb2f9add4e7d513967b5dc8f31f6bb4faf795c	archive
+handover/cbd-g3d-g3e-g3cs-operational-20261018	aeb6f5e6faa63c1d05a204ce23e10093900893ae	archive
+minerva-pid-w008	049f04dc093be0d91e61252cf52afa8e3f9f928f	archive
+mip/n2-sanitize-external-output-20260912	29a79b1b66be993d1bfdfbe08ac94dc4b2767024	archive
+mip/v2-g5-keb-intake-20260913	a57cb3a3ea3099a5096365b637b341696087c69a	archive
+mission/code-purple-p0-burndown-taxonomy-20261012	4836c2fcbead8517d6de6cf89d55fe4ecc5a1aec	archive
+mission/w81-control-handover-20260921	8d131702b946c638a0eea4b315573a51f5a62207	archive
+pr1-w001-w005	222f478182019e3b9e70d994c42f5210d8f6b036	archive
+w104-abacus-dow-aht-control	5a1c0045102bd00fafce47aa2b131bfa3f0f5854	archive
+w329r2-hist-bd034-dow-exact-head	b62040dc47dc16f89754cff27ccfd809d2f05ece	archive

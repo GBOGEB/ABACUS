@@ -17,6 +17,8 @@ on:
       - '**/.bandit'
       - '**/.editorconfig'
       - '**/.gitignore'
+      # Governed policy read by scripts/ci/bandit_policy_gate.py.
+      - '.github/security/security.toml'
       - 'Dockerfile*'
       - 'docker-compose.yml'
       - '.dockerignore'
@@ -37,6 +39,8 @@ on:
       - '**/.bandit'
       - '**/.editorconfig'
       - '**/.gitignore'
+      # Governed policy read by scripts/ci/bandit_policy_gate.py.
+      - '.github/security/security.toml'
       - 'Dockerfile*'
       - 'docker-compose.yml'
       - '.dockerignore'
@@ -765,9 +769,19 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           python -m pip install --upgrade "setuptools>=83.0.0"
-          python -m pip install "bandit==1.9.4" safety
+          python -m pip install "bandit==1.9.4"
           python -m pip check
-          python -m pip show setuptools nltk
+          # Safety gets its own environment (#2853). Installed beside a
+          # filelock pin, pip fell back to Safety 3.2.3, which crashes on
+          # start, so nothing was scanned.
+          python -m venv "$RUNNER_TEMP/safety"
+          "$RUNNER_TEMP/safety/bin/pip" install "safety==3.8.1"
+          "$RUNNER_TEMP/safety/bin/pip" check
+
+      - name: Resolve the dependencies ABACUS installs
+        run: >-
+          python scripts/ci/dependency_inventory.py
+          --out dependency-inventory
 
       - name: Run Bandit
         id: bandit
@@ -789,7 +803,24 @@ jobs:
             echo "::error::Bandit scan failed or produced an invalid report."
             exit 2
           fi
-          exit "$bandit_status"
+          # The scan above stays repository-wide and its raw report is kept.
+          # Blocking follows the governed policy
+          # .github/security/security.toml
+          # (watch rules everywhere; medium+/medium+ otherwise; B101 waived in
+          # tests only) instead of Bandit's any-finding exit status (#1738).
+          set +e
+          python scripts/ci/bandit_policy_gate.py bandit-report.json \
+            --policy .github/security/security.toml \
+            --out bandit-policy-decision.json
+          gate_status=$?
+          set -e
+          echo "policy_gate_exit=$gate_status" >> "$GITHUB_OUTPUT"
+          if [[ "$gate_status" -gt 1 ]]; then
+            echo "scan_error=true" >> "$GITHUB_OUTPUT"
+            echo "::error::Bandit policy gate: unreadable report or policy."
+            exit 2
+          fi
+          exit "$gate_status"
 
       - name: Run Safety Check
         id: safety
@@ -797,8 +828,11 @@ jobs:
         shell: bash
         run: |
           # Keep Safety's failing exit status; retain diagnostics privately.
+          INVENTORY=dependency-inventory
           set +e
-          safety check --json > safety-report.json 2> safety-stderr.log
+          "$RUNNER_TEMP/safety/bin/safety" check --json \
+            -r "$INVENTORY/runtime.txt" -r "$INVENTORY/test.txt" \
+            > safety-report.json 2> safety-stderr.log
           status=$?
           set -e
           echo "Safety exit status: $status" >> "$GITHUB_STEP_SUMMARY"
@@ -860,8 +894,10 @@ jobs:
           name: security-reports
           path: |
             bandit-report.json
+            bandit-policy-decision.json
             safety-report.json
             safety-stderr.log
+            dependency-inventory/
             security-red-root-delta.json
           if-no-files-found: warn
 

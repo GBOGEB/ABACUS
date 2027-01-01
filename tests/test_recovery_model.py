@@ -48,6 +48,45 @@ def test_higher_peak_not_later_relief():
     assert high["t_relief_min"] <= low["t_relief_min"]
 
 
+MASS_KEYS = ("kg_recovered", "kg_vented", "kg_balloon", "kg_held", "kg_liquid_left")
+
+
+@pytest.mark.parametrize("blocked_in", [False, True])
+@pytest.mark.parametrize("peak", [0.05, 0.10, 0.112, 0.20, 0.25])
+def test_every_kilogram_is_accounted_for(peak, blocked_in):
+    cfg = Config()
+    row = simulate(peak, cfg, blocked_in=blocked_in)
+    # Each column is rounded to 0.1 kg.
+    assert sum(row[key] for key in MASS_KEYS) == pytest.approx(cfg.m_liq0_kg, abs=0.3)
+    assert all(row[key] >= 0.0 for key in MASS_KEYS)
+
+
+def test_compressor_cannot_recover_more_than_boils_off():
+    # Regression: a 112 g/s compressor on 50 g/s of boil-off used to report 793 kg
+    # recovered from a 400 kg inventory.
+    cfg = Config()
+    row = simulate(0.05, cfg)
+    boiled = cfg.m_liq0_kg - row["kg_liquid_left"]
+    assert boiled == pytest.approx(352.5, abs=0.2)
+    assert row["kg_recovered"] == pytest.approx(boiled, abs=0.2)
+
+
+def test_late_compressor_draws_the_pressure_back_down():
+    # The balloon fills and pressure rises before the compressor starts, then falls.
+    cfg = Config(comp_start_s=420.0)
+    row = simulate(0.10, cfg)
+    assert row["verdict"] == "RECOVERED"
+    assert cfg.p_suction_bar < row["p_peak_bar"] < cfg.p_open_bar
+    assert row["kg_held"] == 0.0
+    assert sum(row[key] for key in MASS_KEYS) == pytest.approx(cfg.m_liq0_kg, abs=0.3)
+
+
+def test_open_mass_balance_is_refused(monkeypatch):
+    monkeypatch.setattr(recovery_model, "MASS_TOL_REL", -1.0)
+    with pytest.raises(RuntimeError, match="LINE_S_MASS_BALANCE_OPEN"):
+        simulate(0.05, Config())
+
+
 def test_require_coolprop_fails_closed(monkeypatch):
     monkeypatch.setattr(recovery_model, "PropsSI", None)
 

@@ -1,16 +1,17 @@
 {
-  "timestamp": "2026-11-20T14:21:03.391983Z",
+  "timestamp": "2027-01-01T15:27:41.092302Z",
   "trigger": "push",
   "ref": "main",
-  "sha": "4f1d58bb7a3a",
-  "quality_score": 80.0,
-  "total_commits": 8518,
-  "recent_commits": 1223,
-  "python_files": 1806,
-  "test_files": 1023,
-  "total_loc": 396284,
+  "sha": "6482a9ffc87a",
+  "quality_score": 81.0,
+  "score_basis": "file-count and commit-activity proxy; not measured quality or coverage",
+  "total_commits": 8787,
+  "recent_commits": 202,
+  "python_files": 1835,
+  "test_files": 1038,
+  "total_loc": 402572,
   "html_docs": 45,
-  "markdown_docs": 1042,
+  "markdown_docs": 1044,
   "workflows": 224,
   "phase_scores": {
     "define": {
@@ -24,13 +25,13 @@
       "weight": 20
     },
     "analyze": {
-      "files": 201,
+      "files": 203,
       "score": 100,
       "weight": 20
     },
     "improve": {
-      "files": 9,
-      "score": 45,
+      "files": 10,
+      "score": 50,
       "weight": 20
     },
     "control": {

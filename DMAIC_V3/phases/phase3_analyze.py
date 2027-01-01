@@ -428,9 +428,6 @@ if __name__ == "__main__":
 
     sys.path.insert(0, str(Path(__file__).parent.parent.parent))
 
-    from DMAIC_V3.config import DMAICConfig
-    from DMAIC_V3.core.state import StateManager
-
     config = DMAICConfig()
     state_manager = StateManager(config)
     phase3 = Phase3Analyze(config, state_manager)

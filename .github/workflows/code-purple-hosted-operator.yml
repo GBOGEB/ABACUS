@@ -1,3 +1,4 @@
+# yamllint disable rule:line-length
 name: CODE PURPLE Hosted Operator Flight
 run-name: Hosted / ${{ inputs.profile || 'page-qa' }} / ${{ inputs.expected_main_sha || github.sha }}
 on:
@@ -71,8 +72,16 @@ jobs:
       - name: Preserve sole Pages publisher
         run: |
           set -euo pipefail
-          test -f .github/workflows/deploy-docs.yml
-          grep -q 'actions/deploy-pages' .github/workflows/deploy-docs.yml
+          # deploy-docs.yml publishes through the hub's shared deploy workflow,
+          # pinned to a commit. No other workflow here may publish to Pages.
+          cd .github/workflows
+          shared='GBOGEB/pipeline-automation-hub/.github/workflows/'
+          shared+='jade-reusable-deploy.yml'
+          grep -Eq "^ +uses: ${shared}@[0-9a-f]{40}( |$)" deploy-docs.yml
+          grep -Eq '^ +target: pages$' deploy-docs.yml
+          publishers="$(grep -rlE \
+            "^ +(- )?uses: (actions/deploy-pages|${shared})@" .)"
+          test "$publishers" = ./deploy-docs.yml
       - name: Report not admitted or published
         if: always()
         run: echo 'Page QA is not deployment or merge admission.' >> "$GITHUB_STEP_SUMMARY"

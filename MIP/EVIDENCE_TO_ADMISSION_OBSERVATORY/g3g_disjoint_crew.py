@@ -222,12 +222,12 @@ def assess(payload: dict) -> dict:
                 and fp in occurrence_counts
                 else occurrence_counts.get(fp, 0) + occurrences
             )
-    status = {x["state"]: sum(l["state"] == x["state"] for l in lanes) for x in lanes}
+    status = {x["state"]: sum(y["state"] == x["state"] for y in lanes) for x in lanes}
     ready = [
-        l["id"]
-        for l in lanes
-        if l["state"] == "READ_ONLY_PROBE"
-        and all(table[d]["state"] == "NATIVE_PASS" for d in l["depends_on"])
+        x["id"]
+        for x in lanes
+        if x["state"] == "READ_ONLY_PROBE"
+        and all(table[d]["state"] == "NATIVE_PASS" for d in x["depends_on"])
     ]
     return {
         "schema": "codepurple.g3g_disjoint_receipt.v1",

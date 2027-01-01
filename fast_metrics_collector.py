@@ -70,7 +70,9 @@ class FastMetricsCollector:
 
                 # Calculate hash
                 with open(py_file, "rb") as f:
-                    file_hash = hashlib.md5(f.read()).hexdigest()[:12]
+                    file_hash = hashlib.md5(
+                        f.read(), usedforsecurity=False
+                    ).hexdigest()[:12]
                 file_hashes[file_hash].append(rel_path)
 
                 # Count lines and check for version header

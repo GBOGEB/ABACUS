@@ -10,7 +10,9 @@ on:
   workflow_dispatch:
     inputs:
       list:
-        description: Branch list (TSV) under governance/branch_hygiene/
+        description: >-
+          Branch list (.tsv) or queue of lists (.queue)
+          under governance/branch_hygiene/
         required: true
         default: governance/branch_hygiene/W1_DELETE_MERGED_20261011.tsv
       execute:
@@ -85,8 +87,14 @@ jobs:
           import os
           from pathlib import Path
           root = Path(os.environ["RUNNER_TEMP"])
-          receipts = [json.loads((root / x).read_text()) for x in ("bdq-w1.json", "bdq-w2.json")]
-          if any(r["mode"] != "dry_run" or r["deleted"] != 0 or r["listed"] != 3 for r in receipts):
+          receipts = [
+              json.loads((root / x).read_text())
+              for x in ("bdq-w1.json", "bdq-w2.json")
+          ]
+          if any(
+              r["mode"] != "dry_run" or r["deleted"] != 0 or r["listed"] != 3
+              for r in receipts
+          ):
               raise SystemExit("read-only sample contract failed")
           proof = {
               "schema": "abacus.bdq.hygiene.readonly.sample.v1",
@@ -101,8 +109,13 @@ jobs:
               "errors": sum(r["errors"] for r in receipts),
               "deleted": 0,
           }
-          (root / "bdq-sample-manifest.json").write_text(json.dumps(proof, sort_keys=True, indent=2) + "\n")
-          print(f"Sample {proof['sampled']}: eligible {proof['eligible']}, skipped {proof['skipped']}, errors {proof['errors']}; deleted 0")
+          (root / "bdq-sample-manifest.json").write_text(
+              json.dumps(proof, sort_keys=True, indent=2) + "\n"
+          )
+          print(
+              f"Sample {proof['sampled']}: eligible {proof['eligible']}, "
+              f"skipped {proof['skipped']}, errors {proof['errors']}; deleted 0"
+          )
           PY
       - if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
@@ -137,7 +150,10 @@ jobs:
           set -euo pipefail
           case "$LIST" in
             governance/branch_hygiene/*.tsv) ;;
-            *) echo "list must be under governance/branch_hygiene/"; exit 1;;
+            governance/branch_hygiene/*.queue) ;;
+            *)
+              echo "list must be a .tsv or .queue in governance/branch_hygiene/"
+              exit 1;;
           esac
           flag=""; [ "$EXECUTE" = "true" ] && flag="--execute"
           receipt="$RUNNER_TEMP/branch-hygiene-receipt.json"
@@ -152,9 +168,19 @@ jobs:
           print(f"Listed {d['listed']}, lossless {d['eligible']}, "
                 f"deleted {d['deleted']}, skipped {d['skipped']}, "
                 f"errors {d['errors']}.\n")
+          for name in d.get("lists", []):
+              rs = [r for r in d["results"] if r.get("list") == name]
+              print(f"- `{name}`: listed {len(rs)}, "
+                    f"lossless {sum(r['action'] == 'delete' for r in rs)}, "
+                    f"deleted {sum(bool(r.get('deleted')) for r in rs)}")
+          print()
           for r in d["results"]:
               if r["action"] in ("skip", "error"):
-                  print(f"- {r['action']} `{r['branch']}`: {r['reason']}")
+                  print(
+                      f"- {r['action']} `{r['branch']}` "
+                      f"({r.get('list', '')}): "
+                      f"{r['reason']}"
+                  )
           PY
           exit "$status"
       - if: always()

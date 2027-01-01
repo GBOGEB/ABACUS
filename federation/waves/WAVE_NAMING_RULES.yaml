@@ -41,7 +41,9 @@ uniqueness:
   retired_reuse: forbidden
 
 numbering:
-  # New key = max(claimed or observed in namespace) + 1.
+  # New keys run contiguously above the observed maximum of the namespace
+  # (W010 first in an empty federation). next_free is the first number there
+  # that nobody has claimed; a claim beyond that gap is N2_SKIP.
   allocation: next_free
   # A lower number may be claimed only if it is already observed.
   backfill: observed_only
