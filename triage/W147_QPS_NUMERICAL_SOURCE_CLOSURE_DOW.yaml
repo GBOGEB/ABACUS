@@ -52,7 +52,8 @@ source_bound_invCOP_diagnostics:
   invCOP_contract: HELD_IN_QPS_CHILD
   expected_invCOP_SAT: HELD_IN_QPS_CHILD
   U_invCOP_SAT: HELD_IN_QPS_CHILD
-  analytical_conclusion: OFFER12_IS_INTERNALLY_REPRODUCED_WITHOUT_A_FICTITIOUS_BASELOAD
+  analytical_conclusion: >-
+    OFFER12_IS_INTERNALLY_REPRODUCED_WITHOUT_A_FICTITIOUS_BASELOAD
 
 SAT_projection:
   capacity_test:
@@ -73,7 +74,8 @@ HP_projection:
   aggregate_2KOP: HELD_IN_QPS_CHILD
   owner_normal_frequency_Hz: 56.0
   selected_package: HELD_IN_QPS_CHILD
-  dedicated_oil_pump_hypothesis: REJECT_GENERIC_PACKAGE_CLARIFICATION_SAYS_NOT_REQUIRED
+  dedicated_oil_pump_hypothesis: >-
+    REJECT_GENERIC_PACKAGE_CLARIFICATION_SAYS_NOT_REQUIRED
   max_reference: HELD_IN_QPS_CHILD
   identifiable_fixed_baseload_from_current_evidence: false
   reason: no_same_state_motor_VFD_auxiliary_split_or_three_point_intercept
@@ -93,7 +95,11 @@ reverse_pressure_ranking:
     item: SAT_E3_APPROVED_INVCOP_PROCEDURE_AND_EXECUTED_RECEIPT
     qps_issue: 1021
     expected_information_gain: VERY_HIGH
-    closes: [numerator_boundary, denominator_execution, uncertainty, final_acceptance_semantics]
+    closes:
+      - numerator_boundary
+      - denominator_execution
+      - uncertainty
+      - final_acceptance_semantics
   - rank: 2
     item: LICENSED_HEPAK_NUMERICAL_RECEIPT
     qps_issue: 663
@@ -103,7 +109,10 @@ reverse_pressure_ranking:
     item: HP_56HZ_SAME_STATE_E2_DECOMPOSITION
     qps_issue: 1022
     expected_information_gain: HIGH
-    closes: [dominant_consumer_efficiency, HP_auxiliary_split, baseload_identifiability]
+    closes:
+      - dominant_consumer_efficiency
+      - HP_auxiliary_split
+      - baseload_identifiability
   - rank: 4
     item: PVPS_SAME_STATE_E2_DECOMPOSITION
     qps_issues: [553, 962]
