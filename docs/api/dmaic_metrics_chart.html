@@ -25,10 +25,10 @@
     <span class="qs">81.0/100</span>
   </h1>
   <div class="sub">
-    SHA: 6482a9ffc87a ·
-    Generated: 2027-01-01 15:27:41 UTC ·
-    Commits (30d): 202 /
-    8787 total
+    SHA: b857a69d6d44 ·
+    Generated: 2027-01-01 18:32:11 UTC ·
+    Commits (30d): 233 /
+    8871 total
   </div>
 </div>
 <div class="charts">
@@ -40,7 +40,7 @@
 <script>
 const phases   = ["Define", "Measure", "Analyze", "Improve", "Control"];
 const scores   = [100, 100, 100, 50, 5];
-const files    = [23, 87, 203, 10, 1];
+const files    = [23, 87, 218, 10, 1];
 const radarScores = [...scores, scores[0]];
 const radarLabels = [...phases, phases[0]];
 
@@ -80,14 +80,14 @@ Plotly.newPlot('coverage', [{
 }, {responsive:true});
 
 const meta = {
-  'Total commits':    8787,
-  'Recent (30d)':     202,
-  'Python files':     1835,
-  'Test files':       1038,
+  'Total commits':    8871,
+  'Recent (30d)':     233,
+  'Python files':     1866,
+  'Test files':       1051,
   'HTML docs':        45,
-  'Markdown docs':    1044,
-  'Workflows':        224,
-  'Total LOC':        402572,
+  'Markdown docs':    1045,
+  'Workflows':        225,
+  'Total LOC':        412064,
 };
 Plotly.newPlot('activity', [{
   type:'bar', x:Object.keys(meta), y:Object.values(meta),
