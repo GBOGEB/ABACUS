@@ -45,8 +45,8 @@ else:
     inv = icd["hp_config_invariance_check_kW"]
     if abs(inv["HP_CFG_3_OF_4"] - inv["HP_CFG_4_OF_4"]) > 0.5:
         fail(f"HP fleet power not config-invariant: {inv}")
-    if icd["nominal_anchor_mdot_HP_total_g_s"] != 326:
-        fail("ICD nominal anchor must be 326 g/s HP total")
+    if icd["nominal_anchor_mdot_HP_total_g_s"] != 200:
+        fail("ICD nominal anchor must be the generic 200 g/s HP total")
     pvps = icd["pvps"]
     if "OPEN" not in pvps.get("running_count_status", ""):
         fail("PVPS running count must be flagged OPEN, not closed")

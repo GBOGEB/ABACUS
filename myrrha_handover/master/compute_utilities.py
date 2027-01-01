@@ -12,8 +12,8 @@ Binding rule (W52 ICD): HP flow and B flow are SEPARATE drivers and are never
 summed into a single sizing flow. HP duty tracks mdot_HP_total; PVPS duty tracks
 mdot_B. This module keeps them separate throughout.
 
-All ICD anchors come from master/icd_inputs.yaml (a read-only projection of the
-private SSOT). This module must NOT introduce an isothermal/efficiency electrical
+All ICD anchors come from master/icd_inputs.yaml (generic inputs; the
+controlled values are in the private SSOT). This module must NOT introduce an isothermal/efficiency electrical
 basis, and must NOT conflate HP and B flows.
 
 Run standalone to emit the icd_bound_utilities JSON block:
@@ -102,7 +102,7 @@ def pvps_fleet(n_running: int, icd: dict) -> dict:
         "motor_power_kW_each": kW_each,
         "fleet_motor_power_kW": round(kW_each * n_running, 1),
         "table19_envelope_note":
-            "Electrical ICD shows ~150 kW/station x4 vs ONE 150 kW Table 19 row -- conflict EL-R04 OPEN",
+            "PVPS station supply differs between the offer diagram and owner Table 19 -- conflict EL-R04 OPEN",
     }
 
 
@@ -140,7 +140,7 @@ def build_utilities(icd: dict) -> dict:
 
     # low-flow scaling table (HP driver only), 3-of-4 unless infeasible then 4-of-4
     scaling = []
-    for total in [25, 50, 100, 150, 200, 250, 300, 326, 350]:
+    for total in [25, 50, 100, 150, 200, 250, 300, 350]:
         row = {"mdot_HP_total_g_s": total}
         for units in (3, 4):
             fl = hp_fleet(total, units, icd)
