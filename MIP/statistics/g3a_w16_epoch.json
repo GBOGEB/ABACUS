@@ -62,23 +62,24 @@
       "role": "kpi"
     },
     "cicd_github_orchestrator.py": {
-      "blob": "82a9a707115c58721a2c13c41a7b7baebde6b2c1",
+      "blob": "1161a86cd96b84b604f1ccfc5cf511df255fe217",
       "branches": {
-        "3.11": 98,
-        "3.12": 98,
-        "3.13": 98,
-        "3.14": 98,
-        "3.15": 98
+        "3.11": null,
+        "3.12": null,
+        "3.13": null,
+        "3.14": null,
+        "3.15": null
       },
-      "category": "carried",
+      "category": "main_drift_repinned",
       "covered": {
-        "3.11": 23,
-        "3.12": 23,
-        "3.13": 23,
-        "3.14": 23,
-        "3.15": 23
+        "3.11": null,
+        "3.12": null,
+        "3.13": null,
+        "3.14": null,
+        "3.15": null
       },
-      "floor": 23,
+      "floor": null,
+      "previous_blob": "82a9a707115c58721a2c13c41a7b7baebde6b2c1",
       "role": "kpi"
     },
     "scripts/g3a_bounded_mission.py": {
@@ -106,10 +107,11 @@
   "lineage": [
     "G3A_W16_V2_PHASE4_REPAIRED",
     "G3A_W16_V3_MAIN_44CACCF7",
-    "G3A_W16_V4_MAIN_88F13A78"
+    "G3A_W16_V4_MAIN_88F13A78",
+    "G3A_W16_V5_MAIN_10861497"
   ],
   "min_tests": 121,
-  "pinned_main_sha": "108614976a1eb798e0e218046b8001c0867b65e6",
+  "pinned_main_sha": "f745f2728182d6e6eb92d30fcc49f9312855c799",
   "pythons": [
     "3.11",
     "3.12",
@@ -118,12 +120,12 @@
     "3.15"
   ],
   "schema": "code-purple.g3a.w16.epoch.v1",
-  "source_epoch": "G3A_W16_V5_MAIN_10861497",
-  "status": "PINNED",
+  "source_epoch": "G3A_W16_V6_MAIN_F745F272",
+  "status": "PENDING_NATIVE_MEASUREMENT",
   "workflows": {
     "by_cluster": {
       "automation": 13,
-      "bridge_federation": 21,
+      "bridge_federation": 22,
       "ci_governance": 4,
       "core_test": 23,
       "delivery": 8,
@@ -134,18 +136,18 @@
       "legacy": 2,
       "runtime_governance": 31,
       "security": 14,
-      "specialised": 48,
-      "statistics": 20
+      "specialised": 47,
+      "statistics": 21
     },
     "by_lifecycle": {
-      "manual": 6,
+      "manual": 7,
       "post_merge": 14,
       "pr_domain": 174,
       "pr_fast": 13,
       "retire": 1,
       "scheduled": 15
     },
-    "population": 223,
+    "population": 224,
     "unclassified": []
   }
 }
