@@ -371,7 +371,7 @@ def rtm_text(source: str, seed: int) -> str:
 def relabel(report: str) -> str:
     """Report text or template that says what it holds. Refuses one it does not recognize."""
     for claim, honest in REPORT_CLAIMS.items():
-        if report.count(claim) != 1:
+        if report.count(claim) + report.count(honest) != 1:
             raise TwinError("the RTM report no longer has the sentence to replace")
         report = report.replace(claim, honest)
     return report.replace(REPORT_HEAD, REPORT_HEAD.replace("\n", f"\n\n{MARKER}.\n", 1))
