@@ -21,7 +21,7 @@ keb_ingress:
   contract: triage/W145_QPS_NUMERICAL_DOV_KEB_REENTRY.yaml
   rule: typed_semantics_and_provenance_only
 
-# HELD_IN_QPS_CHILD marks a value held in the private QPS repository. It is not zero and not unknown.
+# HELD_IN_QPS_CHILD marks a value held in the private QPS repository.
 controlled_numerical_view:
   bidder_invCOP_2K_OP:
     Qeq_kW_4p5K: HELD_IN_QPS_CHILD

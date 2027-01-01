@@ -31,7 +31,7 @@ analytical_gate_matrix:
   - {gate: formal_invCOP_SAT, state: WITHHELD}
   - {gate: global_project_DoV, state: WITHHELD}
 
-# HELD_IN_QPS_CHILD marks a value held in the private QPS repository. It is not zero and not unknown.
+# HELD_IN_QPS_CHILD marks a value held in the private QPS repository.
 source_bound_invCOP_diagnostics:
   Qeq_kW_4p5K: HELD_IN_QPS_CHILD
   denominator_terms_kW:

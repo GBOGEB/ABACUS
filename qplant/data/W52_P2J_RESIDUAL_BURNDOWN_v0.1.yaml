@@ -15,7 +15,8 @@ baseline:
 score:
   closed: 0
   total: 5
-  rule: a_gate_closes_only_on_numeric_residual_plus_tolerance_plus_source_bound_inputs
+  rule: >-
+    a_gate_closes_only_on_numeric_residual_plus_tolerance_plus_source_bound_inputs
 
 residual_gates:
   - gate: 1
@@ -29,7 +30,8 @@ residual_gates:
     known:
       A_g_s: 10.0
       W_g_s: 1.0
-    next_action: recover_exact_B_flow_at_same_QCELL_boundary_then_execute_A_minus_B_minus_W
+    next_action: >-
+      recover_exact_B_flow_at_same_QCELL_boundary_then_execute_A_minus_B_minus_W
 
   - gate: 2
     id: ENERGY_CLOSURE
@@ -46,7 +48,8 @@ residual_gates:
     known:
       qcell_heat_W: 200
       thermal_shield_heat_W: 2100
-    next_action: populate_validated_property_states_and_run_QCELL_plus_TS_enthalpy_balances
+    next_action: >-
+      populate_validated_property_states_and_run_QCELL_plus_TS_enthalpy_balances
 
   - gate: 3
     id: STATE_CONSISTENCY
@@ -61,7 +64,8 @@ residual_gates:
       - HP_DESIGN_REFERENCE_GENERATION
     controlled_mismatch:
       - HP_NOMINAL_VS_MAXIMUM
-    next_action: bind_each_source_state_to_exact_physical_node_before_numeric_comparison
+    next_action: >-
+      bind_each_source_state_to_exact_physical_node_before_numeric_comparison
 
   - gate: 4
     id: EQUIPMENT_POWER_CLOSURE
@@ -78,7 +82,8 @@ residual_gates:
       - B_return_flow_for_PVPS
       - PVPS_suction_discharge_state
       - PVPS_capacity_power_curve
-    next_action: predict_HP_and_PVPS_independently_then_compare_to_the_references
+    next_action: >-
+      predict_HP_and_PVPS_independently_then_compare_to_the_references
 
   - gate: 5
     id: HEPAK_REFERENCE
@@ -88,7 +93,8 @@ residual_gates:
     blocking_input:
       - frozen_independent_HEPAK_reference
     current_status: MISSING_FROZEN_INDEPENDENT_REFERENCE
-    next_action: recover_versioned_source_bound_HEPAK_or_equivalent_low_temperature_reference
+    next_action: >-
+      recover_versioned_source_bound_HEPAK_or_equivalent_low_temperature_reference
 
 priority:
   first_target: MASS_CLOSURE
@@ -100,5 +106,11 @@ priority:
 
 reporting_contract:
   headline: "QPLANT helium residual closure: N/5"
-  per_gate_fields: [status, residual, tolerance, source_coverage, dominant_blocker, next_action]
+  per_gate_fields:
+    - status
+    - residual
+    - tolerance
+    - source_coverage
+    - dominant_blocker
+    - next_action
   formal_compliance_credit_delta: 0

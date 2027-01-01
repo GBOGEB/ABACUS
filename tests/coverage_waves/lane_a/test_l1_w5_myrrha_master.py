@@ -26,20 +26,20 @@ def icd():
 
 
 def test_hp_linear_laws(icd):
-    assert cu.hp_per_unit_power_kW(90.0, icd) == pytest.approx(240)
-    assert cu.hp_per_unit_power_kW(45.0, icd) == pytest.approx(120)
-    assert cu.hp_per_unit_recoverable_kW(90.0, icd) == pytest.approx(180)
-    assert cu.hp_frequency_Hz(90.0, icd) == pytest.approx(72.0)
-    assert cu.hp_frequency_Hz(45.0, icd) == pytest.approx(36.0)
+    assert cu.hp_per_unit_power_kW(112.0, icd) == pytest.approx(357)
+    assert cu.hp_per_unit_power_kW(56.0, icd) == pytest.approx(178.5)
+    assert cu.hp_per_unit_recoverable_kW(112.0, icd) == pytest.approx(229)
+    assert cu.hp_frequency_Hz(112.0, icd) == pytest.approx(72.0)
+    assert cu.hp_frequency_Hz(56.0, icd) == pytest.approx(36.0)
 
 
 def test_hp_fleet_feasible_and_infeasible(icd):
-    ok = cu.hp_fleet(200, 3, icd)
+    ok = cu.hp_fleet(326, 3, icd)
     assert ok["feasible"] is True and ok["feasibility_note"] == "OK"
-    assert ok["flow_per_unit_g_s"] == pytest.approx(66.667)
-    assert ok["fleet_input_power_kW"] == pytest.approx(round(240 * 200 / 90, 1))
+    assert ok["flow_per_unit_g_s"] == pytest.approx(108.667)
+    assert ok["fleet_input_power_kW"] == pytest.approx(round(357 * 326 / 112, 1))
     assert ok["fleet_residual_heat_kW"] == pytest.approx(
-        round((240 - 180) * 200 / 90, 1)
+        round((357 - 229) * 326 / 112, 1)
     )
     too_fast = cu.hp_fleet(350, 3, icd)
     assert too_fast["feasible"] is False
@@ -69,7 +69,7 @@ def test_cooling_water_flow(icd):
 
 def test_build_utilities_structure(icd):
     block = cu.build_utilities(icd)
-    assert block["nominal_anchor_mdot_HP_total_g_s"] == 200
+    assert block["nominal_anchor_mdot_HP_total_g_s"] == 326
     configs = block["hp_configurations_at_anchor"]
     assert set(configs) == {"HP_CFG_3_OF_4", "HP_CFG_4_OF_4"}
     inv = block["hp_config_invariance_check_kW"]
@@ -86,7 +86,7 @@ def test_main_prints_json(monkeypatch, capsys):
     monkeypatch.setattr(sys, "argv", ["compute_utilities.py"])
     assert cu.main() == 0
     assert (
-        json.loads(capsys.readouterr().out)["nominal_anchor_mdot_HP_total_g_s"] == 200
+        json.loads(capsys.readouterr().out)["nominal_anchor_mdot_HP_total_g_s"] == 326
     )
 
 
@@ -107,10 +107,10 @@ def test_main_write_patches_data(tmp_path, monkeypatch, capsys, with_pvps):
 def _good_icd_block():
     return {
         "hp_config_invariance_check_kW": {
-            "HP_CFG_3_OF_4": 533.3,
-            "HP_CFG_4_OF_4": 533.3,
+            "HP_CFG_3_OF_4": 1039.1,
+            "HP_CFG_4_OF_4": 1039.1,
         },
-        "nominal_anchor_mdot_HP_total_g_s": 200,
+        "nominal_anchor_mdot_HP_total_g_s": 326,
         "pvps": {"running_count_status": "OPEN (PVPS-RUN-COUNT)"},
     }
 
@@ -187,7 +187,7 @@ def test_validator_inconsistent_block_fails(tmp_path, monkeypatch):
     )
     assert code == 1
     assert len(report["failures"]) == 3
-    assert any("200" in f for f in report["failures"])
+    assert any("326" in f for f in report["failures"])
     assert any("OPEN" in f for f in report["failures"])
 
 

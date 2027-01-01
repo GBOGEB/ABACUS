@@ -35,7 +35,9 @@ execution_gate:
 
 residual_burndown:
   current_strict_score: "0/5"
-  pass_effect: "first independent numerical energy residual may earn 1/5 only if governed tolerance passes"
+  pass_effect: >-
+    first independent numerical energy residual may earn 1/5 only if governed
+    tolerance passes
   mass_gate_remains_open: true
 
 source_recovery_priority:

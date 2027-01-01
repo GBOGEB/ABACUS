@@ -438,7 +438,7 @@ def test_p05s_flash_receipt(capsys):
     assert bnd["outlet_local_QCELL"]["P_mbar_abs"] == 31.0
     assert bnd["outlet_local_QCELL"]["T_sat_K"] == 2.5
     cases = out["A_flow_cases"]
-    assert [c["A_g_s"] for c in cases] == [39.18, 43.10, 47.0, 50.0, 60.0]
+    assert [c["A_g_s"] for c in cases] == [39.18, 45.0, 47.0, 50.0, 60.0]
     for case in cases:
         assert case["JT_flash_g_s"] == pytest.approx(case["A_g_s"] * 0.35)
         assert case["JT_flash_g_s"] + case["post_flash_liquid_g_s"] == pytest.approx(

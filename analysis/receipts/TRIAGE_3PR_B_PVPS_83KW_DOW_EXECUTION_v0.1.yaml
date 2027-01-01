@@ -4,9 +4,11 @@ role: ABACUS_DOW
 status: HELD_IN_QPS_CHILD
 authority: POINTER_ONLY
 held_at:
-  original: GBOGEB/cryoplant-project:quarantine/ABACUS/offer_evidence/analysis/receipts/TRIAGE_3PR_B_PVPS_83KW_DOW_EXECUTION_v0.1.yaml
+  original: >-
+    GBOGEB/cryoplant-project:quarantine/ABACUS/offer_evidence/analysis/receipts/TRIAGE_3PR_B_PVPS_83KW_DOW_EXECUTION_v0.1.yaml
   git_blob: 9b9a1daaef92f3496e5237610b5ed93b2a0149a0
 recommendation: DEFER
 formal_engineering_effect: 0
-note: The working evidence is held in the private QPS repository. This pointer makes no engineering claim
-  and closes no gate.
+note: >-
+  The working evidence is held in the private QPS repository. This pointer makes
+  no engineering claim and closes no gate.

@@ -5,9 +5,11 @@ keb_pr: GBOGEB/CODEX#414
 status: HELD_IN_QPS_CHILD
 authority: POINTER_ONLY
 held_at:
-  original: GBOGEB/cryoplant-project:quarantine/ABACUS/offer_evidence/federation/qps/W57_P02_PVPS_83KW_DOW_CHALLENGE_v0.1.yaml
+  original: >-
+    GBOGEB/cryoplant-project:quarantine/ABACUS/offer_evidence/federation/qps/W57_P02_PVPS_83KW_DOW_CHALLENGE_v0.1.yaml
   git_blob: 42a59459f1990b9e200f21a1663869e21742dcda
 recommendation_to_keb: DEFER
 engineering_credit_delta: 0
-note: The working evidence is held in the private QPS repository. This pointer makes no engineering claim
-  and closes no gate.
+note: >-
+  The working evidence is held in the private QPS repository. This pointer makes
+  no engineering claim and closes no gate.

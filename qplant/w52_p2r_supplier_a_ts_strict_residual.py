@@ -58,6 +58,8 @@ def report() -> dict:
         "SUPPLIER_A_QUOTED_DELTA_H_CROSSCHECK_PASS" if crosscheck_pass else "FAIL"
     )
     strict_pass = False
+    independence_pass = False
+
     return {
         "schema": "qps-w52-p2r-supplier-a-ts-strict-residual/v2",
         "source_state": {
@@ -86,7 +88,7 @@ def report() -> dict:
             "numeric_property_crosscheck": independent_numeric_reference_status,
             "flow_independence": independent_flow_status,
             "contract_table9_flow": "approximate design flow; useful corroboration but not an exact independent operating flow",
-            "pass": False,
+            "pass": independence_pass,
         },
         "strict_residual": {
             "status": "PASS" if strict_pass else "DEFER_DERIVED_FLOW_NOT_INDEPENDENT",

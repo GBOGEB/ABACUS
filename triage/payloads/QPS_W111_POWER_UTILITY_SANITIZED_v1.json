@@ -1,5 +1,5 @@
 {
-  "payload_sha256": "616f570e4faf15b982e70bc779564de621b5914300d6f843bea09c6778eb6d56",
+  "payload_sha256": "511fc371cf5d3301fc18e0f1863c8dd2f113d840d1bb2b1d08a2f2a5ca9b9b73",
   "canonicalization": "json.dumps(payload_body,sort_keys=True,separators=(',',':'),ensure_ascii=True)",
   "payload_body": {
     "schema_version": "qps-w111-power-utility-payload/1.0.0",
@@ -34,19 +34,19 @@
       ]
     },
     "atoms": [
-      {"id": "LKT_HP_FREQUENCY_2KOP", "value": 50.0, "unit": "Hz", "evidence_class": "OWNER_CONFIRMED_IMMUTABLE_PROJECT_INPUT", "source_pointer": "GENERIC_SYNTHETIC_NOT_PROJECT_DATA"},
-      {"id": "LKT_HP_TOTAL_FLOW_2KOP", "value": 200.0, "unit": "g/s", "evidence_class": "CURRENT_BIDDER_SOURCE_PDF", "source_pointer": "GENERIC_SYNTHETIC_NOT_PROJECT_DATA"},
-      {"id": "LKT_HP_FLOW_EACH_2KOP", "value": 50.0, "unit": "g/s", "evidence_class": "DERIVED_CHILD_ANALYSIS", "source_pointer": "GENERIC_SYNTHETIC_NOT_PROJECT_DATA"},
-      {"id": "LKT_HP_P1", "value": 1.0, "unit": "bara", "evidence_class": "OWNER_CONFIRMED_IMMUTABLE_PROJECT_INPUT", "source_pointer": "GENERIC_SYNTHETIC_NOT_PROJECT_DATA"},
-      {"id": "LKT_HP_P2", "value": 10.0, "unit": "bara", "evidence_class": "OWNER_CONFIRMED_IMMUTABLE_PROJECT_INPUT", "source_pointer": "GENERIC_SYNTHETIC_NOT_PROJECT_DATA"},
-      {"id": "LKT_HP_ELECTRICAL_2KOP", "value": 480.0, "unit": "kW", "evidence_class": "CURRENT_BIDDER_SOURCE_PDF", "source_pointer": "GENERIC_SYNTHETIC_NOT_PROJECT_DATA"},
-      {"id": "LKT_PVPS_ELECTRICAL_2KOP", "value": 50.0, "unit": "kW", "evidence_class": "CURRENT_BIDDER_SOURCE_PDF", "source_pointer": "GENERIC_SYNTHETIC_NOT_PROJECT_DATA"},
-      {"id": "LKT_CC_ELECTRICAL_2KOP", "value": 10.0, "unit": "kW", "evidence_class": "CURRENT_BIDDER_SOURCE_PDF", "source_pointer": "GENERIC_SYNTHETIC_NOT_PROJECT_DATA"},
-      {"id": "LKT_INV_COP_QEQ_MARGIN", "value": 2.0, "unit": "kW_eq_4p5K", "evidence_class": "DERIVED_CHILD_ANALYSIS", "source_pointer": "GENERIC_SYNTHETIC_NOT_PROJECT_DATA"},
-      {"id": "LKT_INV_COP_REFERENCE", "value": 300.0, "unit": "W_per_W", "evidence_class": "CURRENT_WORKING_SSOT", "source_pointer": "GENERIC_SYNTHETIC_NOT_PROJECT_DATA"},
-      {"id": "LKT_INV_COP_IMPLIED_TOTAL_ELECTRICAL", "value": 600.0, "unit": "kW", "evidence_class": "DERIVED_CHILD_ANALYSIS", "source_pointer": "GENERIC_SYNTHETIC_NOT_PROJECT_DATA"},
-      {"id": "LKT_CONTROLLED_OPERATING_SUBTOTAL", "value": 540.0, "unit": "kW", "evidence_class": "DERIVED_CHILD_ANALYSIS", "source_pointer": "GENERIC_SYNTHETIC_NOT_PROJECT_DATA"},
-      {"id": "LKT_UNRECONCILED_ELECTRICAL", "value": 60.0, "unit": "kW", "evidence_class": "UNKNOWN", "source_pointer": "GENERIC_SYNTHETIC_NOT_PROJECT_DATA"}
+      {"id": "SUPPLIER_B_HP_FREQUENCY_2KOP", "value": 50.0, "unit": "Hz", "evidence_class": "OWNER_CONFIRMED_IMMUTABLE_PROJECT_INPUT", "source_pointer": "GENERIC_SYNTHETIC_NOT_PROJECT_DATA"},
+      {"id": "SUPPLIER_B_HP_TOTAL_FLOW_2KOP", "value": 200.0, "unit": "g/s", "evidence_class": "CURRENT_BIDDER_SOURCE_PDF", "source_pointer": "GENERIC_SYNTHETIC_NOT_PROJECT_DATA"},
+      {"id": "SUPPLIER_B_HP_FLOW_EACH_2KOP", "value": 50.0, "unit": "g/s", "evidence_class": "DERIVED_CHILD_ANALYSIS", "source_pointer": "GENERIC_SYNTHETIC_NOT_PROJECT_DATA"},
+      {"id": "SUPPLIER_B_HP_P1", "value": 1.0, "unit": "bara", "evidence_class": "OWNER_CONFIRMED_IMMUTABLE_PROJECT_INPUT", "source_pointer": "GENERIC_SYNTHETIC_NOT_PROJECT_DATA"},
+      {"id": "SUPPLIER_B_HP_P2", "value": 10.0, "unit": "bara", "evidence_class": "OWNER_CONFIRMED_IMMUTABLE_PROJECT_INPUT", "source_pointer": "GENERIC_SYNTHETIC_NOT_PROJECT_DATA"},
+      {"id": "SUPPLIER_B_HP_ELECTRICAL_2KOP", "value": 480.0, "unit": "kW", "evidence_class": "CURRENT_BIDDER_SOURCE_PDF", "source_pointer": "GENERIC_SYNTHETIC_NOT_PROJECT_DATA"},
+      {"id": "SUPPLIER_B_PVPS_ELECTRICAL_2KOP", "value": 50.0, "unit": "kW", "evidence_class": "CURRENT_BIDDER_SOURCE_PDF", "source_pointer": "GENERIC_SYNTHETIC_NOT_PROJECT_DATA"},
+      {"id": "SUPPLIER_B_CC_ELECTRICAL_2KOP", "value": 10.0, "unit": "kW", "evidence_class": "CURRENT_BIDDER_SOURCE_PDF", "source_pointer": "GENERIC_SYNTHETIC_NOT_PROJECT_DATA"},
+      {"id": "SUPPLIER_B_INV_COP_QEQ_MARGIN", "value": 2.0, "unit": "kW_eq_4p5K", "evidence_class": "DERIVED_CHILD_ANALYSIS", "source_pointer": "GENERIC_SYNTHETIC_NOT_PROJECT_DATA"},
+      {"id": "SUPPLIER_B_INV_COP_REFERENCE", "value": 300.0, "unit": "W_per_W", "evidence_class": "CURRENT_WORKING_SSOT", "source_pointer": "GENERIC_SYNTHETIC_NOT_PROJECT_DATA"},
+      {"id": "SUPPLIER_B_INV_COP_IMPLIED_TOTAL_ELECTRICAL", "value": 600.0, "unit": "kW", "evidence_class": "DERIVED_CHILD_ANALYSIS", "source_pointer": "GENERIC_SYNTHETIC_NOT_PROJECT_DATA"},
+      {"id": "SUPPLIER_B_CONTROLLED_OPERATING_SUBTOTAL", "value": 540.0, "unit": "kW", "evidence_class": "DERIVED_CHILD_ANALYSIS", "source_pointer": "GENERIC_SYNTHETIC_NOT_PROJECT_DATA"},
+      {"id": "SUPPLIER_B_UNRECONCILED_ELECTRICAL", "value": 60.0, "unit": "kW", "evidence_class": "UNKNOWN", "source_pointer": "GENERIC_SYNTHETIC_NOT_PROJECT_DATA"}
     ],
     "guards": [
       "STALE_FREQUENCY_REJECTED",
