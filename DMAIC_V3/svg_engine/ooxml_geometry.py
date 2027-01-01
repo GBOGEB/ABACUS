@@ -108,6 +108,15 @@ class Deck:
         return next((t for k, (ty, t) in self.rels(part).items() if ty == typ), None)
 
 
+def slide_parts(deck):
+    """Slide part names in presentation order (``p:sldIdLst``), which reordering decouples from file names."""
+    rels = deck.rels("ppt/presentation.xml")
+    return [
+        rels[s.get(f"{{{NS['r']}}}id")][1]
+        for s in deck.pres.findall("p:sldIdLst/p:sldId", NS)
+    ]
+
+
 def theme_fonts(deck, master_part):
     th = deck.rel_of_type(master_part, "theme")
     x = deck.xml(th)
@@ -381,12 +390,7 @@ def walk(deck, el, parent, parents, slide_no, slide_ctx, out):
 def analyse(path):
     deck = Deck(path)
     slides = []
-    ids = [
-        r.get(f"{{{NS['r']}}}id") for r in deck.pres.findall("p:sldIdLst/p:sldId", NS)
-    ]
-    prels = deck.rels("ppt/presentation.xml")
-    for n, rid in enumerate(ids, 1):
-        part = prels[rid][1]
+    for n, part in enumerate(slide_parts(deck), 1):
         layout = deck.rel_of_type(part, "slideLayout")
         master = deck.rel_of_type(layout, "slideMaster")
         ctx = {

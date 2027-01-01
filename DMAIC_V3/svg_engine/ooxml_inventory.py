@@ -18,6 +18,7 @@ from zipfile import ZipFile
 from lxml import etree
 
 from .ingress import sha, simple
+from .ooxml_geometry import Deck, slide_parts
 
 EMU_MM = 36000
 NS = {
@@ -43,12 +44,15 @@ def enhanced_pptx(path):
                         "size_bytes": z.getinfo(n).file_size,
                     }
                 )
-        slidexml = sorted(
-            [n for n in names if re.fullmatch(r"ppt/slides/slide\d+\.xml", n)],
-            key=lambda n: int(re.search(r"\d+", n).group()),
+        deck = Deck(path)
+        slidexml = slide_parts(deck)
+        deck.z.close()
+        unlisted = sorted(
+            n
+            for n in names
+            if re.fullmatch(r"ppt/slides/[^/]+\.xml", n) and n not in slidexml
         )
-        for n in slidexml:
-            num = int(re.search(r"slide(\d+)\.xml", n).group(1))
+        for num, n in enumerate(slidexml, 1):
             relpart = "ppt/slides/_rels/" + n.split("/")[-1] + ".rels"
             rels = {}
             if relpart in names:
@@ -149,6 +153,7 @@ def enhanced_pptx(path):
             allslides.append(
                 {
                     "number": num,
+                    "part": n,
                     "shapes": shapes,
                     "text": " ".join(s["text"] for s in shapes if s["text"]),
                     "native_shape_count": len(shapes),
@@ -159,6 +164,7 @@ def enhanced_pptx(path):
         "slides": allslides,
         "media": media,
         "slide_count": len(allslides),
+        "unlisted_slide_parts": unlisted,
         "object_type_count": dict(counters),
         "native_group_count": counters["grpSp"],
         "picture_placement_count": counters["pic"],
@@ -185,16 +191,23 @@ def review_bridge(
     edge_tolerance_emu=10000,
     anchor_patterns=None,
 ):
-    """Out-of-slide and overlap candidates from ``enhanced_pptx`` output (top-level local geometry).
+    """Out-of-slide and overlap candidates from ``enhanced_pptx`` output (top-level objects only).
+
+    Objects inside a group carry the group's child coordinates, not slide coordinates, so they are counted in
+    ``group_children_not_checked`` and left to ``ooxml_geometry.analyse``, which resolves the transforms.
 
     ``slide_size``: ``(cx, cy)`` in EMU. ``anchor_patterns``: optional ``{hint: regex}`` searched in slide text;
     matches are review anchors only (evidence class: source review text, not engineering authority).
     """
     w, h = slide_size
     geometry, out_of_bounds, overlap = [], [], []
+    group_children = 0
     for slide in deck["slides"]:
         rects = []
         for shape in slide["shapes"]:
+            if shape["parent_group_ids"]:
+                group_children += 1
+                continue
             g = shape["geometry_emu"]
             pos, dim = g.get("off", {}), g.get("ext", {})
             if not (
@@ -262,6 +275,7 @@ def review_bridge(
         ),
         "slide_count": len(deck["slides"]),
         "native_object_positions": len(geometry),
+        "group_children_not_checked": group_children,
         "position_out_of_bounds_candidates": out_of_bounds,
         "intended_or_unintended_overlap_candidates": overlap,
         "overlap_count": len(overlap),

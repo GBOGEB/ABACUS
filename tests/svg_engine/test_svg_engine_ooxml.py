@@ -171,3 +171,51 @@ def test_resolve_font_uses_paragraph_default_run_properties():
     out = ooxml_geometry.resolve_font(_Deck(), sp, run, 1, {"theme": {}})
     assert out["declared"] == "ParaFont"
     assert out["resolved_by"] == "paragraph.pPr.defRPr"
+
+
+def _reordered_deck(path):
+    """Two slides in reverse file order, plus one slide part the presentation no longer lists."""
+    from pptx import Presentation
+    from pptx.util import Mm
+
+    prs = Presentation()
+    for text in ("first made", "second made", "removed"):
+        slide = prs.slides.add_slide(prs.slide_layouts[6])
+        slide.shapes.add_textbox(Mm(20), Mm(20), Mm(50), Mm(10)).text_frame.text = text
+    order = prs.slides._sldIdLst
+    order.remove(order[2])  # the part stays in the package
+    order.insert(0, order[1])
+    prs.save(path)
+    return path
+
+
+def test_inventory_numbers_slides_in_presentation_order(tmp_path):
+    deck = _reordered_deck(tmp_path / "reordered.pptx")
+    w1, w2 = ooxml_inventory.enhanced_pptx(deck), ooxml_geometry.analyse(deck)
+    assert [(s["number"], s["text"]) for s in w1["slides"]] == [
+        (1, "second made"),
+        (2, "first made"),
+    ]
+    assert [s["part"] for s in w1["slides"]] == [s["part"] for s in w2["slides"]]
+    assert w1["unlisted_slide_parts"] == ["ppt/slides/slide3.xml"]
+
+
+def test_review_bridge_ignores_group_local_coordinates():
+    def shape(sid, x, y, parents=()):
+        return {
+            "native_id": sid,
+            "type": "sp",
+            "parent_group_ids": list(parents),
+            "geometry_emu": {"off": {"x": x, "y": y}, "ext": {"cx": 100, "cy": 100}},
+        }
+
+    shapes = [shape("g", 500, 500), shape("c", -50, -50, ["g"]), shape("d", 510, 500)]
+    bridge = ooxml_inventory.review_bridge(
+        {"slides": [{"number": 1, "text": "", "shapes": shapes}]}, (1000, 1000)
+    )
+    assert bridge["position_out_of_bounds_candidates"] == []
+    assert [
+        o["native_ids"] for o in bridge["intended_or_unintended_overlap_candidates"]
+    ] == [["g", "d"]]
+    assert bridge["native_object_positions"] == 2
+    assert bridge["group_children_not_checked"] == 1
