@@ -69,43 +69,43 @@ def _duty(mdot_g_s, t_d, p_d, t_e, p_e, cp=CP_HE):
 def test_p2n_evaluate_state_residual_arithmetic(monkeypatch):
     prov = _Provider()
     monkeypatch.setattr(p2n, "state_tp", prov.state_tp)
-    pt = p2n.evaluate_state(40.24, 12.6, 60.41, 11.6, "X")
-    assert prov.calls == [(40.24, 12.6e5), (60.41, 11.6e5)]
-    q = _duty(81.0, 40.24, 12.6, 60.41, 11.6)
+    pt = p2n.evaluate_state(45.2, 10.4, 65.3, 9.4, "X")
+    assert prov.calls == [(45.2, 10.4e5), (65.3, 9.4e5)]
+    q = _duty(20.2, 45.2, 10.4, 65.3, 9.4)
     assert pt.calculated_duty_W == pytest.approx(q)
-    assert pt.calculated_duty_W == pytest.approx(8403.17, abs=0.01)
-    assert pt.residual_vs_contract_W == pytest.approx(q - 8200.0)
-    assert pt.residual_vs_contract_percent == pytest.approx(100 * (q - 8200) / 8200)
-    assert pt.residual_vs_supplier_b_design_W == pytest.approx(q - 8610.0)
-    assert pt.residual_vs_supplier_b_design_percent == pytest.approx(-2.4022, 1e-3)
-    assert pt.within_engineering_tolerance_vs_supplier_b is False
-    assert pt.runtime_validation_D == "RUNTIME_OK_T40.24"
-    assert pt.runtime_validation_E == "RUNTIME_OK_T60.41"
+    assert pt.calculated_duty_W == pytest.approx(2088.26, abs=0.01)
+    assert pt.residual_vs_contract_W == pytest.approx(q - 2000.0)
+    assert pt.residual_vs_contract_percent == pytest.approx(100 * (q - 2000) / 2000)
+    assert pt.residual_vs_supplier_b_design_W == pytest.approx(q - 2100.0)
+    assert pt.residual_vs_supplier_b_design_percent == pytest.approx(-0.5590, abs=1e-3)
+    assert pt.within_engineering_tolerance_vs_supplier_b is True
+    assert pt.runtime_validation_D == "RUNTIME_OK_T45.2"
+    assert pt.runtime_validation_E == "RUNTIME_OK_T65.3"
     assert pt.basis == "X"
 
 
 def test_p2n_within_tolerance_when_duty_matches_design(monkeypatch):
-    cp = 8610.0 / 0.081 / 20.0
+    cp = 2100.0 / 0.0202 / 20.0
     monkeypatch.setattr(p2n, "state_tp", _Provider(cp=cp, k=0.0).state_tp)
     pt = p2n.evaluate_state(40.0, 12.0, 60.0, 11.0, "Y")
-    assert pt.calculated_duty_W == pytest.approx(8610.0)
+    assert pt.calculated_duty_W == pytest.approx(2100.0)
     assert pt.residual_vs_supplier_b_design_percent == pytest.approx(0.0, abs=1e-9)
     assert pt.within_engineering_tolerance_vs_supplier_b is True
 
 
-@pytest.mark.parametrize("hp", [8.99, 14.01, 0.0, -1.0])
+@pytest.mark.parametrize("hp", [6.99, 12.01, 0.0, -1.0])
 def test_p2n_evaluate_rejects_hp_outside_window(hp):
-    with pytest.raises(ValueError, match="9..14 bara control window"):
+    with pytest.raises(ValueError, match="7..12 bara control window"):
         p2n.evaluate(hp, "W")
 
 
-@pytest.mark.parametrize("hp", [9.0, 11.5, 14.0])
-def test_p2n_evaluate_window_uses_40_60_k_and_1_bar_drop(monkeypatch, hp):
+@pytest.mark.parametrize("hp", [7.0, 9.5, 12.0])
+def test_p2n_evaluate_window_uses_fixed_temperatures_and_1_bar_drop(monkeypatch, hp):
     prov = _Provider()
     monkeypatch.setattr(p2n, "state_tp", prov.state_tp)
     pt = p2n.evaluate(hp, "W")
-    assert (pt.T_D_K, pt.P_D_bara, pt.T_E_K, pt.P_E_bara) == (40.0, hp, 60.0, hp - 1)
-    assert pt.calculated_duty_W == pytest.approx(_duty(81.0, 40, hp, 60, hp - 1))
+    assert (pt.T_D_K, pt.P_D_bara, pt.T_E_K, pt.P_E_bara) == (45.0, hp, 65.0, hp - 1)
+    assert pt.calculated_duty_W == pytest.approx(_duty(20.2, 45, hp, 65, hp - 1))
 
 
 def test_p2n_report(monkeypatch):
@@ -117,13 +117,13 @@ def test_p2n_report(monkeypatch):
         chain["contract_base_W"] * (1 + chain["design_margin_percent"] / 100)
     )
     exact = rep["exact_current_offer_receipt"]
-    assert exact["basis"] == "CURRENT_SUPPLIER_B_OFFER_07_2KOP_EXACT"
-    assert exact["calculated_duty_W"] == pytest.approx(8403.17, abs=0.01)
-    assert [p["P_D_bara"] for p in rep["window_points"]] == [9, 10, 11, 12, 13, 14]
+    assert exact["basis"] == "GENERIC_2KOP_EXACT"
+    assert exact["calculated_duty_W"] == pytest.approx(2088.26, abs=0.01)
+    assert [p["P_D_bara"] for p in rep["window_points"]] == [7, 8, 9, 10, 11, 12]
     duties = {round(p["calculated_duty_W"], 6) for p in rep["window_points"]}
-    assert duties == {round(_duty(81.0, 40, 1, 60, 0), 6)}
-    proj = rep["contract_projection_14_13"]
-    assert (proj["P_D_bara"], proj["P_E_bara"]) == (14.0, 13.0)
+    assert duties == {round(_duty(20.2, 45, 1, 65, 0), 6)}
+    proj = rep["top_of_window_projection"]
+    assert (proj["P_D_bara"], proj["P_E_bara"]) == (12.0, 11.0)
     assert rep["engineering_tolerance_percent"] == 1.0
     assert len(rep["guards"]) == 5
 
@@ -132,11 +132,11 @@ def test_p2n_report(monkeypatch):
 
 
 def test_p2r_calc_and_pct_delta():
-    res = p2r.calc("P", 196438.0, 302915.0)
-    assert res.delta_h_J_kg == 106477.0
-    assert res.duty_W == pytest.approx(0.07701 * 106477.0)
-    assert res.residual_W == pytest.approx(0.07701 * 106477.0 - 8200.0)
-    assert res.residual_percent == pytest.approx(-0.0025, abs=1e-4)
+    res = p2r.calc("P", 230000.0, 335000.0)
+    assert res.delta_h_J_kg == 105000.0
+    assert res.duty_W == pytest.approx(0.01905 * 105000.0)
+    assert res.residual_W == pytest.approx(0.01905 * 105000.0 - 2000.0)
+    assert res.residual_percent == pytest.approx(0.0125, abs=1e-4)
     assert p2r.pct_delta(110.0, 100.0) == pytest.approx(10.0)
     assert p2r.pct_delta(90.0, 100.0) == pytest.approx(-10.0)
     with pytest.raises(ZeroDivisionError):
@@ -147,14 +147,17 @@ def test_p2r_report_crosscheck_fail(monkeypatch):
     prov = _Provider()
     monkeypatch.setattr(p2r, "state_tp", prov.state_tp)
     rep = p2r.report()
-    assert prov.calls == [(35.0, 14.12e5), (55.0, 13.12e5)]
+    assert prov.calls == [
+        (42.0, pytest.approx(10.2e5)),
+        (62.0, pytest.approx(9.2e5)),
+    ]
     runtime = rep["runtime"]
     assert runtime["provider"] == "CoolProp 9.9-fake"
     assert runtime["delta_h_J_kg"] == pytest.approx(CP_HE * 20 - K_P * 1e5)
-    assert runtime["duty_W"] == pytest.approx(_duty(77.01, 35, 14.12, 55, 13.12))
+    assert runtime["duty_W"] == pytest.approx(_duty(19.05, 42, 10.2, 62, 9.2))
     cross = rep["crosscheck"]
     assert cross["runtime_minus_SUPPLIER_A_delta_h_percent"] == pytest.approx(
-        100 * (102860.0 - 106477.0) / 106477.0
+        100 * (102860.0 - 105000.0) / 105000.0
     )
     assert cross["pass"] is False
     assert rep["independence_gate"]["numeric_property_crosscheck"] == "FAIL"
@@ -173,7 +176,7 @@ def test_p2r_report_crosscheck_fail(monkeypatch):
 
 
 def test_p2r_report_crosscheck_pass(monkeypatch):
-    cp = (302915.0 - 196438.0) / 20.0
+    cp = (335000.0 - 230000.0) / 20.0
     monkeypatch.setattr(p2r, "state_tp", _Provider(cp=cp, k=0.0).state_tp)
     rep = p2r.report()
     assert rep["crosscheck"]["pass"] is True
@@ -226,7 +229,7 @@ def test_p2t_main_payload(monkeypatch, capsys):
     mod = _load_p2t(monkeypatch, True)
     prov = _Provider()
     monkeypatch.setattr(mod, "state_tp", prov.state_tp)
-    st1 = prov.state_tp(298.0, 1.05e5)
+    st1 = prov.state_tp(300.0, 1.0e5)
     h2s = st1.enthalpy_J_kg + 1.5e6
     outer, inner, calls = _coolprop_stub(h2s)
     monkeypatch.setitem(sys.modules, "CoolProp", outer)
@@ -234,21 +237,23 @@ def test_p2t_main_payload(monkeypatch, capsys):
     mod.main()
     payload = json.loads(capsys.readouterr().out)
     assert calls == [
-        ("T", "P", 14e5, "S", st1.entropy_J_kgK, "Helium"),
-        ("H", "P", 14e5, "S", st1.entropy_J_kgK, "Helium"),
+        ("T", "P", 10e5, "S", st1.entropy_J_kgK, "Helium"),
+        ("H", "P", 10e5, "S", st1.entropy_J_kgK, "Helium"),
     ]
-    w_iso = 2077.0 * 298.0 * math.log(14.0 / 1.05)
-    p_iso = 0.326 * w_iso / 1000.0
+    w_iso = 2077.0 * 300.0 * math.log(10.0 / 1.0)
+    p_iso = 0.200 * w_iso / 1000.0
     model = payload["independent_model"]
     assert model["isothermal_power_kW"] == pytest.approx(p_iso)
-    assert model["isothermal_power_kW"] == pytest.approx(522.655, abs=1e-3)
+    assert model["isothermal_power_kW"] == pytest.approx(286.948, abs=1e-3)
     assert model["predicted_electrical_power_kW"] == pytest.approx(2 * p_iso)
-    assert model["real_gas_isentropic_lower_bound_kW"] == pytest.approx(0.326 * 1500)
-    assert model["eta_isothermal_required_to_match_814"] == pytest.approx(p_iso / 814)
+    assert model["real_gas_isentropic_lower_bound_kW"] == pytest.approx(0.200 * 1500)
+    assert model["eta_isothermal_required_to_match_reference"] == pytest.approx(
+        p_iso / 480
+    )
     assert model["backend"] == "CoolProp 9.9-fake"
     res = payload["residual"]
-    assert res["predicted_minus_reference_kW"] == pytest.approx(2 * p_iso - 814)
-    assert res["relative_percent"] == pytest.approx(28.42, abs=0.01)
+    assert res["predicted_minus_reference_kW"] == pytest.approx(2 * p_iso - 480)
+    assert res["relative_percent"] == pytest.approx(19.56, abs=0.01)
     assert res["within_tolerance"] is False
     assert payload["strict_gate"]["status"] == "DEFER_EXACT_NOMINAL_HP_BOUNDARY"
     assert payload["execution_guard"]["repo_root_injected"] == str(REPO_ROOT)
@@ -269,8 +274,8 @@ def test_p2t_fails_closed_on_sub_lambda_isentropic_outlet(monkeypatch, capsys):
 def test_p2t_candidate_pass_when_efficiency_matches(monkeypatch, capsys):
     mod = _load_p2t(monkeypatch, True)
     monkeypatch.setattr(mod, "state_tp", _Provider().state_tp)
-    w_iso = 2077.0 * 298.0 * math.log(14.0 / 1.05)
-    monkeypatch.setattr(mod, "ETA_ELECTRICAL", 0.326 * w_iso / 1000.0 / 814.0)
+    w_iso = 2077.0 * 300.0 * math.log(10.0 / 1.0)
+    monkeypatch.setattr(mod, "ETA_ELECTRICAL", 0.200 * w_iso / 1000.0 / 480.0)
     outer, inner, _ = _coolprop_stub(0.0)
     monkeypatch.setitem(sys.modules, "CoolProp", outer)
     monkeypatch.setitem(sys.modules, "CoolProp.CoolProp", inner)
@@ -287,9 +292,9 @@ def test_p2t_candidate_pass_when_efficiency_matches(monkeypatch, capsys):
 
 
 def test_p05m_isothermal_power():
-    expected = 0.326 * 2077.0 * 298.0 * math.log(14.0 / 1.05) / 1000.0
-    assert p05m.isothermal_power_kW(326, 298, 1.05, 14) == pytest.approx(expected)
-    assert p05m.isothermal_power_kW(326, 298, 14, 14) == 0.0
+    expected = 0.200 * 2077.0 * 300.0 * math.log(10.0 / 1.0) / 1000.0
+    assert p05m.isothermal_power_kW(200, 300, 1.0, 10) == pytest.approx(expected)
+    assert p05m.isothermal_power_kW(200, 300, 10, 10) == 0.0
     assert p05m.isothermal_power_kW(100, 300, 2, 1) < 0
     # Python implementations may phrase the math.log domain ValueError
     # differently. Validate the fail-closed input domain, not error wording.
@@ -303,24 +308,24 @@ def test_p05m_isothermal_power():
 def test_p05m_report_values():
     rep = p05m.report()
     screen = rep["independent_thermodynamic_screen"]
-    assert screen["ideal_isothermal_power_kW"] == pytest.approx(522.6548, abs=1e-4)
+    assert screen["ideal_isothermal_power_kW"] == pytest.approx(286.9482, abs=1e-4)
     assert screen["required_aggregate_isothermal_efficiency"] == pytest.approx(
-        522.6548 / 814, abs=1e-6
+        286.9482 / 480, abs=1e-6
     )
     sens = rep["maximum_reference_sensitivity"]
-    # isothermal power is linear in mass flow, so reusing the 72 Hz efficiency
-    # predicts 357 kW * 326/112 exactly
+    # isothermal power is linear in mass flow, so reusing the maximum-reference efficiency
+    # predicts 240 kW * 200/90 exactly
     assert sens["nominal_total_power_if_max_reference_efficiency_reused_kW"] == (
-        pytest.approx(357.0 * 326.0 / 112.0)
+        pytest.approx(240.0 * 200.0 / 90.0)
     )
-    assert sens["residual_vs_814_kW"] == pytest.approx(357.0 * 326.0 / 112.0 - 814)
-    assert sens["residual_percent_vs_814"] == pytest.approx(27.6566, abs=1e-4)
-    assert sens["implied_isothermal_efficiency_percent"] == pytest.approx(50.2976, 1e-5)
+    assert sens["residual_vs_reference_kW"] == pytest.approx(240.0 * 200.0 / 90.0 - 480)
+    assert sens["residual_percent_vs_reference"] == pytest.approx(11.1111, abs=1e-4)
+    assert sens["implied_isothermal_efficiency_percent"] == pytest.approx(53.8028, 1e-5)
     configs = rep["running_configuration_diagnostics"]
     assert [c["active_units"] for c in configs] == [3, 4]
-    assert configs[1]["flow_per_unit_g_s"] == 81.5
+    assert configs[1]["flow_per_unit_g_s"] == 50.0
     assert configs[0]["electrical_power_per_unit_if_equal_share_kW"] == pytest.approx(
-        814 / 3
+        480 / 3
     )
     assert rep["strict_disposition"]["score_after"] == "1/5"
 
@@ -333,22 +338,22 @@ def _rows(points):
 
 
 def test_p05n_fit_excludes_target_row_and_predicts_exact_line():
-    rows = _rows([(100, 210), (200, 410), (300, 610), (326, 814), (326, 700)])
+    rows = _rows([(100, 210), (150, 310), (300, 610), (200, 480), (200, 460)])
     res = p05n.fit_predict(rows, 1)
-    # only the (326, 814) target row is held out; (326, 700) stays
+    # only the (200, 480) target row is held out; (200, 460) stays
     assert res["training_points"] == 4
     assert res["degree"] == 1
 
 
 def test_p05n_fit_on_clean_line():
-    rows = _rows([(100, 210), (200, 410), (300, 610), (326, 814)])
+    rows = _rows([(100, 210), (150, 310), (300, 610), (200, 480)])
     res = p05n.fit_predict(rows, 1)
     assert res["training_points"] == 3
     assert res["coefficients"] == pytest.approx([2.0, 10.0])
     assert res["training_r2"] == pytest.approx(1.0)
-    assert res["predicted_target_kW"] == pytest.approx(662.0)
-    assert res["residual_kW"] == pytest.approx(-152.0)
-    assert res["residual_percent"] == pytest.approx(-152.0 / 8.14)
+    assert res["predicted_target_kW"] == pytest.approx(410.0)
+    assert res["residual_kW"] == pytest.approx(-70.0)
+    assert res["residual_percent"] == pytest.approx(-70.0 / 4.80)
     assert res["within_1pct_engineering_tolerance"] is False
 
 
@@ -356,23 +361,23 @@ def test_p05n_load_rows_reads_committed_csv():
     rows = p05n.load_rows()
     assert len(rows) == 9
     assert rows[0]["mode"] == "2K-OP"
-    assert (float(rows[0]["hp_flow_g_s"]), float(rows[0]["hp_kwe"])) == (326, 814)
+    assert (float(rows[0]["hp_flow_g_s"]), float(rows[0]["hp_kwe"])) == (200, 480)
 
 
 def test_p05n_report_on_committed_csv():
     rep = p05n.report()
     lin = rep["models"]["linear"]
     assert lin["training_points"] == 8
-    assert lin["coefficients"] == pytest.approx([2.256518, 75.541976], abs=1e-5)
-    assert lin["predicted_target_kW"] == pytest.approx(811.167, abs=1e-3)
-    assert lin["residual_percent"] == pytest.approx(-0.348, abs=1e-3)
-    assert lin["training_r2"] == pytest.approx(0.99938, abs=1e-5)
+    assert lin["coefficients"] == pytest.approx([2.223252, 33.108084], abs=1e-5)
+    assert lin["predicted_target_kW"] == pytest.approx(477.758, abs=1e-3)
+    assert lin["residual_percent"] == pytest.approx(-0.467, abs=1e-3)
+    assert lin["training_r2"] == pytest.approx(0.99987, abs=1e-5)
     assert lin["within_1pct_engineering_tolerance"] is True
     assert rep["models"]["quadratic"]["predicted_target_kW"] == pytest.approx(
-        811.535, abs=1e-3
+        480.514, abs=1e-3
     )
     assert rep["models"]["cubic_sensitivity"]["residual_percent"] == pytest.approx(
-        -0.889, abs=1e-3
+        0.143, abs=1e-3
     )
     assert rep["strict_interpretation"]["numeric_result"] == "CANDIDATE_PASS"
     assert rep["target"]["excluded_from_fit"] is True

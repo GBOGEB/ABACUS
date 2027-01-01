@@ -21,7 +21,7 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           python -m pip install CoolProp==7.2.0
-      - name: Generate exact current SUPPLIER_B thermal-shield receipt
+      - name: Generate generic thermal-shield receipt
         run: |
           mkdir -p artifacts/w52_p2t
           python - <<'PY' > artifacts/w52_p2t/SUPPLIER_B_TS_enthalpy_receipt.json
@@ -35,15 +35,15 @@ jobs:
           import json
           p='artifacts/w52_p2t/SUPPLIER_B_TS_enthalpy_receipt.json'
           with open(p, encoding='utf-8') as f: r=json.load(f)
-          assert r['reference_chain']['contract_base_W'] == 8200.0
-          assert r['reference_chain']['supplier_b_design_target_W'] == 8610.0
-          assert r['reference_chain']['current_offer_source'] == 'SUPPLIER_B OFFER-07 p2 / combined PDF p392'
+          assert r['reference_chain']['contract_base_W'] == 2000.0
+          assert r['reference_chain']['supplier_b_design_target_W'] == 2100.0
+          assert r['reference_chain']['current_offer_source'] == 'HELD_IN_QPS_CHILD'
           s=r['exact_current_offer_state']
-          assert s['mdot_g_s'] == 81.0
-          assert s['D'] == {'T_K': 40.24, 'P_bara': 12.6}
-          assert s['E'] == {'T_K': 60.41, 'P_bara': 11.6}
+          assert s['mdot_g_s'] == 20.2
+          assert s['D'] == {'T_K': 45.2, 'P_bara': 10.4}
+          assert s['E'] == {'T_K': 65.3, 'P_bara': 9.4}
           x=r['exact_current_offer_receipt']
-          assert x['basis'] == 'CURRENT_SUPPLIER_B_OFFER_07_2KOP_EXACT'
+          assert x['basis'] == 'GENERIC_2KOP_EXACT'
           assert r['engineering_tolerance_percent'] == 1.0
           assert len(r['window_points']) == 6
           print('receipt_contract=PASS')

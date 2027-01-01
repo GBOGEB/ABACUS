@@ -4,6 +4,8 @@ pulse: P2J
 mode: residual_burndown
 architecture_percentage_reporting: deprecated_for_helium_model_progress
 
+data_class: GENERIC_SYNTHETIC_NOT_PROJECT_DATA
+
 baseline:
   scenario: SUPPLIER_B_2K_OP_W52_P2J_v0.2
   source_file: qplant/data/w52_p2j_supplier_b_2kop_case_v0.1.json
@@ -25,8 +27,8 @@ residual_gates:
       - same_boundary_B_mass_flow
       - A_B_W_topology_confirmation
     known:
-      A_g_s: 43.1
-      W_g_s: 2.42
+      A_g_s: 10.0
+      W_g_s: 1.0
     next_action: recover_exact_B_flow_at_same_QCELL_boundary_then_execute_A_minus_B_minus_W
 
   - gate: 2
@@ -42,8 +44,8 @@ residual_gates:
       - governed_enthalpy_E
       - exact_D_E_pressures
     known:
-      qcell_heat_W: 809
-      thermal_shield_heat_W: 8610
+      qcell_heat_W: 200
+      thermal_shield_heat_W: 2100
     next_action: populate_validated_property_states_and_run_QCELL_plus_TS_enthalpy_balances
 
   - gate: 3
@@ -67,16 +69,16 @@ residual_gates:
     current_residual: null
     tolerance: TO_BE_GOVERNED
     source_bound_references:
-      hp_total_flow_g_s: 326
-      hp_reference_kW: 814
-      pvps_reference_kW: 83
+      hp_total_flow_g_s: 200
+      hp_reference_kW: 480
+      pvps_reference_kW: 50
     blocking_input:
       - independent_HP_predicted_power_at_nominal_2K_OP
-      - FSD575_part_load_map
+      - HP_part_load_map
       - B_return_flow_for_PVPS
       - PVPS_suction_discharge_state
       - PVPS_capacity_power_curve
-    next_action: predict_HP_and_PVPS_independently_then_compare_to_814kW_and_83kW
+    next_action: predict_HP_and_PVPS_independently_then_compare_to_the_references
 
   - gate: 5
     id: HEPAK_REFERENCE

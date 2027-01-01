@@ -1,7 +1,8 @@
 """W52-P2H: QPLANT/WCS thermodynamic proof harness.
 
 Uses the governed helium property provider for state properties and computes
-reference compression metrics for the current SUPPLIER_B FSD575 design point.
+reference compression metrics for a generic design point. Controlled values are
+held in the private QPS repository; pass them as arguments there.
 The purpose is validation and reconciliation, not vendor-performance promotion.
 """
 
@@ -36,11 +37,11 @@ class CompressorProof:
 
 
 def fsd575_design_proof(
-    mdot_g_s: float = 112.0,
-    T1_K: float = 298.0,
-    P1_bara: float = 1.05,
-    P2_bara: float = 14.0,
-    package_input_kW: float = 357.0,
+    mdot_g_s: float = 90.0,
+    T1_K: float = 300.0,
+    P1_bara: float = 1.0,
+    P2_bara: float = 10.0,
+    package_input_kW: float = 216.0,
 ) -> CompressorProof:
     mdot = mdot_g_s / 1000.0
     P1 = P1_bara * 1e5
@@ -72,7 +73,7 @@ def fsd575_design_proof(
     )
 
 
-def nominal_2kop_configurations(total_hp_flow_g_s: float = 326.0) -> list[dict]:
+def nominal_2kop_configurations(total_hp_flow_g_s: float = 200.0) -> list[dict]:
     out = []
     for active in (3, 4):
         out.append(
@@ -94,7 +95,7 @@ def main() -> None:
         "nominal_2K_OP_HP_configurations": nominal_2kop_configurations(),
         "guards": [
             "all_compression_ratios_use_absolute_pressure",
-            "14_bara_is_not_converted_as_14_barg",
+            "discharge_bara_is_not_converted_as_barg",
             "3_of_4_and_4_of_4_are_both_candidates_until_control_strategy_is_source_bound",
             "PVPS_must_be_driven_by_B_return_flow_not_HP_total_flow",
             "reference_efficiencies_are_diagnostics_not_vendor_guarantees",

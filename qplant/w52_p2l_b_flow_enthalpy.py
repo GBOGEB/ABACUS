@@ -1,12 +1,13 @@
 """W52-P2L: B-flow topology checksum and governed A/B/W enthalpy propagation.
 
 This module deliberately separates two claims:
-1) topology checksum: if SUPPLIER_B's 43.1 g/s A main flow includes the 2.42 g/s W coupler branch,
-   the implied B return is 40.68 g/s and A-(B+W)=0 exactly;
+1) topology checksum: if the 10.0 g/s A main flow includes the 1.0 g/s W coupler branch,
+   the implied B return is 9.0 g/s and A-(B+W)=0 exactly;
 2) independent mass-residual closure: this remains open until B is independently source-bound or measured.
 
 The implied B is nevertheless useful for an explicitly-labelled engineering sensitivity run of the
-QCELL enthalpy balance. Low-temperature runtime properties remain non-independent until HEPAK validation.
+QCELL enthalpy balance. The default inputs are generic; controlled values are held in the
+private QPS repository. Low-temperature runtime properties remain non-independent until HEPAK validation.
 """
 
 from __future__ import annotations
@@ -45,7 +46,7 @@ class EnthalpyReceipt:
     formal_credit_delta: int = 0
 
 
-def topology_receipt(A_g_s: float = 43.1, W_g_s: float = 2.42) -> TopologyReceipt:
+def topology_receipt(A_g_s: float = 10.0, W_g_s: float = 1.0) -> TopologyReceipt:
     B = A_g_s - W_g_s
     checksum = A_g_s - B - W_g_s
     return TopologyReceipt(
@@ -59,12 +60,12 @@ def topology_receipt(A_g_s: float = 43.1, W_g_s: float = 2.42) -> TopologyReceip
     )
 
 
-def enthalpy_receipt(stated_qcell_load_W: float = 809.0) -> EnthalpyReceipt:
+def enthalpy_receipt(stated_qcell_load_W: float = 200.0) -> EnthalpyReceipt:
     topo = topology_receipt()
-    # Current SUPPLIER_B offer, page 6/11, 2K-OP candidate states.
-    A = state_tp(4.5, 3.0 * BAR)
-    B = state_tp(3.6, 0.022 * BAR)
-    W = state_tp(300.0, 1.1 * BAR)
+    # Generic candidate states.
+    A = state_tp(5.0, 4.0 * BAR)
+    B = state_tp(4.0, 0.03 * BAR)
+    W = state_tp(290.0, 1.2 * BAR)
 
     ma = topo.A_g_s / 1000.0
     mb = topo.B_implied_g_s / 1000.0
@@ -72,7 +73,7 @@ def enthalpy_receipt(stated_qcell_load_W: float = 809.0) -> EnthalpyReceipt:
     q_implied = mb * B.enthalpy_J_kg + mw * W.enthalpy_J_kg - ma * A.enthalpy_J_kg
     residual = q_implied - stated_qcell_load_W
 
-    # B is above lambda in this stated 3.6 K return state, so the provider reports runtime-backend-only,
+    # B is above lambda in this stated 4.0 K return state, so the provider reports runtime-backend-only,
     # not HEPAK-required. This still does not provide independent experimental/model validation.
     strict_status = "RUNTIME_DIAGNOSTIC_NOT_INDEPENDENT_PASS"
     return EnthalpyReceipt(
@@ -94,9 +95,9 @@ def report() -> dict:
     return {
         "schema": "qps-w52-p2l-b-flow-enthalpy/v1",
         "source_anchor": {
-            "document": "SUPPLIER_B_P522_2096_AP-P-SE_1001_EN_Issue_01",
-            "page": "6_of_11",
-            "section": "3.1_Refrigeration_Performance_Expected",
+            "document": "HELD_IN_QPS_CHILD",
+            "page": "HELD_IN_QPS_CHILD",
+            "section": "HELD_IN_QPS_CHILD",
         },
         "topology": asdict(topology_receipt()),
         "enthalpy": asdict(enthalpy_receipt()),

@@ -6,13 +6,13 @@
   "status": "WAITING_KEB_ELIGIBLE_SOURCE_PAYLOAD",
   "child_authority": "GBOGEB/cryoplant-project",
   "residual": "R5_PVPS_POWER",
-  "target_package_power_kW": 83.0,
+  "target_package_power_kW": "HELD_IN_QPS_CHILD",
   "tolerance_percent": 1.0,
-  "acceptance_band_kW": [82.17, 83.83],
+  "acceptance_band_kW": "HELD_IN_QPS_CHILD",
   "known_non_closing_values": {
-    "installed_motor_nameplate_sum_kW": 74.0,
-    "bidder_package_electrical_kW": 83.0,
-    "bidder_cooling_kW": 75.0
+    "installed_motor_nameplate_sum_kW": "HELD_IN_QPS_CHILD",
+    "bidder_package_electrical_kW": "HELD_IN_QPS_CHILD",
+    "bidder_cooling_kW": "HELD_IN_QPS_CHILD"
   },
   "required_reconstruction_inputs": [
     "active_2K_OP_pump_count",
@@ -27,7 +27,7 @@
     "helium_specific_OEM_power_capacity_basis"
   ],
   "challenge_rules": [
-    "reconstruct package power from source-bound inputs without using 83 kW as an algebraic input",
+    "reconstruct package power from source-bound inputs without using the target power as an algebraic input",
     "report motor and auxiliary contributions separately",
     "preserve electrical versus thermal cooling boundaries",
     "do not infer active count from installed count",
@@ -35,8 +35,8 @@
     "do not impute missing values as zero",
     "emit sensitivity only for source-bound uncertainty ranges"
   ],
-  "PASS": "independent same-boundary reconstruction is reproducible and within 82.17-83.83 kW",
-  "REJECT_CANDIDATE": "complete eligible reconstruction is reproducible but outside 82.17-83.83 kW",
+  "PASS": "independent same-boundary reconstruction is reproducible and within the acceptance band",
+  "REJECT_CANDIDATE": "complete eligible reconstruction is reproducible but outside the acceptance band",
   "DEFER": "one or more essential reconstruction inputs are absent or ineligible",
   "child_disposition_required": true,
   "engineering_credit_delta": 0,

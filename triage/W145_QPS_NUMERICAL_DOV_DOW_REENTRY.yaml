@@ -21,22 +21,23 @@ keb_ingress:
   contract: triage/W145_QPS_NUMERICAL_DOV_KEB_REENTRY.yaml
   rule: typed_semantics_and_provenance_only
 
+# HELD_IN_QPS_CHILD marks a value held in the private QPS repository. It is not zero and not unknown.
 controlled_numerical_view:
   bidder_invCOP_2K_OP:
-    Qeq_kW_4p5K: 3.35
-    total_power_printed_kW: 1038.0
-    invCOP_W_per_W: 310.0
-    direct_refrigerator_kW: 908.0
-    modeled_CWS_kW: 80.8
-    pre_uncertainty_kW: 988.8
-    reconstructed_with_5pct_uncertainty_kW: 1038.24
+    Qeq_kW_4p5K: HELD_IN_QPS_CHILD
+    total_power_printed_kW: HELD_IN_QPS_CHILD
+    invCOP_W_per_W: HELD_IN_QPS_CHILD
+    direct_refrigerator_kW: HELD_IN_QPS_CHILD
+    modeled_CWS_kW: HELD_IN_QPS_CHILD
+    pre_uncertainty_kW: HELD_IN_QPS_CHILD
+    reconstructed_with_5pct_uncertainty_kW: HELD_IN_QPS_CHILD
   same_state_selected_stream:
     state: SOURCE_RETURN_COMPLETE_5_OF_5
-    A: {mdot_g_s: 44.0, P_bara: 3.0, T_K: 4.5}
-    B: {mdot_g_s: 41.6, P_bara: 0.022, T_K: 3.6}
-    D: {mdot_g_s: 81.0, P_bara: 12.6, T_K: 40.0}
-    E: {mdot_g_s: 81.0, P_bara: 11.5, T_K: 60.0}
-    W: {mdot_g_s: 2.42, P_bara: 1.1, T_K: 300.0}
+    A: HELD_IN_QPS_CHILD
+    B: HELD_IN_QPS_CHILD
+    D: HELD_IN_QPS_CHILD
+    E: HELD_IN_QPS_CHILD
+    W: HELD_IN_QPS_CHILD
 
 coolprop_runtime_reference:
   repo: GBOGEB/CoolProp
@@ -101,7 +102,7 @@ reverse_pressure_priority:
   - rank: 4
     gate: PVPS_E2_DECOMPOSITION
     evidence: issues_553_962_running_count_frequency_flow_VFD_motor_auxiliary_and_CW_map
-    reason: resolves_83_75_74_printed78_boundary_without_false_residual_allocation
+    reason: resolves_package_motor_and_printed_sum_boundary_without_false_residual_allocation
   - rank: 5
     gate: NUMERICAL_BASELOAD
     evidence: direct_auxiliary_measurements_or_at_least_three_same_boundary_operating_points
@@ -113,9 +114,9 @@ returned_cold_control:
   residual_cold_role: refrigerator_return_state_that_may_change_internal_work_not_second_exported_load
 
 stale_semantics_quarantine:
-  forbidden_bidder_Qeq_kW: 3.423
-  forbidden_bidder_implied_total_kW: 1061.13
-  forbidden_false_residual_kW: 153.13
+  forbidden_bidder_Qeq_kW: HELD_IN_QPS_CHILD
+  forbidden_bidder_implied_total_kW: HELD_IN_QPS_CHILD
+  forbidden_false_residual_kW: HELD_IN_QPS_CHILD
   rule: these_values_may_appear_only_as_historical_superseded_semantics_not_current_baseload_or_performance_truth
 
 DoD:

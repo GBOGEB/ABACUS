@@ -18,9 +18,9 @@ lineage:
 
 analytical_gate_matrix:
   - {gate: offered_invCOP_semantics, state: PASS_SOURCE_BOUND}
-  - {gate: offered_equal_exergy_method_300K_1bara, state: PASS_SOURCE_BOUND}
+  - {gate: offered_equal_exergy_method, state: PASS_SOURCE_BOUND}
   - {gate: returned_cold_single_credit, state: PASS_SOURCE_BOUND}
-  - {gate: SAT_capacity_test_topology_8h, state: PASS_SOURCE_BOUND}
+  - {gate: SAT_capacity_test_topology, state: PASS_SOURCE_BOUND}
   - {gate: A_B_D_E_W_source_row, state: PASS_5_OF_5}
   - {gate: CoolProp_exact_source_runtime, state: PASS_REFERENCE_ONLY}
   - {gate: final_SAT_E3_invCOP_procedure_and_execution, state: WITHHELD}
@@ -31,31 +31,32 @@ analytical_gate_matrix:
   - {gate: formal_invCOP_SAT, state: WITHHELD}
   - {gate: global_project_DoV, state: WITHHELD}
 
+# HELD_IN_QPS_CHILD marks a value held in the private QPS repository. It is not zero and not unknown.
 source_bound_invCOP_diagnostics:
-  Qeq_kW_4p5K: 3.35
+  Qeq_kW_4p5K: HELD_IN_QPS_CHILD
   denominator_terms_kW:
-    mCPLR: 0.29
-    Qcav: 1.83
-    Qb_supply: 2.58
-    Qb_return: -2.09
-    QTS_supply: 4.16
-    QTS_return: -3.42
+    mCPLR: HELD_IN_QPS_CHILD
+    Qcav: HELD_IN_QPS_CHILD
+    Qb_supply: HELD_IN_QPS_CHILD
+    Qb_return: HELD_IN_QPS_CHILD
+    QTS_supply: HELD_IN_QPS_CHILD
+    QTS_return: HELD_IN_QPS_CHILD
   numerator:
-    direct_refrigerator_kW: 908.0
-    HP_plus_PVPS_CW_heat_kWth: 808.0
-    CWS_factor_kWe_per_kWheat: 0.10
-    modeled_CWS_kW: 80.8
-    pre_uncertainty_kW: 988.8
-    plus_5pct_kW: 1038.24
-    printed_kW: 1038.0
-  invCOP_contract: 310.0
-  expected_invCOP_SAT: 296.0
-  U_invCOP_SAT: 15.0
-  analytical_conclusion: OFFER12_IS_INTERNALLY_REPRODUCED_WITHOUT_FICTITIOUS_153P13KW_BASELOAD
+    direct_refrigerator_kW: HELD_IN_QPS_CHILD
+    HP_plus_PVPS_CW_heat_kWth: HELD_IN_QPS_CHILD
+    CWS_factor_kWe_per_kWheat: HELD_IN_QPS_CHILD
+    modeled_CWS_kW: HELD_IN_QPS_CHILD
+    pre_uncertainty_kW: HELD_IN_QPS_CHILD
+    plus_5pct_kW: HELD_IN_QPS_CHILD
+    printed_kW: HELD_IN_QPS_CHILD
+  invCOP_contract: HELD_IN_QPS_CHILD
+  expected_invCOP_SAT: HELD_IN_QPS_CHILD
+  U_invCOP_SAT: HELD_IN_QPS_CHILD
+  analytical_conclusion: OFFER12_IS_INTERNALLY_REPRODUCED_WITHOUT_A_FICTITIOUS_BASELOAD
 
 SAT_projection:
   capacity_test:
-    window_h: 8
+    window_h: HELD_IN_QPS_CHILD
     primary_2K_simulator: CCPS_electrical_heater
     acceptance_quantity: cold_compressor_suction_mass_flow
     mCPLR: downstream_flow_meter
@@ -63,29 +64,29 @@ SAT_projection:
   invCOP_metering:
     state: UNKNOWN_FINAL_APPROVED_IMPLEMENTATION
   commercial_thresholds:
-    k_formula_present_in_negotiation_text: true
-    thresholds: [1.03, 1.08]
-    same_matrix_contractor_disposition: REJECTED_DEVIATION
+    k_formula_present_in_negotiation_text: HELD_IN_QPS_CHILD
+    thresholds: HELD_IN_QPS_CHILD
+    same_matrix_contractor_disposition: HELD_IN_QPS_CHILD
     conclusion: DO_NOT_PROMOTE_TO_FINAL_CONTRACT
 
 HP_projection:
-  aggregate_2KOP: {flow_g_s: 326.0, electrical_kW: 814.0, CW_kWth: 733.0}
+  aggregate_2KOP: HELD_IN_QPS_CHILD
   owner_normal_frequency_Hz: 56.0
-  selected_package: VENDOR_1_FSD575_SFC_wc
+  selected_package: HELD_IN_QPS_CHILD
   dedicated_oil_pump_hypothesis: REJECT_GENERIC_PACKAGE_CLARIFICATION_SAYS_NOT_REQUIRED
-  max_reference: {Hz: 72.0, flow_g_s: 112.0, package_kW: 357.0, motor_rating_kW: 315.0}
+  max_reference: HELD_IN_QPS_CHILD
   identifiable_fixed_baseload_from_current_evidence: false
   reason: no_same_state_motor_VFD_auxiliary_split_or_three_point_intercept
 
 PVPS_projection:
-  exact_motor_sum_kW: 74.0
-  printed_offer_expression_kW: 78.0
+  exact_motor_sum_kW: HELD_IN_QPS_CHILD
+  printed_offer_expression_kW: HELD_IN_QPS_CHILD
   printed_expression_state: ARITHMETIC_ERROR
-  2KOP_package_kW: 83.0
-  2KOP_CW_kWth: 75.0
-  unallocated_difference_kW: 9.0
+  2KOP_package_kW: HELD_IN_QPS_CHILD
+  2KOP_CW_kWth: HELD_IN_QPS_CHILD
+  unallocated_difference_kW: HELD_IN_QPS_CHILD
   identifiable_auxiliary_kW_from_current_evidence: false
-  reason: 9kW_is_residual_not_submeter_or_same_state_decomposition
+  reason: the_difference_is_residual_not_submeter_or_same_state_decomposition
 
 reverse_pressure_ranking:
   - rank: 1
@@ -107,7 +108,7 @@ reverse_pressure_ranking:
     item: PVPS_SAME_STATE_E2_DECOMPOSITION
     qps_issues: [553, 962]
     expected_information_gain: MEDIUM_HIGH
-    closes: [PVPS_74_78_83_physical_boundary, PVPS_auxiliary_split]
+    closes: [PVPS_physical_boundary, PVPS_auxiliary_split]
   - rank: 5
     item: BASELOAD_AND_FORMAL_SAT_DISPOSITION
     expected_information_gain: DERIVED_AFTER_UPSTREAM_RETURNS
@@ -116,15 +117,15 @@ analytical_stop_rules:
   - do_not_fit_baseload_to_force_target_invCOP
   - do_not_zero_fill_missing_auxiliary_power
   - do_not_promote_single_point_residual_to_intercept
-  - do_not_use_72Hz_max_reference_as_56Hz_measurement
+  - do_not_use_max_reference_as_normal_frequency_measurement
   - do_not_credit_returned_cold_twice
   - do_not_substitute_CoolProp_for_HEPAK
-  - do_not_promote_contractor_rejected_negotiation_clause_to_contract
+  - do_not_promote_negotiation_text_to_contract
   - do_not_cross_substitute_offer_source_hashes
 
 source_identity:
-  bookmarked_navigation_sha256: 8d074db4d07bf6d904635d7666664ebd54a2d0d7fc80d53b8f256be9e48911d0
-  separate_controlled_representation_sha256: d92af4666cc10ec6a4f8ac6cfe57aef477bca116f72a12f9156a680ce7e1e35e
+  bookmarked_navigation_sha256: HELD_IN_QPS_CHILD
+  separate_controlled_representation_sha256: HELD_IN_QPS_CHILD
   relation: BYTE_IDENTITY_NOT_PROVEN
 
 DoD:

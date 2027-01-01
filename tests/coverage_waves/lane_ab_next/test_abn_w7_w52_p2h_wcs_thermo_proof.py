@@ -41,19 +41,19 @@ def stubbed(monkeypatch):
 
 def test_design_proof_uses_absolute_pressures(stubbed):
     proof = mod.fsd575_design_proof()
-    assert proof.mdot_kg_s == pytest.approx(0.112)
-    assert proof.P1_Pa == pytest.approx(1.05e5)
-    assert proof.P2_Pa == pytest.approx(14.0e5)
-    assert proof.pressure_ratio == pytest.approx(14.0 / 1.05)
-    w_iso = mod.R_HE_IDEAL * 298.0 * math.log(14.0 / 1.05)
+    assert proof.mdot_kg_s == pytest.approx(0.090)
+    assert proof.P1_Pa == pytest.approx(1.0e5)
+    assert proof.P2_Pa == pytest.approx(10.0e5)
+    assert proof.pressure_ratio == pytest.approx(10.0 / 1.0)
+    w_iso = mod.R_HE_IDEAL * 300.0 * math.log(10.0 / 1.0)
     assert proof.w_isothermal_J_kg == pytest.approx(w_iso)
-    assert proof.P_isentropic_kW == pytest.approx(0.112 * 2_000.0 / 1000.0)
+    assert proof.P_isentropic_kW == pytest.approx(0.090 * 2_000.0 / 1000.0)
     assert proof.eta_isothermal_reference == pytest.approx(
-        0.112 * w_iso / 1000.0 / 357.0
+        0.090 * w_iso / 1000.0 / 216.0
     )
     assert proof.formal_credit_delta == 0
-    assert stubbed[0] == ("state_tp", 298.0, pytest.approx(1.05e5))
-    assert stubbed[1][1:] == ("H", "P", pytest.approx(14.0e5), "S", 20.0, "Helium")
+    assert stubbed[0] == ("state_tp", 300.0, pytest.approx(1.0e5))
+    assert stubbed[1][1:] == ("H", "P", pytest.approx(10.0e5), "S", 20.0, "Helium")
 
 
 def test_main_prints_payload(stubbed, capsys):
