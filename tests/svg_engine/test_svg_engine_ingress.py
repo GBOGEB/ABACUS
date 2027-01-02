@@ -132,6 +132,30 @@ def test_load_svg_from_zip_and_hash(tmp_path):
             b'<svg><rect style="fill:u\\72l(http://a.invalid/p)"/></svg>',
             "SVG_EXTERNAL_RESOURCE",
         ),
+        # The same escape in presentation attributes, as hex and as a plain character.
+        (
+            b'<svg><rect fill="u\\72l(https://a.invalid/p.svg#g)"/></svg>',
+            "SVG_EXTERNAL_RESOURCE:fill",
+        ),
+        (
+            b'<svg><rect clip-path="\\000075 r\\l(https://a.invalid/p.svg#g)"/></svg>',
+            "SVG_EXTERNAL_RESOURCE:clip-path",
+        ),
+        # A bracket inside the quotes does not end the target.
+        (
+            b"<svg><rect fill='url(\")https://a.invalid/p\")'/></svg>",
+            "SVG_EXTERNAL_RESOURCE:fill",
+        ),
+        # CSS closes an open bracket at the end of the value.
+        (
+            b'<svg><rect stroke="url(https://a.invalid/p.svg#g"/></svg>',
+            "SVG_EXTERNAL_RESOURCE:stroke",
+        ),
+        # These functions load a plain string, without url().
+        (
+            b"<svg><rect style=\"mask-image:image-set('https://a.invalid/p' 1x)\"/></svg>",
+            "SVG_EXTERNAL_RESOURCE:style",
+        ),
     ],
 )
 def test_unsafe_svg_fails_closed(svg, code):
@@ -143,6 +167,27 @@ def test_local_css_references_stay_valid():
     svg = (
         b'<svg><defs><linearGradient id="g"/></defs><style>.a{fill:url(#g)}</style>'
         b'<rect style="fill:url(#g);stroke:url(\'#g\')" mask="url(#g)"/></svg>'
+    )
+    assert ingress.validate_native_svg(etree.fromstring(svg))["safe_inline_svg"] is True
+
+
+@pytest.mark.parametrize(
+    "tag", ["set", "animate", "animateTransform", "animateMotion", "animateColor"]
+)
+def test_animation_cannot_add_an_active_link(tag):
+    svg = (
+        f'<svg><a href="#"><{tag} attributeName="href" '
+        'to="javascript:alert(1)"/><text>x</text></a></svg>'
+    )
+    with pytest.raises(ValueError, match="SVG_UNSAFE_ELEMENT:" + tag.lower()):
+        ingress.validate_native_svg(etree.fromstring(svg))
+
+
+def test_backslashes_outside_css_functions_stay_valid():
+    svg = (
+        b'<svg xmlns:i="urn:i" i:export-filename="C:\\drawings\\ff0000\\a.png">'
+        b'<defs><linearGradient id="g"/></defs>'
+        b'<text aria-label="A\\B" fill="url( #g )">A\\B</text></svg>'
     )
     assert ingress.validate_native_svg(etree.fromstring(svg))["safe_inline_svg"] is True
 

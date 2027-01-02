@@ -21,6 +21,19 @@ PNS = {
 }
 TOKEN = re.compile(r"[A-Za-z0-9][A-Za-z0-9_.\-/+]{1,}")
 CSS_URL = re.compile(r"url\(\s*(['\"]?)(.*?)\1\s*\)", re.IGNORECASE | re.DOTALL)
+# Functions that load a plain string, without ``url()``.
+_CSS_LOADER = r"(?<![\w-])(?:(?:-webkit-)?image-set|src)\("
+_CSS_FUNCTION = re.compile(r"url\(|" + _CSS_LOADER, re.IGNORECASE)
+# A target that is not a fragment, an inline image or empty. The closing bracket is not needed: CSS adds it.
+_CSS_FETCH = re.compile(
+    r"url\(\s*(?:(['\"])\s*(?!#|data:image/|\1|\s|$)|(?!#|data:image/|['\")\s]|$))|"
+    + _CSS_LOADER,
+    re.IGNORECASE,
+)
+_CSS_ESCAPE = re.compile(r"\\(?:([0-9a-f]{1,6})\s?|(.))", re.IGNORECASE | re.DOTALL)
+_ACTIVE = ("script", "foreignobject", "iframe", "object", "embed")
+# Animation can write ``href="javascript:..."`` after validation; a source drawing is static.
+_ANIMATION = ("set", "animate", "animatetransform", "animatemotion", "animatecolor")
 
 
 def sha(b: bytes) -> str:
@@ -36,21 +49,29 @@ def simple(x) -> str:
     return etree.QName(x).localname if isinstance(x.tag, str) else ""
 
 
-def _safe_ref(value: str) -> bool:
-    v = value.strip().lower()
-    return not v or v.startswith(("#", "data:image/"))
+def _unescape_css(text: str) -> str:
+    """Resolve CSS escapes, so ``u\\72l(`` reads as ``url(``."""
+
+    def char(m):
+        if not m.group(1):
+            return m.group(2)
+        code = int(m.group(1), 16)
+        return chr(code) if 0 < code <= 0x10FFFF else "\ufffd"
+
+    return _CSS_ESCAPE.sub(char, text)
 
 
 def _check_css(text: str, where: str) -> None:
     """Reject CSS that can fetch: ``@import`` or any ``url(...)`` that is not a fragment or inline image.
 
-    CSS escapes (``u\\72l(``) could hide either, so a backslash in a stylesheet or ``style`` fails closed.
+    CSS escapes (``u\\72l(``) could hide either, so a backslash in a stylesheet or ``style`` fails closed. Other
+    attributes may hold a backslash as plain text (a Windows path): there only an escape that hides one fails.
     """
     if "@import" in text.lower() or (where == "style" and "\\" in text):
         raise ValueError("SVG_EXTERNAL_RESOURCE:" + where)
-    for m in CSS_URL.finditer(text):
-        if not _safe_ref(m.group(2)):
-            raise ValueError("SVG_EXTERNAL_RESOURCE:" + where)
+    hidden = "\\" in text and _CSS_FUNCTION.search(_unescape_css(text))
+    if hidden or _CSS_FETCH.search(text):
+        raise ValueError("SVG_EXTERNAL_RESOURCE:" + where)
 
 
 def validate_native_svg(root):
@@ -60,7 +81,7 @@ def validate_native_svg(root):
         if not isinstance(e.tag, str):
             continue
         kind = simple(e).lower()
-        if kind in ("script", "foreignobject", "iframe", "object", "embed"):
+        if kind in _ACTIVE + _ANIMATION:
             raise ValueError("SVG_UNSAFE_ELEMENT:" + kind)
         if kind == "style":
             _check_css("".join(e.itertext()), "style")
