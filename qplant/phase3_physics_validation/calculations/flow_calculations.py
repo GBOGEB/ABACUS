@@ -160,21 +160,21 @@ def test():
     # Test compressor capacity
     cc = calc_compressor_capacity(3, 575)
     assert abs(cc["per_unit_gs"] - 26.14) < 1, f"Expected ~26 g/s from Nm³/h, got {cc['per_unit_gs']}"
-    # Note: actual per_unit is 112.54 g/s (from vendor test, not just from Nm³/h × ρ_STP)
+    # Note: actual per_unit is 110.0 g/s (generic, not just from Nm³/h × ρ_STP)
 
     # Test VFD scaling
-    vfd = calc_vfd_operating_point(112.54, 112.54, 72, 315)
-    assert abs(vfd["frequency_hz"] - 72) < 0.1, "At rated flow, freq should be rated"
-    assert abs(vfd["power_kw"] - 315) < 0.1, "At rated flow, power should be rated"
+    vfd = calc_vfd_operating_point(110.0, 110.0, 60, 300)
+    assert abs(vfd["frequency_hz"] - 60) < 0.1, "At rated flow, freq should be rated"
+    assert abs(vfd["power_kw"] - 300) < 0.1, "At rated flow, power should be rated"
 
     # Test half-speed power (should be 1/8 of rated)
-    vfd_half = calc_vfd_operating_point(56.27, 112.54, 72, 315)
-    assert abs(vfd_half["power_kw"] - 315/8) < 1, f"Half speed power should be ~{315/8:.1f} kW"
+    vfd_half = calc_vfd_operating_point(55.0, 110.0, 60, 300)
+    assert abs(vfd_half["power_kw"] - 300/8) < 1, f"Half speed power should be ~{300/8:.1f} kW"
 
     # Test N-1
-    nm1 = calc_n_minus_1_capacity(3, 112.54, 304)
+    nm1 = calc_n_minus_1_capacity(3, 110.0, 304)
     assert nm1["n_minus_1_units"] == 2
-    assert not nm1["can_meet_demand"], "2 units (225 g/s) cannot meet 304 g/s"
+    assert not nm1["can_meet_demand"], "2 units (220 g/s) cannot meet 304 g/s"
 
     print("✅ All flow calculation tests passed!")
 

@@ -34,23 +34,23 @@ tr:nth-child(even){background:#0d1221}
 </div>
 
 <div class="card">
-<h3>2. Compressor VFD Operating Points</h3>
-<div class="eq">\[\dot{m}(f) = 112.54 \cdot \frac{f}{72}, \quad P(f) = 315 \cdot \left(\frac{f}{72}\right)^3\]</div>
+<h3>2. Compressor VFD Operating Points (generic values, not project data)</h3>
+<div class="eq">\[\dot{m}(f) = 110.0 \cdot \frac{f}{60}, \quad P(f) = 300 \cdot \left(\frac{f}{60}\right)^3\]</div>
 <table>
 <tr><th>Scenario</th><th>Demand (g/s)</th><th>Per Unit (g/s)</th><th>Freq (Hz)</th><th>Power/unit (kW)</th><th>Total (kW)</th></tr>
-<tr><td>S1: Nominal</td><td>304</td><td>101.3</td><td>64.8</td><td>230</td><td>690</td></tr>
-<tr><td>S2: Peak</td><td>350</td><td>116.7</td><td>74.6</td><td>351</td><td>1053</td></tr>
-<tr><td>S3: Partial</td><td>180</td><td>90.0</td><td>57.6</td><td>161</td><td>322</td></tr>
-<tr><td>S7: N-1</td><td>225</td><td>112.5</td><td>72.0</td><td>315</td><td>630</td></tr>
+<tr><td>S1: Nominal</td><td>304</td><td>101.3</td><td>55.3</td><td>235</td><td>704</td></tr>
+<tr><td>S2: Peak</td><td>350</td><td>116.7</td><td>63.6</td><td>358</td><td>1074</td></tr>
+<tr><td>S3: Partial</td><td>180</td><td>90.0</td><td>49.1</td><td>164</td><td>329</td></tr>
+<tr><td>S7: N-1</td><td>220</td><td>110.0</td><td>60.0</td><td>300</td><td>600</td></tr>
 </table>
-<div class="result">⚠️ S2 (350 g/s) requires freq > 72 Hz rated — within VFD 30-100% range (21.6-72 Hz). Vendor confirmation needed for 74.6 Hz operation.</div>
+<div class="result">⚠️ S2 (350 g/s) requires freq > 60 Hz rated — within VFD 30-100% range (18-60 Hz). Vendor confirmation needed for 63.6 Hz operation.</div>
 </div>
 
 <div class="card">
 <h3>3. Heat Load → Refrigeration Power</h3>
 <div class="eq">\[W_{comp} = \frac{Q_{4K}}{COP_{real}} = \frac{280 \text{ W}}{0.00426} = 65{,}700 \text{ W} = 65.7 \text{ kW}\]</div>
 <div class="eq">\[COP_{real} = 0.28 \times \frac{4.5}{300 - 4.5} = 0.00426\]</div>
-<div class="result">📊 Required compressor power (65.7 kW) vs installed (1046 kW): ratio 1:16 — compression work dominates over net refrigeration</div>
+<div class="result">📊 Required compressor power (65.7 kW) vs installed (990 kW): ratio 1:15 — compression work dominates over net refrigeration</div>
 </div>
 
 <div class="card">

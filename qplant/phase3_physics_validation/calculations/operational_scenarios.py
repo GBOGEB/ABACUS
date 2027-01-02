@@ -52,7 +52,7 @@ def test():
     assert r["feasible"]
     assert r["demand_gs"] == 304
     r2 = model_scenario("S2", scenarios["S2_peak_demand"])
-    assert r2["feasible"] or r2["demand_gs"] > specs["count"] * specs["per_unit_flow_gs"]  # 350 > 337.62
+    assert r2["feasible"] or r2["demand_gs"] > specs["count"] * specs["per_unit_flow_gs"]  # 350 > 330.0
     print("✅ Operational scenario tests passed!")
 
 if __name__ == "__main__":

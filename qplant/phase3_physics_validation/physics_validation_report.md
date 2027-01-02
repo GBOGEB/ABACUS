@@ -2,6 +2,9 @@
 
 *Generated: 2026-05-12 | SSOT Version: v4.3.0 | Baseline: QPS (Addendum II)_Master.docx*
 
+> **Compressor values are generic** (`GENERIC_SYNTHETIC_NOT_PROJECT_DATA`).
+> Controlled values are held in the private QPS repository.
+
 ---
 
 ## 1. Flow Calculations (Table 5-6)
@@ -24,11 +27,11 @@ $$\dot{m}_{total} = N_{active} \cdot \dot{m}_{unit}$$
 
 | Configuration | Units | Per Unit (g/s) | Total (g/s) | vs Demand |
 |---------------|-------|----------------|-------------|-----------|
-| 3× FSD575 (rated) | 3 | 112.54 | 337.62 | 96.5% of 350 g/s |
-| N-1 operation | 2 | 112.54 | 225.08 | 64.3% of 350 g/s |
-| VFD ramp (72→75 Hz) | 3 | ~117.2 | ~351.7 | 100.5% ✓ |
+| 3× FSD575 (rated) | 3 | 110.0 | 330.0 | 94.3% of 350 g/s |
+| N-1 operation | 2 | 110.0 | 220.0 | 62.9% of 350 g/s |
+| VFD ramp (60→64 Hz) | 3 | ~117.3 | ~352.0 | 100.6% ✓ |
 
-**Finding:** At rated 72 Hz, 3 units deliver 337.62 g/s — 3.5% below 350 g/s design demand. VFD ramp to ~72.7 Hz achieves design flow. N-1 requires load shedding to 225 g/s.
+**Finding:** At rated 60 Hz, 3 units deliver 330.0 g/s — 5.7% below 350 g/s design demand. VFD ramp to ~63.6 Hz achieves design flow. N-1 requires load shedding to 220 g/s.
 
 ### 1.3 VFD Operating Points
 
@@ -36,10 +39,10 @@ $$\dot{m}(f) = \dot{m}_{rated} \cdot \frac{f}{f_{rated}}, \quad P(f) = P_{rated}
 
 | Scenario | Flow (g/s) | Freq (Hz) | Power/unit (kW) | Total (kW) |
 |----------|-----------|-----------|-----------------|------------|
-| S1: Nominal | 304 | 64.8 | 230.0 | 689.9 |
-| S2: Peak | 350 | 74.6 | 350.9 | 1052.8 |
-| S3: Partial | 180 | 57.6 | 161.1 | 322.2 |
-| S6: Recovery | 336 | 71.7 | 310.5 | 931.5 |
+| S1: Nominal | 304 | 55.3 | 234.5 | 703.6 |
+| S2: Peak | 350 | 63.6 | 357.9 | 1073.8 |
+| S3: Partial | 180 | 49.1 | 164.3 | 328.6 |
+| S6: Recovery | 330 | 60.0 | 300.0 | 900.0 |
 
 ---
 
@@ -72,9 +75,9 @@ $$COP_{real} = \eta \cdot COP_{Carnot} = 0.28 \times 0.01523 = 0.00426$$
 | Carnot efficiency | 28% | Typical large He plant |
 | Real COP | 0.00426 | Achievable |
 | Required comp. power | 65.7 kW | For 280 W @ 4K |
-| Installed power | 1045.6 kW | 3× FSD575 packages |
+| Installed power | 990.0 kW | 3× FSD575 packages |
 
-**Interpretation:** Installed power (1046 kW) vastly exceeds minimum required (66 kW) because compressors handle the full gas cycle (compression ratio ~14:1), not just the 4K cooling. The 280 W @ 4K is the net refrigeration output.
+**Interpretation:** Installed power (990 kW) vastly exceeds minimum required (66 kW) because compressors handle the full gas cycle (compression ratio ~14:1), not just the 4K cooling. The 280 W @ 4K is the net refrigeration output.
 
 ### 2.3 LHe Boil-off
 
@@ -111,13 +114,13 @@ $$\Delta T = \frac{Q}{\dot{m} \cdot c_p}$$
 
 | ID | Scenario | Flow (g/s) | Units | Freq (Hz) | Power (kW) | Feasible |
 |----|----------|-----------|-------|-----------|------------|----------|
-| S1 | Nominal | 304 | 3 | 64.8 | 690 | ✅ |
-| S2 | Peak demand | 350 | 3 | 74.6 | 1053 | ⚠️ |
-| S3 | Partial load | 180 | 2 | 57.6 | 322 | ✅ |
-| S4 | Cooldown | 250 | 3 | 53.3 | 384 | ✅ |
-| S5 | Warm-up | 100 | 1 | 64.0 | 221 | ✅ |
-| S6 | Recovery | 336 | 3 | 71.7 | 932 | ✅ |
-| S7 | N-1 | 225 | 2 | 72.0 | 630 | ✅ |
+| S1 | Nominal | 304 | 3 | 55.3 | 704 | ✅ |
+| S2 | Peak demand | 350 | 3 | 63.6 | 1074 | ⚠️ |
+| S3 | Partial load | 180 | 2 | 49.1 | 329 | ✅ |
+| S4 | Cooldown | 250 | 3 | 45.5 | 391 | ✅ |
+| S5 | Warm-up | 100 | 1 | 54.5 | 225 | ✅ |
+| S6 | Recovery | 330 | 3 | 60.0 | 900 | ✅ |
+| S7 | N-1 | 220 | 2 | 60.0 | 600 | ✅ |
 
 ---
 
@@ -125,8 +128,8 @@ $$\Delta T = \frac{Q}{\dot{m} \cdot c_p}$$
 
 | Check | Expected | Calculated | Deviation | Assessment |
 |-------|----------|-----------|-----------|------------|
-| 3× flow vs design | 350 g/s | 337.62 g/s | -3.5% | VFD can compensate to 72.7 Hz |
-| N-1 vs expected | 304 g/s | 225.08 g/s | -26.0% | Load shedding required |
+| 3× flow vs design | 350 g/s | 330.0 g/s | -5.7% | VFD can compensate to 63.6 Hz |
+| N-1 vs expected | 304 g/s | 220.0 g/s | -27.6% | Load shedding required |
 | Heat load COP | — | 0.00426 | — | Consistent with literature |
 | QRB→WCS ΔP | <50 mbar | 5.0 mbar | 90% margin | Large pipe diameter |
 | Transport ΔT | 2 K env. | 0.044 K | Within envelope | Envelope includes all losses |
@@ -137,8 +140,8 @@ $$\Delta T = \frac{Q}{\dot{m} \cdot c_p}$$
 
 | Parameter | Nominal | Uncertainty | Source |
 |-----------|---------|-------------|--------|
-| Mass flow (FSD575) | 112.54 g/s | ±2% (±2.25 g/s) | Vendor test tolerance |
-| Motor power | 315 kW | ±3% (±9.45 kW) | Nameplate |
+| Mass flow (FSD575) | 110.0 g/s | ±2% (±2.20 g/s) | Generic example |
+| Motor power | 300 kW | ±3% (±9.00 kW) | Generic example |
 | He density @14bar | 2.19 kg/m³ | ±0.5% | NIST REFPROP |
 | cp @300K | 5193 J/(kg·K) | ±0.1% | NIST |
 | h_vap @NBP | 20.72 J/g | ±0.2% | HEPAK |

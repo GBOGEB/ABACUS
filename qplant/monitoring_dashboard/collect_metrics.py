@@ -129,11 +129,11 @@ def collect_config_drift() -> List[Dict[str, Any]]:
 
         checks = [
             ("compressor_specifications.hp_compressors.count", 3),
-            ("compressor_specifications.fsd575.motor_power_kW", 315),
+            ("compressor_specifications.fsd575.motor_power_kW", 300),
             ("financial.compressor_capex.total_3_units_eur", 600000),
             ("financial.compressor_capex.total_system_eur", 1420000),
             ("flow_parameters.wcs_hp.design_flow_gs", 350),
-            ("compressor_specifications.three_skid_totals.max_total_flow_gs", 337.62),
+            ("compressor_specifications.three_skid_totals.max_total_flow_gs", 330.0),
         ]
 
         results = []

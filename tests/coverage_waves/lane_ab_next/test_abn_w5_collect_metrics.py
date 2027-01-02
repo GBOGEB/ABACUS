@@ -200,7 +200,7 @@ def _stub_loader(monkeypatch, values):
 def test_config_drift_compares_expected_values(monkeypatch):
     values = {
         "compressor_specifications.hp_compressors.count": 3,
-        "compressor_specifications.fsd575.motor_power_kW": 300,
+        "compressor_specifications.fsd575.motor_power_kW": 250,
         "financial.compressor_capex.total_3_units_eur": 600000,
     }
     _stub_loader(monkeypatch, values)
@@ -213,7 +213,7 @@ def test_config_drift_compares_expected_values(monkeypatch):
         "aligned": True,
     }
     assert rows[1]["aligned"] is False
-    assert rows[1]["actual"] == 300
+    assert rows[1]["actual"] == 250
     assert rows[3]["actual"] is None
     assert [r["aligned"] for r in rows] == [True, False, True, False, False, False]
 

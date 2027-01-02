@@ -28,16 +28,16 @@ data:
     compressors:
       count: 3
       model: "Vendor_1 FSD 575 SFC VFD"
-      motor_power_kw: 315
-      package_power_kw: 348.54
-      per_unit_flow_gs: 112.54
+      motor_power_kw: 300
+      package_power_kw: 330.0
+      per_unit_flow_gs: 110.0
       redundancy: "N+1"
 
     flow_parameters:
       wcs_hp:
         design_flow_gs: 350
         expected_flow_gs: 304
-        max_flow_gs: 336
+        max_flow_gs: 330
 
     refrigeration:
       capacity_4K_watts: 450
