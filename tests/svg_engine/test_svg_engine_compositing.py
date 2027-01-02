@@ -68,6 +68,9 @@ CASES = {
         '<stop offset="1" stop-color="#00f"/></linearGradient></defs>' + rect(5, 5, 20),
     )
     + layer("B", '<rect class="c" x="40" y="40" width="50" height="50"/>'),
+    "position_rule_that_survives_the_split": "<style>rect + rect{fill:#f00}</style>"
+    + layer("A", rect(0, 0, 20) + '<rect x="30" width="20" height="20"/>')
+    + layer("B", rect(0, 50, 20) + '<rect x="30" y="50" width="20" height="20"/>'),
     "layer_opacity": layer("P", rect(5, 5) + layer("K", rect(30, 30)), 'opacity="0.5"'),
     "layer_opacity_in_style": layer(
         "P", rect(5, 5) + layer("K", rect(30, 30)), 'style="opacity:0.5;fill:#000"'
@@ -112,6 +115,34 @@ def test_opacity_preset_page_matches_the_source(tmp_path):
     built = pdf_ocg.build_nested_ocg_pdf(root, tmp_path / "n.pdf", page_presets=presets)
     receipt = fidelity.check_pdf_fidelity(tmp_path / "n.pdf", built, root)
     assert receipt["summary"]["FAIL"] == 0
+
+
+TWO = [rect(0, 0, 30, "a"), '<rect class="c" x="50" width="30" height="30"/>']
+
+
+@pytest.mark.parametrize(
+    "css, second",
+    [
+        ("#A + #B rect{fill:red}", TWO[1]),
+        ("#A ~ #B .c{fill:red}", TWO[1]),
+        ("g:nth-of-type(2) rect{fill:red}", TWO[1]),
+        # The isolated run starts to match a rule that the source does not.
+        ("g:only-of-type rect{fill:red}", TWO[1]),
+        # A clone's content moves to ``defs`` and leaves its ancestor behind.
+        ("#A rect{fill:red}", '<use href="#a" x="50"/>'),
+        # Isolation shows hidden layers by changing their style.
+        ('g[style="display:none"] rect{fill:red}', TWO[1]),
+    ],
+)
+def test_rules_that_match_differently_after_the_split_are_refused(
+    css, second, tmp_path
+):
+    hidden = 'style="display:none"' if "display" in css else ""
+    body = f"<style>{css}</style>" + layer("A", TWO[0]) + layer("B", second, hidden)
+    for build in (pdf_ocg.build_nested_ocg_pdf, pdf_ocg.build_flat_ocg_pdf):
+        with pytest.raises(ValueError, match="UNSPLITTABLE_STYLESHEET"):
+            build(parse(body), tmp_path / "x.pdf")
+        assert not (tmp_path / "x.pdf").exists()
 
 
 def test_isolated_runs_carry_the_stylesheets_in_source_order():

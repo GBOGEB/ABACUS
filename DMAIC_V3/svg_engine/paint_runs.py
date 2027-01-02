@@ -10,7 +10,8 @@ Two things cross run boundaries and need care:
   (outermost first); ``isolated_svg`` leaves that opacity out and the PDF builder applies it to the whole group.
 * A clone, gradient or clip may reference content of another run. ``isolated_svg`` copies it into ``defs``.
 
-A stylesheet paints nothing but applies to the whole document, so every run carries all of them.
+A stylesheet paints nothing but applies to the whole document, so every run carries all of them. A rule that
+matches differently once the other runs are gone (``#A + #B rect``) is refused.
 
 What cannot be split faithfully raises ``ValueError`` instead of drawing something else.
 """
@@ -26,6 +27,7 @@ from .ingress import CSS_URL, XINK, simple
 
 _SKIP = ("defs", "metadata", "namedview", "title", "desc", "style")
 ROOT_OWNER = "__ROOT__"
+_MARK = "svg-engine-mark"
 _OPACITY = re.compile(r"(?<![-\w])opacity\s*:\s*([^;]+);?", re.IGNORECASE)
 _MASK = re.compile(r"(?<![-\w])mask\s*:\s*([^;]+)", re.IGNORECASE)
 _CSS_RULE = re.compile(r"([^{}]+)\{([^{}]*)\}")
@@ -212,11 +214,64 @@ def _carry_stylesheets(root, target):
         target.insert(0, sheet)
 
 
+def _rule_matcher(root):
+    """Matcher over every stylesheet rule of ``root``, or ``None`` without stylesheets.
+
+    Uses the selector library CairoSVG renders with, so both read a rule the same way.
+    """
+    sheets = ["".join(e.itertext()) for e in root.iter() if simple(e) == "style"]
+    if not sheets:
+        return None
+    import cssselect2
+    import tinycss2
+
+    matcher = cssselect2.Matcher()
+    for rule in tinycss2.parse_stylesheet("\n".join(sheets)):
+        if rule.type == "qualified-rule":
+            name = tinycss2.serialize(rule.prelude).strip()
+            for selector in cssselect2.compile_selector_list(rule.prelude):
+                matcher.add_selector(selector, (rule.source_line, name))
+    return matcher
+
+
+def _matches(matcher, root, wanted=None):
+    """``[(mark, matched rules)]`` for each marked element, limited to the marks in ``wanted``."""
+    import cssselect2
+
+    return [
+        (mark, [m[-1] for m in matcher.match(e)])
+        for e in cssselect2.ElementWrapper.from_xml_root(root).iter_subtree()
+        if (mark := e.etree_element.get(_MARK)) is not None
+        and (wanted is None or mark in wanted)
+    ]
+
+
+def _check_rules_still_match(matcher, source, target):
+    """Refuse a run in which an element gained or lost a stylesheet rule; then remove the marks."""
+    after = _matches(matcher, target)
+    before = dict(_matches(matcher, source, {mark for mark, _ in after}))
+    for mark, rules in after:
+        if rules != before[mark]:
+            changed = set(rules) ^ set(before[mark])
+            raise ValueError(
+                "UNSPLITTABLE_STYLESHEET:" + ";".join(sorted(n for _, n in changed))
+            )
+    for e in target.iter():
+        if simple(e):
+            e.attrib.pop(_MARK, None)
+
+
 def isolated_svg(root, run) -> bytes:
     """SVG bytes containing only this run's paint atoms plus their ancestor context (groups, transforms,
     styles, ``defs``) and whatever they reference. Layers on the path are forced visible: visibility is applied
     later by optional content. Opacity of ``run["groups"]`` is left out: the PDF builder applies it once.
     """
+    matcher = _rule_matcher(root)
+    if matcher:
+        root = copy.deepcopy(root)
+        for i, e in enumerate(e for e in root.iter() if simple(e)):
+            if simple(e) != "style":
+                e.set(_MARK, str(i))
     keep = set(run["atoms"])
     ancestors = set()
     for p in keep:
@@ -256,4 +311,6 @@ def isolated_svg(root, run) -> bytes:
     prune(target)
     _carry_stylesheets(root, target)
     _restore_references(root, target, split)
+    if matcher:
+        _check_rules_still_match(matcher, root, target)
     return etree.tostring(target, encoding="utf-8")
