@@ -382,13 +382,17 @@ def probe_text(p: Path) -> dict:
     s = p.read_text("utf-8", "replace")
     lines = s.splitlines()
     bullets = collections.Counter(
-        len(m.group(1)) // 2 + 1 for l in lines if (m := re.match(r"^(\s*)[-*+] ", l))
+        len(m.group(1)) // 2 + 1
+        for line in lines
+        if (m := re.match(r"^(\s*)[-*+] ", line))
     )
     numbers = collections.Counter(
-        len(m.group(1)) // 2 + 1 for l in lines if (m := re.match(r"^(\s*)\d+[.)] ", l))
+        len(m.group(1)) // 2 + 1
+        for line in lines
+        if (m := re.match(r"^(\s*)\d+[.)] ", line))
     )
     heads = collections.Counter(
-        len(m.group(1)) for l in lines if (m := re.match(r"^(#{1,6}) ", l))
+        len(m.group(1)) for line in lines if (m := re.match(r"^(#{1,6}) ", line))
     )
     return {
         "lines": len(lines),
@@ -397,7 +401,7 @@ def probe_text(p: Path) -> dict:
         "bullet_levels": {str(k): v for k, v in sorted(bullets.items())},
         "number_levels": {str(k): v for k, v in sorted(numbers.items())},
         "code_fences": s.count("```") // 2,
-        "md_tables": sum(1 for l in lines if re.match(r"^\s*\|.*\|\s*$", l)),
+        "md_tables": sum(1 for line in lines if re.match(r"^\s*\|.*\|\s*$", line)),
         "links": len(re.findall(r"\]\((?:https?://|\.?/)[^)]+\)", s)),
         "mermaid": s.count("```mermaid"),
         "looks_like_log": bool(

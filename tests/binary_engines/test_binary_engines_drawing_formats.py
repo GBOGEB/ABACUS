@@ -286,5 +286,43 @@ class PptxShapes(_Reader):
         self.assertEqual([round(v) for v in n["bbox"]][:2], [1000, 500000])
 
 
+class Redraw(_Reader):
+    """The page is 600 wide, so one drawing unit is 2 units in the 1200-wide redraw."""
+
+    def page(self, name, **page):
+        box = {"id": "a", "page": "p", "kind": "box", "bbox": [110, 70, 50, 20]}
+        edge = {"page": "p", "p0": (110, 70), "p1": (160, 120), "how": "bound"}
+        graph = {
+            "pages": [{"id": "p", "w": 600, "h": 300, "x0": 10, "y0": 20, **page}],
+            "nodes": [{**box, "text": "P & T", "fill": "#ffffff"}],
+            "edges": [{**edge, "direction": "backward", "dash": "dash"}],
+        }
+        out = _write(name, "")
+        self.assertEqual(self.dg.redraw(graph, "p", out), out)
+        return out.read_text("utf-8")
+
+    def test_page_with_y_down(self):
+        svg = self.page("down.svg")
+        # x: (110 - 10) * 2; y: (70 - 20) * 2
+        self.assertIn('<rect x="200.0" y="100.0" width="100.0" height="40.0"', svg)
+        # A backward edge is drawn from its second point to its first.
+        self.assertIn('x1="300.0" y1="200.0" x2="200.0" y2="100.0"', svg)
+        self.assertIn('stroke-dasharray="4 3" marker-end="url(#a)"', svg)
+        self.assertIn("P &amp; T", svg)
+
+    def test_page_with_y_up(self):
+        svg = self.page("up.svg", y_up=True)
+        # The top of the box is at 90: (300 - (90 - 20)) * 2
+        self.assertIn('<rect x="200.0" y="460.0" width="100.0" height="40.0"', svg)
+        self.assertIn('x1="300.0" y1="400.0" x2="200.0" y2="500.0"', svg)
+
+    def test_unknown_or_unsized_page_is_not_drawn(self):
+        out = _env.BASE / "drawing_formats" / "none.svg"
+        graph = {"pages": [{"id": "p", "w": 0, "h": 0}], "nodes": [], "edges": []}
+        self.assertIsNone(self.dg.redraw(graph, "p", out))
+        self.assertIsNone(self.dg.redraw(graph, "other", out))
+        self.assertFalse(out.exists())
+
+
 if __name__ == "__main__":
     unittest.main()

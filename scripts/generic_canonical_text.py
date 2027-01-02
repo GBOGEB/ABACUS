@@ -296,6 +296,21 @@ def too_long(line: str) -> bool:
     return " " in line[WIDTH:]
 
 
+# The report named the real specification as its source. Its texts are synthetic now.
+REPORT_CLAIMS = {
+    "provides a comprehensive breakdown of the QPLANT cryogenic system requirements "
+    "extracted from the technical specification document "
+    '"Addendum II - Cryoplant Technical Requirements". The RTM': (
+        "shows the structure of a QPLANT requirements breakdown. Its requirement texts "
+        "and values are synthetic and must not be used for engineering. The RTM"
+    ),
+    "generated automatically from the QPLANT technical requirements specification.": (
+        "generated automatically from synthetic requirement texts, not from a specification."
+    ),
+}
+REPORT_HEAD = "Requirements Traceability Matrix\n## Engineering Handover Document"
+
+
 class TwinError(RuntimeError):
     """A twin does not have the structure of its original."""
 
@@ -351,6 +366,15 @@ def rtm_text(source: str, seed: int) -> str:
         return pick.choice([word for word in QUIET if len(word) <= 6])
 
     return re.sub(r"\d(?:[\d.,]*\d)?|[^\W\d_]+", swap, source)
+
+
+def relabel(report: str) -> str:
+    """Report text or template that says what it holds. Refuses one it does not recognize."""
+    for claim, honest in REPORT_CLAIMS.items():
+        if report.count(claim) + report.count(honest) != 1:
+            raise TwinError("the RTM report no longer has the sentence to replace")
+        report = report.replace(claim, honest)
+    return report.replace(REPORT_HEAD, REPORT_HEAD.replace("\n", f"\n\n{MARKER}.\n", 1))
 
 
 def rtm_files(originals: Path) -> dict[str, str]:
@@ -430,8 +454,10 @@ def rtm_files(originals: Path) -> dict[str, str]:
     marker = f"# {MARKER}: the requirement records below\n"
     anchor = b"        requirements_data = ["
     raw = raw.replace(anchor, b"        " + marker.encode() + anchor, 1)
-    head, _, rest = page.partition("\n")
-    return {GENERATOR: raw.decode("utf-8"), RTM_PAGE: f"{head}\n\n{MARKER}.\n{rest}"}
+    return {
+        GENERATOR: relabel(raw.decode("utf-8")),
+        RTM_PAGE: relabel(page),
+    }
 
 
 def rtm_json(generator: Path) -> str:
@@ -669,6 +695,10 @@ def problems(root: Path = ROOT) -> list[str]:
         if name != REQUIREMENTS and MARKER not in source:
             out.append(f"{name}: the generic twin marker is missing")
     generator = root / GENERATOR
+    for name in (GENERATOR, RTM_PAGE):
+        report = (root / name).read_text(encoding="utf-8")
+        if f"\n{MARKER}.\n" not in report or any(c in report for c in REPORT_CLAIMS):
+            out.append(f"{name}: the report does not say that its text is synthetic")
     if rtm_foreign_words(generator.read_text(encoding="utf-8")):
         out.append(
             f"{GENERATOR}: a requirement record has words that are not on the generic list"
