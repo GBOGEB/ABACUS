@@ -7,7 +7,9 @@ import pytest
 from tests.svg_engine.conftest import require
 
 require("lxml", "numpy", "fitz", "cairosvg")
-from DMAIC_V3.svg_engine import fidelity, ingress, pdf_ocg  # noqa: E402
+from lxml import etree  # noqa: E402
+
+from DMAIC_V3.svg_engine import fidelity, ingress, paint_runs, pdf_ocg  # noqa: E402
 
 HEAD = (
     '<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
@@ -52,6 +54,20 @@ CASES = {
         + rect(5, 5, 20, "r", "#0f0"),
     )
     + layer("B", rect(40, 40, 50, "", "url(#g)")),
+    "stylesheet_at_the_root": "<style>.c{fill:#f00}</style>"
+    + layer("A", '<rect class="c" width="40" height="40"/>')
+    + layer("B", '<rect class="c" x="50" width="40" height="40"/>'),
+    "stylesheet_in_another_layer": layer(
+        "A", "<style>.c{fill:#f00}</style>" + rect(5, 5, 20)
+    )
+    + layer("B", '<rect class="c" x="50" width="40" height="40"/>'),
+    "stylesheet_paints_with_another_layers_gradient": "<style>.c{fill:url(#g)}</style>"
+    + layer(
+        "A",
+        '<defs><linearGradient id="g"><stop offset="0" stop-color="#f00"/>'
+        '<stop offset="1" stop-color="#00f"/></linearGradient></defs>' + rect(5, 5, 20),
+    )
+    + layer("B", '<rect class="c" x="40" y="40" width="50" height="50"/>'),
     "layer_opacity": layer("P", rect(5, 5) + layer("K", rect(30, 30)), 'opacity="0.5"'),
     "layer_opacity_in_style": layer(
         "P", rect(5, 5) + layer("K", rect(30, 30)), 'style="opacity:0.5;fill:#000"'
@@ -96,6 +112,24 @@ def test_opacity_preset_page_matches_the_source(tmp_path):
     built = pdf_ocg.build_nested_ocg_pdf(root, tmp_path / "n.pdf", page_presets=presets)
     receipt = fidelity.check_pdf_fidelity(tmp_path / "n.pdf", built, root)
     assert receipt["summary"]["FAIL"] == 0
+
+
+def test_isolated_runs_carry_the_stylesheets_in_source_order():
+    root = parse(
+        "<style>.c{fill:#f00}</style>"
+        + layer("A", rect(5, 5))
+        + layer(
+            "B", '<style>.c{fill:#00f}</style><rect class="c" width="9" height="9"/>'
+        )
+    )
+    atoms, runs = paint_runs.paint_atoms(root)
+    assert [r["owner"] for r in runs] == ["A", "B"] and len(atoms) == 2
+    for run in runs:
+        out = etree.fromstring(paint_runs.isolated_svg(root, run))
+        assert [e.text for e in out.iter("{*}style")] == [
+            ".c{fill:#f00}",
+            ".c{fill:#00f}",
+        ]
 
 
 @pytest.mark.parametrize(

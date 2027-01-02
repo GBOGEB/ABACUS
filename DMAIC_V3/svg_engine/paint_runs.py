@@ -10,6 +10,8 @@ Two things cross run boundaries and need care:
   (outermost first); ``isolated_svg`` leaves that opacity out and the PDF builder applies it to the whole group.
 * A clone, gradient or clip may reference content of another run. ``isolated_svg`` copies it into ``defs``.
 
+A stylesheet paints nothing but applies to the whole document, so every run carries all of them.
+
 What cannot be split faithfully raises ``ValueError`` instead of drawing something else.
 """
 
@@ -22,7 +24,7 @@ from lxml import etree
 
 from .ingress import CSS_URL, XINK, simple
 
-_SKIP = ("defs", "metadata", "namedview", "title", "desc")
+_SKIP = ("defs", "metadata", "namedview", "title", "desc", "style")
 ROOT_OWNER = "__ROOT__"
 _OPACITY = re.compile(r"(?<![-\w])opacity\s*:\s*([^;]+);?", re.IGNORECASE)
 _MASK = re.compile(r"(?<![-\w])mask\s*:\s*([^;]+)", re.IGNORECASE)
@@ -146,7 +148,11 @@ def paint_atoms(root):
 
 
 def _references(e):
-    """Ids this element points at through ``href`` or ``url(#id)``."""
+    """Ids this element points at through ``href`` or ``url(#id)``, in attributes or stylesheet rules."""
+    if simple(e) == "style":
+        for m in CSS_URL.finditer("".join(e.itertext())):
+            if m.group(2).strip().startswith("#"):
+                yield m.group(2).strip()[1:]
     for attr, value in e.attrib.items():
         if etree.QName(attr).localname == "href" and value.strip().startswith("#"):
             yield value.strip()[1:]
@@ -196,6 +202,16 @@ def _restore_references(root, target, split):
         target.insert(0, defs)
 
 
+def _carry_stylesheets(root, target):
+    """Give ``target`` every stylesheet of ``root``, in source order, wherever the source keeps them."""
+    for e in [e for e in target.iter() if simple(e) == "style"]:
+        e.getparent().remove(e)
+    sheets = [copy.deepcopy(e) for e in root.iter() if simple(e) == "style"]
+    for sheet in reversed(sheets):
+        sheet.tail = None
+        target.insert(0, sheet)
+
+
 def isolated_svg(root, run) -> bytes:
     """SVG bytes containing only this run's paint atoms plus their ancestor context (groups, transforms,
     styles, ``defs``) and whatever they reference. Layers on the path are forced visible: visibility is applied
@@ -238,5 +254,6 @@ def isolated_svg(root, run) -> bytes:
                 del e.attrib["display"]
 
     prune(target)
+    _carry_stylesheets(root, target)
     _restore_references(root, target, split)
     return etree.tostring(target, encoding="utf-8")
