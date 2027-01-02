@@ -205,7 +205,7 @@ def r3_adversarial() -> list[dict]:
             + BOXES
             + '<text x="20" y="20">Legend</text><line x1="20" y1="40" x2="50" y2="40" stroke="#c00"/>'
             '<text x="60" y="44">How to read this diagram before you start and what every line style could mean in general</text></svg>',
-            lambda g: sum(len(l["entries"]) for l in g["legend"]) == 0,
+            lambda g: sum(len(item["entries"]) for item in g["legend"]) == 0,
             "a paragraph next to a symbol is not a legend meaning",
         ),
         "dashed_no_legend.svg": (

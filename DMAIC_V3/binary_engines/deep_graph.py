@@ -229,9 +229,10 @@ def find_legend(g: dict, page: str, page_w: float, page_h: float) -> None:
             max(3 * w, 0.3 * page_w),
             0.45 * page_h,
         ]
-        inside = lambda b: b and contains(
-            region, b[0] + b[2] / 2, b[1] + b[3] / 2, 0
-        )  # noqa: E731
+
+        def inside(b):
+            return b and contains(region, b[0] + b[2] / 2, b[1] + b[3] / 2, 0)
+
         texts = [
             n
             for n in g["nodes"]
@@ -407,7 +408,7 @@ def finish(g: dict) -> dict:
             e.get("direction_from") == "flow_marker" for e in E
         ),
         "nodes_with_text": sum(bool(n.get("text")) for n in g["nodes"]),
-        "legend_entries": sum(len(l["entries"]) for l in g["legend"]),
+        "legend_entries": sum(len(item["entries"]) for item in g["legend"]),
         "legend_applied": sum("legend_meaning" in x for x in g["nodes"] + E),
     }
     g["styles"] = {
@@ -1128,11 +1129,12 @@ def read_vsdx(path: Path) -> dict:
                         )
                         if t.strip()
                     )
-                    f = lambda n, d=0.0: (
-                        float(c[n])
-                        if c.get(n) not in (None, "") and re.fullmatch(NUM, c[n])
-                        else d
-                    )  # noqa: E731
+
+                    def f(n, d=0.0):
+                        if c.get(n) not in (None, "") and re.fullmatch(NUM, c[n]):
+                            return float(c[n])
+                        return d
+
                     if "BeginX" in c and "EndX" in c:
                         p0, p1 = (ox + f("BeginX"), oy + f("BeginY")), (
                             ox + f("EndX"),
@@ -1512,8 +1514,13 @@ def redraw(g: dict, page: str, out: Path) -> Path | None:
     W, H = pg["w"], pg["h"]
     X0, Y0, up = pg.get("x0", 0.0), pg.get("y0", 0.0), pg.get("y_up", False)
     k = 1200 / W
-    tx = lambda x: (x - X0) * k  # noqa: E731
-    ty = lambda y: (H - (y - Y0)) * k if up else (y - Y0) * k  # noqa: E731
+
+    def tx(x):
+        return (x - X0) * k
+
+    def ty(y):
+        return (H - (y - Y0)) * k if up else (y - Y0) * k
+
     col = {
         "bound": "#1f7a3d",
         "geometric": "#0f6bb5",
@@ -1682,7 +1689,11 @@ def main() -> int:
     for kf in sorted(
         OUT.glob("*.keb.jsonl")
     ):  # aggregate every file read so far, not only this run
-        atoms += [json.loads(l) for l in kf.read_text("utf-8").split("\n") if l.strip()]
+        atoms += [
+            json.loads(line)
+            for line in kf.read_text("utf-8").split("\n")
+            if line.strip()
+        ]
     with (OUT / "keb_candidates.jsonl").open("w", encoding="utf-8") as fh:
         for x in atoms:
             fh.write(json.dumps(x, ensure_ascii=False) + "\n")
