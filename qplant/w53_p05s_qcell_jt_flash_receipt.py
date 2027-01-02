@@ -34,7 +34,7 @@ FLUID = "Helium"
 A_T_K = 4.5
 A_P_PA = 3.0e5
 QCELL_P_PA = 31.0e2
-A_FLOW_CASES_G_S = [39.18, 43.10, 47.0, 50.0, 60.0]
+A_FLOW_CASES_G_S = [39.18, 45.0, 47.0, 50.0, 60.0]
 NIST_TN1334_REFERENCE = (
     REPO_ROOT / "qplant" / "data" / "w53_p05s_nist_tn1334_qcell_reference_v0.1.json"
 )

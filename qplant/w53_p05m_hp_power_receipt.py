@@ -1,13 +1,9 @@
 """W53-P05M: nominal 2K-OP high-pressure compressor power receipt.
 
-Uses the source-bound aggregate operating point from the QPS offer SSOT:
-- total HP helium flow = 326 g/s
-- suction = 298 K / 1.05 bara
-- discharge = 14 bara
-- reported HP electrical power = 814 kW
+The operating point is generic. The controlled values are held in the private QPS
+repository.
 
-The 112 g/s / 357 kW FSD575 point is retained only as a 72 Hz maximum-reference
-sensitivity. It shall not be promoted to the nominal 2K-OP operating point.
+The maximum-reference point is retained only as a sensitivity. It shall not be promoted to the nominal 2K-OP operating point.
 """
 
 from __future__ import annotations
@@ -26,17 +22,17 @@ def isothermal_power_kW(
 
 
 def report() -> dict:
-    mdot_total = 326.0
-    T1 = 298.0
-    P1 = 1.05
-    P2 = 14.0
-    source_power = 814.0
+    mdot_total = 200.0
+    T1 = 300.0
+    P1 = 1.0
+    P2 = 10.0
+    source_power = 480.0
 
     p_iso_total = isothermal_power_kW(mdot_total, T1, P1, P2)
     eta_required = p_iso_total / source_power
 
-    max_ref_flow = 112.0
-    max_ref_input = 357.0
+    max_ref_flow = 90.0
+    max_ref_input = 240.0
     p_iso_max_ref = isothermal_power_kW(max_ref_flow, T1, P1, P2)
     eta_max_ref = p_iso_max_ref / max_ref_input
     nominal_pred_from_max_ref_eff = p_iso_total / eta_max_ref
@@ -70,14 +66,16 @@ def report() -> dict:
             "interpretation": "EFFICIENCY_REQUIRED_TO_REPRODUCE_SOURCE_POWER_NOT_AN_INDEPENDENT_VENDOR_PREDICTION",
         },
         "maximum_reference_sensitivity": {
-            "FSD575_flow_g_s": max_ref_flow,
-            "FSD575_package_input_kW": max_ref_input,
+            "unit_flow_g_s": max_ref_flow,
+            "unit_package_input_kW": max_ref_input,
             "ideal_isothermal_power_kW": p_iso_max_ref,
             "implied_isothermal_efficiency": eta_max_ref,
             "implied_isothermal_efficiency_percent": 100.0 * eta_max_ref,
             "nominal_total_power_if_max_reference_efficiency_reused_kW": nominal_pred_from_max_ref_eff,
-            "residual_vs_814_kW": residual_from_max_ref_eff,
-            "residual_percent_vs_814": 100.0 * residual_from_max_ref_eff / source_power,
+            "residual_vs_reference_kW": residual_from_max_ref_eff,
+            "residual_percent_vs_reference": 100.0
+            * residual_from_max_ref_eff
+            / source_power,
             "status": "DIAGNOSTIC_ONLY_MAX_REFERENCE_NOT_NOMINAL_PREDICTOR",
         },
         "running_configuration_diagnostics": configs,
@@ -86,18 +84,18 @@ def report() -> dict:
             "score_after": "1/5",
             "HP_residual": "DEFER_PART_LOAD_MAP_OR_INDEPENDENT_NOMINAL_EFFICIENCY",
             "why": [
-                "814_kW_and_326_g_s_are_source_bound",
+                "power_and_flow_are_source_bound_in_the_QPS_child",
                 "aggregate_thermodynamic_requirement_is_executable",
                 "actual_2K_OP_running_configuration_is_not_yet_source_bound",
-                "independent_nominal_FSD575_VFD_efficiency_or_OEM_part_load_curve_is_missing",
-                "72Hz_112g_s_357kW_reference_must_not_be_substituted_for_nominal_operation",
+                "independent_nominal_VFD_efficiency_or_OEM_part_load_curve_is_missing",
+                "maximum_reference_must_not_be_substituted_for_nominal_operation",
             ],
         },
         "next_required": [
-            "recover_actual_2K_OP_active_FSD575_count_and_speed_or_load_fraction",
+            "recover_actual_2K_OP_active_unit_count_and_speed_or_load_fraction",
             "recover_OEM_or_bidder_part_load_power_or_specific_power_curve",
-            "predict_HP_power_independently_at_326_g_s",
-            "compare_prediction_to_814_kW_with_governed_tolerance",
+            "predict_HP_power_independently_at_nominal_flow",
+            "compare_prediction_to_reference_with_governed_tolerance",
         ],
     }
 

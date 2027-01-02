@@ -1385,7 +1385,7 @@
         },
         {
           "id": 553,
-          "title": "RFI: SUPPLIER_B PVPS 2K-OP running count, VFD load and 83 kWe / 75 kWth boundary closure",
+          "title": "RFI: SUPPLIER_B PVPS 2K-OP running count, VFD load and package boundary closure",
           "url": "https://github.com/GBOGEB/cryoplant-project/issues/553",
           "state": "open",
           "updated_at": "2026-09-23T16:13:59Z",

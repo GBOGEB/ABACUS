@@ -9,9 +9,9 @@
   "keb_corrective_pr": 575,
   "predecessor_dow_pr": 1081,
   "residual": "R5_PVPS_POWER",
-  "target_package_power_kW": 83.0,
+  "target_package_power_kW": "HELD_IN_QPS_CHILD",
   "tolerance_percent": 1.0,
-  "acceptance_band_kW": [82.17, 83.83],
+  "acceptance_band_kW": "HELD_IN_QPS_CHILD",
   "required_reconstruction_inputs": [
     "active_2K_OP_pump_count",
     "selected_helium_article_or_variant",
@@ -32,7 +32,7 @@
     "owner_working_basis_is_not_bidder_fact": true
   },
   "challenge_rules": [
-    "reconstruct package power without using 83 kW as an algebraic input",
+    "reconstruct package power without using the target power as an algebraic input",
     "report motor and auxiliary contributions separately",
     "preserve electrical versus thermal cooling boundaries",
     "require suction temperature before same-point PASS or REJECT_CANDIDATE",
@@ -42,8 +42,8 @@
     "do not impute missing values as zero",
     "emit sensitivity only for source-bound uncertainty ranges"
   ],
-  "PASS": "independent same-boundary reconstruction is reproducible and within 82.17-83.83 kW",
-  "REJECT_CANDIDATE": "complete eligible reconstruction is reproducible but outside 82.17-83.83 kW",
+  "PASS": "independent same-boundary reconstruction is reproducible and within the acceptance band",
+  "REJECT_CANDIDATE": "complete eligible reconstruction is reproducible but outside the acceptance band",
   "DEFER": "one or more essential reconstruction inputs are absent or ineligible",
   "child_disposition_required": true,
   "engineering_credit_delta": 0,

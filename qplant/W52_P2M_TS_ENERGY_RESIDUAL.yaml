@@ -7,11 +7,11 @@ candidate_residual:
   id: R3_TS_ENERGY
   equation: "mdot_E*h_E - mdot_D*h_D - Q_TS"
   source_bound:
-    mdot_D_g_s: 81.0
-    mdot_E_g_s: 81.0
-    T_D_K: 40.0
-    T_E_K: 60.0
-    Q_TS_W: 8610.0
+    mdot_D_g_s: HELD_IN_QPS_CHILD
+    mdot_E_g_s: HELD_IN_QPS_CHILD
+    T_D_K: HELD_IN_QPS_CHILD
+    T_E_K: HELD_IN_QPS_CHILD
+    Q_TS_W: HELD_IN_QPS_CHILD
   unresolved:
     P_D_bara: EXACT_SOURCE_BIND_REQUIRED
     P_E_bara: EXACT_SOURCE_BIND_REQUIRED
@@ -23,19 +23,21 @@ candidate_residual:
     independent_validation_still_required: true
 
 execution_gate:
-  do_not_assume_14_13_bara: true
+  do_not_assume_a_pressure_pair: true
   on_exact_pressure_bind:
     - evaluate_h_D
     - evaluate_h_E
     - calculate_absolute_residual_W
-    - calculate_relative_residual_percent_of_8610W
+    - calculate_relative_residual_percent_of_Q_TS
     - record_provider_and_source_SHA
     - compare_to_governed_tolerance
     - request_child_disposition
 
 residual_burndown:
   current_strict_score: "0/5"
-  pass_effect: "first independent numerical energy residual may earn 1/5 only if governed tolerance passes"
+  pass_effect: >-
+    first independent numerical energy residual may earn 1/5 only if governed
+    tolerance passes
   mass_gate_remains_open: true
 
 source_recovery_priority:
@@ -43,7 +45,7 @@ source_recovery_priority:
     - exact_SUPPLIER_B_2K_OP_thermal_shield_HP_pressure
     - exact_D_supply_pressure
     - exact_E_return_pressure
-    - Table_or_BOP_row_with_81_g_s_40K_60K
+    - Table_or_BOP_row_with_the_thermal_shield_state
   acceptable_evidence:
     - current_SUPPLIER_B_offer_exact_row
     - contract_exact_boundary

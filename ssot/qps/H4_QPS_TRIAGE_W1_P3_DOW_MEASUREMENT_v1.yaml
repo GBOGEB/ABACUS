@@ -55,8 +55,8 @@ atom_census:
       QPS_HP_COMPRESSOR_SUPPLIER_A_EVIDENCE_v0.1.yaml"
     source_blob_sha: 1cd312315325991100d90d3f4b2ef51e6796bad6
     source_origin: SOURCE_BOUND
-    mtbf_h: 333450
-    mttr_h: 78
+    mtbf_h: HELD_IN_QPS_CHILD
+    mttr_h: HELD_IN_QPS_CHILD
     deterministic_component_math_ready: true
     architecture_complete_for_system_event: false
     system_consequence_bound: false

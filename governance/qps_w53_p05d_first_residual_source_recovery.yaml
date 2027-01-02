@@ -14,7 +14,7 @@ independence_rule:
 
 available_inputs:
   contract_projection: {A_g_s: 47.0, B_g_s: 45.0, W_g_s: 2.0}
-  current_offer: {A_g_s: 43.1, W_g_s: 2.42, B_derived_g_s: 40.68}
+  current_offer: HELD_IN_QPS_CHILD
 
 missing_inputs:
   - exact_authoritative_Table_7_or_Table_9_flow_row_locator

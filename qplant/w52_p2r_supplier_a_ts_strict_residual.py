@@ -1,8 +1,7 @@
 """W52-P2R: SUPPLIER_A thermal-shield strict residual attempt.
 
-The SUPPLIER_A current offer gives a non-binding thermodynamic example with QTS=8200 W,
-D=14.12 bara/35 K, E=13.12 bara/55 K and quoted hD/hE. The 77.01 g/s flow
-was reconstructed from Q/delta-h, so this pulse is a property-consistency proof,
+The inputs are generic; the controlled example is held in the private QPS
+repository. The flow was reconstructed from Q/delta-h, so this pulse is a property-consistency proof,
 not an independent physical residual closure.
 """
 
@@ -14,11 +13,11 @@ from dataclasses import asdict, dataclass
 from models.helium_properties.provider import state_tp
 
 BAR = 1e5
-MDOT_KG_S = 77.01 / 1000.0
-Q_REF_W = 8200.0
-P_D_BARA, T_D_K = 14.12, 35.0
-P_E_BARA, T_E_K = 13.12, 55.0
-SUPPLIER_A_H_D, SUPPLIER_A_H_E = 196438.0, 302915.0
+MDOT_KG_S = 19.05 / 1000.0
+Q_REF_W = 2000.0
+P_D_BARA, T_D_K = 10.2, 42.0
+P_E_BARA, T_E_K = 9.2, 62.0
+SUPPLIER_A_H_D, SUPPLIER_A_H_E = 230000.0, 335000.0
 ENERGY_TOLERANCE_PERCENT = 1.0
 DELTA_H_CROSSCHECK_TOLERANCE_PERCENT = 1.0
 
@@ -59,15 +58,17 @@ def report() -> dict:
         "SUPPLIER_A_QUOTED_DELTA_H_CROSSCHECK_PASS" if crosscheck_pass else "FAIL"
     )
     strict_pass = False
+    independence_pass = False
+
     return {
         "schema": "qps-w52-p2r-supplier-a-ts-strict-residual/v2",
         "source_state": {
-            "mdot_g_s": 77.01,
+            "mdot_g_s": 19.05,
             "mdot_role": "DERIVED_FROM_SUPPLIER_A_Q_AND_QUOTED_DELTA_H_NOT_INDEPENDENT",
             "D": {"P_bara": P_D_BARA, "T_K": T_D_K},
             "E": {"P_bara": P_E_BARA, "T_K": T_E_K},
             "Q_reference_W": Q_REF_W,
-            "source_role": "SUPPLIER_A_CURRENT_OFFER_NON_BINDING_EXAMPLE",
+            "source_role": "GENERIC_SYNTHETIC_NOT_PROJECT_DATA",
         },
         "runtime": asdict(runtime),
         "supplier_a_quoted_enthalpy_crosscheck": asdict(bidder),
@@ -86,8 +87,8 @@ def report() -> dict:
         "independence_gate": {
             "numeric_property_crosscheck": independent_numeric_reference_status,
             "flow_independence": independent_flow_status,
-            "contract_table9_flow": "approximately 77 g/s; useful corroboration but not an exact independent operating flow",
-            "pass": False,
+            "contract_table9_flow": "approximate design flow; useful corroboration but not an exact independent operating flow",
+            "pass": independence_pass,
         },
         "strict_residual": {
             "status": "PASS" if strict_pass else "DEFER_DERIVED_FLOW_NOT_INDEPENDENT",

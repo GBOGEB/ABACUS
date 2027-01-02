@@ -13,12 +13,12 @@ def test_mass_closure_exact():
 
 
 def test_missing_B_is_not_zero_imputed():
-    r = qcell_mass_residual(s("A", 43.1), s("B", None), s("W", 2.42))
+    r = qcell_mass_residual(s("A", 10.0), s("B", None), s("W", 1.0))
     assert r.status == "OPEN_INPUT"
     assert r.value is None
 
 
 def test_missing_pvps_power_remains_open():
-    r = power_residual(None, 74.0, "PVPS_power_residual")
+    r = power_residual(None, 45.0, "PVPS_power_residual")
     assert r.status == "OPEN_INPUT"
     assert r.value is None
