@@ -149,6 +149,12 @@ def run_examples():
 
 
 # ─── UNIT TESTS ──────────────────────────────────────────────────────────────
+def _check(ok, message):
+    """Raise AssertionError on a failed self-test, also under ``python -O``."""
+    if not ok:
+        raise AssertionError(message)
+
+
 def test():
     print("Running unit tests...")
 
@@ -164,17 +170,17 @@ def test():
 
     # Test VFD scaling
     vfd = calc_vfd_operating_point(110.0, 110.0, 60, 300)
-    assert abs(vfd["frequency_hz"] - 60) < 0.1, "At rated flow, freq should be rated"
-    assert abs(vfd["power_kw"] - 300) < 0.1, "At rated flow, power should be rated"
+    _check(abs(vfd["frequency_hz"] - 60) < 0.1, "At rated flow, freq should be rated")
+    _check(abs(vfd["power_kw"] - 300) < 0.1, "At rated flow, power should be rated")
 
     # Test half-speed power (should be 1/8 of rated)
     vfd_half = calc_vfd_operating_point(55.0, 110.0, 60, 300)
-    assert abs(vfd_half["power_kw"] - 300/8) < 1, f"Half speed power should be ~{300/8:.1f} kW"
+    _check(abs(vfd_half["power_kw"] - 300/8) < 1, f"Half speed power should be ~{300/8:.1f} kW")
 
     # Test N-1
     nm1 = calc_n_minus_1_capacity(3, 110.0, 304)
     assert nm1["n_minus_1_units"] == 2
-    assert not nm1["can_meet_demand"], "2 units (220 g/s) cannot meet 304 g/s"
+    _check(not nm1["can_meet_demand"], "2 units (220 g/s) cannot meet 304 g/s")
 
     print("✅ All flow calculation tests passed!")
 

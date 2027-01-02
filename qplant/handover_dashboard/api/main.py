@@ -125,7 +125,8 @@ async def health_check():
     try:
         cfg.reload()
         assert cfg.get("compressor_specifications.hp_compressors.count") == 3
-        assert cfg.get("compressor_specifications.fsd575.motor_power_kW") == 300
+        if cfg.get("compressor_specifications.fsd575.motor_power_kW") != 300:
+            raise AssertionError("motor_power_kW differs from the expected value")
     except Exception:
         config_valid = False
 
