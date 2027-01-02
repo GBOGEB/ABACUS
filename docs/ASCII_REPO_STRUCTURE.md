@@ -71,8 +71,6 @@ ABACUS/
 ├── handover/
 │   └── HANDOVER_MANIFEST.yaml     # Session acceptance criteria
 │
-├── myrrha_handover/               # HTML handover micro-site
-│
 ├── runtime/
 │   ├── federation/
 │   │   └── codex-abacus-federation.yaml   # Authoritative DELTA_1 spec

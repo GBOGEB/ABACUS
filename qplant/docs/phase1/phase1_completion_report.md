@@ -41,16 +41,16 @@ Phase 1 has been **fully completed**. All 6 tasks have been executed successfull
 | Parameter | Config Value | HTML Status |
 |-----------|-------------|-------------|
 | HP Compressors | 3 | ✅ All files aligned |
-| Motor Power | 315 kW | ✅ Fixed (was ~400 kW) |
+| Motor Power | 300 kW | ✅ Fixed (was ~400 kW) |
 | CAPEX | €1.42M | ✅ Correct |
-| 3-skid Flow | 337.62 g/s | ✅ Correct |
+| 3-skid Flow | 330.0 g/s | ✅ Correct |
 
 ### Files Fixed
 | File | Issue | Fix |
 |------|-------|-----|
-| `src/build_dense_slides.py` | "4× with VFD", "~400 kW", "€820k" | → "3× with VFD", "315 kW", "€600k" |
-| `src/build_v3_1.py` | "4× with VFD", "~400 kW" | → "3× with VFD", "315 kW" |
-| `docs/compressors/HP_Redundancy_Analysis.html` | "FSD575, 400 kW" | → "FSD575, 315 kW" |
+| `src/build_dense_slides.py` | "4× with VFD", "~400 kW", "€820k" | → "3× with VFD", "300 kW", "€600k" |
+| `src/build_v3_1.py` | "4× with VFD", "~400 kW" | → "3× with VFD", "300 kW" |
+| `docs/compressors/HP_Redundancy_Analysis.html` | "FSD575, 400 kW" | → "FSD575, 300 kW" |
 
 ### Report: `/home/ubuntu/phase1_config_validation.md`
 
@@ -148,7 +148,7 @@ Phase 1 has been **fully completed**. All 6 tasks have been executed successfull
 ### Source Code
 | File | Change |
 |------|--------|
-| `src/build_dense_slides.py` | Fixed 7 stale config values (4→3 compressors, 400→315 kW, €820k→€600k) |
+| `src/build_dense_slides.py` | Fixed 7 stale config values (4→3 compressors, 400→300 kW, €820k→€600k) |
 | `src/build_v3_1.py` | Fixed 3 stale config values |
 
 ### HTML Documentation
@@ -159,7 +159,7 @@ Phase 1 has been **fully completed**. All 6 tasks have been executed successfull
 | `docs/index_v4_0.html` | Regenerated — v4.0.0 canonical navigator |
 | `docs/STAKEHOLDER_PRESENTATION.html` | Regenerated |
 | `docs/heroes/*.html` (7 files) | Version labels v2.1.0 → v4.0.0 |
-| `docs/compressors/HP_Redundancy_Analysis.html` | Regenerated — 315 kW fix |
+| `docs/compressors/HP_Redundancy_Analysis.html` | Regenerated — 300 kW fix |
 | `docs/compressors/WCS_HP_Protection.html` | Regenerated |
 | `docs/liquid_he/Liquid_Operations_Guide.html` | Regenerated |
 | `docs/triage_compliance.html` | Regenerated |
@@ -185,7 +185,7 @@ Phase 1 has been **fully completed**. All 6 tasks have been executed successfull
 | `docs/index.html` had v3.1.0 badges | 🔴 CRITICAL | Updated to v4.0.0 |
 | `docs/heroes/*.html` had v2.1.0 labels | 🔴 CRITICAL | Updated to v4.0.0 |
 | `build_dense_slides.py` had "4× with VFD" | 🔴 CRITICAL | Fixed to "3× with VFD" |
-| Motor power "~400 kW" in multiple files | 🔴 CRITICAL | Fixed to "315 kW" |
+| Motor power "~400 kW" in multiple files | 🔴 CRITICAL | Fixed to "300 kW" |
 | Comparison table had €820k CAPEX | 🟡 HIGH | Fixed to €600k |
 | Reliability table had 4-unit highlighted row | 🟡 HIGH | Updated to 3-unit row |
 | `pytest` not installed | 🟡 HIGH | Installed via pip |

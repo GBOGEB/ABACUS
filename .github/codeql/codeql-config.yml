@@ -19,7 +19,6 @@ paths-ignore:
   - 'reports/**'
   - 'tracking_v2.3/**'
   - 'qplant/**'
-  - 'myrrha_handover/**'
   - 'DMAIC_CANONICAL_OUTPUT/**'
   - 'DMAIC_V3_OUTPUT/**'
   - 'BACKUPS/**'

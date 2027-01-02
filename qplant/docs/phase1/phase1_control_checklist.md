@@ -34,7 +34,7 @@
   ```
 - [ ] **C-13** — Config alignment spot-check:
   ```bash
-  grep -c "315 kW" docs/compressors/HP_Redundancy_Analysis.html
+  grep -c "300 kW" docs/compressors/HP_Redundancy_Analysis.html
   # Expected: ≥1
   grep -c "3× FSD575\|3 active" docs/index_v4_0.html
   # Expected: ≥1
@@ -55,7 +55,7 @@
   python3 -c "
   from src.config_loader import cfg
   assert cfg.get('compressor_specifications.hp_compressors.count') == 3
-  assert cfg.get('compressor_specifications.fsd575.motor_power_kW') == 315
+  assert cfg.get('compressor_specifications.fsd575.motor_power_kW') == 300
   assert cfg.get('financial.compressor_capex.total_3_units_eur') == 600000
   print('✅ Config drift check passed')
   "

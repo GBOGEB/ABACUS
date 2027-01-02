@@ -6,23 +6,71 @@ from typing import Any, Dict, Iterable, List, Sequence
 import yaml
 
 REPO_ROOT = Path(__file__).resolve().parents[1]
-REQUIRED_DOCS = (
-    "docs/Q3_Q4_Q5/README.md",
-    "docs/Q3_Q4_Q5/MAIN_QA_REGISTER.md",
-    "docs/Q3_Q4_Q5/COMPENDIUM.md",
-    "docs/Q3_Q4_Q5/MANAGEMENT_SUMMARY.md",
-    "docs/Q3_Q4_Q5/CONTRACTUAL_GAPS.md",
-)
+QUARANTINE_MANIFEST = "quarantine/ABACUS/MANIFEST.json"
 REQUIRED_EXTERNALIZED_ARTIFACTS = {
     "tender-supplier-a-intent": {
         "state": "externalized_private",
         "external_repo": "GBOGEB/cryoplant-project",
         "original_path": "docs/Q3_Q4_Q5/WHAT_SUPPLIER_A_IS_REALLY_ASKING.md",
         "provenance_path": "tender_library/PROVENANCE.csv",
-        "sha256": (
-            "03a0d496913d642102358492a2000363" "e61fde352159dfc67fa43559584c3a45"
-        ),
-    }
+        "sha256": "03a0d496913d642102358492a2000363e61fde352159dfc67fa43559584c3a45",
+    },
+    "tender-readme": {
+        "state": "externalized_private",
+        "external_repo": "GBOGEB/cryoplant-project",
+        "original_path": "docs/Q3_Q4_Q5/README.md",
+        "provenance_path": QUARANTINE_MANIFEST,
+        "sha256": "4bea10e931f46e04763adeeea558c936f85a8830de6bfbc01a67784b746d499d",
+    },
+    "tender-main-register": {
+        "state": "externalized_private",
+        "external_repo": "GBOGEB/cryoplant-project",
+        "original_path": "docs/Q3_Q4_Q5/MAIN_QA_REGISTER.md",
+        "provenance_path": QUARANTINE_MANIFEST,
+        "sha256": "27b55204416d7dabcb685fe5b61dac4395da0a64788a0dd3980654f968461069",
+    },
+    "tender-compendium": {
+        "state": "externalized_private",
+        "external_repo": "GBOGEB/cryoplant-project",
+        "original_path": "docs/Q3_Q4_Q5/COMPENDIUM.md",
+        "provenance_path": QUARANTINE_MANIFEST,
+        "sha256": "4e1b11ddf3d37a1ee793c7023c1549a8e5245205e11b3365af60d2cd22dd0804",
+    },
+    "tender-management-summary": {
+        "state": "externalized_private",
+        "external_repo": "GBOGEB/cryoplant-project",
+        "original_path": "docs/Q3_Q4_Q5/MANAGEMENT_SUMMARY.md",
+        "provenance_path": QUARANTINE_MANIFEST,
+        "sha256": "71eac6de88a73cbe3f19ed184aa088ff0ae1d2069df8a3689e3f2d07191c66ae",
+    },
+    "tender-gap-summary": {
+        "state": "externalized_private",
+        "external_repo": "GBOGEB/cryoplant-project",
+        "original_path": "docs/Q3_Q4_Q5/CONTRACTUAL_GAPS.md",
+        "provenance_path": QUARANTINE_MANIFEST,
+        "sha256": "dc863082b6887eec685a14d151a705086b926b0edccf44b167d4efa63af918da",
+    },
+    "tender-review-deck": {
+        "state": "externalized_private",
+        "external_repo": "GBOGEB/cryoplant-project",
+        "original_path": "docs/Q3_Q4_Q5/review_deck.html",
+        "provenance_path": QUARANTINE_MANIFEST,
+        "sha256": "f7344cb025e8beb0769d1577f04e55984cea35a35c2b28fcd171f5349963bd49",
+    },
+    "line-s-response-package": {
+        "state": "externalized_private",
+        "external_repo": "GBOGEB/cryoplant-project",
+        "original_path": "docs/qps_line_s_recovery/applicant_response_package.md",
+        "provenance_path": QUARANTINE_MANIFEST,
+        "sha256": "79f1ade5e7bf4cad28b6f563da2cba940570706c7d6aad434216d3db590dc51a",
+    },
+    "line-s-response-package-generated": {
+        "state": "externalized_private",
+        "external_repo": "GBOGEB/cryoplant-project",
+        "original_path": "docs/qps_line_s_recovery/generated/applicant_response_package.GENERATED.md",
+        "provenance_path": QUARANTINE_MANIFEST,
+        "sha256": "d3c723ee6cba1af7a21f5ddcf92b4eb65ee7c8b8386d588d9dd8637aeedfb58d",
+    },
 }
 REQUIRED_SSOT_IDS = {"SSOT-Q3", "SSOT-Q4", "SSOT-Q5", "SSOT-CG"}
 REQUIRED_GAP_IDS = {f"CG-{index:02d}" for index in range(1, 9)}
@@ -198,7 +246,6 @@ def validate_review_package() -> List[str]:
     _validate_paths(
         errors,
         (
-            *REQUIRED_DOCS,
             "ssot/ssot_items.yaml",
             "ssot/contractual_gap_register.yaml",
             "ssot/review_artifact_manifest.yaml",

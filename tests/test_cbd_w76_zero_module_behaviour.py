@@ -155,6 +155,47 @@ def test_applicant_package_synthetic_and_unresolved_status(tmp_path):
             m.assemble(data)
 
 
+@pytest.mark.parametrize("skeleton_present", [False, True])
+def test_applicant_package_stops_when_an_input_is_missing(
+    tmp_path, capsys, skeleton_present
+):
+    m = load("rextools/populate_package.py", f"w76_missing_{skeleton_present}")
+    skeleton = tmp_path / "skeleton.md"
+    if skeleton_present:
+        skeleton.write_text("Synthetic skeleton")
+    runtime = types.ModuleType("models.qps_line_s.runtime")
+    runtime.runtime = mock.Mock(
+        return_value={
+            "verdict": "ISSUE_RFI",
+            "n_open_gates": 1,
+            "energy_model": "synthetic",
+            "open_gates": [],
+        }
+    )
+    subpackage = fake_package("models.qps_line_s")
+    subpackage.runtime = runtime
+    modules = {
+        "models": fake_package("models"),
+        "models.qps_line_s": subpackage,
+        "models.qps_line_s.runtime": runtime,
+    }
+    output = tmp_path / "out.md"
+    with (
+        mock.patch.dict(sys.modules, modules),
+        mock.patch.object(m, "SKELETON", skeleton),
+        mock.patch.object(m, "GEN", tmp_path / "generated"),
+        mock.patch.object(m, "OUT", output),
+    ):
+        if skeleton_present:
+            # Only the generated inputs are missing: a real fault, not hidden.
+            with pytest.raises(FileNotFoundError):
+                m.main()
+        else:
+            assert m.main() == 2
+            assert "held in the private QPS repository" in capsys.readouterr().err
+    assert not output.exists()
+
+
 @pytest.mark.parametrize(
     "verdict,expected",
     [("PIPELINE_FAIL", 2), ("ISSUE_RFI", 1), ("PROCEED_MDA", 0)],

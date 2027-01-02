@@ -125,7 +125,8 @@ async def health_check():
     try:
         cfg.reload()
         assert cfg.get("compressor_specifications.hp_compressors.count") == 3
-        assert cfg.get("compressor_specifications.fsd575.motor_power_kW") == 315
+        if cfg.get("compressor_specifications.fsd575.motor_power_kW") != 300:
+            raise AssertionError("motor_power_kW differs from the expected value")
     except Exception:
         config_valid = False
 
@@ -192,7 +193,7 @@ async def get_config_summary():
         hp_compressor_count=cfg.get(
             "compressor_specifications.hp_compressors.count", 3
         ),
-        motor_power_kw=cfg.get("compressor_specifications.fsd575.motor_power_kW", 315),
+        motor_power_kw=cfg.get("compressor_specifications.fsd575.motor_power_kW", 300),
         total_capex_eur=cfg.get("financial.compressor_capex.total_system_eur", 1420000),
         design_flow_gs=cfg.get("flow_parameters.wcs_hp.design_flow_gs", 350),
         compliance_score=compliance_score,

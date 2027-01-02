@@ -568,7 +568,7 @@ Downtime = (1−A)×8760
   <tr><td>Type</td><td>Oil-flooded screw</td></tr>
   <tr><td>Capacity</td><td>575 Nm³/h @ STP</td></tr>
   <tr><td>Discharge pressure</td><td>14–16 barg</td></tr>
-  <tr><td>Motor power</td><td>315 kW</td></tr>
+  <tr><td>Motor power</td><td>300 kW</td></tr>
   <tr><td>VFD range</td><td>30–100% speed</td></tr>
   <tr><td>Efficiency</td><td>70–75% (ISO 1217)</td></tr>
   <tr><td>Oil separator</td><td>Integrated coalescing</td></tr>
@@ -591,10 +591,10 @@ Downtime = (1−A)×8760
 <div class="worked-example">
 <h4>✏️ Worked Example: VFD Savings at 70% Load</h4>
 <div class="equation">Fixed-speed power at 70% load:
-  P_fixed = P_full × (0.4 + 0.6 × 0.7) = 315 × 0.82 = 258 kW
+  P_fixed = P_full × (0.4 + 0.6 × 0.7) = 300 × 0.82 = 246 kW
 
 VFD power at 70% load (affinity law):
-  P_VFD = P_full × (0.7)³ / η_VFD = 315 × 0.343 / 0.97 = 111 kW
+  P_VFD = P_full × (0.7)³ / η_VFD = 300 × 0.343 / 0.97 = 106 kW
 
 Savings per compressor:
   ΔP = 328 − 141 = 187 kW

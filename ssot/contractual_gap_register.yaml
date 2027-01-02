@@ -1,73 +1,74 @@
+# HELD_IN_QPS_CHILD marks text that is held in the private QPS repository.
 contractual_gaps:
   - id: CG-01
-    title: Recovery buffering philosophy undefined
+    title: HELD_IN_QPS_CHILD
     related_question: Q3
     ssot_id: SSOT-Q3
-    severity: high
+    severity: HELD_IN_QPS_CHILD
     status: open
     owner: Tender Review Board
-    resolution_path: Clarify whether a gas balloon is prescribed or equivalent buffering solutions are acceptable.
+    resolution_path: HELD_IN_QPS_CHILD
     review_gate: Contract Review
   - id: CG-02
-    title: Purification sizing basis undefined
+    title: HELD_IN_QPS_CHILD
     related_question: Q3
     ssot_id: SSOT-Q3
-    severity: high
+    severity: HELD_IN_QPS_CHILD
     status: open
     owner: Tender Review Board
-    resolution_path: Define contamination sources and abnormal/transient purification scenarios.
+    resolution_path: HELD_IN_QPS_CHILD
     review_gate: Technical Review
   - id: CG-03
-    title: Warm-up responsibility boundary undefined
+    title: HELD_IN_QPS_CHILD
     related_question: Q4
     ssot_id: SSOT-Q4
-    severity: high
+    severity: HELD_IN_QPS_CHILD
     status: open
     owner: Tender Review Board
-    resolution_path: Confirm user and contractor boundaries for warm-up and thermal conditioning.
+    resolution_path: HELD_IN_QPS_CHILD
     review_gate: Contract Review
   - id: CG-04
-    title: Abnormal-event philosophy undefined
+    title: HELD_IN_QPS_CHILD
     related_question: Q4
     ssot_id: SSOT-Q4
-    severity: high
+    severity: HELD_IN_QPS_CHILD
     status: open
     owner: Tender Review Board
-    resolution_path: Define QPS expectations for uncontrolled reheating and insulation-loss events.
+    resolution_path: HELD_IN_QPS_CHILD
     review_gate: Technical Review
   - id: CG-05
-    title: Line S design pressure undefined
+    title: HELD_IN_QPS_CHILD
     related_question: Q4
     ssot_id: SSOT-Q4
-    severity: critical
+    severity: HELD_IN_QPS_CHILD
     status: open
     owner: Tender Review Board
-    resolution_path: Provide Line S user-side design pressure and protection philosophy.
+    resolution_path: HELD_IN_QPS_CHILD
     review_gate: Procurement Review
   - id: CG-06
-    title: Line W design pressure undefined
+    title: HELD_IN_QPS_CHILD
     related_question: Q5
     ssot_id: SSOT-Q5
-    severity: critical
+    severity: HELD_IN_QPS_CHILD
     status: open
     owner: Tender Review Board
-    resolution_path: Provide Line W user-side design pressure and protection philosophy.
+    resolution_path: HELD_IN_QPS_CHILD
     review_gate: Procurement Review
   - id: CG-07
-    title: Flow rejection philosophy undefined
+    title: HELD_IN_QPS_CHILD
     related_question: Q4
     ssot_id: SSOT-Q4
-    severity: high
+    severity: HELD_IN_QPS_CHILD
     status: open
     owner: Tender Review Board
-    resolution_path: Define destination and handling of flow rejected by QPS intake.
+    resolution_path: HELD_IN_QPS_CHILD
     review_gate: Technical Review
   - id: CG-08
-    title: AH112 scope and duty undefined
+    title: HELD_IN_QPS_CHILD
     related_question: Q5
     ssot_id: SSOT-Q5
-    severity: high
+    severity: HELD_IN_QPS_CHILD
     status: open
     owner: Tender Review Board
-    resolution_path: Confirm AH112 contractor scope, function, and sizing parameters.
+    resolution_path: HELD_IN_QPS_CHILD
     review_gate: Contract Review
