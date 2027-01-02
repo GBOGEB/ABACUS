@@ -204,3 +204,33 @@ def test_k4106_is_na_when_source_requests_no_font_family():
     assert (ok, status) == (False, None) and "DejaVuSans" in detail
     assert fidelity.font_substitution_verdict({"arial"}, ["X+Arial-BoldMT"])[0] is True
     assert fidelity.font_substitution_verdict(set(), [])[:2] == (True, None)
+
+
+@pytest.mark.parametrize(
+    "preset",
+    [
+        {"skip_subtrees": ["annot"], "force_on": ["alt_scope"]},
+        {"skip_subtrees": ["base"]},
+        {"force_on": ["hidden_root", "base_detail_off"]},
+    ],
+)
+def test_first_page_preset_is_part_of_the_expectation(preset, tmp_path):
+    root = ingress.parse_svg(fixtures.synthetic_layered_svg())
+    pdf, flat = tmp_path / "n.pdf", tmp_path / "f.pdf"
+    build = pdf_ocg.build_nested_ocg_pdf(root, pdf, page_presets={1: preset, 2: {}})
+    pdf_ocg.build_flat_ocg_pdf(root, flat)
+    # Through JSON, as the command line does: page numbers become strings.
+    build = json.loads(json.dumps(build))
+    receipt = fidelity.check_pdf_fidelity(pdf, build, root, baseline_pdf=flat)
+    results = {c["id"]: c["result"] for c in receipt["checks"]}
+    assert [k for k, v in results.items() if v == "FAIL"] == []
+    assert results["SVG-W2:K4105"] == "NA"  # the flat baseline has no presets
+
+
+def test_a_page_that_ignores_its_first_page_preset_still_fails(tmp_path):
+    root = ingress.parse_svg(fixtures.synthetic_layered_svg())
+    build = pdf_ocg.build_nested_ocg_pdf(root, tmp_path / "n.pdf")
+    build["pages"][1]["preset"] = {"skip_subtrees": ["annot"]}
+    receipt = fidelity.check_pdf_fidelity(tmp_path / "n.pdf", build, root)
+    results = {c["id"]: c["result"] for c in receipt["checks"]}
+    assert results["SVG-W2:K4201"] == "FAIL"

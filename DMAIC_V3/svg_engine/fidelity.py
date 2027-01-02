@@ -201,6 +201,13 @@ def check_pdf_fidelity(
     layers = layer_items(root)
     byid = {layer["id"]: layer for layer in layers}
     default = {layer["id"]: layer["source_visible"] for layer in layers}
+    pages = {int(k): v for k, v in build.get("pages", {}).items()}
+    first = preset_overrides(pages.get(1, {}).get("preset", {}))
+
+    def page1_oracle(switches):
+        # A preset is built into the page, so it wins over the layer switches.
+        return svg_oracle(root, {**switches, **first}, dpi)
+
     kids = {}
     for layer in layers:
         kids.setdefault(layer["parent_id"], []).append(layer["id"])
@@ -261,14 +268,14 @@ def check_pdf_fidelity(
     )
 
     base = pdf_state(pdf_bytes, ocg, default, 0, dpi)
-    c0 = compare(base, svg_oracle(root, {}, dpi), tol)
+    c0 = compare(base, page1_oracle({}), tol)
     ck(
         "K4201",
         "Default page 1 vs source SVG",
         c0["similarity"] >= similarity,
         json.dumps(c0),
     )
-    if baseline_pdf:
+    if baseline_pdf and not first:
         with fitz.open(baseline_pdf) as w1:
             cw1 = compare(base, raster(w1, 0, dpi), tol)
         ck(
@@ -282,7 +289,11 @@ def check_pdf_fidelity(
             "K4105",
             "No default-visibility leakage vs baseline",
             True,
-            "no baseline PDF given",
+            (
+                "page 1 has a preset; the flat baseline has none"
+                if baseline_pdf
+                else "no baseline PDF given"
+            ),
             status="NA",
         )
     req = requested_font_families(root)
@@ -302,7 +313,7 @@ def check_pdf_fidelity(
         st = dict(default)
         st[lid] = not default[lid]
         a = pdf_state(pdf_bytes, ocg, st, 0, dpi)
-        c = compare(a, svg_oracle(root, {lid: not default[lid]}, dpi), tol)
+        c = compare(a, page1_oracle({lid: not default[lid]}), tol)
         per.append(
             {
                 "id": lid,
@@ -344,7 +355,7 @@ def check_pdf_fidelity(
             else pdf_state(pdf_bytes, ocg, {**default, pid: True}, 0, dpi)
         )
         demos[pid] = {
-            "off_vs_oracle": compare(off, svg_oracle(root, {pid: False}, dpi), tol),
+            "off_vs_oracle": compare(off, page1_oracle({pid: False}), tol),
             "restore_identical": bool((back == ref).all()),
             "descendants": sum(pid in chain_of(lid, byid)[:-1] for lid in byid),
         }
@@ -365,7 +376,7 @@ def check_pdf_fidelity(
         st[pid] = True
         hidden[pid] = compare(
             pdf_state(pdf_bytes, ocg, st, 0, dpi),
-            svg_oracle(root, {pid: True}, dpi),
+            page1_oracle({pid: True}),
             tol,
         )
     ck(
@@ -376,7 +387,6 @@ def check_pdf_fidelity(
         status=None if hidden else "NA",
     )
 
-    pages = {int(k): v for k, v in build.get("pages", {}).items()}
     page_px = {1: base}
     for pno in sorted(pages):
         if pno == 1:
