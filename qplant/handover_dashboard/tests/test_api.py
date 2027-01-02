@@ -50,7 +50,7 @@ def test_config_summary(client):
     assert r.status_code == 200
     data = r.json()
     assert data["hp_compressor_count"] == 3
-    assert data["motor_power_kw"] == 315
+    assert data["motor_power_kw"] == 300
     assert data["design_flow_gs"] == 350
 
 
@@ -59,7 +59,7 @@ def test_config_section(client):
     r = client.get("/api/v1/config/compressor_specifications.fsd575")
     assert r.status_code == 200
     data = r.json()
-    assert data["value"]["motor_power_kW"] == 315
+    assert data["value"]["motor_power_kW"] == 300
 
 
 def test_config_section_not_found(client):
@@ -154,7 +154,7 @@ def test_compressor_specs(client):
     assert r.status_code == 200
     data = r.json()
     assert data["hp_compressors"]["count"] == 3
-    assert data["fsd575"]["motor_power_kW"] == 315
+    assert data["fsd575"]["motor_power_kW"] == 300
 
 
 def test_visualization_catalog(client):

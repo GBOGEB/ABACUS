@@ -74,9 +74,9 @@ All design parameters are in `data/config.yaml`. **Never hardcode values** in Py
 | Parameter | Path in config.yaml | Value |
 |-----------|-------------------|-------|
 | HP compressor count | `compressor_specifications.hp_compressors.count` | 3 |
-| Motor power | `compressor_specifications.fsd575.motor_power_kW` | 315 |
-| Package power | `compressor_specifications.fsd575.package_power_kW` | 348.54 |
-| Max total flow | `compressor_specifications.three_skid_totals.max_total_flow_gs` | 337.62 |
+| Motor power | `compressor_specifications.fsd575.motor_power_kW` | 300 |
+| Package power | `compressor_specifications.fsd575.package_power_kW` | 330.0 |
+| Max total flow | `compressor_specifications.three_skid_totals.max_total_flow_gs` | 330.0 |
 | System CAPEX | `financial.compressor_capex.total_system_eur` | 1,420,000 |
 
 ### Using config in Python:
@@ -84,7 +84,7 @@ All design parameters are in `data/config.yaml`. **Never hardcode values** in Py
 from src.config_loader import cfg
 
 count = cfg.get('compressor_specifications.hp_compressors.count')  # 3
-power = cfg.get('compressor_specifications.fsd575.motor_power_kW')  # 315
+power = cfg.get('compressor_specifications.fsd575.motor_power_kW')  # 300
 ```
 
 ## Individual Build Scripts

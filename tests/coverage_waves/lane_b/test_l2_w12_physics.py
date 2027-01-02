@@ -24,10 +24,10 @@ BASELINE = {
     },
     "compressor_specifications": {
         "count": 3,
-        "per_unit_flow_gs": 112.54,
-        "frequency_hz": 72,
-        "motor_power_kW": 315,
-        "vfd_range_pct": [50, 105],
+        "per_unit_flow_gs": 110.0,
+        "frequency_hz": 60,
+        "motor_power_kW": 300,
+        "vfd_range_pct": [50, 110],
     },
     "pressure_parameters": {"wcs_hp_outlet": {"nominal_barg": 14}},
     "heat_loads": {
@@ -123,29 +123,29 @@ def test_compressor_capacity_from_nm3h():
 
 
 def test_vfd_affinity_laws():
-    rated = flow.calc_vfd_operating_point(112.54, 112.54, 72, 315)
+    rated = flow.calc_vfd_operating_point(110.0, 110.0, 60, 300)
     assert (rated["frequency_hz"], rated["power_kw"], rated["freq_ratio"]) == (
-        72.0,
-        315.0,
+        60.0,
+        300.0,
         1.0,
     )
-    half = flow.calc_vfd_operating_point(56.27, 112.54, 72, 315)
-    assert half["frequency_hz"] == 36.0
-    assert half["power_kw"] == pytest.approx(315 / 8, abs=0.05)
+    half = flow.calc_vfd_operating_point(55.0, 110.0, 60, 300)
+    assert half["frequency_hz"] == 30.0
+    assert half["power_kw"] == pytest.approx(300 / 8, abs=0.05)
     assert half["freq_ratio"] == 0.5
 
 
 @pytest.mark.parametrize(
     "demand, capacity, margin, ok",
     [
-        (304, 225.08, -25.96, False),
-        (350, 225.08, -35.69, False),
-        (200, 225.08, 12.54, True),
-        (225.08, 225.08, 0.0, True),
+        (304, 220.0, -27.63, False),
+        (350, 220.0, -37.14, False),
+        (200, 220.0, 10.0, True),
+        (220.0, 220.0, 0.0, True),
     ],
 )
 def test_n_minus_1_capacity(demand, capacity, margin, ok):
-    res = flow.calc_n_minus_1_capacity(3, 112.54, demand)
+    res = flow.calc_n_minus_1_capacity(3, 110.0, demand)
     assert res["n_minus_1_units"] == 2
     assert res["capacity_gs"] == capacity
     assert res["margin_pct"] == pytest.approx(margin, abs=0.01)
@@ -167,11 +167,11 @@ def test_flow_examples_and_self_test(capsys):
     calcs = res["calculations"]
     assert len(calcs) == 5
     vfd = calcs[2]["result"]
-    assert vfd["frequency_hz"] == pytest.approx(304 / 3 / 112.54 * 72, abs=0.05)
-    assert vfd["power_kw"] == pytest.approx(315 * (304 / 3 / 112.54) ** 3, abs=0.05)
+    assert vfd["frequency_hz"] == pytest.approx(304 / 3 / 110.0 * 60, abs=0.05)
+    assert vfd["power_kw"] == pytest.approx(300 * (304 / 3 / 110.0) ** 3, abs=0.05)
     assert "CANNOT meet 304 g/s" in calcs[3]["interpretation"]
     assert "SHORTFALL" in calcs[4]["interpretation"]
-    assert "SSOT: 112.54 g/s" in calcs[1]["interpretation"]
+    assert "SSOT: 110.0 g/s" in calcs[1]["interpretation"]
 
 
 # --------------------------------------------------------------------- heat
@@ -217,7 +217,7 @@ def test_heat_examples_and_self_test(capsys):
     assert names[0] == "Total 4K Heat Load Summation"
     assert len(names) == 5
     assert res["calculations"][2]["result"]["W_comp_kW"] == pytest.approx(65.7, 0.1)
-    assert "1046 kW" in res["calculations"][2]["interpretation"]
+    assert "990 kW" in res["calculations"][2]["interpretation"]
     assert "125.0 W at 4K" in res["calculations"][4]["interpretation"]
 
 
@@ -314,13 +314,13 @@ def test_temperature_examples_and_self_test(capsys):
 
 def test_model_nominal_scenario():
     res = ops.model_scenario("S1", BASELINE["figure_6_scenarios"]["S1_nominal"])
-    ratio = 304 / 3 / 112.54
+    ratio = 304 / 3 / 110.0
     assert res["units_active"] == 3
     assert res["per_unit_flow_gs"] == pytest.approx(101.33, abs=0.005)
-    assert res["frequency_hz"] == pytest.approx(ratio * 72, abs=0.05)
-    assert res["frequency_hz"] == 64.8
-    assert res["total_power_kW"] == pytest.approx(3 * 315 * ratio**3, abs=0.05)
-    assert res["capacity_margin_pct"] == pytest.approx(11.1, abs=0.05)
+    assert res["frequency_hz"] == pytest.approx(ratio * 60, abs=0.05)
+    assert res["frequency_hz"] == 55.3
+    assert res["total_power_kW"] == pytest.approx(3 * 300 * ratio**3, abs=0.05)
+    assert res["capacity_margin_pct"] == pytest.approx(8.6, abs=0.05)
     assert res["within_vfd_range"] is True
     assert res["feasible"] is True
 
@@ -328,16 +328,16 @@ def test_model_nominal_scenario():
 def test_model_peak_scenario_exceeds_rated_capacity():
     res = ops.model_scenario("S2", BASELINE["figure_6_scenarios"]["S2_peak_demand"])
     assert res["units_active"] == 3
-    assert res["frequency_hz"] == 74.6
+    assert res["frequency_hz"] == 63.6
     assert res["feasible"] is False
-    assert res["capacity_margin_pct"] == pytest.approx(-3.5, abs=0.05)
+    assert res["capacity_margin_pct"] == pytest.approx(-5.7, abs=0.05)
     assert res["within_vfd_range"] is True
 
 
 def test_model_partial_and_zero_flow():
     part = ops.model_scenario("S3", BASELINE["figure_6_scenarios"]["S3_partial"])
     assert part["units_active"] == 2
-    assert part["frequency_hz"] == 57.6
+    assert part["frequency_hz"] == 49.1
     idle = ops.model_scenario("S0", BASELINE["figure_6_scenarios"]["S0_idle"])
     assert idle["demand_gs"] == 0
     assert idle["units_active"] == 1

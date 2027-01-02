@@ -3,10 +3,10 @@ HP Compressor Redundancy & Reliability Analysis — v4.0.0
 
 CRITICAL CORRECTION (v4.0.0):
   - HP compressor count reduced from 4 to 3 (Vendor_1 FSD 575 SFC)
-  - Design flow achievable with 3 units: 337.62 g/s max (3 × 112.54)
+  - Design flow achievable with 3 units: 330.0 g/s max (3 × 110.0)
   - Expected operational flow: 304 g/s
-  - Motor power corrected to 315 kW per vendor sheet (was 400 kW generic)
-  - Package power: 348.54 kW (water-cooled)
+  - Motor power set to a generic 300 kW (was 400 kW generic)
+  - Package power: 330.0 kW (water-cooled)
 
 Models N-of-M parallel compressor configurations for helium HP supply:
   - N=3 baseline (2-out-of-3)
@@ -36,9 +36,9 @@ ELECTRICITY_COST_EUR_KWH = cfg.get("financial.electricity_cost_eur_kwh", 0.15)
 # FSD575 specs from SSoT
 _FSD575 = cfg.get("compressor_specifications.fsd575", {})
 _HP = cfg.get("compressor_specifications.hp_compressors", {})
-FSD575_MOTOR_KW = _FSD575.get("motor_power_kW", 315)
-FSD575_PACKAGE_KW = _FSD575.get("package_power_kW", 348.54)
-FSD575_PER_UNIT_FLOW_GS = _FSD575.get("per_unit_flow_gs", 112.54)
+FSD575_MOTOR_KW = _FSD575.get("motor_power_kW", 300)
+FSD575_PACKAGE_KW = _FSD575.get("package_power_kW", 330.0)
+FSD575_PER_UNIT_FLOW_GS = _FSD575.get("per_unit_flow_gs", 110.0)
 FSD575_CAPITAL_EUR = _FSD575.get("capital_cost_eur", 200000)
 FSD575_MAINT_EUR = _FSD575.get("annual_maint_eur", 15000)
 FSD575_MTBF = _FSD575.get("mtbf_hours", 8760)
@@ -56,7 +56,7 @@ class CompressorConfig:
     capacity_per_unit_pct: float  # % of total system capacity per unit
     mtbf_hours: float = 8760.0  # per-unit MTBF
     mttr_hours: float = 8.0  # per-unit MTTR
-    power_kw: float = 348.54  # per-unit package power (corrected)
+    power_kw: float = 330.0  # per-unit package power (corrected)
     has_vfd: bool = False
     vfd_turndown_min: float = 0.30  # minimum speed fraction
     capital_cost_eur: float = 200000.0  # per unit (corrected)

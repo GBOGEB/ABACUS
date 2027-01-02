@@ -220,7 +220,7 @@ def _config():
         "compressor_specifications": {
             "hp_compressors": {"count": 3},
             "fsd575": {
-                "motor_power_kW": 315,
+                "motor_power_kW": 300,
                 "per_unit_flow_gs": 120,
                 "efficiency_percent": [70, 75],
             },
@@ -280,7 +280,7 @@ def test_config_validator_range_and_type_failures():
     assert report["valid"] is False
     out = _by_path(report, "compressor_specifications.fsd575.motor_power_kW")[0]
     assert out["level"] == "error"
-    assert out["suggested_value"] == 315
+    assert out["suggested_value"] == 300
     assert "outside range [100, 1000]" in out["message"]
     typ = _by_path(report, "financial.project_lifetime_years", "type")[0]
     assert typ["message"] == "Expected int, got str"

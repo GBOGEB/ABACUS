@@ -139,7 +139,7 @@ def run_examples():
             "equation": EQUATIONS["compressor_power_from_heat"]["latex"],
             "inputs": {"Q_total": f"{hl['total_4K_W']} W", "COP_real": cop["cop_real"]},
             "result": pwr,
-            "interpretation": f"Required: {pwr['W_comp_kW']} kW vs installed: {3*348.54:.0f} kW (3× FSD575)",
+            "interpretation": f"Required: {pwr['W_comp_kW']} kW vs installed: {3*330.0:.0f} kW (3× FSD575)",
         }
     )
 

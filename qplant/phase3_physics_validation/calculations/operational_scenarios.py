@@ -47,12 +47,21 @@ def run_all_scenarios():
     return results
 
 
+def _check(ok, message):
+    """Raise AssertionError on a failed self-test, also under ``python -O``."""
+    if not ok:
+        raise AssertionError(message)
+
+
 def test():
     r = model_scenario("S1", scenarios["S1_nominal"])
     assert r["feasible"]
     assert r["demand_gs"] == 304
     r2 = model_scenario("S2", scenarios["S2_peak_demand"])
-    assert r2["feasible"] or r2["demand_gs"] > specs["count"] * specs["per_unit_flow_gs"]  # 350 > 337.62
+    _check(
+        r2["feasible"] or r2["demand_gs"] > specs["count"] * specs["per_unit_flow_gs"],
+        "An infeasible demand must exceed the installed capacity",
+    )
     print("✅ Operational scenario tests passed!")
 
 if __name__ == "__main__":

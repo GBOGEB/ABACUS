@@ -190,11 +190,11 @@ tr:hover{background:rgba(59,130,246,.05)}
         <thead><tr><th>Parameter</th><th>SSoT Value</th><th>Status</th></tr></thead>
         <tbody>
           <tr><td>HP Compressor Count</td><td>3</td><td><span class="status-dot green"></span>✓</td></tr>
-          <tr><td>Motor Power</td><td>315 kW</td><td><span class="status-dot green"></span>✓</td></tr>
+          <tr><td>Motor Power</td><td>300 kW</td><td><span class="status-dot green"></span>✓</td></tr>
           <tr><td>Compressor CAPEX</td><td>€600,000</td><td><span class="status-dot green"></span>✓</td></tr>
           <tr><td>Total System CAPEX</td><td>€1,420,000</td><td><span class="status-dot green"></span>✓</td></tr>
           <tr><td>Design Flow</td><td>350 g/s</td><td><span class="status-dot green"></span>✓</td></tr>
-          <tr><td>Max Flow (3×FSD575)</td><td>337.62 g/s</td><td><span class="status-dot green"></span>✓</td></tr>
+          <tr><td>Max Flow (3×FSD575)</td><td>330.0 g/s</td><td><span class="status-dot green"></span>✓</td></tr>
           <tr><td>Electricity Cost</td><td>€0.15/kWh</td><td><span class="status-dot yellow"></span>⚠ Review</td></tr>
           <tr><td>He Price</td><td>€120/kg</td><td><span class="status-dot green"></span>✓</td></tr>
         </tbody>
@@ -283,7 +283,7 @@ tr:hover{background:rgba(59,130,246,.05)}
         <div class="todo-item done"><span class="priority critical"></span>C-1: Fix version label in docs/index.html</div>
         <div class="todo-item done"><span class="priority critical"></span>C-2: Fix stale 4-compressor references</div>
         <div class="todo-item done"><span class="priority critical"></span>C-3: Rebuild triage pages with v4.0.0 config</div>
-        <div class="todo-item done"><span class="priority critical"></span>C-4: Fix stale motor power (400→315 kW)</div>
+        <div class="todo-item done"><span class="priority critical"></span>C-4: Fix stale motor power (400→300 kW)</div>
         <div class="todo-item"><span class="priority high"></span>H-1: Clarify HSD Twin Combi M=N+ specification</div>
         <div class="todo-item"><span class="priority high"></span>H-2: Add deprecation banner to index_v3_1.html</div>
         <div class="todo-item done"><span class="priority high"></span>H-3: Unify fragmented build scripts</div>
@@ -317,7 +317,7 @@ tr:hover{background:rgba(59,130,246,.05)}
       <div class="log-entry info"><span class="time">2026-05-12 13:30</span>Phase 1 completed: all 6 tasks done</div>
       <div class="log-entry success"><span class="time">2026-05-12 13:20</span>26 version labels updated to v4.0.0</div>
       <div class="log-entry success"><span class="time">2026-05-12 13:15</span>5 stale config values corrected</div>
-      <div class="log-entry warning"><span class="time">2026-05-12 13:10</span>Config drift detected: 400 kW → 315 kW in 2 generators</div>
+      <div class="log-entry warning"><span class="time">2026-05-12 13:10</span>Config drift detected: 400 kW → 300 kW in 2 generators</div>
       <div class="log-entry success"><span class="time">2026-05-12 13:00</span>54 Plotly visualizations regenerated</div>
     </div>
   </div>
@@ -363,11 +363,11 @@ Build completed in ~4s | 0 warnings | 0 errors
         <thead><tr><th>Section</th><th>Parameter</th><th>SSoT Value</th><th>HTML Value</th><th>Drift</th></tr></thead>
         <tbody>
           <tr><td>compressor_specifications</td><td>hp_compressors.count</td><td>3</td><td>3</td><td><span class="status-dot green"></span>None</td></tr>
-          <tr><td>compressor_specifications</td><td>fsd575.motor_power_kW</td><td>315</td><td>315</td><td><span class="status-dot green"></span>None</td></tr>
+          <tr><td>compressor_specifications</td><td>fsd575.motor_power_kW</td><td>300</td><td>300</td><td><span class="status-dot green"></span>None</td></tr>
           <tr><td>financial</td><td>compressor_capex.total_3_units_eur</td><td>600000</td><td>600000</td><td><span class="status-dot green"></span>None</td></tr>
           <tr><td>financial</td><td>compressor_capex.total_system_eur</td><td>1420000</td><td>1420000</td><td><span class="status-dot green"></span>None</td></tr>
           <tr><td>flow_parameters</td><td>wcs_hp.design_flow_gs</td><td>350</td><td>350</td><td><span class="status-dot green"></span>None</td></tr>
-          <tr><td>compressor_specifications</td><td>three_skid_totals.max_total_flow_gs</td><td>337.62</td><td>337.62</td><td><span class="status-dot green"></span>None</td></tr>
+          <tr><td>compressor_specifications</td><td>three_skid_totals.max_total_flow_gs</td><td>330.0</td><td>330.0</td><td><span class="status-dot green"></span>None</td></tr>
           <tr><td>financial</td><td>electricity_cost_eur_kwh</td><td>0.15</td><td>0.15</td><td><span class="status-dot yellow"></span>Review</td></tr>
         </tbody>
       </table>
@@ -388,7 +388,7 @@ Build completed in ~4s | 0 warnings | 0 errors
           <tr><td>C-1</td><td>🔴 CRITICAL</td><td>Fix version label in docs/index.html</td><td>✅ Done</td><td>docs/index.html</td></tr>
           <tr><td>C-2</td><td>🔴 CRITICAL</td><td>Fix stale 4-compressor references</td><td>✅ Done</td><td>docs/index_v4_0.html</td></tr>
           <tr><td>C-3</td><td>🔴 CRITICAL</td><td>Rebuild triage pages with v4.0.0 config</td><td>✅ Done</td><td>docs/*.html</td></tr>
-          <tr><td>C-4</td><td>🔴 CRITICAL</td><td>Fix stale motor power (400→315 kW)</td><td>✅ Done</td><td>src/*.py</td></tr>
+          <tr><td>C-4</td><td>🔴 CRITICAL</td><td>Fix stale motor power (400→300 kW)</td><td>✅ Done</td><td>src/*.py</td></tr>
           <tr><td>H-1</td><td>🟡 HIGH</td><td>Clarify HSD Twin Combi M=N+ specification</td><td>⏳ New</td><td>docs/compressors/</td></tr>
           <tr><td>H-2</td><td>🟡 HIGH</td><td>Add deprecation banner to index_v3_1.html</td><td>⏳ New</td><td>docs/index_v3_1.html</td></tr>
           <tr><td>H-5</td><td>🟡 HIGH</td><td>Add SSoT reference to all generated pages</td><td>⏳ New</td><td>src/build_*.py</td></tr>

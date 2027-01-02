@@ -1,3 +1,4 @@
+# yamllint disable rule:line-length rule:indentation
 # QPLANT API Server Deployment — Production
 # Canonical runtime port is inherited from qplant/deployment/Dockerfile (8100).
 apiVersion: apps/v1
@@ -46,7 +47,7 @@ spec:
             with open('/etc/qplant/config/config.yaml', encoding='utf-8') as f:
                 cfg = yaml.safe_load(f.read())
             assert cfg['compressors']['count'] == 3, 'Compressor count mismatch'
-            assert cfg['compressors']['motor_power_kw'] == 315, 'Motor power mismatch'
+            assert cfg['compressors']['motor_power_kw'] == 300, 'Motor power mismatch'
             assert cfg['version'] == '4.4.0', 'Version mismatch'
             print('SSOT validation passed')
         securityContext:

@@ -1,3 +1,4 @@
+# yamllint disable rule:line-length rule:indentation
 # QPLANT SSOT semantic validator and periodic integrity check.
 apiVersion: v1
 kind: ConfigMap
@@ -49,7 +50,7 @@ data:
         compressors = cfg.get("compressors", {})
         rows.append(check("version_4_4_0", cfg.get("version") == "4.4.0", actual=cfg.get("version")))
         rows.append(check("compressor_count_3", compressors.get("count") == 3, actual=compressors.get("count")))
-        rows.append(check("motor_power_kw_315", compressors.get("motor_power_kw") == 315, actual=compressors.get("motor_power_kw")))
+        rows.append(check("motor_power_kw_300", compressors.get("motor_power_kw") == 300, actual=compressors.get("motor_power_kw")))
 
         return {
             "schema": "qplant-k8s-ssot-runtime-receipt/v1",
