@@ -33,6 +33,10 @@ TOL = 22
 SIMILARITY = 0.99999
 AUTHORED_SIMILARITY = 0.99
 
+GENERIC_FAMILIES = frozenset(
+    ("serif", "sans-serif", "monospace", "cursive", "fantasy", "system-ui")
+)
+
 
 def _deps():
     bootstrap()
@@ -149,8 +153,62 @@ def requested_font_families(root):
     return req
 
 
-def font_substitution_verdict(requested, embedded):
+def _first_choice_families(root):
+    """The first family (the only one CairoSVG asks for) of each request on or around text.
+
+    Editors also write ``font-family`` on shapes, where it draws nothing.
+    """
+    first = set()
+    for e in root.iter():
+        if not isinstance(e.tag, str) or "font-family" not in " ".join(
+            (*e.attrib, e.get("style") or "")
+        ):
+            continue
+        if any(simple(x) in ("text", "tspan", "textPath") for x in e.iter()):
+            style = re.findall(r"font-family\s*:\s*([^;]+)", e.get("style") or "")
+            for src in (e.get("font-family") or "", *style):
+                name = src.split(",")[0].strip().strip("'\"")
+                if name:
+                    first.add(name)
+    return first
+
+
+def _rendered_families(name):
+    """What the renderer embeds when asked for family ``name``, in regular, bold and italic."""
+    cairosvg, fitz, _, etree = _deps()
+    svg = etree.Element("{http://www.w3.org/2000/svg}svg", width="99", height="99")
+    for weight in ("normal", "bold"):
+        for style in ("normal", "italic"):
+            text = etree.SubElement(svg, "{http://www.w3.org/2000/svg}text", y="50")
+            text.set("font-family", name)
+            text.set("font-weight", weight)
+            text.set("font-style", style)
+            text.text = "Ag"
+    pdf = cairosvg.svg2pdf(bytestring=etree.tostring(svg))
+    with fitz.open(stream=pdf, filetype="pdf") as d:
+        return {font_family_of(f[3]) for f in d[0].get_fonts(full=True)}
+
+
+def resolve_generic_families(root):
+    """``(fonts, missing)``: what the generic families requested by ``root`` resolve to, and the named families
+    that fall back to one of those fonts. Without ``missing``, a generic request would hide a missing named font.
+    """
+    first = _first_choice_families(root)
+    generic = {f for f in first if f.lower() in GENERIC_FAMILIES}
+    fonts = set().union(*(_rendered_families(f) for f in generic))
+    missing = set()
+    for name in first - generic if generic else ():
+        key = name.lower().replace(" ", "")
+        if (_rendered_families(name) - {key}) & fonts:
+            missing.add(key)
+    return fonts, missing
+
+
+def font_substitution_verdict(requested, embedded, generic_fonts=(), missing=()):
     """K4106 verdict ``(passed, status_override, detail)``.
+
+    ``generic_fonts`` and ``missing`` come from ``resolve_generic_families``: a generic family (``sans-serif``)
+    names no font, so the renderer's own choice for it is not a substitution.
 
     With no explicit ``font-family`` in the source there is no request to violate: the renderer's default
     font is not a substitution, so the check is NA rather than a failure.
@@ -161,12 +219,14 @@ def font_substitution_verdict(requested, embedded):
             "NA",
             f"no font-family requested by source; embedded={list(embedded)}",
         )
-    alien = [e for e in embedded if font_family_of(e) not in requested]
-    return (
-        not alien,
-        None,
-        f"requested={sorted(requested)}; embedded={list(embedded)}; substituted={alien}",
+    allowed = {*requested, *generic_fonts}
+    alien = [e for e in embedded if font_family_of(e) not in allowed]
+    detail = (
+        f"requested={sorted(requested)}; embedded={list(embedded)}; substituted={alien}"
     )
+    if generic_fonts:
+        detail += f"; generic={sorted(generic_fonts)}; missing={sorted(missing)}"
+    return not alien and not missing, None, detail
 
 
 def font_family_of(embedded_name: str) -> str:
@@ -298,7 +358,9 @@ def check_pdf_fidelity(
         )
     req = requested_font_families(root)
     emb = sorted({f[3].split("+")[-1] for pg in doc for f in pg.get_fonts(full=True)})
-    ok, status, detail = font_substitution_verdict(req, emb)
+    ok, status, detail = font_substitution_verdict(
+        req, emb, *resolve_generic_families(root)
+    )
     ck(
         "K4106",
         "Embedded fonts are source-requested families (no substitution)",

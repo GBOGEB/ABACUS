@@ -234,3 +234,60 @@ def test_a_page_that_ignores_its_first_page_preset_still_fails(tmp_path):
     receipt = fidelity.check_pdf_fidelity(tmp_path / "n.pdf", build, root)
     results = {c["id"]: c["result"] for c in receipt["checks"]}
     assert results["SVG-W2:K4201"] == "FAIL"
+
+
+def font_check(root, tmp_path):
+    build = pdf_ocg.build_nested_ocg_pdf(root, tmp_path / "n.pdf")
+    receipt = fidelity.check_pdf_fidelity(tmp_path / "n.pdf", build, root)
+    return next(c for c in receipt["checks"] if c["id"] == "SVG-W2:K4106")
+
+
+def text_drawing(*families):
+    body = "".join(
+        f'<text x="5" y="{20 * i + 20}" font-family="{f}">Hello</text>'
+        for i, f in enumerate(families)
+    )
+    return ingress.parse_svg(
+        (
+            '<svg xmlns="http://www.w3.org/2000/svg" '
+            'xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" '
+            'width="100mm" height="100mm" viewBox="0 0 100 100">'
+            f'<g id="A" inkscape:groupmode="layer">{body}</g></svg>'
+        ).encode()
+    )
+
+
+@pytest.mark.parametrize("family", ["sans-serif", "serif", "monospace"])
+def test_generic_family_accepts_the_font_the_renderer_picks(family, tmp_path):
+    check = font_check(text_drawing(family), tmp_path)
+    assert check["result"] == "PASS", check["evidence"]
+
+
+@pytest.mark.parametrize(
+    "families",
+    [
+        ("No Such Font",),
+        ("No Such Font, sans-serif",),
+        # The generic request must not excuse the missing named font.
+        ("sans-serif", "No Such Font"),
+    ],
+)
+def test_missing_named_font_still_fails(families, tmp_path):
+    check = font_check(text_drawing(*families), tmp_path)
+    assert check["result"] == "FAIL", check["evidence"]
+    assert "nosuchfont" in check["evidence"]
+
+
+def test_font_family_on_a_shape_is_not_a_font_request(tmp_path):
+    root = text_drawing("sans-serif")
+    layer = root[0]
+    layer.append(layer.makeelement("{http://www.w3.org/2000/svg}rect"))
+    layer[-1].set("style", "font-family:No Such Font;fill:#000")
+    check = font_check(root, tmp_path)
+    assert check["result"] == "PASS", check["evidence"]
+
+
+def test_font_verdict_lists_what_a_generic_family_resolved_to():
+    verdict = fidelity.font_substitution_verdict
+    assert verdict({"sans-serif"}, ["X+DejaVuSans"], {"dejavusans"})[0] is True
+    assert verdict({"sans-serif"}, ["X+Courier"], {"dejavusans"})[0] is False
