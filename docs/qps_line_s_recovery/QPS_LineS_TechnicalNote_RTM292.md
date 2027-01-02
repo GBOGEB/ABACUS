@@ -1,9 +1,15 @@
 # QPS Line S Recovery — Technical Analysis Report
 ## RTM-292 Pressure Analysis & LOOP Boil-off Transient
 
-**Document**: QPS-LS-TN-001 | **Date**: 2026-06-26 | **Status**: ISSUED
+**Document**: QPS-LS-TN-001 | **Date**: 2026-06-26 | **Status**: CORRECTED 2027-01-02, technical review required
 **Branch**: w001 → merged main | **ABACUS PR**: #582
 **Prepared by**: ABACUS Team / Claude Sonnet 4.6
+
+> **Correction 2027-01-02.** The first issue concluded that one HP compressor
+> covers the 200 g/s spike. It does not: the calculated time to 1.30 bar (about
+> 84 s) is shorter than the 100 s spike. Sections 1, 3.4, 3.5, 4.1, 4.2 and 5 are
+> corrected. The HP compressor flow (110 g/s) is a generic value; the controlled
+> value is held in the private QPS repository.
 
 ---
 
@@ -21,8 +27,8 @@ last (boil-off transient), and what peak flow must the recovery system handle?
 | Requirement | Statement | Binding value |
 |-------------|-----------|---------------|
 | RTM-261 | Accept ≥200 g/s normal / ≥100 g/s abnormal return, no loss | 100 g/s HP suction required |
-| RTM-292 | Line S pressure within limits during inflow | P ≤ 1.30 bar |
-| OFFER-22 | Applicant recovery strategy, max accepted flow | 112 g/s single HP max |
+| RTM-292 | Line S flow cases, nominal and minimum pressure | No maximum pressure is set |
+| He_line_safety | Line S full-open backpressure limit | P ≤ 1.30 bar |
 
 ### 1.2  Key resolved parameters
 
@@ -33,7 +39,8 @@ last (boil-off transient), and what peak flow must the recovery system handle?
 | Allowable ΔP | **0.20 bar** | P_limit − P_nom | High |
 | Vessel relief set | 1.50 bar | He_line_safety | — (excluded from Line S analysis) |
 | Effective gas volume V_eff | **3.12 m³** | DN150 geometry | Medium |
-| HP compressor max suction | **112 g/s** | Confirmed (350 kW diesel) | High |
+| HP compressor max suction | **110 g/s** | Generic value, not project data | — |
+| Recovery power during LOOP | 350 kW | Diesel backup; adequacy at maximum flow **not shown** | Low |
 | C30 LHe inventory | 391.5 kg | 2700 L × 0.145 kg/L | Medium |
 
 > **Note on 1.50 bar**: the vessel relief set applies to the closed isochoric
@@ -191,8 +198,8 @@ Total heat loads at T_TS = 50 K:
 ```
 ṁ_boiloff = Q1 / h_fg(2K)
            = 644.8 / 23 300
-           = 27.6742 kg/s
-           = 27674.2 g/s
+           = 0.0276742 kg/s
+           = 27.6742 g/s
 ```
 
 ### 3.5  Sample: Equation 1 — Pressure rise, cold section
@@ -201,7 +208,7 @@ Total heat loads at T_TS = 50 K:
 Scenario: LOOP_100 (ṁ_in = 100 g/s), no suction, cold line T = 4 K
 
   m_gas = (1.10×10⁵) / (2077.2 × 4.0) × 3.124
-        = 27 500 / 8 308.8 × 3.124
+        = 110 000 / 8 308.8 × 3.124
         = 41.359 kg
 
   dP/dt = 1.10 × 0.100 / 41.359
@@ -211,6 +218,26 @@ Scenario: LOOP_100 (ṁ_in = 100 g/s), no suction, cold line T = 4 K
   t_available = 0.20 / 0.002660
               = 75 s  (~1.3 min)
 ```
+
+Scenario: QVE_200 spike (ṁ_in = 200 g/s), 110 g/s suction, cold line T = 4 K
+
+```
+  ṁ_net       = 200 − 110 = 90 g/s
+  dP/dt       = 1.10 × 0.090 / 41.359 = 2.394 × 10⁻³ bar/s
+  t_available = 0.20 / 0.002394 = 84 s  < 100 s spike
+
+  Net flow that just lasts 100 s:
+  ṁ_net = 0.20 × 41.359 / (1.10 × 100) = 75.2 g/s
+  Suction needed = 200 − 75.2 = 124.8 g/s
+```
+
+These times are upper estimates, because the method:
+
+- places the full 3.124 m³ at 4 K, although 1.060 m³ of it is warm line;
+- assumes constant temperature, while the early adiabatic bound (γ = 5/3) gives
+  about 50 s for the spike;
+- assumes that the compressor keeps its flow up to 1.30 bar, while the
+  assumptions register gives 1.15 bar as its maximum suction pressure.
 
 ---
 
@@ -226,10 +253,10 @@ Scenario: LOOP_100 (ṁ_in = 100 g/s), no suction, cold line T = 4 K
 
 | Suction | Net flow | dP/dt (cold 4K) | t→1.30 bar (cold) | t→1.30 bar (warm 300K) |
 |---------|----------|----------------|-------------------|------------------------|
-| 0 g/s   | +100 g/s | 2.7 mbar/s | 75 s | <1 s |
+| 0 g/s   | +100 g/s | 2.7 mbar/s | 75 s | ~1 s |
 | 50 g/s  | +50 g/s  | 1.3 mbar/s | 150 s | ~2 s |
 | 100 g/s | 0 g/s    | 0 | ∞ (balanced) | ∞ |
-| 112 g/s | −12 g/s  | — | ∞ (falling) | ∞ |
+| 110 g/s | −10 g/s  | — | ∞ (falling) | ∞ |
 
 **Key finding**: the warm section (300 K) provides zero buffer. The cold section
 (4 K) buys ~75 s at 100 g/s with no suction. Recovery must be
@@ -249,8 +276,9 @@ running **before** the LOOP event, not started in response to it.
 The model gives ~2× lower average than D2.1. This is a modelling-scope gap
 (single-lump, no early-phase bath transient, no shield-cooled credit) not a
 coefficient error. The SSOT Table 28 a_cond values are used correctly.
-The HP compressor at 100 g/s covers the **entire boil-off duration** — peak
-flow (88.7 g/s) stays below both 100 g/s and 112 g/s lines.
+In this model the peak flow (88.7 g/s) stays below 100 g/s of HP suction. The
+D2.1 targets (average above 120 g/s, peak above 150 g/s) are higher than that
+suction, so full coverage is **not shown** until the gap is closed.
 
 ### 4.3  Heat loads
 
@@ -260,25 +288,33 @@ flow (88.7 g/s) stays below both 100 g/s and 112 g/s lines.
 
 ---
 
-## 5  Conclusion — RTM-292 compliance
+## 5  Conclusion — Line S pressure
 
 | Scenario | HP suction | P_limit reached? | Margin |
 |----------|-----------|-----------------|--------|
 | LOOP_100 normal (100 g/s in) | 100 g/s | No — balanced | ∞ |
-| LOOP_100 HP max (100 g/s in) | 112 g/s | No — pressure falls | ∞ |
-| QVE_200 spike (200 g/s, 100 s) | 112 g/s | No — cold section | ~85 s > 100 s spike |
-| Zero suction, warm line | 0 | Yes — <1 s | — |
+| LOOP_100 HP max (100 g/s in) | 110 g/s | No — pressure falls | ∞ |
+| QVE_200 spike (200 g/s, 100 s) | 110 g/s | **Yes — after ~84 s** | 16 s short |
+| QVE_200 spike (200 g/s, 100 s) | 125 g/s | No — just reaches 100 s | None |
+| Zero suction, warm line (100 g/s in) | 0 | Yes — ~1 s | — |
 
-**The 112 g/s HP compressor (350 kW diesel confirmed) satisfies RTM-292 and
-RTM-261 provided suction is running at event onset.**
-The QVE_200 spike (~100 s) is the stress case; the cold section gives ~85 s
-margin at 112 g/s — marginal but covering the spike window.
+**One HP compressor at 110 g/s keeps Line S below 1.30 bar for the 100 g/s LOOP
+case, provided that it is running at event onset. It does not cover the 200 g/s
+spike.** That case reaches 1.30 bar after about 84 s, 16 s before the spike ends.
+By this method it needs about 125 g/s of suction, a larger buffer, or relief.
 
-### Open items (non-blocking)
+The recovery power at maximum compressor flow is not demonstrated here. Check it
+against the controlled package power before this note supports any compliance
+claim.
+
+### Open items
 
 | Item | Status |
 |------|--------|
-| q_ts_design_w discrepancy (8200/8600/8700 W) | Applicant to confirm |
-| MDOT_IN_PRE_HP_MAX Applicant trace | Needs sourcing |
+| q_ts_design_w discrepancy (8200/8600/8700 W) | To be confirmed |
+| MDOT_IN_PRE_HP_MAX source trace | Needs sourcing |
 | V_eff isometric cross-check | Deferred |
-| D2.1 average gap (60 vs 120 g/s) | Modelling-scope — document, don't close |
+| D2.1 average gap (60 vs 120 g/s) | Modelling-scope; open for the recovery claim |
+| 200 g/s spike: extra suction, buffer or relief | Open |
+| Recovery power at maximum compressor flow | Open |
+| Compressor suction limit 1.15 bar vs 1.30 bar line limit | Open |
