@@ -74,5 +74,14 @@ def test_targets_exist_and_the_scanner_is_isolated():
     workflow = (ROOT / ".github/workflows/ci-cd-tests.yml").read_text("utf-8")
     assert '"$RUNNER_TEMP/safety/bin/pip" install "safety==3.8.1"' in workflow
     assert '"filelock==' not in workflow
-    for name in di.TARGETS:
-        assert f'-r "$INVENTORY/{name}.txt"' in workflow
+    # Check the per-target scan contract rather than a combined scan command.
+    safety_step = workflow.split("id: safety\n", 1)[1].split(
+        "\n      - name:", 1
+    )[0]
+    target_list = " ".join(di.TARGETS)
+    assert f"for target in {target_list}; do" in safety_step
+    assert 'inventory="dependency-inventory/${target}.txt"' in safety_step
+    assert 'report="safety-reports/${target}.json"' in safety_step
+    assert 'check --json -r "$inventory"' in safety_step
+    assert '--inventory "$inventory"' in safety_step
+    assert 'exit "$overall"' in safety_step

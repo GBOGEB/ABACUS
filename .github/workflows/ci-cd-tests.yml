@@ -827,48 +827,30 @@ jobs:
         continue-on-error: true
         shell: bash
         run: |
-          # Keep Safety's failing exit status; retain diagnostics privately.
-          INVENTORY=dependency-inventory
-          set +e
-          "$RUNNER_TEMP/safety/bin/safety" check --json \
-            -r "$INVENTORY/runtime.txt" -r "$INVENTORY/test.txt" \
-            > safety-report.json 2> safety-stderr.log
-          status=$?
-          set -e
-          echo "Safety exit status: $status" >> "$GITHUB_STEP_SUMMARY"
-          python - <<'PY' >> "$GITHUB_STEP_SUMMARY"
-          import json
-          from pathlib import Path
-
-          try:
-              raw = Path("safety-report.json").read_text("utf-8")
-              decoder = json.JSONDecoder()
-              payload = None
-              for index, char in enumerate(raw):
-                  if char != "{":
-                      continue
-                  try:
-                      value, _ = decoder.raw_decode(raw[index:])
-                  except json.JSONDecodeError:
-                      continue
-                  if isinstance(value, dict) and isinstance(
-                      value.get("report_meta"), dict
-                  ):
-                      payload = value
-                      break
-              if payload is None:
-                  raise ValueError("missing Safety metadata")
-          except (OSError, ValueError):
-              print("Safety report parse failed; inspect artifact.")
-          else:
-              meta = payload["report_meta"]
-              found = meta.get("vulnerabilities_found")
-              ignored = meta.get("vulnerabilities_ignored")
-              found = found if type(found) is int else "UNKNOWN"
-              ignored = ignored if type(ignored) is int else "UNKNOWN"
-              print(f"Safety findings: {found}; ignored: {ignored}")
-          PY
-          exit "$status"
+          # Separate target receipts: a combined scan can collapse packages
+          # with the same name but different versions. Reject partial coverage.
+          python -m unittest discover -s tests -p test_safety_report_guard.py
+          mkdir -p safety-reports
+          overall=0
+          for target in runtime test; do
+            inventory="dependency-inventory/${target}.txt"
+            report="safety-reports/${target}.json"
+            set +e
+            "$RUNNER_TEMP/safety/bin/safety" check --json -r "$inventory" \
+              > "$report" 2> "safety-reports/${target}.stderr.log"
+            status=$?
+            set -e
+            echo "Safety target: $target; scanner exit: $status" \
+            >> "$GITHUB_STEP_SUMMARY"
+            guard_status=0
+            python scripts/ci/safety_report_guard.py "$report" \
+              --scanner-exit "$status" --inventory "$inventory" \
+              >> "$GITHUB_STEP_SUMMARY" || guard_status=$?
+            if [[ "$guard_status" -gt "$overall" ]]; then
+              overall="$guard_status"
+            fi
+          done
+          exit "$overall"
 
       - name: Census security red-root delta
         if: always()
@@ -895,8 +877,7 @@ jobs:
           path: |
             bandit-report.json
             bandit-policy-decision.json
-            safety-report.json
-            safety-stderr.log
+            safety-reports/
             dependency-inventory/
             security-red-root-delta.json
           if-no-files-found: warn
