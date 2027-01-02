@@ -103,19 +103,6 @@
     "integration/gbogeb_session/governance/tests/fixtures/invalid_slide.pdf": "4603a85b4eeb70e4e5cf43e6aeb1618d0e718269718482b0be870a8077f00c2e",
     "integration/gbogeb_session/governance/tests/fixtures/valid_slide.docx": "63d4e5db56e4c3fef34b994a98b8217211a712bd67761f10a8bd27b05baada69",
     "integration/gbogeb_session/governance/tests/fixtures/valid_slide.pdf": "ca6eba8ff7ba14dacd5a59b8af2b6e80e96825579babb40edf52bf189e22ab6a",
-    "myrrha_handover/EXECUTION_SUMMARY_MT13.pdf": "76c9676a82d83a37cd9ec258e55e5150b7a2acf113c3cbbe9b8b04117672f0ab",
-    "myrrha_handover/SUMMARY.docx": "b0d374566cfc6f8d3778d1704c36ded32c9e9def0bfb0b9278255099f5155e5f",
-    "myrrha_handover/SUMMARY.pdf": "43104391692f8a3fe82105aa30ff684f205ad98ec53e142cc597f8d18cfb293d",
-    "myrrha_handover/docs/design-guide.docx": "4e632c1b245709dd29d0cd35ea7afdf6334c1687fc311de8c2b229f2b3514496",
-    "myrrha_handover/docs/design-guide.pdf": "8b8e54c2486a5365c0031775fb623a5eb682bda5f9941309db269658270d1a31",
-    "myrrha_handover/docs/editing-guide.docx": "8bda6623ffdfc88119a2d913dbb3a0bd016582e0d82f67e604b96f6b0b50a772",
-    "myrrha_handover/docs/editing-guide.pdf": "23077387a2db618a04b8b4ea3565505abe975773e0b54b30be14d8a6c397ac91",
-    "myrrha_handover/docs/slide-notes-guide.docx": "5cb1a8401ff31b1437a0d8aab363e6f941d07f9152a5bb9f9d87a1f6840ec769",
-    "myrrha_handover/docs/slide-notes-guide.pdf": "4b5234d1bb10ef69a4d8801ede5f542e7f291cf78dd97f14face6ccd0cb49753",
-    "myrrha_handover/master/slides.docx": "e3424a8463673f5192d2cf0a935832c44ac70a18d1de1ac89bdf3d4f15c4439e",
-    "myrrha_handover/master/slides.pdf": "808a5c6be3aa49314ae321cdb56ae8c5854b7cd416e8f3ba01a1b4dec1adaee7",
-    "myrrha_handover/master/truth.docx": "6299fba1a9095c4618b168e7b449c23d1c6728817d7f1eb3103f48a43b12bd23",
-    "myrrha_handover/master/truth.pdf": "00a7f082cc9965687a535718ca08697b27445542aab521cab032038e5da1e96d",
     "qps_slide_reviewer/public/og-image.png": "a89e8e40f232c257444ba4ac3387f9494667187ff1f38d1107243253910667f3"
   }
 }
