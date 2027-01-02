@@ -289,6 +289,15 @@ jobs:
             "$pinned_commit"
           echo "GG_MATH_HOME=$RUNNER_TEMP/gg_math" >> "$GITHUB_ENV"
 
+      - name: Provision CairoSVG so the SVG engine tests run, not skip
+        shell: bash
+        run: |
+          set -euo pipefail
+          sudo apt-get update -q
+          sudo apt-get install -y -q libcairo2
+          pin="$(grep -E '^CairoSVG==' requirements-svg-engine.txt)"
+          python -m pip install "$pin"
+
       - name: Run pre-commit hooks
         shell: bash
         run: |
