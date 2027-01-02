@@ -564,7 +564,7 @@ def test_chart_vfd_energy_savings_annotates_only_positive_savings(v31):
     fig = bv31.chart_vfd_energy_savings()
     vfd = cr.build_vfd_savings_table(
         full_load_kw=cl.cfg.get(
-            "compressor_specifications.fsd575.package_power_kW", 348.54
+            "compressor_specifications.fsd575.package_power_kW", 330.0
         )
     )
     positive = int((vfd["cost_savings_eur_yr"] > 0).sum())

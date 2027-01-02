@@ -22,8 +22,8 @@ flow_parameters:
   wcs_hp:
     design_flow_gs: 350          # Max user demand (g/s)
     expected_flow_gs: 304        # Expected operational flow
-    max_flow_gs: 336             # WCS.HCC|WCS.HP limit (3× FSD575 @ 72 Hz)
-    redundancy_formula: "3/112 × (N+1), N=3"
+    max_flow_gs: 330             # WCS.HCC|WCS.HP limit (3× FSD575 @ 60 Hz)
+    redundancy_formula: "3/110 × (N+1), N=3"
 
   pvps:
     total_flow_gs: 50
@@ -84,30 +84,32 @@ compressor_specifications:
     redundancy: "N+1 where N=3"
     configuration: "3 active compressors"
 
+  # GENERIC_SYNTHETIC_NOT_PROJECT_DATA: these equipment values are generic.
+  # Controlled values are held in the private QPS repository.
   fsd575:
     capacity_nm3h: 575
-    motor_power_kW: 315          # Supplier_a vendor sheet
-    package_power_kW: 348.54     # Package input (water-cooled)
-    per_unit_flow_gs: 112.54     # Full point @ 72 Hz
-    frequency_hz: 72
+    motor_power_kW: 300          # GENERIC_SYNTHETIC_NOT_PROJECT_DATA
+    package_power_kW: 330.0     # Package input (water-cooled)
+    per_unit_flow_gs: 110.0     # Full point @ 60 Hz
+    frequency_hz: 60
     vfd_range_pct: [30, 100]
     efficiency_percent: [70, 75]
-    cooling_water_m3h: 18.2
-    heat_rejection_kW: 323.9
+    cooling_water_m3h: 17.0
+    heat_rejection_kW: 300.0
     noise_dba: 75
-    dimensions_mm: "3240 × 2145 × 2360"
-    weight_kg: 6770
-    oil_charge_L: 173
+    dimensions_mm: "3000 × 2000 × 2200"
+    weight_kg: 6000
+    oil_charge_L: 150
     mtbf_hours: 8760
     mttr_hours: 8
     capital_cost_eur: 200000     # Per unit with VFD
     annual_maint_eur: 15000
 
   three_skid_totals:
-    max_total_flow_gs: 337.62    # 3 × 112.54
-    package_power_kW: 1045.62    # 3 × 348.54
-    cooling_water_m3h: 54.6      # 3 × 18.2
-    heat_rejection_kW: 971.7     # 3 × 323.9
+    max_total_flow_gs: 330.0    # 3 × 110.0
+    package_power_kW: 990.0    # 3 × 330.0
+    cooling_water_m3h: 51.0      # 3 × 17.0
+    heat_rejection_kW: 900.0     # 3 × 300.0
 
 # ── Financial Parameters ────────────────────────────────────────────────────
 financial:

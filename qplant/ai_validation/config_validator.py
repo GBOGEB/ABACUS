@@ -61,7 +61,7 @@ class ConfigValidator:
             "type": "float",
             "min": 100,
             "max": 1000,
-            "recommended": 315,
+            "recommended": 300,
             "description": "FSD575 motor power per unit",
         },
         "flow_parameters.wcs_hp.design_flow_gs": {

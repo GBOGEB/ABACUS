@@ -10,7 +10,7 @@
 | C-1 | Build | ~~Fix version label in docs/index.html from v3.1.0 → v4.0.0~~ | `docs/index.html` | ✅ DONE (Phase 1) |
 | C-2 | Build | ~~Fix stale 4-compressor references in index_v4_0.html~~ | `docs/index_v4_0.html` | ✅ DONE (Phase 1) |
 | C-3 | Build | ~~Rebuild triage pages with v4.0.0 config~~ | `docs/*.html` | ✅ DONE (Phase 1) |
-| C-4 | Build | ~~Fix stale motor power (400→315 kW) in compressor pages~~ | `docs/compressors/*.html`, `src/build_dense_slides.py` | ✅ DONE (Phase 1) |
+| C-4 | Build | ~~Fix stale motor power (400→300 kW) in compressor pages~~ | `docs/compressors/*.html`, `src/build_dense_slides.py` | ✅ DONE (Phase 1) |
 
 ## 🟡 HIGH Priority
 

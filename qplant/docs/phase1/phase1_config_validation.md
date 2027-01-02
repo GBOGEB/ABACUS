@@ -4,10 +4,10 @@
 | Parameter | Value | Status |
 |-----------|-------|--------|
 | HP Compressors | 3 (FSD575 SFC) | ✅ |
-| Motor Power | 315 kW | ✅ |
-| Package Power | 348.54 kW | ✅ |
-| Per-unit Flow | 112.54 g/s @ 72 Hz | ✅ |
-| 3-skid Max Flow | 337.62 g/s | ✅ |
+| Motor Power | 300 kW | ✅ |
+| Package Power | 330.0 kW | ✅ |
+| Per-unit Flow | 110.0 g/s @ 60 Hz | ✅ |
+| 3-skid Max Flow | 330.0 g/s | ✅ |
 | Compressor CAPEX | €600,000 (3 × €200k) | ✅ |
 | Total CAPEX | €1,420,000 | ✅ |
 | HP Outlet Pressure | 14 barg nominal | ✅ |
@@ -18,10 +18,10 @@
 | File | Issue | Fix |
 |------|-------|-----|
 | `docs/index_v4_0.html:472` | "4× with VFD" | → "3× with VFD" |
-| `docs/index_v4_0.html:544` | "~400 kW" motor power | → "315 kW" |
+| `docs/index_v4_0.html:544` | "~400 kW" motor power | → "300 kW" |
 | `docs/index_v4_0.html:632` | Old 4-unit comparison row | Removed (superseded) |
 | `docs/index_v4_0.html:633` | Highlighted row had 4×50%, €820k | → 3×50%, €600k |
-| `docs/compressors/HP_Redundancy_Analysis.html:111` | "FSD575, 400 kW" | → "FSD575, 315 kW" |
+| `docs/compressors/HP_Redundancy_Analysis.html:111` | "FSD575, 400 kW" | → "FSD575, 300 kW" |
 
 ## Files Already Correct
 - `docs/STAKEHOLDER_PRESENTATION.html` — ✅ All values match config.yaml

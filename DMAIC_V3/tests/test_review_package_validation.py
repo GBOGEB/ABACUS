@@ -37,19 +37,22 @@ def test_w000_validator_tracks_required_bootstrap_domains():
 def test_w000_externalized_supplier_a_intent_is_provenance_bound():
     validator = _load_validator()
 
-    assert (
-        "docs/Q3_Q4_Q5/WHAT_SUPPLIER_A_IS_REALLY_ASKING.md"
-        not in validator.REQUIRED_DOCS
-    )
     assert validator.REQUIRED_EXTERNALIZED_ARTIFACTS["tender-supplier-a-intent"] == {
         "state": "externalized_private",
         "external_repo": "GBOGEB/cryoplant-project",
         "original_path": ("docs/Q3_Q4_Q5/WHAT_SUPPLIER_A_IS_REALLY_ASKING.md"),
         "provenance_path": "tender_library/PROVENANCE.csv",
-        "sha256": (
-            "03a0d496913d642102358492a2000363" "e61fde352159dfc67fa43559584c3a45"
-        ),
+        "sha256": ("03a0d496913d642102358492a2000363e61fde352159dfc67fa43559584c3a45"),
     }
+
+
+def test_w000_review_set_is_held_privately_and_absent_here():
+    validator = _load_validator()
+
+    for artifact in validator.REQUIRED_EXTERNALIZED_ARTIFACTS.values():
+        assert artifact["external_repo"] == "GBOGEB/cryoplant-project"
+        assert len(artifact["sha256"]) == 64
+        assert not (REPO_ROOT / artifact["original_path"]).exists()
 
 
 def test_w000_rejects_unregistered_externalized_artifact(monkeypatch):

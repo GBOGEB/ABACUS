@@ -24,7 +24,7 @@
 | # | Objective | Success Criterion | Status |
 |---|-----------|-------------------|--------|
 | O-1 | Fix version label inconsistencies | 0 stale v3.1.0/v2.1.0 labels in current-version pages | ✅ Met |
-| O-2 | Validate configuration alignment | All HTML pages reference 3-compressor / 315 kW / €600k baseline | ✅ Met |
+| O-2 | Validate configuration alignment | All HTML pages reference 3-compressor / 300 kW / €600k baseline | ✅ Met |
 | O-3 | Rebuild triage pages & visualizations | 54 Plotly charts + 5 triage pages regenerated from SSoT | ✅ Met |
 | O-4 | Consolidate TODO tracking | Single prioritized file with all actionable items | ✅ Met |
 | O-5 | Create unified build pipeline | Single `build_all.sh` with deterministic steps | ✅ Met |
@@ -109,7 +109,7 @@
 | Parameter | Before (Stale) | After (SSoT) | Files Affected |
 |-----------|----------------|--------------|----------------|
 | HP compressor count | 4 | 3 | `build_dense_slides.py`, `build_v3_1.py` |
-| Motor power | ~400 kW | 315 kW | `build_dense_slides.py`, `build_v3_1.py`, `HP_Redundancy_Analysis.html` |
+| Motor power | ~400 kW | 300 kW | `build_dense_slides.py`, `build_v3_1.py`, `HP_Redundancy_Analysis.html` |
 | Compressor CAPEX | €820k | €600k | `build_dense_slides.py` |
 | VFD label | "4× with VFD" | "3× with VFD" | `build_dense_slides.py`, `build_v3_1.py` |
 | Reliability highlight row | 4-unit row | 3-unit row | `build_dense_slides.py` |
@@ -179,7 +179,7 @@ Root Cause Tree:
 
 ### 3.2 Root Cause Analysis — Configuration Out of Sync
 
-**Symptom:** HTML pages referenced 4 compressors, 400 kW, €820k despite config.yaml specifying 3/315 kW/€600k  
+**Symptom:** HTML pages referenced 4 compressors, 400 kW, €820k despite config.yaml specifying 3/300 kW/€600k  
 **Root Cause:** Two Python generators (`build_dense_slides.py`, `build_v3_1.py`) contained hardcoded values in HTML template strings rather than reading from `config_loader.py`.
 
 ```

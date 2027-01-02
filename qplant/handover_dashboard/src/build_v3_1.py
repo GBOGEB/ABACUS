@@ -525,7 +525,7 @@ def chart_vfd_energy_savings():
     """Bar chart: fixed-speed vs VFD power at various loads."""
     from src.config_loader import cfg as _cfg
 
-    _pkg_kw = _cfg.get("compressor_specifications.fsd575.package_power_kW", 348.54)
+    _pkg_kw = _cfg.get("compressor_specifications.fsd575.package_power_kW", 330.0)
     vfd_df = build_vfd_savings_table(full_load_kw=_pkg_kw)
 
     fig = go.Figure()
@@ -824,9 +824,9 @@ def build_hp_redundancy_analysis():
 
   <h3>Configuration Options</h3>
   <p><strong>Selected: 3× FSD575 SFC VFD</strong> (CORRECTED from 4 units in v3.1.0).<br>
-     Each unit: 112.54 g/s @ 72 Hz, 315 kW motor, 348.54 kW package. 2 running + 1 standby.</p>
+     Each unit: 110.0 g/s @ 60 Hz, 300 kW motor, 330.0 kW package. 2 running + 1 standby.</p>
   <p><strong>Alternative: HSD Twin Combi</strong> — 2× oil-free centrifugal twin-head, each 100% capacity (true N+1).</p>
-  <p><strong>⚠ v4.0.0 Correction:</strong> Design flow of 350 g/s is achievable with 3× FSD575 (max 337.62 g/s).
+  <p><strong>⚠ v4.0.0 Correction:</strong> Design flow of 350 g/s is achievable with 3× FSD575 (max 330.0 g/s).
      Expected operational flow is 304 g/s. CAPEX saved: €200k (3 vs 4 units).</p>
 </div>
 
@@ -876,7 +876,7 @@ At 70% load:  P_fixed = 328 kW,  P_VFD = 141 kW  →  savings: 57%</div>
     <tr><th>Parameter</th><th>3× FSD575 VFD (CORRECTED)</th><th>2× HSD Twin Combi</th></tr>
     <tr><td>Redundancy</td><td>N+1 (2+1)</td><td>True N+1 (1+1)</td></tr>
     <tr><td>Technology</td><td>Oil-flooded screw + VFD</td><td>Oil-free centrifugal</td></tr>
-    <tr><td>Max Flow</td><td>337.62 g/s (3 × 112.54)</td><td>N/A (single unit 100%)</td></tr>
+    <tr><td>Max Flow</td><td>330.0 g/s (3 × 110.0)</td><td>N/A (single unit 100%)</td></tr>
     <tr><td>Efficiency</td><td>70-75%</td><td>80-85%</td></tr>
     <tr><td>Turndown</td><td>Excellent (VFD 30-100%)</td><td>Limited (70-100%)</td></tr>
     <tr><td>Maintenance</td><td>Oil changes, separator</td><td>Bearings, less frequent</td></tr>
@@ -1482,7 +1482,7 @@ Downtime: 0.022 h/yr</div>
   <tr><td>Type</td><td>Oil-flooded screw</td><td>Standard industrial</td></tr>
   <tr><td>Capacity</td><td>575 Nm³/h @ STP</td><td>Per unit</td></tr>
   <tr><td>Discharge pressure</td><td>14-16 barg</td><td>Per QPLANT spec</td></tr>
-  <tr><td>Motor power</td><td>315 kW</td><td>Supplier_a vendor sheet</td></tr>
+  <tr><td>Motor power</td><td>300 kW</td><td>Generic value</td></tr>
   <tr><td>VFD range</td><td>30-100% speed</td><td>Turndown ratio 3:1</td></tr>
   <tr><td>Efficiency</td><td>70-75% (ISO 1217)</td><td>Typical for class</td></tr>
   <tr><td>Oil separator</td><td>Integrated coalescing</td><td>Standard</td></tr>
