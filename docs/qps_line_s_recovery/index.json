@@ -27,7 +27,6 @@
     {"path": "docs/qps_line_s_recovery/assumptions_register.yaml", "type": "assumptions_register", "status": "active_ssot"},
     {"path": "docs/qps_line_s_recovery/p_limit_register.md", "type": "pressure_limit_register", "status": "open_rfi"},
     {"path": "docs/qps_line_s_recovery/rtm_traceability.md", "type": "rtm_traceability", "status": "started"},
-    {"path": "docs/qps_line_s_recovery/applicant_response_package.md", "type": "controlled_release_document", "status": "draft_merge_blocked"},
     {"path": "docs/qps_line_s_recovery/program_wave_status.md", "type": "program_status", "status": "active"},
     {"path": "docs/qps_line_s_recovery/session_manifest.md", "type": "manifest", "status": "active"},
     {"path": "docs/qps_line_s_recovery/intent_manifest.md", "type": "manifest", "status": "active"},

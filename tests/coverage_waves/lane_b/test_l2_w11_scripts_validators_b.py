@@ -288,15 +288,16 @@ def test_docs_links_reports_broken(docs_root, caplog):
 # ---------------------------------------------------- review package
 
 EXTERNAL_ID = "tender-supplier-a-intent"
+EXTERNAL_IDS = sorted(rp.REQUIRED_EXTERNALIZED_ARTIFACTS)
 WORKFLOW_TEXT = (
     "paths:\n  - scripts/validate_review_package.py\n  - docs/**\n"
     "  - ssot/**\n  - governance/**\n"
 )
 
 
-def _external_artifact(**overrides):
-    artifact = dict(rp.REQUIRED_EXTERNALIZED_ARTIFACTS[EXTERNAL_ID])
-    artifact.update(id=EXTERNAL_ID, domain="tender_review_package")
+def _external_artifact(artifact_id=EXTERNAL_ID, **overrides):
+    artifact = dict(rp.REQUIRED_EXTERNALIZED_ARTIFACTS[artifact_id])
+    artifact.update(id=artifact_id, domain="tender_review_package")
     artifact.update(overrides)
     return artifact
 
@@ -304,10 +305,13 @@ def _external_artifact(**overrides):
 def _manifest_artifacts():
     domains = sorted(rp.REQUIRED_DOMAINS - {"tender_review_package"})
     artifacts = [
-        {"id": f"art-{index}", "domain": domain, "path": rp.REQUIRED_DOCS[0]}
+        {"id": f"art-{index}", "domain": domain, "path": "ssot/ssot_items.yaml"}
         for index, domain in enumerate(domains)
     ]
-    return artifacts + [_external_artifact()]
+    return artifacts + [
+        _external_artifact(artifact_id)
+        for artifact_id in rp.REQUIRED_EXTERNALIZED_ARTIFACTS
+    ]
 
 
 def _package_files():
@@ -367,10 +371,6 @@ def _write_package(root, overrides=None, workflow=WORKFLOW_TEXT):
         path.parent.mkdir(parents=True, exist_ok=True)
         text = data if isinstance(data, str) else json.dumps(data)
         path.write_text(text, encoding="utf-8")
-    for rel in rp.REQUIRED_DOCS:
-        path = root / rel
-        path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text("# doc\n", encoding="utf-8")
     wf = root / ".github/workflows/review-artifact-validation.yml"
     wf.parent.mkdir(parents=True, exist_ok=True)
     wf.write_text(workflow, encoding="utf-8")
@@ -391,8 +391,8 @@ def test_review_package_valid(pkg_root, capsys):
 
 def test_review_package_missing_files_short_circuit(pkg_root, capsys):
     errors = rp.validate_review_package()
-    assert len(errors) == len(rp.REQUIRED_DOCS) + 6
-    assert errors[0] == "Missing required file: docs/Q3_Q4_Q5/README.md"
+    assert len(errors) == 6
+    assert errors[0] == "Missing required file: ssot/ssot_items.yaml"
     assert rp.main() == 1
     out = capsys.readouterr().out
     assert "validation failed" in out
@@ -425,7 +425,7 @@ def test_review_package_empty_registers(pkg_root):
     assert f"Manifest is missing externalized artifact: {EXTERNAL_ID}" in errors
     assert "Manifest is missing domain: ssot_registry" in errors
     assert "Review artifact workflow is missing docs/**" in errors
-    assert len(errors) == 4 + 8 + 4 + 4 + 1 + 5 + 4
+    assert len(errors) == 4 + 8 + 4 + 4 + len(EXTERNAL_IDS) + 5 + 4
 
 
 def test_review_package_incomplete_items(pkg_root):
@@ -462,10 +462,11 @@ def test_review_package_manifest_problems(pkg_root):
     artifacts = [
         "scalar",
         {"domain": "ssot_registry", "path": "docs/missing.md"},
-        {"id": "no-domain", "path": rp.REQUIRED_DOCS[1]},
+        {"id": "no-domain", "path": "ssot/ssot_items.yaml"},
         {"id": "no-path", "domain": "governance_controls"},
         {"id": "rogue", "domain": "ci_cd_scaffolding", "state": "externalized_private"},
         _external_artifact(sha256="0" * 64, external_repo=""),
+        *(_external_artifact(i) for i in EXTERNAL_IDS if i != EXTERNAL_ID),
     ]
     _write_package(
         pkg_root, {"ssot/review_artifact_manifest.yaml": {"artifacts": artifacts}}
