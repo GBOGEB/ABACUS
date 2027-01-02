@@ -161,7 +161,7 @@ compares T_TS(t) with it.
 - `docs/qps_line_s_recovery/generated/runtime_status.json`
 - `docs/qps_line_s_recovery/generated/scenario_matrix.md`
 - `docs/qps_line_s_recovery/generated/recovery_matrix.md`
-- `docs/qps_line_s_recovery/generated/applicant_response_package.GENERATED.md`
+- Response package: held in the private QPS repository (`ssot/review_artifact_manifest.yaml#line-s-response-package`)
 - `docs/qps_line_s_recovery/p_limit_register.md`
 - `models/qps_line_s/line_s_buffer.py`
 - `models/qps_line_s/recovery_model.py`

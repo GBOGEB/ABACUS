@@ -108,8 +108,20 @@ def main() -> int:
         )
         return 2
 
+    try:
+        package = assemble(status)
+    except FileNotFoundError:
+        if SKELETON.is_file():
+            raise
+        print(
+            f"PIPELINE_FAIL: {SKELETON.name} is held in the private QPS repository "
+            "(see ssot/review_artifact_manifest.yaml) -- package not written",
+            file=sys.stderr,
+        )
+        return 2
+
     GEN.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(assemble(status), encoding="utf-8")
+    OUT.write_text(package, encoding="utf-8")
 
     n = status["n_open_gates"]
     label = "DRAFT-GATED" if verdict == "ISSUE_RFI" else "READY"

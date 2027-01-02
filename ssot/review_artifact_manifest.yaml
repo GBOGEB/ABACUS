@@ -1,13 +1,25 @@
 artifacts:
   - id: tender-main-register
     domain: tender_review_package
-    path: docs/Q3_Q4_Q5/MAIN_QA_REGISTER.md
+    state: externalized_private
+    external_repo: GBOGEB/cryoplant-project
+    original_path: docs/Q3_Q4_Q5/MAIN_QA_REGISTER.md
+    provenance_path: quarantine/ABACUS/MANIFEST.json
+    sha256: 27b55204416d7dabcb685fe5b61dac4395da0a64788a0dd3980654f968461069
   - id: tender-compendium
     domain: tender_review_package
-    path: docs/Q3_Q4_Q5/COMPENDIUM.md
+    state: externalized_private
+    external_repo: GBOGEB/cryoplant-project
+    original_path: docs/Q3_Q4_Q5/COMPENDIUM.md
+    provenance_path: quarantine/ABACUS/MANIFEST.json
+    sha256: 4e1b11ddf3d37a1ee793c7023c1549a8e5245205e11b3365af60d2cd22dd0804
   - id: tender-management-summary
     domain: tender_review_package
-    path: docs/Q3_Q4_Q5/MANAGEMENT_SUMMARY.md
+    state: externalized_private
+    external_repo: GBOGEB/cryoplant-project
+    original_path: docs/Q3_Q4_Q5/MANAGEMENT_SUMMARY.md
+    provenance_path: quarantine/ABACUS/MANIFEST.json
+    sha256: 71eac6de88a73cbe3f19ed184aa088ff0ae1d2069df8a3689e3f2d07191c66ae
   - id: tender-supplier-a-intent
     domain: tender_review_package
     state: externalized_private
@@ -17,7 +29,11 @@ artifacts:
     sha256: 03a0d496913d642102358492a2000363e61fde352159dfc67fa43559584c3a45
   - id: tender-gap-summary
     domain: contractual_gap_register
-    path: docs/Q3_Q4_Q5/CONTRACTUAL_GAPS.md
+    state: externalized_private
+    external_repo: GBOGEB/cryoplant-project
+    original_path: docs/Q3_Q4_Q5/CONTRACTUAL_GAPS.md
+    provenance_path: quarantine/ABACUS/MANIFEST.json
+    sha256: dc863082b6887eec685a14d151a705086b926b0edccf44b167d4efa63af918da
   - id: ssot-registry
     domain: ssot_registry
     path: ssot/ssot_items.yaml
@@ -33,3 +49,32 @@ artifacts:
   - id: review-artifact-ci
     domain: ci_cd_scaffolding
     path: .github/workflows/review-artifact-validation.yml
+  - id: tender-readme
+    domain: tender_review_package
+    state: externalized_private
+    external_repo: GBOGEB/cryoplant-project
+    original_path: docs/Q3_Q4_Q5/README.md
+    provenance_path: quarantine/ABACUS/MANIFEST.json
+    sha256: 4bea10e931f46e04763adeeea558c936f85a8830de6bfbc01a67784b746d499d
+  - id: tender-review-deck
+    domain: tender_review_package
+    state: externalized_private
+    external_repo: GBOGEB/cryoplant-project
+    original_path: docs/Q3_Q4_Q5/review_deck.html
+    provenance_path: quarantine/ABACUS/MANIFEST.json
+    sha256: f7344cb025e8beb0769d1577f04e55984cea35a35c2b28fcd171f5349963bd49
+  - id: line-s-response-package
+    domain: tender_review_package
+    state: externalized_private
+    external_repo: GBOGEB/cryoplant-project
+    original_path: docs/qps_line_s_recovery/applicant_response_package.md
+    provenance_path: quarantine/ABACUS/MANIFEST.json
+    sha256: 79f1ade5e7bf4cad28b6f563da2cba940570706c7d6aad434216d3db590dc51a
+  - id: line-s-response-package-generated
+    domain: tender_review_package
+    state: externalized_private
+    external_repo: GBOGEB/cryoplant-project
+    original_path: >-
+      docs/qps_line_s_recovery/generated/applicant_response_package.GENERATED.md
+    provenance_path: quarantine/ABACUS/MANIFEST.json
+    sha256: d3c723ee6cba1af7a21f5ddcf92b4eb65ee7c8b8386d588d9dd8637aeedfb58d

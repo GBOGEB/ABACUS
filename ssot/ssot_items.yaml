@@ -1,32 +1,32 @@
 ssot_items:
   - id: SSOT-Q3
     name: Recovery System Philosophy
-    source: docs/Q3_Q4_Q5/COMPENDIUM.md#q3
+    source: ssot/review_artifact_manifest.yaml#tender-compendium
     owner: Tender Review Board
     status: draft-review
     linked_artifacts:
-      - docs/Q3_Q4_Q5/MAIN_QA_REGISTER.md
+      - ssot/review_artifact_manifest.yaml#tender-main-register
       - ssot/review_artifact_manifest.yaml#tender-supplier-a-intent
   - id: SSOT-Q4
     name: Line S Design Basis
-    source: docs/Q3_Q4_Q5/COMPENDIUM.md#q4
+    source: ssot/review_artifact_manifest.yaml#tender-compendium
     owner: Tender Review Board
     status: draft-review
     linked_artifacts:
-      - docs/Q3_Q4_Q5/MAIN_QA_REGISTER.md
-      - docs/Q3_Q4_Q5/CONTRACTUAL_GAPS.md
+      - ssot/review_artifact_manifest.yaml#tender-main-register
+      - ssot/review_artifact_manifest.yaml#tender-gap-summary
   - id: SSOT-Q5
     name: Line W Design Basis
-    source: docs/Q3_Q4_Q5/COMPENDIUM.md#q5
+    source: ssot/review_artifact_manifest.yaml#tender-compendium
     owner: Tender Review Board
     status: draft-review
     linked_artifacts:
-      - docs/Q3_Q4_Q5/MAIN_QA_REGISTER.md
-      - docs/Q3_Q4_Q5/CONTRACTUAL_GAPS.md
+      - ssot/review_artifact_manifest.yaml#tender-main-register
+      - ssot/review_artifact_manifest.yaml#tender-gap-summary
   - id: SSOT-CG
     name: Contractual Gap Register
     source: ssot/contractual_gap_register.yaml
     owner: Tender Review Board
     status: draft-review
     linked_artifacts:
-      - docs/Q3_Q4_Q5/CONTRACTUAL_GAPS.md
+      - ssot/review_artifact_manifest.yaml#tender-gap-summary
